@@ -4800,6 +4800,10 @@
       "at": "2026-12-15T15:51:10Z",
       "sha": "4039219"
     },
+    "hh666-knot-separation": {
+      "at": "2026-12-26T21:04:05Z",
+      "sha": "b165efa"
+    },
     "hi-dark-apertif-fashi-wallaby-census": {
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
@@ -19894,7 +19898,8 @@
     "4081": "/hipass-j1917-11-recombination",
     "4082": "/rare-occultation-interferometric-companion-trilogy#followup-cena-fors2-eclipse",
     "4083": "/fashi-dr2-overlapping-hi-profiles",
-    "4084": "/alfalfa-pair-centroids#followup-fashi-dr1-pair-separations"
+    "4084": "/alfalfa-pair-centroids#followup-fashi-dr1-pair-separations",
+    "4085": "/hh666-knot-separation"
   },
   "verifications": {
     "jws059": [
