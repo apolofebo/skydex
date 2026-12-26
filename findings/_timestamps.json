@@ -14290,6 +14290,10 @@
       "at": "2026-12-22T05:28:33Z",
       "sha": "1aa262f"
     },
+    "tic-167692429-eclipses-ending/unequal-radii-grazing-return": {
+      "at": "2026-12-26T20:57:09Z",
+      "sha": "ddb09f5"
+    },
     "tic-178938417-eclipse-spacing/two-red-dwarfs-around-the-bright-star": {
       "at": "2026-12-22T21:28:03Z",
       "sha": "3cab844"
@@ -15971,6 +15975,9 @@
     ],
     "tic-102613566-red-dwarf-dipper/ptf-tess-atlas-2009-2026": [
       "findings/followups/tic-102613566-red-dwarf-dipper/assets/ptf-tess-atlas-2009-2026/figure.webp"
+    ],
+    "tic-167692429-eclipses-ending/unequal-radii-grazing-return": [
+      "findings/followups/tic-167692429-eclipses-ending/assets/unequal-radii-grazing-return/figure.webp"
     ],
     "tic-178938417-eclipse-spacing/two-red-dwarfs-around-the-bright-star": [
       "findings/followups/tic-178938417-eclipse-spacing/assets/two-red-dwarfs-around-the-bright-star/figure.webp"
@@ -19860,7 +19867,8 @@
     "4076": "/rare-occultation-interferometric-companion-trilogy#followup-cena-roche-geometry",
     "4077": "/alfalfa-pair-centroids",
     "4078": "/two-more-gaia-dr4-sb2-tess-eclipsers",
-    "4079": "/v405-aur-optical-pulse-drift"
+    "4079": "/v405-aur-optical-pulse-drift",
+    "4080": "/tic-167692429-eclipses-ending#followup-unequal-radii-grazing-return"
   },
   "verifications": {
     "jws059": [
