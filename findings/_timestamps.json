@@ -9656,6 +9656,10 @@
       "at": "2026-12-18T21:32:59Z",
       "sha": "535c58d"
     },
+    "tic-55093314-01": {
+      "at": "2026-12-26T21:28:27Z",
+      "sha": "4cea613"
+    },
     "tic-56130899-hidden-dwarf-nova": {
       "at": "2026-12-26T01:19:17Z",
       "sha": "360ea1a"
@@ -19926,7 +19930,8 @@
     "4087": "/moonsearch-iii-jupiter-2003-2026",
     "4088": "/two-solarlike-gaia-dr4-sb2-tess-eclipsers",
     "4089": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-clock-stretch",
-    "4090": "/2026-ek137-precovery"
+    "4090": "/2026-ek137-precovery",
+    "4091": "/tic-55093314-01"
   },
   "verifications": {
     "jws059": [
