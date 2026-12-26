@@ -13158,6 +13158,10 @@
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
     },
+    "hd-245040-red-giant-eclipsing-triple/giant-hides-the-pair": {
+      "at": "2026-12-26T21:32:37Z",
+      "sha": "0dd2c03"
+    },
     "hd-341496-gaia-astrometric-giant-transit/older-eclipses-and-star-sizes": {
       "at": "2026-12-26T05:44:28Z",
       "sha": "b4965cb"
@@ -19931,7 +19935,8 @@
     "4088": "/two-solarlike-gaia-dr4-sb2-tess-eclipsers",
     "4089": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-clock-stretch",
     "4090": "/2026-ek137-precovery",
-    "4091": "/tic-55093314-01"
+    "4091": "/tic-55093314-01",
+    "4092": "/hd-245040-red-giant-eclipsing-triple#followup-giant-hides-the-pair"
   },
   "verifications": {
     "jws059": [
