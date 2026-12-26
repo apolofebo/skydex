@@ -10024,6 +10024,10 @@
       "at": "2026-12-14T22:46:15Z",
       "sha": "593e1f4"
     },
+    "two-solarlike-gaia-dr4-sb2-tess-eclipsers": {
+      "at": "2026-12-26T21:08:39Z",
+      "sha": "89edad0"
+    },
     "two-stars-went-dark": {
       "at": "2026-12-26T14:13:49Z",
       "sha": "dd3ae50"
@@ -19908,7 +19912,8 @@
     "4084": "/alfalfa-pair-centroids#followup-fashi-dr1-pair-separations",
     "4085": "/hh666-knot-separation",
     "4086": "/tess-occ-888-parysatis-20241222#followup-parysatis-guiding-and-shadow",
-    "4087": "/moonsearch-iii-jupiter-2003-2026"
+    "4087": "/moonsearch-iii-jupiter-2003-2026",
+    "4088": "/two-solarlike-gaia-dr4-sb2-tess-eclipsers"
   },
   "verifications": {
     "jws059": [
