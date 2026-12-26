@@ -2192,6 +2192,10 @@
       "at": "2026-12-19T15:37:57Z",
       "sha": "4d17976"
     },
+    "fashi-dr2-overlapping-hi-profiles": {
+      "at": "2026-12-26T21:01:20Z",
+      "sha": "62c3095"
+    },
     "fashi-wallaby-twelve-hi-dark-and-almost-dark": {
       "at": "2026-12-16T12:21:05Z",
       "sha": "07c85f2"
@@ -11298,6 +11302,10 @@
       "at": "2026-12-25T05:33:41Z",
       "sha": "04f422e"
     },
+    "alfalfa-pair-centroids/fashi-dr1-pair-separations": {
+      "at": "2026-12-26T21:01:15Z",
+      "sha": "dca68db"
+    },
     "allsky-3-erosita-dark-tdes-gaia-dr4/host-subtracted-flares-tde-shock-fits": {
       "at": "2026-12-15T05:23:31Z",
       "sha": "a78b829"
@@ -14930,6 +14938,9 @@
     "alfalfa-lsdr10-hi-udgs-and-dark-halos/agc-219134-stream": [
       "findings/followups/alfalfa-lsdr10-hi-udgs-and-dark-halos/assets/agc-219134-stream/field.webp",
       "findings/followups/alfalfa-lsdr10-hi-udgs-and-dark-halos/assets/agc-219134-stream/spectra.webp"
+    ],
+    "alfalfa-pair-centroids/fashi-dr1-pair-separations": [
+      "findings/followups/alfalfa-pair-centroids/assets/fashi-dr1-pair-separations/two-surveys.png"
     ],
     "allsky-3-erosita-dark-tdes-gaia-dr4/host-subtracted-flares-tde-shock-fits": [
       "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/corner_J064449.webp",
@@ -19881,7 +19892,9 @@
     "4079": "/v405-aur-optical-pulse-drift",
     "4080": "/tic-167692429-eclipses-ending#followup-unequal-radii-grazing-return",
     "4081": "/hipass-j1917-11-recombination",
-    "4082": "/rare-occultation-interferometric-companion-trilogy#followup-cena-fors2-eclipse"
+    "4082": "/rare-occultation-interferometric-companion-trilogy#followup-cena-fors2-eclipse",
+    "4083": "/fashi-dr2-overlapping-hi-profiles",
+    "4084": "/alfalfa-pair-centroids#followup-fashi-dr1-pair-separations"
   },
   "verifications": {
     "jws059": [
