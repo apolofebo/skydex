@@ -11882,6 +11882,10 @@
       "at": "2026-12-24T09:08:58Z",
       "sha": "9587751"
     },
+    "fashi-dr1-dark-galaxy-candidates-dr2-audit/clock-stretch": {
+      "at": "2026-12-26T21:11:48Z",
+      "sha": "8c597a7"
+    },
     "fashi-dr1-dark-galaxy-candidates-dr2-audit/returned-source-flux": {
       "at": "2026-12-26T20:40:22Z",
       "sha": "ebe4db3"
@@ -15170,6 +15174,9 @@
       "findings/followups/fashi-alfalfa-position-dependence/assets/wallaby-offset-test/offsets.png",
       "findings/followups/fashi-alfalfa-position-dependence/assets/wallaby-offset-test/positions.webp",
       "findings/followups/fashi-alfalfa-position-dependence/assets/wallaby-offset-test/vectors.webp"
+    ],
+    "fashi-dr1-dark-galaxy-candidates-dr2-audit/clock-stretch": [
+      "findings/followups/fashi-dr1-dark-galaxy-candidates-dr2-audit/assets/clock-stretch/stretch.png"
     ],
     "fashi-dr1-dark-galaxy-candidates-dr2-audit/returned-source-flux": [
       "findings/followups/fashi-dr1-dark-galaxy-candidates-dr2-audit/assets/returned-source-flux/flux.png"
@@ -19913,7 +19920,8 @@
     "4085": "/hh666-knot-separation",
     "4086": "/tess-occ-888-parysatis-20241222#followup-parysatis-guiding-and-shadow",
     "4087": "/moonsearch-iii-jupiter-2003-2026",
-    "4088": "/two-solarlike-gaia-dr4-sb2-tess-eclipsers"
+    "4088": "/two-solarlike-gaia-dr4-sb2-tess-eclipsers",
+    "4089": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-clock-stretch"
   },
   "verifications": {
     "jws059": [
