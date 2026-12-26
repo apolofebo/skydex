@@ -14238,6 +14238,10 @@
       "at": "2026-12-16T22:48:42Z",
       "sha": "a9977eb"
     },
+    "tess-occ-888-parysatis-20241222/parysatis-guiding-and-shadow": {
+      "at": "2026-12-26T21:06:11Z",
+      "sha": "10e5d9a"
+    },
     "tess-prior-candidate-statistical-validations-2026/independent-spoc-euclid-dr1-and-companion-audit": {
       "at": "2026-12-14T20:03:13Z",
       "sha": "9558f50"
@@ -15989,6 +15993,9 @@
     ],
     "tess-galah-ucac4-301-056063-roap/tess-110-111-phase-check": [
       "findings/followups/tess-galah-ucac4-301-056063-roap/assets/tess-110-111-phase-check/phase.webp"
+    ],
+    "tess-occ-888-parysatis-20241222/parysatis-guiding-and-shadow": [
+      "findings/followups/tess-occ-888-parysatis-20241222/assets/parysatis-guiding-and-shadow/parysatis.webp"
     ],
     "tess-qlp-eclipsing-binaries-dec2026/gaia-host-check": [
       "findings/followups/tess-qlp-eclipsing-binaries-dec2026/assets/gaia-host-check/comparison.webp"
@@ -19899,7 +19906,8 @@
     "4082": "/rare-occultation-interferometric-companion-trilogy#followup-cena-fors2-eclipse",
     "4083": "/fashi-dr2-overlapping-hi-profiles",
     "4084": "/alfalfa-pair-centroids#followup-fashi-dr1-pair-separations",
-    "4085": "/hh666-knot-separation"
+    "4085": "/hh666-knot-separation",
+    "4086": "/tess-occ-888-parysatis-20241222#followup-parysatis-guiding-and-shadow"
   },
   "verifications": {
     "jws059": [
