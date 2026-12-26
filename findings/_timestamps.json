@@ -156,6 +156,10 @@
       "at": "2026-12-14T13:06:04Z",
       "sha": "43d3cbe"
     },
+    "2026-ek137-precovery": {
+      "at": "2026-12-26T21:17:37Z",
+      "sha": "e257e75"
+    },
     "2026-ep148": {
       "at": "2026-12-25T05:35:26Z",
       "sha": "49addf3"
@@ -19921,7 +19925,8 @@
     "4086": "/tess-occ-888-parysatis-20241222#followup-parysatis-guiding-and-shadow",
     "4087": "/moonsearch-iii-jupiter-2003-2026",
     "4088": "/two-solarlike-gaia-dr4-sb2-tess-eclipsers",
-    "4089": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-clock-stretch"
+    "4089": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-clock-stretch",
+    "4090": "/2026-ek137-precovery"
   },
   "verifications": {
     "jws059": [
