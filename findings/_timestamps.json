@@ -4860,6 +4860,10 @@
       "at": "2026-12-13T21:44:22Z",
       "sha": "460330a"
     },
+    "hipass-j1917-11-recombination": {
+      "at": "2026-12-26T20:58:51Z",
+      "sha": "edb12dd"
+    },
     "hipparcos-gaia-stellar-engine-limits": {
       "at": "2026-12-16T21:07:35Z",
       "sha": "13a6b4f"
@@ -13610,6 +13614,10 @@
       "at": "2026-12-23T07:24:27Z",
       "sha": "138df5f"
     },
+    "rare-occultation-interferometric-companion-trilogy/cena-fors2-eclipse": {
+      "at": "2026-12-26T20:59:26Z",
+      "sha": "486909c"
+    },
     "rare-occultation-interferometric-companion-trilogy/cena-opacity-vs-delay": {
       "at": "2026-12-26T20:27:42Z",
       "sha": "7764f60"
@@ -15710,6 +15718,9 @@
     ],
     "racs-vlass-j135259-2141-rising-radio-source/optical-source-2020": [
       "findings/followups/racs-vlass-j135259-2141-rising-radio-source/assets/optical-source-2020/radio-optical.webp"
+    ],
+    "rare-occultation-interferometric-companion-trilogy/cena-fors2-eclipse": [
+      "findings/followups/rare-occultation-interferometric-companion-trilogy/assets/cena-fors2-eclipse/cena-fors2.png"
     ],
     "rare-occultation-interferometric-companion-trilogy/cena-opacity-vs-delay": [
       "findings/followups/rare-occultation-interferometric-companion-trilogy/assets/cena-opacity-vs-delay/cena-scenarios.png"
@@ -19868,7 +19879,9 @@
     "4077": "/alfalfa-pair-centroids",
     "4078": "/two-more-gaia-dr4-sb2-tess-eclipsers",
     "4079": "/v405-aur-optical-pulse-drift",
-    "4080": "/tic-167692429-eclipses-ending#followup-unequal-radii-grazing-return"
+    "4080": "/tic-167692429-eclipses-ending#followup-unequal-radii-grazing-return",
+    "4081": "/hipass-j1917-11-recombination",
+    "4082": "/rare-occultation-interferometric-companion-trilogy#followup-cena-fors2-eclipse"
   },
   "verifications": {
     "jws059": [
