@@ -1,0 +1,22 @@
+service,query,HTTP,bytes,url
+OpenAlex,208996,200,305290,https://api.openalex.org/works?search=%22208996%22&per_page=10
+arxiv,208996,429,14,https://export.arxiv.org/api/query?search_query=all%3A%22208996%22&max_results=10
+Zenodo,208996,200,80550,https://zenodo.org/api/records?q=%22208996%22&size=10
+ExoFOP,208996,200,85950,https://exofop.ipac.caltech.edu/tess/target.php?id=208996
+OpenAlex,2003 AZ84,200,403363,https://api.openalex.org/works?search=%222003+AZ84%22&per_page=10
+arxiv,2003 AZ84,200,19921,https://export.arxiv.org/api/query?search_query=all%3A%222003+AZ84%22&max_results=10
+Zenodo,2003 AZ84,200,14678,https://zenodo.org/api/records?q=%222003+AZ84%22&size=10
+ExoFOP,2003 AZ84,failed,0,https://exofop.ipac.caltech.edu/tess/target.php
+OpenAlex,Achlys,200,103366,https://api.openalex.org/works?search=%22Achlys%22&per_page=10
+arxiv,Achlys,failed,0,https://export.arxiv.org/api/query
+Zenodo,Achlys,200,104144,https://zenodo.org/api/records?q=%22Achlys%22&size=10
+ExoFOP,Achlys,failed,0,https://exofop.ipac.caltech.edu/tess/target.php
+OpenAlex,111.2745149 +13.3004868,200,1127,https://api.openalex.org/works?search=%22111.2745149+%2B13.3004868%22&per_page=10
+arxiv,111.2745149 +13.3004868,429,14,https://export.arxiv.org/api/query?search_query=all%3A%22111.2745149+%2B13.3004868%22&max_results=10
+Zenodo,111.2745149 +13.3004868,200,457,https://zenodo.org/api/records?q=%22111.2745149+%2B13.3004868%22&size=10
+ExoFOP,111.2745149 +13.3004868,200,6188,https://exofop.ipac.caltech.edu/tess/target.php?id=111.2745149+%2B13.3004868
+SIMBAD,111.2745149 +13.3004868,404,4245,https://simbad.cds.unistra.fr/simbad/sim-coo?Coord=111.2745149+%2B13.3004868&Radius=5&Radius.unit=arcsec&output.format=ASCII
+MPC,208996,200,50106,https://data.minorplanetcenter.net/api/get-obs
+NED,111.2745149 +13.3004868,200,789,https://ned.ipac.caltech.edu/cgi-bin/objsearch?search_type=Near+Position+Search&lon=111.27451487028114d&lat=13.300486844847528d&radius=.0833&in_csys=Equatorial&in_equinox=J2000.0&of=ascii_tab
+VSX,111.2745149 +13.3004868,404,4245,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=111.2745149+%2B13.3004868&-c.rs=5
+TNS,111.2745149 +13.3004868,403,118,https://www.wis-tns.org/search?ra=111.27451487028114&decl=13.300486844847528&radius=5&coords_unit=arcsec

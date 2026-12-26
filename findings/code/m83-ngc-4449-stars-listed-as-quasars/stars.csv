@@ -1,0 +1,3 @@
+star,galaxy,ra_deg,dec_deg,gaia_dr3_and_dr4_source_id,other_names,distance_Mpc,foreground_A_G,redshift_gaia_dr3,quasar_probability_gaia_dr3,redshift_gaia_dr4,alternative_redshift_gaia_dr4,quasar_probability_gaia_dr4
+J122809.11+440640.3,NGC 4449,187.03795,44.111196,1535630033011362048,AT 2019ejn; kait-19Q,4.0,0.05,4.3956,0.9999998,1.6236,1.0267,0.9903
+J133654.85-294815.3,M83,204.22856,-29.804244,6175803882318179456,M83-9306,4.8,0.16,4.3503,0.9999959,1.3599,1.5702,0.9964

@@ -1,0 +1,6 @@
+object,instrument,date,quantity,value,error,source
+ZTF24aaadpke,Gaia DR4,2017.5,parallax_mas,0.099,0.056,gaiadr4.gaia_source
+ZTF24aaadpke,Gaia DR3,2016.0,G_mag,17.14,,VizieR I/355
+UY Vol,Danish 1.54-m telescope,1985-02-19,V_mag,16.9,,IAU Circular 4039 (B-V = +0.1)
+PDS 35,Tycho-2,1991.5,BT_mag,10.40,,VizieR I/259
+PDS 35,Gaia DR3,2016.0,G_mag,10.36,,VizieR I/355

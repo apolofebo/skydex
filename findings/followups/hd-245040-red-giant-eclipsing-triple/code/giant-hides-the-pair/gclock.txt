@@ -1,0 +1,5 @@
+visits 73 groups 33 groups with >1 visit 24 days -87..1766
+steady         depth against TESS 1.39 +- 0.11, chi2 no eclipses 191.2, with 39.6 (n 40), delays 0..0 min
+steady change  depth against TESS 1.57 +- 0.14, chi2 no eclipses 191.2, with 60.2 (n 40), delays -1..39 min
+orbit          depth against TESS 1.28 +- 0.10, chi2 no eclipses 191.2, with 40.4 (n 40), delays -15..6 min
+free shift: best 16.0 min chi2 39.4 depth 1.47; share of shifts at least as good as the orbit: 0.013

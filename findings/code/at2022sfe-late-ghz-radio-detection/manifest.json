@@ -9,8 +9,8 @@
     },
     {
       "path": "measurements.json",
-      "bytes": 3432,
-      "sha256": "72c29b3c6ec7495447021635eb0afaa104561bfdbc7010e08f061158ad1e1507"
+      "bytes": 3588,
+      "sha256": "c118b8c559d69d57c3450d1a60e3e72d7fbb6718b46d631e96b93e2484353b71"
     },
     {
       "path": "radio_photometry.csv",

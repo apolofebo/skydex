@@ -1,0 +1,72 @@
+{
+ "objects": "SWIFT J1742.9+1842, CK Lyn, SWIFT J1447.0-5814, ASASSN-V J084825.85-533303.8, J161506.5-515100",
+ "date": "2026-12-25",
+ "question": "Has anyone reported that one of these stars feeds a companion, or an eclipse of its X-rays?",
+ "searches": [
+  {
+   "service": "NASA ADS, full text, by names",
+   "date": "2026-12-25",
+   "result": "SWIFT J1742.9+1842 and its ASAS, ROSAT, ART-XC and Swift names: 0 papers. CK Lyn: only the name list of variable stars of 1999. SWIFT J1447.0-5814: 12 papers, all catalogues. ASASSN-V J084825.85-533303.8: 0. J161506.5-515100: 0"
+  },
+  {
+   "service": "SIMBAD (CfA mirror)",
+   "date": "2026-12-25",
+   "query": "15 arcsec around each star, and the papers linked to it",
+   "result": "SWIFT J1742.9+1842: ATO J265.6758+18.6866, eclipsing binary, 3 papers (2018AJ....156..241H, 2020ApJS..249...18C, 2023MNRAS.522...29G). CK Lyn: long-period variable, 22 papers, all catalogues or surveys, none on a companion that is fed. SWIFT J1447.0-5814: X-ray source, 4 papers, all catalogues. ASASSN-V J084825.85-533303.8: 2MASS J08482584-5333037, long-period variable, 5 papers. J161506.5-515100: no entry. Control: TYC 7662-1647-1 and WZ Sge are found"
+  },
+  {
+   "service": "VizieR (CfA mirror)",
+   "date": "2026-12-25",
+   "query": "20 to 33 tables of variable stars, X-ray sources and binaries at each position",
+   "result": "Classes: close or pulsating variable (SWIFT J1742.9+1842), irregular variable (CK Lyn), variable (SWIFT J1447.0-5814), long-period variable (ASASSN-V J084825.85-533303.8). 2023MNRAS.522...29G lists SWIFT J1742.9+1842 as an ellipsoidal binary of 0.347131 days. VSX types: DSCT|RRC|EC|ESD, LB, VAR, L; J161506.5-515100 is not in VSX. Control: T CrB is found"
+  },
+  {
+   "service": "VizieR J/ApJ/841/33 (GALEX catalogue of AGB stars), whole table",
+   "date": "2026-12-25",
+   "result": "none of the five. Control: omicron Ceti is found"
+  },
+  {
+   "service": "New Online Database of Symbiotic Variables",
+   "date": "2026-12-25",
+   "result": "none of the three giants. Control: RT Cru is found"
+  },
+  {
+   "service": "Gaia DR4",
+   "date": "2026-12-25",
+   "query": "vari_classifier_result, vari_eclipsing_binary, vari_compact_companion, nss_two_body_orbit",
+   "result": "SWIFT J1742.9+1842 classed as eclipsing (0.76; cataclysmic 0.0002), the other four as long-period variables. None in vari_compact_companion. Orbits listed for CK Lyn (398.75 days) and SWIFT J1447.0-5814 (774.2 days). Control: two known members of each of the last three tables are found"
+  },
+  {
+   "service": "arXiv:2405.09184 (ART-XC all-sky survey, table of sources)",
+   "result": "SRGA J174242.0+184112: a close binary at about 200 parsecs, possibly of RS CVn type. SRGA J144720.0-581607: possibly the giant Gaia DR3 5879166120570299776, class 'CV?'"
+  },
+  {
+   "service": "arXiv:2506.20505 (1,674 candidates for symbiotic stars from Gaia), whole table",
+   "date": "2026-12-25",
+   "result": "none of the five"
+  },
+  {
+   "service": "VizieR J/A+A/657/A138 (arXiv:2111.01489, automatic classes of Swift and XMM-Newton sources)",
+   "date": "2026-12-25",
+   "result": "Likeliest class: SWIFT J1742.9+1842 cataclysmic variable (0.39; X-ray binary 0.32, active galaxy 0.29); SWIFT J1447.0-5814 active galaxy (0.80); ASASSN-V J084825.85-533303.8 active galaxy (0.87); J161506.5-515100 X-ray binary in Swift (0.33), active galaxy in XMM-Newton (0.35)"
+  },
+  {
+   "service": "VizieR J/A+A/684/A121 (arXiv:2401.17282, stars in the first eROSITA survey)",
+   "date": "2026-12-25",
+   "result": "ASASSN-V J084825.85-533303.8 is paired with 1eRASS J084826.0-533304 (probability 0.93) and flagged as untypical of coronal sources. The other four: not listed. Control: RT Cru is found"
+  },
+  {
+   "service": "arXiv:1606.09086 (ultraviolet light of companions of AGB stars)",
+   "result": "CK Lyn is not among its 58 stars within 500 parsecs nor in its other two samples"
+  },
+  {
+   "service": "Transient lists 2000 to 2026 (yearly lists by position, 231,581 rows)",
+   "result": "nothing within 30 arcsec of any of the five. Control: SN 2011fe and SN 2023ixf are found"
+  },
+  {
+   "service": "Skydex, by position (copy of 25 December 2026, 6.3 million positions)",
+   "result": "SWIFT J1447.0-5814 only, one row in gaia-dr4-giant-orbital-parallaxes, without X-rays. The other four: nothing. Control: TYC 7662-1647-1 is found"
+  }
+ ],
+ "not_checked": "The full table of arXiv:2601.15577 (identifications for the BAT 150-month list; not public in readable form); NED"
+}

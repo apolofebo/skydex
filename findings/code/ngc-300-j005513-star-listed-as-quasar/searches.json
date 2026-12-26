@@ -1,0 +1,33 @@
+{
+ "object": "J005513.18-374143.6 (RA 13.804923, Dec -37.695447), Gaia DR3 and DR4 5001348098883373568, AT 2024oth",
+ "date": "2026-12-23",
+ "question": "Has anyone reported this star as a massive star in NGC 300, published its spectrum, its swings, or the error in its redshift?",
+ "answer": "Listed as a variable star in 2004, as a transient of unknown type in 2024 (AT 2024oth), and in two catalogues that sort stars by colour. No report of its spectrum, of the swings since 2012 or of the false redshift found.",
+ "searches": [
+  {"service": "VizieR (Harvard copy), all catalogues", "query": "position, 3 arcsec", "result": "complete answer, 396 tables named, 308 of them journal tables. Rows on the star: J/MNRAS/350/679 (Mennickent et al. 2004, variable star 121, V 18.83, B-V 0.01); J/A+A/695/A226 (Tranin et al. 2025, yellow supergiant candidate 55933); J/A+A/709/A218 (Maravelias et al. 2026, NGC_300-2397, predicted Wolf-Rayet star, one of three methods luminous blue variable); J/ApJ/715/1094 and J/ApJS/219/42 (Spitzer point sources); I/356 (Gaia DR3 quasar candidates, redshift 4.368); II/350 and II/385 (VST ATLAS); II/359 and II/367 (VHS); II/368 (SSTSL2); Gaia, TESS Input Catalogue, GSC 2.4.2, ATLAS-REFCAT2"},
+  {"service": "VSX, 4XMM-DR13, CSC 2.1 (VizieR copies)", "query": "position, 5 arcsec; control: 15 arcmin", "result": "not listed; the control finds 17, 309 and 198 entries"},
+  {"service": "Gaia DR4 quasar candidates", "query": "source 5001348098883373568", "result": "redshift 1.335, second choice 0.920, quasar probability 0.997"},
+  {"service": "Rochester lists of transients, 2000 to 2026", "query": "position, 60 arcsec; controls SN 2011fe, SN 2014J, SN 2023ixf", "result": "one entry: AT 2024oth = BGEM J005513.20-374144.2 = GOTO24dwa, 27.331 June 2024, magnitude 19.9, type unknown, 0.6 arcsec away; controls found"},
+  {"service": "Mennickent, Pietrzynski & Gieren 2004, MNRAS 350, 679", "query": "table 1 and a summary of the paper", "result": "26 new periodic and 121 slow variables; the summary does not mention luminous blue variables. Full text not reached (publisher refuses scripts, no arXiv version found)"},
+  {"service": "arXiv:astro-ph/0111070 and astro-ph/0208287, Bresolin et al. 2002 (full texts)", "query": "positions of the stars with spectra", "result": "none within 1 arcmin; the emission-line star B-16 (WN11) is 00:54:44.6 -37:42:39, another star"},
+  {"service": "arXiv:2307.03320, Maravelias et al. 2023 (full text)", "query": "NGC300-1, NGC300-2", "result": "00:55:27.93 -37:44:19.6 and 00:55:19.17 -37:40:56.5: other stars"},
+  {"service": "arXiv:2312.04626, Bonanos et al. 2024 (full text and VizieR table)", "query": "positions in NGC 300", "result": "ours is not among the targets"},
+  {"service": "arXiv (abstracts)", "query": "NGC 300 with luminous blue variable, emission-line stars, massive stars, MUSE, BlackGEM; Araucaria and NGC 300", "result": "21 and 5 papers, none on our star among titles and abstracts"},
+  {"service": "Semantic Scholar", "query": "papers citing Mennickent et al. 2004", "result": "five, none on this star by title"},
+  {"service": "Web search", "query": "AT 2024oth, BGEM J005513.20-374144.2, NGC 300 luminous blue variable candidate", "result": "only the English Wikipedia page of NGC 300 names AT 2024oth, type unknown"},
+  {"service": "ESO archive", "query": "images and cubes that contain the position", "result": "one MUSE cube (20 July 2023), VST images of 2012, 2014, 2015 and 2023, VISTA images of 2009 and 2013"},
+  {"service": "MAST", "query": "Hubble images that contain the position", "result": "programmes 13515 and 13591 (July 2014) and 17520 (July 2025)"},
+  {"service": "Skydex, all text files of the main branch", "query": "position, Gaia number, AT 2024oth, GOTO24dwa", "result": "not listed; control TYC 7662-1647-1 found"},
+  {"service": "Transient Name Server", "query": "", "result": "not asked"}
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "the only record with this position is the BlackGEM discovery report of 8 July 2024 (2024TNSTR2286....1S), matched by query and not read; no paper names the star as J005513.18-374143.6, J005513.16 to J005513.20, NGC_300-2397, AT 2024oth, GOTO24dwa, TIC 616533913 or by its Gaia number; the papers citing Mennickent et al. 2004 (7) and Tranin et al. 2025 (6) are, by title, about other objects; the two periodic luminous blue variables of NGC 300 in 2005AcA....55..195D (72.5 and 96.1 days) are the A-type supergiants reported before Mennickent et al. 2004, not this star",
+  "queries": [
+   {"query": "(full:\"J005513\") AND database:astronomy", "papers": 3},
+   {"query": "((full:J005513* AND full:3741*) OR (full:\"00 55 13\" AND full:\"37 41 43\")) AND database:astronomy", "papers": 1},
+   {"query": "(abs:\"NGC 300\") AND (abs:\"luminous blue variable\" OR abs:\"luminous blue variables\" OR abs:\"LBV\" OR abs:\"LBVs\" OR abs:\"Wolf-Rayet\" OR abs:\"supergiants\" OR abs:\"massive stars\")", "papers": 158},
+   {"query": "full:\"NGC 300\" AND (full:\"luminous blue variable\" OR full:\"LBV\") AND (abs:\"candidate\" OR abs:\"candidates\" OR abs:\"variability\" OR abs:\"variable\") AND year:2005-2027", "papers": 131}
+  ]
+ }
+}

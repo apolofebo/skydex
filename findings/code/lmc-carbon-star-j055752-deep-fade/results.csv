@@ -1,0 +1,51 @@
+what,value,when
+Gaia G usual,15.4,2014 to early 2017
+"Gaia G usual swing, 5 to 95 per cent",0.48,
+Gaia G fade,5.56,2017-12-13
+Gaia factor,168,
+Gaia steepest drop per 30 days,1.42,
+"Gaia last visit, below usual",0.76,2019-11-29
+"Ks usual, 2MASS and DENIS",10.21,
+"J usual, 2MASS and DENIS",12.22,
+J range of the older values,0.31,
+Ks range of the older values,0.35,
+VISTA Ks faintest,12.91,2017-11-23
+VISTA Ks fade,2.7,2017-11-23
+VISTA Ks nights,16,
+VISTA J faintest,16.61,2018-01-07
+VISTA J fade,4.4,2018-01-07
+VISTA Ks rises on every night from November 2017 to September 2018,1,
+"VISTA Ks rise, November 2017 to September 2018",1.9,
+"comparison stars, largest range in Ks",0.05,8 stars
+"comparison stars, largest range in J",0.19,8 stars
+NEOWISE W1 usual,9.35,
+NEOWISE W1 fade,1.06,2017-09-11
+"Gaia fade on that day (W1, 2017-09)",3.3,
+NEOWISE W1 fade,1.01,2018-03-04
+"Gaia fade on that day (W1, 2018-03)",4.9,
+"AllWISE 2010 W1, below usual",0.62,2010
+NEOWISE W2 usual,9.01,
+NEOWISE W2 fade,0.47,2017-09-11
+"Gaia fade on that day (W2, 2017-09)",3.3,
+NEOWISE W2 fade,0.35,2018-03-04
+"Gaia fade on that day (W2, 2018-03)",4.9,
+"AllWISE 2010 W2, below usual",0.25,2010
+"SkyMapper i, star over noise",1.0,2018-02-14
+"SkyMapper i fade, at least (3 sigma)",4.1,2018-02-14
+Gaia fade on that day (SkyMapper),5.0,
+"early March 2018, fade in G",4.9,
+"early March 2018, fine soot scaled to J, G",6.6,
+"early March 2018, fade in J",3.8,
+"early March 2018, fine soot scaled to J, J",3.8,
+"early March 2018, fade in Ks",2.2,
+"early March 2018, fine soot scaled to J, Ks",2.2,
+"early March 2018, fade in W1",1.0,
+"early March 2018, fine soot scaled to J, W1",1.4,
+"early March 2018, fade in W2",0.3,
+"early March 2018, fine soot scaled to J, W2",1.0,
+OGLE-IV I first,16.8,2010-03-06
+OGLE-IV I from August 2011,14.1,
+OGLE-IV fade,2.6,2010-03-06
+Gaia BP-RP usual,3.1,
+Gaia BP-RP on the way down,3.1,
+Gaia BP-RP on the way back,3.3,

@@ -1,0 +1,9 @@
+101816646 S 111 published minus steady 13.3 | mine minus published (min): [('oval', '-1.0+-0.5'), ('wave4958', '-2.6+-0.6'), ('wave4341', '-3.6+-0.5'), ('wave5662', '-1.5+-0.6')]
+101816646 S 112 published minus steady 14.3 | mine minus published (min): [('oval', '-1.1+-0.6'), ('wave4958', '-2.9+-0.6'), ('wave4341', '-4.1+-0.6'), ('wave5662', '-1.7+-0.6')]
+101816646 S 113 published minus steady 14.9 | mine minus published (min): [('oval', '-1.1+-0.6'), ('wave4958', '-3.1+-0.6'), ('wave4341', '-4.4+-0.6'), ('wave5662', '-1.8+-0.6')]
+273241608 S 119 published minus steady -12.5 | mine minus published (min): [('bend', '-9.1+-1.4')]
+273241608 S 121 published minus steady -12.2 | mine minus published (min): [('bend', '-9.6+-1.5')]
+273241608 S 126 published minus steady -9.3 | mine minus published (min): [('bend', '-11.1+-1.5')]
+273241608 S 127 published minus steady -8.6 | mine minus published (min): [('bend', '-11.3+-1.5')]
+all clocks: curve size 6.16+-0.40, bend -2.21+-0.23; period change -2.15e-09 d/d
+moved phases: best chi2 8 median 71

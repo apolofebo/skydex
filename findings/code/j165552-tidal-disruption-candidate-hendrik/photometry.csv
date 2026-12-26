@@ -1,0 +1,122 @@
+object,year,band,value,err,limit,unit,source
+WISEA J165552.2+425909,2014.145,W2 4.6um,1.15,0.05,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2014.638,W2 4.6um,0.97,0.07,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2015.14,W2 4.6um,1.05,0.08,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2015.622,W2 4.6um,0.89,0.06,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2016.137,W2 4.6um,0.97,0.07,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2016.605,W2 4.6um,0.93,0.05,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2017.139,W2 4.6um,0.93,0.05,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2017.598,W2 4.6um,1.31,0.09,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2018.139,W2 4.6um,1.09,0.07,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2018.585,W2 4.6um,1.08,0.07,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2019.138,W2 4.6um,1.1,0.07,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2019.583,W2 4.6um,1.03,0.08,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2020.141,W2 4.6um,1.16,0.06,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2020.587,W2 4.6um,0.85,0.09,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2021.138,W2 4.6um,1.17,0.08,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2021.584,W2 4.6um,2.73,0.08,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2022.136,W2 4.6um,3.16,0.05,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2022.582,W2 4.6um,2.35,0.1,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2023.14,W2 4.6um,1.69,0.07,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2023.586,W2 4.6um,1.38,0.07,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2024.137,W2 4.6um,1.3,0.09,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2024.582,W2 4.6um,1.83,0.28,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2014.145,W1 3.4um,1.1,0.02,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2014.638,W1 3.4um,0.95,0.03,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2015.14,W1 3.4um,1.01,0.03,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2015.622,W1 3.4um,1.0,0.02,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2016.137,W1 3.4um,1.0,0.02,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2016.605,W1 3.4um,1.03,0.03,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2017.139,W1 3.4um,0.95,0.03,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2017.598,W1 3.4um,1.2,0.03,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2018.139,W1 3.4um,1.03,0.03,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2018.585,W1 3.4um,1.01,0.02,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2019.138,W1 3.4um,1.09,0.02,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2019.583,W1 3.4um,0.96,0.03,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2020.141,W1 3.4um,0.98,0.04,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2020.587,W1 3.4um,0.97,0.03,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2021.138,W1 3.4um,1.06,0.04,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2021.584,W1 3.4um,2.35,0.04,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2022.136,W1 3.4um,2.09,0.04,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2022.582,W1 3.4um,1.6,0.03,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2023.14,W1 3.4um,1.23,0.03,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2023.586,W1 3.4um,1.14,0.04,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2024.137,W1 3.4um,1.14,0.03,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2024.582,W1 3.4um,1.09,0.07,0,flux relative to quiet level,NEOWISE
+WISEA J165552.2+425909,2018.271,g,1.151,0.06,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2018.386,g,1.042,0.043,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2018.493,g,0.991,0.031,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2018.647,g,1.113,0.045,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2018.711,g,0.997,0.04,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2019.252,g,1.038,0.048,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2019.4,g,0.977,0.019,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2019.5,g,0.991,0.036,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2019.628,g,0.927,0.029,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2020.298,g,1.105,0.071,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2020.372,g,0.949,0.028,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2020.521,g,0.946,0.025,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2020.625,g,0.989,0.039,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2020.75,g,1.095,0.055,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.128,g,0.986,0.07,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.268,g,1.188,0.082,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.381,g,1.49,0.033,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.498,g,1.744,0.027,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.629,g,1.719,0.028,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.717,g,1.501,0.101,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2022.274,g,1.44,0.101,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2022.401,g,1.271,0.032,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2022.504,g,1.275,0.031,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2022.617,g,1.21,0.045,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2022.737,g,1.252,0.046,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2023.383,g,1.161,0.053,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2023.504,g,1.164,0.029,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2023.612,g,1.147,0.043,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2023.73,g,1.275,0.062,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2024.398,g,1.128,0.035,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2024.49,g,1.14,0.034,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2024.624,g,1.103,0.062,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2025.486,g,1.188,0.071,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2018.276,r,1.033,0.015,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2018.397,r,1.033,0.016,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2018.495,r,1.002,0.01,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2018.636,r,0.984,0.014,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2018.717,r,0.973,0.015,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2019.14,r,1.014,0.066,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2019.26,r,1.007,0.016,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2019.391,r,1.008,0.014,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2019.485,r,0.976,0.016,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2019.628,r,0.958,0.022,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2020.124,r,1.059,0.041,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2020.28,r,1.01,0.028,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2020.369,r,0.989,0.013,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2020.518,r,1.029,0.017,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2020.63,r,0.984,0.019,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2020.755,r,0.981,0.016,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.035,r,1.082,0.043,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.137,r,1.052,0.047,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.255,r,1.123,0.035,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.384,r,1.192,0.013,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.496,r,1.26,0.01,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.629,r,1.219,0.013,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2021.72,r,1.158,0.022,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2022.141,r,1.15,0.064,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2022.276,r,1.116,0.032,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2022.394,r,1.103,0.021,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2022.504,r,1.09,0.013,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2022.622,r,1.058,0.016,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2022.749,r,1.046,0.039,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2023.276,r,1.028,0.024,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2023.385,r,1.065,0.018,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2023.506,r,1.06,0.01,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2023.622,r,1.025,0.012,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2023.727,r,1.017,0.021,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2024.258,r,1.081,0.036,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2024.398,r,1.045,0.018,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2024.492,r,1.023,0.012,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2024.633,r,1.007,0.032,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2024.754,r,1.038,0.071,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2025.256,r,1.02,0.02,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2025.384,r,1.06,0.024,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2025.486,r,1.064,0.027,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2025.649,r,0.955,0.063,0,flux relative to quiet level,ZTF
+WISEA J165552.2+425909,2025.746,r,1.045,0.031,0,flux relative to quiet level,ZTF

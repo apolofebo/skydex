@@ -1,0 +1,57 @@
+{
+ "objects": "SDSS J1630+2724, CSO 572 (SDSS J1515+3257), WD J183850.84-411333.59, J0452-0228, J1518-1646, J0915-2747, J0000+6418, J2044+1610, J0223+2329, J2038+4756",
+ "date": "2026-12-25",
+ "question": "Has anyone reported these changes: lines that vanish (J1630+2724), a second line pattern (CSO 572), the period with TESS (WD J1838-4113), one-coloured pulses or a magnetic white dwarf in the seven pairs?",
+ "nasa_ads": {
+  "date": "2026-12-25",
+  "full_text_by_name": {
+   "SDSS J1630+2724": "2 papers: 2024ApJ...974...12J, 2020ApJ...898...84K; period in 2025ApJ...990...25M",
+   "CSO 572, SDSS J1515+3257, SDSS J151542.17+325751": "0",
+   "WD J183850.84-411333.59": "0",
+   "J0452-0228, J1518-1646, J0915-2747": "0 each",
+   "J0000+6418, J2044+1610 (also ZTF J204426.21+161022.9), J0223+2329, J2038+4756": "0 each",
+   "control": "found"
+  }
+ },
+ "papers_read": {
+  "arXiv:2501.05649 (The Emerging Class of Double-Faced White Dwarfs, 2025ApJ...983...14M)": "names none of our stars; its two new stars are SDSS J0847+4842 and LB 8915; seven members in the class",
+  "aasnova.org, 14 April 2025 (2025nova.pres13568H)": "news on the same paper, same two stars",
+  "arXiv:2407.04827 (2024ApJ...974...12J)": "J1630+2724 in the tables: DAH, 35 MG, inclination 45 degrees, 11,100 K, 1.05 suns, no known variability named; no word on a changing spectrum",
+  "arXiv:2507.06102 (2025ApJ...990...25M)": "J1630+2724 in two tables: 14.86 hours from ZTF, 35 MG; no word on a changing spectrum",
+  "arXiv:2301.08862 (2023ApJ...944...56A)": "J1630+2724 in the table, 35.60 MG from the summed BOSS spectrum 5005-55751-0254; changing lines shown for another star, SDSS J0304-0025",
+  "arXiv:2301.06596": "J1630+2724 not in it",
+  "arXiv:2006.00323 (2020ApJ...898...84K)": "text does not discuss J1630+2724",
+  "arXiv:2609.31565 with doi:10.5281/zenodo.24112480": "fits the DESI spectrum of J1630+2724 (47.3 MG, 17 degrees) and of CSO 572 (134 MG); changing spectra shown for WDJ113357.66+515204.69",
+  "arXiv:2602.07246": "CSO 572: 134 MG, 75 degrees, from the DESI spectrum",
+  "arXiv:2612.07689": "does not name WD J1838-4113; mentions 49 unnamed catalogued variables found again",
+  "arXiv:2611.08736, 2612.22222, 2407.05214, 2612.20959, 2612.11861": "do not name WD J1838-4113",
+  "arXiv:2505.10337 (PolarCat, lists of August 2025 and June 2026), 2412.15153, 2204.09377, 2608.25439, 2607.27960, 2607.27855, 2406.19459": "none of the seven pairs",
+  "arXiv:2112.03306 (2022ApJ...932..118C)": "SIMBAD links J2044+1610 to it; the text does not name the star nor magnetic white dwarfs",
+  "arXiv:2607.22836 (1,029 cataclysmic variables in DESI) and 2026ApJS..282...26H (433 from DESI DR1)": "position tables compared: none of the ten stars within 0.8 degrees; control J1630+2116 found in both"
+ },
+ "simbad": {
+  "server": "simbad.harvard.edu (TAP)",
+  "control": "WZ Sge found",
+  "result": "J1630+2724 15 papers, CSO 572 9, WD J1838-4113 5: all titles read, none on a changing spectrum. J0915-2747 no paper, J0223+2329 one paper, type EB*; J2044+1610 two papers, type EB*. J0452-0228, J1518-1646, J0000+6418 and J2038+4756 are not in SIMBAD"
+ },
+ "vizier": {
+  "server": "vizier.cfa.harvard.edu",
+  "radius_arcsec": 4,
+  "control": "MQ Dra found in VSX (AM) and in J/ApJS/249/18",
+  "vsx": {
+   "CSO 572": "STSP J151542.17+325751.7, R, 0.120901 d",
+   "J0915-2747": "VAR, 0.1332612 d",
+   "J0223+2329": "E, 0.297893 d (not the period found here)",
+   "others": "not listed",
+   "J2044+1610": "ZTF J204426.21+161022.9, EW, 0.3046332 d (twice the period found here)"
+  },
+  "J/ApJS/249/18": {
+   "CSO 572": "suspected variable, 0.1209 d in r",
+   "J2044+1610": "contact pair, 0.3046332 d",
+   "J0000+6418": "suspected variable, 0.17333 d in g"
+  }
+ },
+ "gaia_dr4": "periods of the seven pairs in vari_classifier_feature, of WD J1838-4113 in vari_short_timescale (37.336525 per day, classifier WD); the ESA server gave no answer on 25 December 2026 for a last look at vari_classifier_result",
+ "tns": "yearly lists 2000 to 2026 by position within 10 arcsec, 209,407 objects: none of the ten; controls SN 2011fe and AT 2024oth found",
+ "skydex": "by position, copy of 25 December 2026, control TYC 7662-1647-1 found: J1630+2724 and CSO 572 are comparison stars in white-dwarfs-opposite-colours; WD J1838-4113 stands in two lists of comparison stars (phl-1494, mct-0413-4029); the seven pairs nowhere"
+}

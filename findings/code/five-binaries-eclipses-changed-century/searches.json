@@ -1,0 +1,288 @@
+{
+ "objects": "AN Puppis, DN Cep, CW Vel, V1216 Sco, ASAS J065416-0751.8 (positions, TIC and Gaia numbers in stars.csv). V2806 Ori was searched as well; the entry leaves it out (README, Left out)",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the eclipses of these known binaries change?",
+ "answer": "One earlier note, on DN Cep (IBVS 3926, 1993); no other report found. What could not be reached, or was not asked yet, is listed at the end.",
+ "searches": [
+  {
+   "stars": "DN Cep, CW Vel, V2806 Ori, V1216 Sco, ASAS J065416-0751.8",
+   "service": "VSX and GCVS, copies at VizieR (B/vsx, B/gcvs; mirrors in South Africa and at CfA)",
+   "query": "position, 6 to 15 arcsec",
+   "result": "all five in VSX, four in the GCVS (not ASAS J065416-0751.8), all as eclipsing binaries with the periods used here; no remark on a change. V range in the GCVS: DN Cep 0.49, CW Vel 1.02, V2806 Ori 0.75, V1216 Sco 0.43 mag. Control: V507 Mon found"
+  },
+  {
+   "stars": "DN Cep, CW Vel, V2806 Ori, V1216 Sco, ASAS J065416-0751.8",
+   "service": "GCVS, 4th edition, VizieR II/214A",
+   "query": "position, 90 arcsec",
+   "result": "DN Cep 12.0 to 13.0 mag photographic, eclipse at 2433873.7 (1951). CW Vel 10.10 to 11.12 mag in V, eclipse at 2444248.7584 (1980). The other three are not listed"
+  },
+  {
+   "stars": "DN Cep, CW Vel, V2806 Ori, V1216 Sco, ASAS J065416-0751.8",
+   "service": "VizieR (CfA mirror), further catalogues",
+   "query": "position, 4 to 15 arcsec: J/A+A/417/263, J/A+A/446/785, II/264, J/AcA/54/207, V/124, J/A+A/670/A75, J/A+A/674/A34, J/MNRAS/455/4136",
+   "result": "II/264 (ASAS-3): four stars as eclipsing binaries. J/A+A/417/263: DN Cep, period changes listed as catalogue entry. J/AcA/54/207 (eclipse times): CW Vel. J/A+A/670/A75 (triple candidates from Gaia DR3): none of the five"
+  },
+  {
+   "stars": "DN Cep, CW Vel, V2806 Ori, V1216 Sco, ASAS J065416-0751.8",
+   "service": "ZTF catalogue of periodic variables, J/ApJS/249/18 tables 2 and 3",
+   "query": "position, 6 arcsec",
+   "result": "none of the five. Control: first star of each table found"
+  },
+  {
+   "stars": "DN Cep, CW Vel, V2806 Ori, V1216 Sco, ASAS J065416-0751.8",
+   "service": "ASAS-SN catalogue of variable stars, II/366",
+   "query": "position, 6 arcsec",
+   "result": "all five, V range 0.28 (DN Cep, with its neighbour), 1.54 (CW Vel, near the bright limit), 0.57 (V2806 Ori), 0.47 (V1216 Sco), 0.67 mag (ASAS J065416-0751.8). V0416 Cen, left out here, is listed there as a rotating star with 270 d. Control found"
+  },
+  {
+   "stars": "DN Cep, CW Vel, V2806 Ori, V1216 Sco, ASAS J065416-0751.8",
+   "service": "SIMBAD, South African mirror",
+   "query": "names",
+   "result": "DN Cep: 18 papers, B5. CW Vel: 19 papers. V1216 Sco (as HD 326440): 26 papers. V2806 Ori: 1 paper (Gaia DR3 catalogue). ASAS J065416-0751.8: name not in SIMBAD. Titles not read; the abbreviations point mostly to catalogues and lists of eclipse times. Control: V507 Mon found"
+  },
+  {
+   "stars": "DN Cep, CW Vel, V2806 Ori, V1216 Sco, ASAS J065416-0751.8",
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source numbers in gaia_source, vari_eclipsing_binary, nss_two_body_orbit, nss_acceleration_astro; the same table of orbits for all 5,352 searched stars with a Gaia DR4 number",
+   "result": "outer orbits for DN Cep, CW Vel, V1216 Sco and ASAS J065416-0751.8, none for V2806 Ori, V0399 Gem, V0416 Cen; no accelerations. 416 of the 5,352 have an outer orbit. DR4 epoch photometry returned errors; the visits here are from DR3 (VizieR I/355/epphot)"
+  },
+  {
+   "stars": "DN Cep, CW Vel, V2806 Ori, V1216 Sco, ASAS J065416-0751.8",
+   "service": "arXiv",
+   "query": "DN Cep, DN Cephei, CW Vel, CW Velorum, J065416, V2806 Ori, V1216 Sco",
+   "result": "one paper: arXiv:2501.03770 on V1216 Sco (read by keyword: eclipse depths \"can vary slightly in each sector\" of TESS; no change over decades, third body or period change mentioned). Control: V907 Sco found"
+  },
+  {
+   "stars": "DN Cep, CW Vel, V2806 Ori, V1216 Sco, ASAS J065416-0751.8",
+   "service": "Crossref",
+   "query": "names in full; eclipse depth changes on Harvard plates",
+   "result": "nothing on these stars"
+  },
+  {
+   "stars": "DN Cep, CW Vel, V2806 Ori, V1216 Sco, ASAS J065416-0751.8",
+   "service": "Zenodo",
+   "query": "exact names and Gaia numbers; \"eclipse depth\" with \"Gaia DR4\"",
+   "result": "V1216 Sco: 14503138 and 13641509 (paper and poster of the same group). 25292580 (changing eclipse depths in Gaia DR4 binaries), 25013090 (four such binaries, other Gaia numbers), 25408167 (outer orbits of eclipsing binaries) and 25488115 (492 triples): tables opened, none of the five by Gaia number"
+  },
+  {
+   "stars": "all six",
+   "service": "Skydex",
+   "query": "every position on main (states of 2026-12-23, 05:42 and 11:21 EST), 5 arcsec, all text files; names, TIC and Gaia numbers in pull requests (earlier the same day)",
+   "result": "V1216 Sco in the table of gaia-dr4-bh-impostor-triples (outer orbit of 750 d from Gaia DR4, nothing on the eclipses). The other five: nothing. Control: V507 Mon found"
+  },
+  {
+   "stars": "-",
+   "service": "Published rates, read in the papers",
+   "query": "arXiv:1512.08830 (Kepler), arXiv:1709.08087 (OGLE)",
+   "result": "43 of 2,878 binaries with depth changes; 13 known and 38 new of 26,121 in the Large, 21 of 6,138 in the Small Magellanic Cloud"
+  },
+  {
+   "stars": "AN Puppis",
+   "service": "GCVS and VSX, copies at VizieR (CfA mirror), B/gcvs and B/vsx",
+   "query": "AN Pup; position, 8 arcsec",
+   "result": "EA, 10.49 to 11.27 mag (V), second eclipse to 10.70, 2.668238 d, eclipse at 2441753.375 (March 1973), no remark on a change. GCVS cites its own compilers and Florja 1937"
+  },
+  {
+   "stars": "AN Puppis",
+   "service": "SIMBAD, South African mirror",
+   "query": "AN Pup",
+   "result": "V* AN Pup, eclipsing binary, no spectral type, 10 references, none about a change by title: catalogues, the discovery note and the 1936 naming list"
+  },
+  {
+   "stars": "AN Puppis",
+   "service": "1930AN....240..193H (scan at NASA ADS)",
+   "query": "read",
+   "result": "268.1930 Pup, 10 to 11 mag, short period, BD -21 1971"
+  },
+  {
+   "stars": "AN Puppis",
+   "service": "1983ApJS...52..429W (scan at NASA ADS)",
+   "query": "text layer searched",
+   "result": "photometric survey of southern eclipsing binaries, contains one measurement of this star according to the uvby catalogue II/215 (V = 10.490); the scanned table could not be read by machine"
+  },
+  {
+   "stars": "AN Puppis",
+   "service": "NASA ADS full text",
+   "query": "\"AN Pup\", \"AN Puppis\", TIC number, Gaia number, BD-21 1971, CPD-21 2250, ASAS 073006-2126.4, period 2.668238",
+   "result": "0 papers for all but the ASAS name (1 paper, the ASAS catalogue of variable stars itself). Control: V505 Mon, 17 papers; \"AN UMa\", found"
+  },
+  {
+   "stars": "AN Puppis",
+   "service": "NASA ADS abstracts",
+   "query": "eclipsing binaries with changing depth, fading or disappearing eclipses, changing inclination, 2020 to 2026; the same with Harvard plates",
+   "result": "titles read, none on this star"
+  },
+  {
+   "stars": "AN Puppis",
+   "service": "arXiv",
+   "query": "AN Pup; AN Puppis; changing eclipse depths, newest first",
+   "result": "the search ignores the word AN and returns unrelated papers; no title on this star among the newest 12 of each. Weak test"
+  },
+  {
+   "stars": "AN Puppis",
+   "service": "VizieR (CfA mirror)",
+   "query": "position, 12 arcsec: J/A+A/417/263, J/A+A/446/785, J/AN/334/860, V/124, J/AcA/54/207, II/264, II/366, I/358/veb, J/ApJS/258/16, J/ApJS/279/50, J/A+A/652/A120, J/AJ/170/331, J/ApJS/235/6, J/A+A/682/A164, J/A+A/674/A16",
+   "result": "J/A+A/446/785, J/AN/334/860: values of the GCVS. V/124: parameters estimated without a spectrum (tilt 79 degrees). J/AcA/54/207: six eclipse times, 1973 to 2004, 2.6682377 d. II/264 (ASAS-3): 2.6682 d, 0.47 mag. II/366 (ASAS-SN): variable, no period. I/358/veb (Gaia DR3): 0.336 mag. Not in the others"
+  },
+  {
+   "stars": "AN Puppis",
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source number in gaia_source, vari_eclipsing_binary, ap_hot and the non-single-star tables",
+   "result": "RUWE 1.11; eclipsing binary, 2.668233 d, main eclipse 0.346 mag, second 0.092 mag; 17,200 K; pair with Gaia DR4 5619963405445598976 (G = 17.24, 3.03 arcsec, same motion); no orbit, no acceleration. nss_vim_fl returned no row"
+  },
+  {
+   "stars": "AN Puppis",
+   "service": "Zenodo",
+   "query": "AN Pup; TIC number; Gaia number; eclipse depth variations",
+   "result": "0 records by name. Record 25292580 (changing eclipse depths in Gaia DR4 binaries): star not in the graded or calibration tables. Record 25488115 (492 triple stars): star not in the three tables opened. Record 25013090: README only, star not named"
+  },
+  {
+   "stars": "AN Puppis",
+   "service": "GitHub code search",
+   "query": "AN Pup, AN Puppis, TIC number",
+   "result": "nothing on this star"
+  },
+  {
+   "stars": "all six",
+   "service": "arXiv, Zenodo, web search",
+   "query": "10 to 15 names per star: usual name, 2MASS, AllWISE, USNO-B1.0, GSC, UCAC4, Tycho, HD, NSV, TIC, Gaia",
+   "result": "catalogues only, besides the paper and poster on V1216 Sco (arXiv:2501.03770). AN Puppis also stands in a survey list as GDS_J0730058-212623 (J/AN/336/590). arXiv cannot search the word AN, so that name was tested on the web only. Control: a paper known under a USNO-B1.0 number only was found"
+  },
+  {
+   "stars": "all six",
+   "service": "Lists of oval and turning orbits, whole tables: J/MNRAS/378/179, J/ApJS/235/41, J/A+A/619/A85",
+   "query": "position, 30 arcsec, and names",
+   "result": "none of the six. Control: TYC 5378-1590-1 found in J/A+A/619/A85"
+  },
+  {
+   "stars": "all six",
+   "service": "Zenodo 25292580 (grades A, B, C), 25451082, 25013090: tables",
+   "query": "position, Gaia and TIC numbers",
+   "result": "none of the six"
+  },
+  {
+   "stars": "all six",
+   "service": "VizieR (CfA mirror), journal tables",
+   "query": "position, 5 arcsec: 1,065 catalogues with binaries, eclipses, triples, minima, periods, variables or light curves in the title; twelve lists of eclipse times and multiple systems also by name",
+   "result": "general lists only, none on changing eclipses or turning orbits. AN Puppis is not in the ZTF catalogue either (J/ApJS/249/18). New to this log: J/MNRAS/520/2386 (DN Cep as a spotted binary with a second period of 3.27 d; the paper, arXiv:2210.06486, does not name the star), J/A+A/691/A242 and J/ApJS/237/28 (periods and depths), J/ApJS/276/11 and J/ApJS/266/18 (V2806 Ori as a double-lined binary in LAMOST), J/ApJS/258/26 (LAMOST velocities of DN Cep and V2806 Ori), J/ApJS/276/57 (V1216 Sco), J/other/IBVS/5889 (one eclipse of DN Cep), J/other/IBVS/5480 and 5721 (V1216 Sco), J/other/IBVS/6151 (V2806 Ori), J/MNRAS/503/3975, J/MNRAS/519/5271, J/A+A/648/A44, J/BaltA/25/49. Control: TYC 5378-1590-1 found in four lists"
+  },
+  {
+   "stars": "DN Cep",
+   "service": "IBVS 3926 (Zakirov, Azimov & Umarov 1993), found through NASA ADS",
+   "query": "read",
+   "result": "UBVR photometry of 1990 to 1992: V 11.98 to 12.47 mag, eclipse 0.5 mag deep in B; the authors note that the photographic one was near 1.0 mag"
+  }
+ ],
+ "not_reached": [
+  "Zenodo 25401404, 124 candidate multiple stars: closed, it could contain these stars",
+  "The observations behind the depths in the GCVS, among them the V range of CW Vel (1.02 mag), which fits neither the plates nor ASAS-3",
+  "Remarks in VSX (its live interface answered for all five and gives no remarks)",
+  "Titles of the papers listed by SIMBAD",
+  "ASAS-SN and ATLAS photometry: not used",
+  "AN Puppis: Florja 1937, Trudy Sternberg 8, 2: study of 77 variable stars in Monoceros, Canis Major and Puppis; no scan found. It probably gives a depth for this star",
+  "AN Puppis: The data behind the V range of the GCVS (0.78 mag) and the eclipse of March 1973",
+  "AN Puppis: The list of eclipse times behind the O-C atlas of Krakow; Geschichte und Literatur des Lichtwechsels; publications of BAV",
+  "AN Puppis: VSX live page and its revision history: behind a browser check",
+  "AN Puppis: VarAstro: page needs a script, nothing read",
+  "AN Puppis: Tycho epoch photometry (1990 to 1993): VizieR service down",
+  "AN Puppis: Gaia DR4 epoch photometry: archive returned errors; the Gaia points here are from DR3"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "DN Cep: IBVS 3926 (1993) notes 0.5 mag in B against nearly 1.0 mag on photographic plates; otherwise no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"AN Pup\" OR full:\"AN Puppis\") AND (full:\"eclipsing\" OR full:\"eclipse\" OR full:\"eclipses\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J073005\" OR full:\"J073006\" OR full:\"J07300585\" OR full:\"J073005.85\" OR full:\"J0730058\") AND database:astronomy",
+    "papers": 5
+   },
+   {
+    "query": "((full:\"J0730-2126\") OR (full:J073005* AND full:2126*) OR (full:J073006* AND full:2126*) OR (full:\"07 30 05\" AND full:\"21 26 23\")) AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "(full:\"DN Cep\" OR full:\"DN Cephei\") AND (full:\"eclipsing\" OR full:\"eclipse\" OR full:\"eclipses\") AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"TIC 330233600\" OR full:\"TIC330233600\" OR full:\"330233600\" OR full:\"2006159196548316544\" OR full:\"J22133290+5558249\" OR full:\"J221332.91+555824.9\" OR full:\"TYC 3986-116-1\" OR full:\"1459-0393197\" OR full:\"GSC 03986-00116\" OR full:\"GSC 3986-116\" OR full:\"UCAC4 730-082205\" OR full:\"J333.3870+55.9735\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J221332\" OR full:\"J221333\" OR full:\"J22133290\" OR full:\"J221332.91\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "((full:\"J2213+5558\" OR full:\"J2214+5558\") OR (full:J221332* AND full:5558*) OR (full:J221333* AND full:5558*) OR (full:\"22 13 32\" AND full:\"55 58 24\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"CW Vel\" OR full:\"CW Velorum\") AND (full:\"eclipsing\" OR full:\"eclipse\" OR full:\"eclipses\") AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"J090221\" OR full:\"J09022128\" OR full:\"J090221.27\") AND database:astronomy",
+    "papers": 16
+   },
+   {
+    "query": "((full:\"J0902-5250\") OR (full:J090221* AND full:5250*) OR (full:\"09 02 21\" AND full:\"52 50 28\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"V1216 Sco\" OR full:\"V1216 Scorpii\" OR full:\"HD 326440\") AND (full:\"eclipsing\" OR full:\"eclipse\" OR full:\"eclipses\") AND database:astronomy",
+    "papers": 7
+   },
+   {
+    "query": "(full:\"TIC 247315421\" OR full:\"TIC247315421\" OR full:\"247315421\" OR full:\"5964740324591287424\" OR full:\"J16545772-4356272\" OR full:\"J165457.69-435627.0\" OR full:\"TYC 7880-1749-1\" OR full:\"NSV 20831\" OR full:\"0460-0491299\" OR full:\"GSC 07880-01749\" OR full:\"GSC 7880-1749\" OR full:\"UCAC4 231-120350\")",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"J165457\" OR full:\"J165458\" OR full:\"J16545772\" OR full:\"J165457.69\") AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "((full:\"J1654-4356\" OR full:\"J1655-4356\") OR (full:J165457* AND full:4356*) OR (full:J165458* AND full:4356*) OR (full:\"16 54 57\" AND full:\"43 56 27\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"ASAS J065416-0751.8\" OR full:\"TIC 123888584\" OR full:\"TIC123888584\" OR full:\"123888584\" OR full:\"3051136834282738048\" OR full:\"J06541606-0751513\" OR full:\"J065416.06-075151.3\" OR full:\"0821-0140920\" OR full:\"GSC 05380-00287\" OR full:\"GSC 5380-287\" OR full:\"UCAC4 411-020776\" OR full:\"J103.5669-07.8642\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J065416\" OR full:\"J065415\" OR full:\"J06541606\" OR full:\"J065416.06\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "((full:\"J0654-0751\" OR full:\"J0654-0752\") OR (full:J065416* AND full:0751*) OR (full:J065415* AND full:0751*) OR (full:\"06 54 16\" AND full:\"07 51 51\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2501.03770\") OR identifier:\"arXiv:2501.03770\")",
+    "papers": 3
+   },
+   {
+    "query": "(full:\"DN Cep\" OR full:\"CW Vel\" OR full:\"V1216 Sco\" OR full:\"AN Pup\") AND (full:\"eclipse depth\" OR full:\"eclipse depths\" OR full:\"depth variation\" OR full:\"depth variations\" OR full:\"changing inclination\" OR full:\"nodal precession\" OR full:\"inclination change\") AND database:astronomy",
+    "papers": 6
+   },
+   {
+    "query": "(citations(bibcode:\"2025AJ....170..331B\") OR bibcode:\"2025AJ....170..331B\")",
+    "papers": 1
+   },
+   {
+    "query": "(abs:\"eclipse depth variations\" OR abs:\"changing eclipse depths\" OR abs:\"eclipse depth changes\" OR abs:\"variable eclipse depth\" OR abs:\"inclination variations\" OR abs:\"eclipses disappeared\" OR abs:\"disappearing eclipses\") AND year:2023-2027",
+    "papers": 64
+   },
+   {
+    "query": "(full:\"TIC 456656536\" OR full:\"TIC456656536\" OR full:\"456656536\" OR full:\"5619963405450401536\" OR full:\"TYC 5991-3104-1\" OR full:\"BD-21 1971\" OR full:\"CPD-21 2250\" OR full:\"J07300585-2126239\" OR full:\"J073005.85-212623.9\" OR full:\"UCAC4 343-030178\" OR full:\"ASAS J073006-2126.4\" OR full:\"0685-0137055\" OR full:\"GSC 05991-03104\" OR full:\"GSC 5991-3104\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC 401524492\" OR full:\"TIC401524492\" OR full:\"401524492\" OR full:\"5323479304755873152\" OR full:\"J09022128-5250290\" OR full:\"J090221.27-525028.9\" OR full:\"TYC 8582-273-1\" OR full:\"0371-0164792\" OR full:\"GSC 08582-00273\" OR full:\"GSC 8582-273\" OR full:\"UCAC4 186-025848\")",
+    "papers": 1
+   }
+  ]
+ }
+}

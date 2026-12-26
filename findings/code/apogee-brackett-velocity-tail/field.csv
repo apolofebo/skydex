@@ -1,0 +1,3 @@
+file,name,provider,ra,dec,scale,url,sha256,asset
+Carina2.8-decaps.jpg,Carina2.8,decaps,160.700694,-59.424732,2.8,https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDECaPS%2FDR2%2Fcolor&width=640&height=640&fov=0.49777777777777776&projection=TAN&coordsys=icrs&ra=160.700694&dec=-59.424732&format=jpg,d70c2cbbf9ef7af75bdabbe7e2280c7f88dd4cecf0e6f72b954432fe192e2519,sky
+Carina2.8-2mass.jpg,Carina2.8,2mass,160.700694,-59.424732,2.8,https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2F2MASS%2Fcolor&width=640&height=640&fov=0.49777777777777776&projection=TAN&coordsys=icrs&ra=160.700694&dec=-59.424732&format=jpg,d75f780fe8a00ed9dada202489314b3e11159c8abb4fc28feb500742b075c731,infrared

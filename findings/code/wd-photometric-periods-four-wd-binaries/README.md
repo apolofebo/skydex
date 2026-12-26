@@ -4,7 +4,7 @@ Catalogue-batch bundle for four periodic white-dwarf binary candidates from the 
 
 ## Files
 
-- `table.csv` — One row per object with catalogue IDs, coordinates, fitted constant `G` (`gaia_g_mean_mag`), joint `P ± σ`, `T0` (`BJD_TDB`), first 2027 minimum, error-scaled `Gaia G` and `TESS` amplitudes, detecting instruments, claim level (`new` / `alias-correction`), prior literature, key caveat, and `photometry.csv` SHA-256 receipt.
+- `table.csv` — One row per object with catalogue IDs, coordinates, fitted constant `G` (`gaia_g_mean_mag`), joint `P ± σ`, `T0` (`BJD_TDB`), first 2027 minimum, error-scaled `Gaia G` and `TESS` amplitudes, detecting instruments, claim level (`confirmation`: the period is listed in Gaia DR4 `vari_classifier_feature` and confirmed by TESS; `alias-correction`: the same, and it corrects a published alias), prior literature, key caveat, and `photometry.csv` SHA-256 receipt.
 - `verify.py` — Runs each of the four component bundles' `verify.py --json` scripts and asserts exact agreement with `table.csv` (Gaia DR3/TIC IDs, `gaia_g_mean_mag`, `P`, `σ_P`, `P_hr`, `T0`, first 2027 min, `Gaia G` `a1`, bundle `TESS` `a1`) and the SHA-256 receipts below.
 
 ## Reproduction

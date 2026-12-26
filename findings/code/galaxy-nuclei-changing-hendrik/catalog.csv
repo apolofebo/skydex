@@ -1,0 +1,24 @@
+object,ra_deg,dec_deg,z,z_type,group,change,peak_year,dL_W2_erg_s,offset_arcsec,note
+WISEA J015707.75+133717.4,29.28231,13.6215,0.1253,spectroscopic,infrared rise,"W2 x3.87, W1 x3.51",2024.0,2.3e+44,0.25,steady rise since about 2016; merger; no spectrum since the rise; W1-W2 was already 0.7 in 2010
+WISEA J223133.92+120529.9,337.89134,12.09164,0.0811,spectroscopic,infrared rise,"W2 x3.82, W1 x2.64",2024.4,5.9e+43,0.33,"constant until mid-2023; still rising at last visit; dust-hidden supernova energetically unlikely, not excluded"
+WISEA J125527.68+190216.7,193.86532,19.03798,0.19,photometric,infrared flare,"W2 x6.10, W1 x3.69",2015.5,1.3e+44,0.11,back to quiet level by 2020; no spectrum
+WISEA J153203.72+140304.1,233.01552,14.05113,0.153,photometric,infrared flare,"W2 x9.18, W1 x5.31",2019.5,4.7e+43,0.13,two maxima; no spectrum
+WISEA J134417.35-165831.6,206.0723,-16.97544,0.071,photometric,infrared flare,"W2 x3.13, W1 x1.82",2022.1,1.4e+43,0.17,slow four-year rise; no ZTF data
+WISEA J052407.62-220924.7,81.03174,-22.15687,0.0673,spectroscopic,infrared flare,"W2 x3.00, W1 x1.74",2023.1,2.0e+43,0.04,"weak radio source (NVSS, RACS)"
+WISEA J163224.56+203841.2,248.10234,20.64477,0.17,photometric,infrared flare,"W2 x4.86, W1 x3.12",2020.1,4.0e+43,0.14,"fast rise, smooth decline; z uncertain (0.17-0.24)"
+WISEA J162449.56+181956.0,246.2065,18.33221,0.115,photometric,infrared flare,"W2 x4.93, W1 x1.82",2023.6,2.1e+43,0.15,W1 rose only x1.8; no spectrum
+WISEA J203431.76-110306.6,308.63232,-11.05183,0.119,photometric,infrared flare,"W2 x4.76, W1 x2.44",2021.8,1.5e+43,0.21,bright star nearby; small g-band rise before
+WISEA J014035.94+185109.8,25.14974,18.85272,0.17,photometric,infrared flare,"W2 x5.39, W1 x2.57",2021.6,3.0e+43,0.27,no spectrum
+WISEA J044249.89+012227.3,70.70789,1.37424,0.17,photometric,infrared flare,"W2 x4.74, W1 x2.57",2022.1,3.4e+43,0.18,no spectrum
+WISEA J002406.52-030133.4,6.02717,-3.02594,0.1533,spectroscopic,infrared flare,"W2 x5.64, W1 x2.85",2021.9,1.4e+43,0.3,DESI spectrum near peak shows broad Halpha (2300 km/s); none from before
+WISEA J095321.71+045411.8,148.34045,4.90328,0.1311,spectroscopic,infrared flare,"W2 x3.30, W1 x2.21",2024.3,2.2e+43,0.14,still rising at last visit; SDSS 2002: normal galaxy
+WISEA J114951.24+020431.2,177.46348,2.07534,0.1085,spectroscopic,infrared flare,"W2 x3.56, W1 x2.12",2022.0,7.7e+42,0.28,DESI 2021: no broad lines; near the upper limit of dusty supernovae
+WISEA J140635.95-034407.0,211.64979,-3.73528,0.0788,spectroscopic,infrared flare,"W2 x4.15, W1 x2.33",2016.1,1.0e+43,0.17,rise only partly covered; DESI 2021: no active nucleus
+WISEA J111719.44+491927.9,169.33101,49.32443,0.2867,spectroscopic,infrared flare,"W2 x2.25, W1 x1.77",2022.9,4.9e+43,0.38,g rose by 1.3 mag in 2020/21; DESI 2022: broad Halpha; probably a turning-on nucleus
+WISEA J012741.15-115417.3,21.92147,-11.9048,0.31,photometric,infrared flare,"W2 x2.85, W1 x2.24",2024.0,1.2e+44,0.3,g rose from 20.5 to 18.6 mag (2018-2024); probably a turning-on quasar
+WISEA J152159.64+033335.1,230.49849,3.55974,0.078,spectroscopic,broad line faded,5720 to 741 (1e-17 erg/s/cm2),,,,only one bright epoch; an event around 2011 is possible
+WISEA J125148.91+520026.8,192.95389,52.00745,0.122,spectroscopic,broad line faded,10537 to 1788 (1e-17 erg/s/cm2),,,,three spectra
+WISEA J095342.24+140358.1,148.42599,14.06611,0.238,spectroscopic,broad line faded,1641 to 47 (1e-17 erg/s/cm2),,,,two epochs only
+WISEA J112250.01+003031.0,170.70827,0.50857,0.206,spectroscopic,broad line faded,1645 to 346 (1e-17 erg/s/cm2),,,,three spectra; already known (arXiv 2605.24429 supplement)
+WISEA J032402.12-002448.6,51.00889,-0.41355,0.225,spectroscopic,broad line brightened,170 to 971 (1e-17 erg/s/cm2),,,,three spectra
+WISEA J112526.85+070520.3,171.36192,7.08902,0.096,spectroscopic,broad line brightened,562 to 1810 (1e-17 erg/s/cm2),,,,three spectra

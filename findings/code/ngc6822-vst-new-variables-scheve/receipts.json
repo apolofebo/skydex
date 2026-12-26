@@ -1,0 +1,64 @@
+{
+ "finding": "ngc6822-vst-new-variables-scheve",
+ "built": "2026-12-24",
+ "check_finding_py_repo_commit": "ed0e1f1761843205a49c14b568ded4c48e0ff324",
+ "known_object_checks": {
+  "Gaia DR4 + DR3 gate (TAP gea.esac.esa.int, vari_classifier_result + vari_summary + DR3 vari_* tables)": "2026-12-24",
+  "SIMBAD (IDIA mirror, data date 2026-04-22), 10 arcsec cone on every target": "2026-12-24",
+  "NED 10 arcsec summary on every target": "2026-12-24",
+  "local VSX copy (2026-12-11), 10 arcsec on every target": "run 2026-12-23 (Fornax: verify_fornax); 6822: field copy",
+  "literature position matches (VizieR lists, round 1 and survivors-only round 2)": "2026-12-24",
+  "Gaia DR3 qso_candidates (I/356) by source_id": "2026-12-24",
+  "NED type of 2MASS J19445846-1446144 and ALeRCE ZTF23aaovagq": "2026-12-24"
+ },
+ "files": {
+  "README.md": {
+   "sha256": "71a25da7146ba78742b60e98f61e156de32e4c14715a48435963e11eba5aab7a",
+   "bytes": 1825
+  },
+  "analyze.py": {
+   "sha256": "e2d61d740496dfd0bc6e8d4a622390bec635bca3eae8cfc8fb2321f1c1f7f854",
+   "bytes": 5787
+  },
+  "catalog.csv": {
+   "sha256": "c1c6d947b346b3bc318e6c3a4f5412ac052066af53d3ecdcfe83c0f76f3986dc",
+   "bytes": 2713
+  },
+  "figures/VST6822-e6-3023.png": {
+   "sha256": "1d184cf64ba3949a1b40c205ca3b78d873be7beb83a7d6bcaa647143f5ed7a90",
+   "bytes": 19268
+  },
+  "figures/VST6822-e6-4699.png": {
+   "sha256": "5a6c394f3f44bd58224b38d3a52791ee16c6e5326d8f624432dd67eb2f485872",
+   "bytes": 19248
+  },
+  "figures/VST6822-e7-7222.png": {
+   "sha256": "59bbf3ea2e5b049c4d0a7895b9fb3986fe0fcffd7f7dc584b65218eea5769c32",
+   "bytes": 19026
+  },
+  "figures/VST6822-e8-5397.png": {
+   "sha256": "045d14a8d729edc0c125211546226226f34b3e9fabb66b282595765cbf27de82",
+   "bytes": 20131
+  },
+  "gaia_gate.csv": {
+   "sha256": "2a9328654cf40e22dc9e0b0ec85bb164815cca3eddfd002d0beb07f86a23056f",
+   "bytes": 683
+  },
+  "lc_stats.csv": {
+   "sha256": "497b7e3ee717c789067e30a6e3fa841a3263ba8c0ece2a59863e9a2eb7c0ff3e",
+   "bytes": 525
+  },
+  "lightcurves.csv": {
+   "sha256": "c34a8f40aaaf352530322497ebd6d95147008382e764b9e7a494e6b7a290f1a1",
+   "bytes": 20673
+  },
+  "overview.png": {
+   "sha256": "735752248f83a0645d76f6cbffb2231b48f2781d5e86e3483e6b896fbea7a654",
+   "bytes": 45958
+  },
+  "revision_tests.csv": {
+   "sha256": "73022d384e7be700978746461cb1d25e10709cdae4c26da5ad9f1040adeb6d40",
+   "bytes": 409
+  }
+ }
+}

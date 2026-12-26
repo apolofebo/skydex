@@ -1,0 +1,8 @@
+star,other_names,ra_deg,dec_deg,tess_sector,start_btjd,start_utc,top_btjd,top_utc,top_tess_mag,quiet_filter,quiet_mag_ab,amplitude_mag,period_min,period_err_min,later_period_min,later_period_err_min,second_telescope,found_by,discovery_utc,discovery_mag,lead_days,type_confidence
+J200349.9-713648,NSC DR2 191675_1238,300.95788,-71.61337,104,4202.009,2026-06-10T12:06,4203.08,2026-06-11T13:49,13.71,i,22.75,8.7,83.04,0.07,,,ATLAS,nobody we know of,,,,high
+AT 2019rj,ZTF19aabaqsq,86.06599,-23.50139,6,1484.62,2019-01-01T02:46,1485.56,2019-01-02T01:19,16.4,i,23.75,7.0,79.73,0.03,,,ATLAS; ZTF,ZTF,2019-01-05T05:31:45,18.13,4.11,high
+AT 2025hop,GOTO25bxv; ZTF25aanktst,226.00824,-27.82986,91,3780.2,2025-04-14T16:39,3780.91,2025-04-15T09:41,16.1,r,>24.0,>7.5,79.6,0.1,80.95,0.35,ATLAS; ZTF,GOTO,2025-04-18T11:20:52,17.08,3.77,high
+AT 2019box,ATLAS19dtu,156.48483,-46.63552,9,1546.56,2019-03-04T01:20,1547.43,2019-03-04T22:13,16.3,V; R,22.8; 23.3,6 to 7,82.65,0.03,84.0,0.3,ATLAS,ATLAS,2019-03-05T10:19:12,16.7,1.37,high to middle
+J180613.2-680513,,271.555,-68.08698,93,3845.94,2025-06-19T10:26,3846.75,2025-06-20T05:52,15.98,i,23.8,7.5,,,,,ATLAS; DECam,nobody we know of,,,,middle to high
+J054133.0+345246,,85.387527,34.879458,45,2546.55,2021-11-28T01:03,2547.2,2021-11-28T16:39,15.34,i,22.6,6.9,,,,,ATLAS,nobody we know of,,,,middle
+AT 2019sbx,Gaia19elv; ZTF19acbsjgg,328.06883,53.88361,16,1756.993,2019-09-30T11:44,1757.71,2019-10-01T04:57,16.0,r,>22.6,>6,,,,,ZTF; Gaia,Gaia,2019-10-05T19:24:57,17.69,5.32,middle

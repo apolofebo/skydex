@@ -1,0 +1,82 @@
+{
+ "object": "2MASS J05575213-6527148 = LMC-BM 46-3 = Gaia DR4 4755949644880473600; 89.467261 -65.454147 (J2000)",
+ "date": "2026-12-23",
+ "question": "Has anyone reported the fade of 2017 or that of 2010, or called the star R CrB or DY Per?",
+ "answer": "Gaia DR4's automatic sorter tags it R CrB. No report of either fade found.",
+ "searches": [
+  {
+   "service": "Gaia DR4, vari_classifier_result",
+   "query": "by source number",
+   "result": "class RCB, probability 0.96"
+  },
+  {
+   "service": "VizieR I/358/vclassre (Gaia DR3)",
+   "query": "5 arcsec",
+   "result": "LPV, 0.75"
+  },
+  {
+   "service": "VizieR B/vsx (VizieR copy)",
+   "query": "5 arcsec",
+   "result": "type L, spectrum K; controls R CrB, W Men, DY Per found with types RCB, RCB, DYPer"
+  },
+  {
+   "service": "SIMBAD, South African mirror",
+   "query": "by position; control R CrB = RC*",
+   "result": "C*, 5 papers: 1990AJ....100..674B, 2003A&A...402..801L, 2012AcA....62..219S, 2018A&A...618A..58M, 2023A&A...674A..15L, all catalogues"
+  },
+  {
+   "service": "OGLE-IV, Gaia South Ecliptic Pole field",
+   "query": "list.dat, remarks.dat and light curve LMC571.25.5430",
+   "result": "LPV, SRV, 178.1 and 378 d; no remark"
+  },
+  {
+   "service": "ESO catalogue facility, VMC DR7",
+   "query": "mPhotKs, mPhotJ, mPhotY, varCat, agbVar, lpvVar, by source number 558413615884",
+   "result": "16 Ks, 7 J, 6 Y nights; in varCat (Ks range 2.51 mag, probability 1.0, no type); not in agbVar or lpvVar"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "all tables within 2 arcsec",
+   "result": "sky surveys, OGLE-IV and long-period lists only"
+  },
+  {
+   "service": "R CrB lists",
+   "query": "J/A+A/635/A14 (2,356 candidates), J/A+A/667/A83, Zenodo 24200207 (HdC catalogue, November 2026), tables of arXiv:0905.3224, astro-ph/0102262, 1406.6676, 1802.06846, 1809.01743, 1809.04075, 2012.11629, 2407.08653, 2610.37404",
+   "result": "none; nearest candidate 578 arcsec away; control W Men found"
+  },
+  {
+   "service": "Zenodo 25082061 and 25565850",
+   "query": "deep fades in Gaia DR4 and ZTF; audit of Gaia DR3 R CrB tags",
+   "result": "not listed"
+  },
+  {
+   "service": "Gaia science alerts linked to DR4; Rochester lists 2000 to 2026",
+   "query": "by number; 30 arcsec",
+   "result": "none; controls SN 2011fe, SN 2023ixf, AT 2019ejn found"
+  },
+  {
+   "service": "NASA ADS full text",
+   "query": "2MASS, J055752.13-652714.8, LMC-BM 46-3, LMC571.25.005430, positions",
+   "result": "no paper on the star; 2 chance hits for LMC-BM 46-3 (1973, 1977)"
+  },
+  {
+   "service": "Zenodo; web search",
+   "query": "all names and Gaia number",
+   "result": "0"
+  },
+  {
+   "service": "Skydex",
+   "query": "position, 4,218,439 positions in 14,975 text files",
+   "result": "none; control TYC 7662-1647-1 found"
+  },
+  {
+   "service": "NOIRLab archive",
+   "query": "DECam images within 1 degree, July 2017 to December 2018",
+   "result": "none"
+  }
+ ],
+ "not_reached": [
+  "NSC DR2 through NOIRLab Data Lab (database did not answer)",
+  "live VSX site"
+ ]
+}

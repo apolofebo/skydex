@@ -1,0 +1,462 @@
+{
+ "quiet_nights": {
+  "ATLAS 01a c": {
+   "nights": 29,
+   "level": 1.001,
+   "scatter_pct": 0.311
+  },
+  "ATLAS 01a o": {
+   "nights": 230,
+   "level": 1.0,
+   "scatter_pct": 0.423
+  },
+  "ATLAS 02a c": {
+   "nights": 105,
+   "level": 1.0,
+   "scatter_pct": 0.459
+  },
+  "ATLAS 02a o": {
+   "nights": 169,
+   "level": 1.0,
+   "scatter_pct": 0.534
+  },
+  "Gaia BP": {
+   "scatter_pct": 0.652
+  },
+  "Gaia G": {
+   "scatter_pct": 0.196
+  },
+  "Gaia RP": {
+   "scatter_pct": 0.336
+  }
+ },
+ "start": {
+  "first_night": "2017-12-04",
+  "loss": 3.492,
+  "err": 0.79,
+  "last_normal_night": "2017-11-21",
+  "its_loss": -0.765,
+  "its_err": 0.45,
+  "loss_below_95pct": 0.673
+ },
+ "nights": {
+  "2017-11-13 o": [
+   -0.055,
+   0.39
+  ],
+  "2017-11-17 o": [
+   -0.855,
+   0.48
+  ],
+  "2017-11-21 o": [
+   -0.765,
+   0.45
+  ],
+  "2017-11-27 o": [
+   1.021,
+   1.381
+  ],
+  "2017-12-04 o": [
+   3.492,
+   0.79
+  ],
+  "2017-12-07 o": [
+   6.056,
+   0.36
+  ],
+  "2017-12-09 o": [
+   8.354,
+   0.84
+  ],
+  "2017-12-11 o": [
+   8.846,
+   0.39
+  ],
+  "2017-12-13 o": [
+   9.815,
+   0.49
+  ],
+  "2017-12-15 o": [
+   11.857,
+   0.43
+  ],
+  "2017-12-23 o": [
+   22.878,
+   0.32
+  ],
+  "2017-12-25 o": [
+   25.683,
+   0.38
+  ],
+  "2017-12-27 o": [
+   27.099,
+   0.4
+  ],
+  "2017-12-29 o": [
+   28.284,
+   0.37
+  ],
+  "2017-12-31 o": [
+   30.9,
+   0.39
+  ],
+  "2018-01-02 o": [
+   30.155,
+   0.55
+  ],
+  "2018-01-04 o": [
+   30.5,
+   0.41
+  ],
+  "2018-01-06 o": [
+   32.266,
+   0.34
+  ],
+  "2018-01-08 o": [
+   32.06,
+   0.26
+  ],
+  "2018-01-10 o": [
+   30.575,
+   0.37
+  ],
+  "2018-01-12 o": [
+   29.929,
+   0.49
+  ],
+  "2018-01-14 o": [
+   29.035,
+   0.41
+  ],
+  "2018-01-16 o": [
+   28.519,
+   0.33
+  ],
+  "2018-01-20 o": [
+   27.059,
+   0.38
+  ],
+  "2018-01-24 o": [
+   26.959,
+   0.39
+  ],
+  "2018-01-30 o": [
+   25.683,
+   0.51
+  ],
+  "2018-02-01 o": [
+   24.619,
+   0.39
+  ],
+  "2018-02-03 o": [
+   24.632,
+   0.46
+  ],
+  "2018-02-05 o": [
+   23.589,
+   0.54
+  ],
+  "2018-02-07 o": [
+   22.451,
+   0.42
+  ],
+  "2018-02-11 o": [
+   21.181,
+   0.44
+  ],
+  "2018-02-13 o": [
+   20.338,
+   0.31
+  ],
+  "2018-02-21 o": [
+   18.508,
+   0.35
+  ],
+  "2018-03-17 c": [
+   11.735,
+   0.65
+  ],
+  "2018-03-29 o": [
+   9.276,
+   0.89
+  ],
+  "2018-04-12 o": [
+   7.394,
+   0.47
+  ],
+  "2018-04-24 o": [
+   5.393,
+   0.69
+  ]
+ },
+ "darkest_night": {
+  "date": "2018-01-06",
+  "mjd": 58124.478,
+  "loss": 32.266,
+  "err": 0.34
+ },
+ "curve": {
+  "deepest_mjd": {
+   "value": 58124.95,
+   "err": 0.553,
+   "date": "2018-01-06"
+  },
+  "depth": {
+   "value": 31.708,
+   "err": 0.408
+  },
+  "half_in_mjd": {
+   "value": 58105.3,
+   "err": 0.308,
+   "date": "2017-12-18"
+  },
+  "half_out_mjd": {
+   "value": 58178.55,
+   "err": 0.804,
+   "date": "2018-03-01"
+  },
+  "half_width_days": {
+   "value": 73.25,
+   "err": 0.999
+  },
+  "in8_mjd": {
+   "value": 58097.5,
+   "err": 0.464,
+   "date": "2017-12-10"
+  },
+  "out8_mjd": {
+   "value": 58214.2,
+   "err": 2.065,
+   "date": "2018-04-06"
+  },
+  "days_above_8": {
+   "value": 116.7,
+   "err": 2.453
+  },
+  "days_down_from_8": {
+   "value": 27.45,
+   "err": 0.752
+  },
+  "days_back_to_8": {
+   "value": 89.25,
+   "err": 2.113
+  },
+  "ratio_back_to_down": 3.251,
+  "days_above_8_from_nights": [
+   "last night before with less than 8%: 2017-12-07",
+   "first night after with less than 8%: 2018-04-12"
+  ]
+ },
+ "tail": {
+  "2018-08-22 to 09-04": {
+   "loss": 1.503,
+   "err": 0.359,
+   "nights": 3
+  },
+  "autumn 2018 (Sep to Nov)": {
+   "loss": 1.656,
+   "err": 0.178,
+   "nights": 28
+  },
+  "January 2019": {
+   "loss": 0.963,
+   "err": 0.197,
+   "nights": 13
+  },
+  "from 25 August 2019": {
+   "loss": 0.017,
+   "err": 0.152,
+   "nights": 485
+  },
+  "July 2018 (ZTF)": {
+   "loss": 1.99,
+   "err": 0.198,
+   "nights": 11
+  }
+ },
+ "gaia": {
+  "2018-02-08": {
+   "bp": [
+    24.108,
+    0.461
+   ],
+   "g": [
+    22.496,
+    0.139
+   ],
+   "rp": [
+    21.8,
+    0.238
+   ]
+  },
+  "2018-03-04": {
+   "bp": [
+    15.275,
+    0.652
+   ],
+   "g": [
+    14.943,
+    0.196
+   ]
+  },
+  "2018-04-03": {
+   "bp": [
+    9.007,
+    0.652
+   ],
+   "g": [
+    8.346,
+    0.196
+   ],
+   "rp": [
+    7.703,
+    0.336
+   ]
+  }
+ },
+ "neowise": {
+  "2018-02-10": {
+   "mean_mjd": 58159.307,
+   "exposures": 13,
+   "visible_loss": 21.619,
+   "visible_err": 0.307,
+   "W1": {
+    "raw": 14.434,
+    "raw_err": 0.716,
+    "against_neighbours": 14.4,
+    "err": 0.73
+   },
+   "W2": {
+    "raw": 11.733,
+    "raw_err": 1.364,
+    "against_neighbours": 11.09,
+    "err": 1.29
+   }
+  },
+  "2018-09-07": {
+   "mean_mjd": 58368.285,
+   "exposures": 15,
+   "visible_loss": 1.636,
+   "visible_err": 0.309,
+   "W1": {
+    "raw": 2.389,
+    "raw_err": 0.716,
+    "against_neighbours": 2.21,
+    "err": 0.75
+   },
+   "W2": {
+    "raw": -0.138,
+    "raw_err": 1.364,
+    "against_neighbours": -1.26,
+    "err": 1.3
+   }
+  }
+ },
+ "asassn_v": {
+  "24 to 31 Dec 2017": {
+   "loss": 21.901,
+   "err": 1.634,
+   "nights": 3
+  },
+  "8 to 13 Feb 2018": {
+   "loss": 17.978,
+   "err": 2.002,
+   "nights": 2
+  }
+ },
+ "outside_the_eclipse": {
+  "atlas_nights": 533,
+  "first": "2015-10-12",
+  "last": "2026-11-12",
+  "lowest_night": "2021-03-19",
+  "its_loss": 1.641,
+  "its_err": 0.66,
+  "most_significant": [
+   "2020-03-02",
+   1.385,
+   3.078
+  ],
+  "night_pairs_above_8pct_atlas": 0,
+  "night_pairs_above_8pct_ztf": 0,
+  "ztf_nights": 444,
+  "lowest_gaia_transit": 0.875
+ },
+ "length_au": {
+  "9 years": {
+   "orbit_radius_au": 5.263,
+   "speed_km_s": 17.418,
+   "length_au": 1.174
+  },
+  "30 years": {
+   "orbit_radius_au": 11.745,
+   "speed_km_s": 11.66,
+   "length_au": 0.786
+  },
+  "100 years": {
+   "orbit_radius_au": 26.207,
+   "speed_km_s": 7.806,
+   "length_au": 0.526
+  }
+ },
+ "repeat": {
+  "measurements": 2178,
+  "nights": 1466,
+  "first": "1894-09-12",
+  "last": "2026-11-12",
+  "identical": {
+   "shortest_allowed_years": 8.95,
+   "excluded_pct_up_to_years": {
+    "9": 99.36,
+    "30": 35.1,
+    "100": 11.58
+   },
+   "excluded_pct_9_to_30_years": 9.08
+  },
+  "excluded_dates_pct": {
+   "1890 to 1949": 0.47,
+   "1950 to 1999": 2.43,
+   "2000 to 2009": 1.1,
+   "2010 to 2017": 81.52,
+   "2018 to 2026": 99.57,
+   "12 Sep 1894 to 5 Oct 1996": 1.28
+  },
+  "no_gap": [
+   "2013-07-03",
+   "2026-12-17"
+  ],
+  "next_possible_deepest_date": "2026-12-18",
+  "next_possible_start": "2026-11-14",
+  "half_as_deep": {
+   "shortest_allowed_years": 8.94,
+   "excluded_pct_up_to_years": {
+    "9": 99.32,
+    "30": 28.62,
+    "100": 8.49
+   },
+   "excluded_pct_9_to_30_years": 0.0
+  },
+  "fake_eclipses": [
+   {
+    "put_at": "2010-10-11",
+    "excluded_without_it": true,
+    "excluded_with_it": false,
+    "found_at": "2010-10-12",
+    "chi2_better_than_constant": 219.84
+   },
+   {
+    "put_at": "2015-10-05",
+    "excluded_without_it": true,
+    "excluded_with_it": false,
+    "found_at": "2015-10-05",
+    "chi2_better_than_constant": 35328.58
+   },
+   {
+    "put_at": "2022-10-28",
+    "excluded_without_it": true,
+    "excluded_with_it": false,
+    "found_at": "2022-10-28",
+    "chi2_better_than_constant": 65587.09
+   }
+  ]
+ }
+}

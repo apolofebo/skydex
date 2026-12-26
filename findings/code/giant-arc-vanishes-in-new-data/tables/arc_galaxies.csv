@@ -1,0 +1,19 @@
+variant,volume,galaxies,weighted,expected,random_points
+baseline,hull,2327,2451.4,2344.9,95485
+baseline,tube,740,774.7,643.3,26850
+baseline,main,2098,2223.3,2042.5,82371
+baseline,appendage,229,228.1,302.4,13114
+baseline,tube 10 Mpc,102,108.0,64.2,2719
+baseline,tube 20 Mpc,327,342.2,257.1,10819
+baseline,tube 40 Mpc,1090,1143.5,1033.8,42753
+baseline,tube 50 Mpc,1611,1698.6,1588.8,65143
+baseline,tube 60 Mpc,2133,2228.3,2221.0,90460
+baseline,tube 80 Mpc,3282,3440.1,3504.1,141139
+random file 0 only,hull,2327,2451.4,2345.1,15876
+random file 1 only,hull,2327,2451.4,2347.4,15910
+Planck cosmology,hull,2320,2447.5,2344.9,47716
+Planck cosmology,tube,743,780.6,645.3,13481
+no weights,hull,2327,2327.0,2191.4,47751
+no weights,tube,740,740.0,618.2,13475
+alternative member,hull,2351,2474.1,2365.5,48167
+alternative member,tube,738,774.1,659.9,13793

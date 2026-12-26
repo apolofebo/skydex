@@ -9,8 +9,8 @@
     },
     {
       "path": "measurements.json",
-      "bytes": 1830,
-      "sha256": "cb451a891786ac48badfecdc4139662e2e204d12d9da37da625631fdb67ed44a"
+      "bytes": 1895,
+      "sha256": "ec312d9791550209644223a60d767b90fce1a13ed5572f0395fe734ae0a0cdf2"
     },
     {
       "path": "radio_photometry.csv",
@@ -19,8 +19,8 @@
     },
     {
       "path": "searches.json",
-      "bytes": 2160,
-      "sha256": "283b2e4eafc85ca59f6bc8ae0227f6833f214042bfd00cc7f9a6d54ba69dfdbc"
+      "bytes": 2260,
+      "sha256": "c2ecafb5a8f4d1393f79c5e17ef854242ceeb260feca1455a0c9fa63016f4810"
     },
     {
       "path": "verify.py",

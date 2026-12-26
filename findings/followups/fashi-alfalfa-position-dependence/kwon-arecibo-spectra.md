@@ -1,7 +1,7 @@
 ---
 parent: fashi-alfalfa-position-dependence
 id: kwon-arecibo-spectra
-title: The FAST recovery gap persists after checking Arecibo spectra and shared positions
+title: FAST finds fewer matches for dark galaxy candidates than for controls with Arecibo spectra
 kind: follow-up
 author: Wentao Li (@VictorLiwentao)
 date: '2026-12-24'
@@ -112,3 +112,5 @@ Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
 ## Corrections
 
 2026-12-24 — Retained the existing figures and data. Updated the AI acknowledgment. The science results are unchanged.
+
+2026-12-26 — Specified the two groups in the FAST match-rate comparison.

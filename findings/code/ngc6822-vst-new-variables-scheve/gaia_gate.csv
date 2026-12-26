@@ -1,0 +1,5 @@
+id,dr4_source_id,dr4_sep_arcsec,dr4_G,dr4_n_fov_obs,dr4_G_range,dr4_vari_classifier,dr3_source_id,dr3_phot_variable_flag,dr3_vari_tables
+VST6822-e7-7222,4182449220253015040,0.05,19.52,53.0,0.38,"Ovr: blazar 0.06, s 0.02, other 0.01",4182449220253015040,NOT_AVAILABLE,none of 11 vari_* tables
+VST6822-e8-5397,,,,,,no Gaia DR4 source within 1.5 arcsec,,,no Gaia DR3 source within 1.5 arcsec
+VST6822-e6-3023,4182450324055818752,0.09,20.86,19.0,0.62,"Ovr: cep 0.23, dcep 0.13, other 0.04",4182450324055818752,NOT_AVAILABLE,none of 11 vari_* tables
+VST6822-e6-4699,4182451148693902080,0.08,21.07,7.0,0.55,"Ovr: other 0.91, dcep 0.02, cep 0.01",,,no Gaia DR3 source within 1.5 arcsec

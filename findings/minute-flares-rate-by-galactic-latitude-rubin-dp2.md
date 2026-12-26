@@ -12,7 +12,7 @@ uat:
   - Time domain astronomy
   - Transient detection
 moving: false
-discoverer: "Wentao Li (@VictorLiwentao), Samir Mohammad, Mithil Salunkhe"
+discoverer: "Wentao Li (@VictorLiwentao), Samir Mohammad (@eidolon3), Mithil Salunkhe (@mithils3)"
 discovered_date: "2026-12-23"
 viewer: figure
 images:

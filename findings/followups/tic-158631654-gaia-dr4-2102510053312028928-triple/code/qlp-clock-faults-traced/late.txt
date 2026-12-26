@@ -1,0 +1,27 @@
+87 5377461 n QLP 11350 TESScut 11350 same length QLP error s: start 1.9 middle 1.8 end 2.1 TESScut own -1.0
+87 7464629 n QLP 11350 TESScut 11350 same length QLP error s: start 1.6 middle 2.3 end 1.7 TESScut own 46.2
+87 4714321 n QLP 11350 TESScut 11350 same length QLP error s: start 1.8 middle 2.0 end 2.0 TESScut own 29.9
+95 29753319 n QLP 10626 TESScut 10366 nearest exposure only QLP error s: start 1.6 middle 2.6 end 1.6 TESScut own -5.0
+95 29858034 n QLP 10626 TESScut 10366 nearest exposure only QLP error s: start 1.6 middle 2.5 end 1.6 TESScut own -8.3
+95 29343898 n QLP 10626 TESScut 10366 nearest exposure only QLP error s: start 1.6 middle 2.5 end 1.6 TESScut own -5.5
+98 1440691 n QLP 24162 TESScut 24162 same length QLP error s: start 1.9 middle 2.0 end 2.0 TESScut own -12.3
+98 4349971 n QLP 24162 TESScut 24162 same length QLP error s: start 2.2 middle 1.6 end 2.2 TESScut own 0.1
+98 4070887 n QLP 24162 TESScut 24162 same length QLP error s: start 2.2 middle 1.7 end 2.2 TESScut own 5.5
+99 1257553 n QLP 8629 TESScut 8629 same length QLP error s: start 2.1 middle 1.7 end -2.5 TESScut own 0.1
+99 1231349 n QLP 8629 TESScut 8629 same length QLP error s: start 2.1 middle 1.7 end -2.2 TESScut own -15.5
+99 1401634 n QLP 8629 TESScut 8629 same length QLP error s: start 2.1 middle 1.6 end -3.1 TESScut own -13.5
+100 20375262 n QLP 11174 TESScut 11174 same length QLP error s: start -12.6 middle -77.6 end -125.6 TESScut own 29.0
+100 20427078 n QLP 11174 TESScut 11174 same length QLP error s: start -12.8 middle -78.5 end -126.2 TESScut own 14.5
+100 20321001 n QLP 11174 TESScut 11174 same length QLP error s: start -12.6 middle -76.3 end -121.4 TESScut own 1.2
+101 14661663 n QLP 11015 TESScut 11015 same length QLP error s: start -146.8 middle -183.3 end -198.0 TESScut own 17.5
+101 15633625 n QLP 11015 TESScut 11015 same length QLP error s: start -160.7 middle -218.0 end -260.5 TESScut own 31.9
+101 9274657 n QLP 11015 TESScut 11015 same length QLP error s: start -192.5 middle -254.2 end -294.7 TESScut own -22.8
+102 7054041 n QLP 10420 TESScut 10442 nearest exposure only QLP error s: start 30.8 middle -25.7 end 81.4 TESScut own -29.3
+102 4043565 n QLP 10420 TESScut 10442 nearest exposure only QLP error s: start 28.7 middle -25.4 end 79.5 TESScut own -31.3
+102 30288433 n QLP 10408 TESScut 10436 nearest exposure only QLP error s: start -0.2 middle -43.4 end -68.1 TESScut own -3.3
+103 3238681 n QLP 10964 TESScut 10964 same length QLP error s: start -371.4 middle -428.5 end -466.6 TESScut own 19.3
+103 6193172 n QLP 10964 TESScut 10964 same length QLP error s: start -336.5 middle -394.5 end -435.3 TESScut own -8.7
+103 4476655 n QLP 10964 TESScut 10964 same length QLP error s: start -326.2 middle -383.3 end -423.7 TESScut own 2.4
+104 7080410 n QLP 11227 TESScut 11227 same length QLP error s: start -320.8 middle -382.5 end -424.7 TESScut own 9.8
+104 6899530 n QLP 11227 TESScut 11227 same length QLP error s: start -330.4 middle -393.6 end -436.6 TESScut own -0.8
+104 15866031 n QLP 11227 TESScut 11227 same length QLP error s: start -424.1 middle -464.6 end -481.9 TESScut own -12.0

@@ -1,0 +1,49 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name PLACEHOLDER-NAME
+! institution PLACEHOLDER-INSTITUTION
+# observers
+! name C. Wipper
+! name D. Woodworth
+# measurers
+! name PLACEHOLDER-NAME
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Candidate body beyond Neptune in public archival images.
+! line All eight lines SENT on 2026-12-25.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|notes|remarks
+zls0013|CCD|T14|2015-10-15T10:54:44.4Z|86.792925|+13.567321|0.032|0.034|Gaia3|22.2|0.1|Sr||single 60 s exposure, S/N 17.8, 1837823p
+zls0013|CCD|T14|2015-10-15T13:44:11.1Z|86.791951|+13.566646|0.035|0.039|Gaia3|22.1|0.1|Sr||single 60 s exposure, S/N 17.1, 1837863p
+zls0013|CCD|T14|2015-10-15T14:53:35.0Z|86.791557|+13.566375|0.026|0.037|Gaia3|22.1|0.1|Sr||single 60 s exposure, S/N 25.6, 1837893p
+zls0013|CCD|T14|2015-10-18T10:19:15.4Z|86.767127|+13.550223|0.078|0.080|Gaia3|22.1|0.2|Sr||single 60 s exposure, S/N 9.7, 1838170p
+zls0013|CCD|T14|2015-10-18T10:22:32.2Z|86.767062|+13.550171|0.051|0.057|Gaia3|22.1|0.1|Sr||single 60 s exposure, S/N 12.5, 1838171p
+zls0013|CCD|T14|2015-10-18T11:46:10.8Z|86.766501|+13.549869|0.033|0.035|Gaia3|22.1|0.1|Sr||single 60 s exposure, S/N 18.3, 1838207p
+zls0013|CCD|T14|2015-10-18T13:12:43.6Z|86.765907|+13.549529|0.030|0.035|Gaia3|22.1|0.1|Sr||single 60 s exposure, S/N 21.0, 1838240p
+zls0013|CCD|T14|2015-10-18T14:43:45.9Z|86.765283|+13.549158|0.029|0.030|Gaia3|22.2|0.1|Sr||single 60 s exposure, S/N 20.2, 1838267p
+# observatory
+! mpcCode W84
+# submitter
+! name PLACEHOLDER-NAME
+! institution PLACEHOLDER-INSTITUTION
+# observers
+! name C. Smith
+! name A. Rest
+! name D. James
+# measurers
+! name PLACEHOLDER-NAME
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Candidate body beyond Neptune in public archival images.
+! line NOT SENT to the Minor Planet Center: three single positions of their nights.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|notes|remarks
+zls0013|CCD|W84|2014-03-28T23:49:49.1Z|79.436922|+13.805367|0.056|0.063|Gaia3|22.2|0.1|Sr||single 150 s exposure, S/N 13.9, c4d_140328_235157
+zls0013|CCD|W84|2015-02-06T02:25:19.1Z|81.832898|+13.479714|0.033|0.039|Gaia3|22.1|0.1|VR||single 150 s exposure, S/N 20.1, c4d_150206_022725
+zls0013|CCD|W84|2016-03-03T00:44:52.6Z|84.088758|+13.472250|0.036|0.044|Gaia3|22.2|0.1|VR||single 150 s exposure, S/N 23.9, c4d_160303_004657

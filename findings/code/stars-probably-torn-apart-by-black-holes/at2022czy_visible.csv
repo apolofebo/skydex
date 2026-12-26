@@ -1,0 +1,476 @@
+mjd,telescope,filter,flux_uJy,error_uJy,neighbour_flux_uJy
+60310.5792,ATLAS Haleakala,orange,-0.3,1.2,-2.1
+60310.5878,ATLAS Haleakala,orange,100.7,27.1,332.1
+60318.5246,Catalina Mt Bigelow 0.7 m,none,189.6,17.0,333.5
+60318.5266,Catalina Mt Bigelow 0.7 m,none,146.2,14.3,307.7
+60324.5496,ATLAS Mauna Loa,orange,141.4,11.3,361.0
+60324.5515,ATLAS Mauna Loa,orange,118.3,11.0,346.2
+60330.5383,ATLAS Haleakala,orange,161.8,16.1,366.7
+60330.5465,ATLAS Haleakala,orange,135.6,15.5,335.4
+60336.526,ATLAS Haleakala,orange,77.3,54.7,246.8
+60336.531,ATLAS Haleakala,orange,115.5,42.7,354.2
+60343.5271,ATLAS Mauna Loa,orange,149.1,12.3,335.8
+60343.5322,ATLAS Mauna Loa,orange,149.3,12.4,316.4
+60345.5143,ATLAS Haleakala,cyan,142.3,15.1,288.0
+60345.5226,ATLAS Haleakala,cyan,118.2,16.9,302.4
+60353.4893,ATLAS Haleakala,cyan,113.2,17.6,298.7
+60353.4957,ATLAS Haleakala,cyan,120.9,17.1,306.5
+60355.4011,Catalina Mt Bigelow 0.7 m,none,213.2,25.2,281.9
+60355.4034,Catalina Mt Bigelow 0.7 m,none,172.6,21.8,300.4
+60358.4801,ATLAS Haleakala,orange,141.6,13.9,335.3
+60358.4918,ATLAS Haleakala,orange,117.0,14.7,339.0
+60359.3897,Catalina Mt Lemmon 1.5 m,none,121.1,4.1,321.8
+60359.4052,Catalina Mt Lemmon 1.5 m,none,120.3,4.1,319.2
+60368.439,ATLAS Mauna Loa,orange,181.0,18.8,314.5
+60368.4571,ATLAS Mauna Loa,orange,157.3,20.1,344.2
+60372.4063,Catalina Mt Bigelow 0.7 m,none,129.3,24.2,317.7
+60372.4132,Catalina Mt Bigelow 0.7 m,none,157.9,25.5,320.1
+60375.5487,ATLAS Mauna Loa,orange,148.2,12.2,372.8
+60375.5611,ATLAS Mauna Loa,orange,149.1,10.9,350.3
+60377.0257,ATLAS Sutherland,cyan,130.3,15.9,280.7
+60377.0497,ATLAS Sutherland,cyan,108.6,17.5,272.5
+60381.411,Catalina Mt Bigelow 0.7 m,none,151.5,29.3,351.7
+60381.4179,Catalina Mt Bigelow 0.7 m,none,187.8,25.9,367.7
+60382.4808,ATLAS Haleakala,orange,113.3,13.9,338.5
+60382.4846,ATLAS Haleakala,orange,131.6,14.8,338.3
+60388.3576,Catalina Mt Bigelow 0.7 m,none,122.8,25.4,259.4
+60388.3617,Catalina Mt Bigelow 0.7 m,none,193.0,31.8,351.4
+60388.3704,ATLAS Mauna Loa,orange,135.3,14.1,331.4
+60388.3722,ATLAS Mauna Loa,orange,159.4,14.7,335.2
+60396.4687,ATLAS Haleakala,orange,124.9,24.9,362.2
+60396.4787,ATLAS Haleakala,orange,123.2,22.9,336.0
+60401.434,ATLAS Haleakala,cyan,114.4,16.4,279.9
+60401.4349,ATLAS Haleakala,cyan,121.9,18.1,308.1
+60404.3373,Catalina Mt Bigelow 0.7 m,none,146.0,18.6,319.7
+60404.3396,Catalina Mt Bigelow 0.7 m,none,158.6,20.6,333.9
+60406.5447,ATLAS Haleakala,orange,144.3,7.3,347.3
+60406.568,ATLAS Haleakala,orange,145.3,8.6,333.5
+60410.313,Catalina Mt Bigelow 0.7 m,none,209.6,30.5,343.9
+60410.3153,Catalina Mt Bigelow 0.7 m,none,183.6,26.3,327.0
+60410.3469,Catalina Mt Lemmon 1.5 m,none,117.8,3.5,315.7
+60410.3521,Catalina Mt Lemmon 1.5 m,none,121.4,3.5,315.3
+60416.2968,Catalina Mt Bigelow 0.7 m,none,203.0,30.4,333.6
+60416.2991,Catalina Mt Bigelow 0.7 m,none,116.3,26.6,325.6
+60417.3535,ATLAS Haleakala,orange,129.7,21.5,325.4
+60417.3567,ATLAS Haleakala,orange,155.6,17.0,339.2
+60424.4062,ATLAS Haleakala,orange,179.1,30.8,359.3
+60424.4094,ATLAS Haleakala,orange,164.5,33.0,352.7
+60430.3431,Catalina Mt Bigelow 0.7 m,none,143.9,32.2,279.4
+60430.3454,Catalina Mt Bigelow 0.7 m,none,135.3,33.8,347.9
+60430.3741,ATLAS Haleakala,orange,148.4,28.1,396.2
+60430.3933,ATLAS Haleakala,orange,193.6,32.7,349.9
+60431.3894,ATLAS Mauna Loa,orange,141.6,10.5,336.1
+60431.3922,ATLAS Mauna Loa,orange,137.8,9.6,340.1
+60432.2823,Catalina Mt Lemmon 1.5 m,none,118.3,3.7,320.3
+60432.288,Catalina Mt Lemmon 1.5 m,none,123.6,3.1,313.5
+60432.3066,Catalina Mt Bigelow 0.7 m,none,123.4,32.0,341.2
+60432.3088,Catalina Mt Bigelow 0.7 m,none,186.9,28.0,259.3
+60432.3685,ATLAS Mauna Loa,orange,100.7,12.2,348.5
+60432.3714,ATLAS Mauna Loa,orange,120.3,14.2,339.5
+60433.3647,ATLAS Haleakala,orange,124.8,12.2,320.9
+60433.3746,ATLAS Haleakala,orange,122.7,12.8,359.7
+60434.3292,Catalina Mt Bigelow 0.7 m,none,169.7,26.4,356.4
+60434.3315,Catalina Mt Bigelow 0.7 m,none,198.4,25.6,339.9
+60434.378,ATLAS Haleakala,orange,103.2,13.3,345.0
+60434.3811,ATLAS Haleakala,orange,143.3,13.3,338.7
+60436.8428,ATLAS Sutherland,cyan,170.2,19.3,286.0
+60436.8484,ATLAS Sutherland,cyan,170.2,20.5,266.7
+60437.3563,ATLAS Haleakala,orange,93.9,16.6,299.6
+60437.3646,ATLAS Haleakala,orange,130.1,15.5,325.3
+60438.324,Catalina Mt Bigelow 0.7 m,none,172.0,25.0,301.9
+60438.3497,ATLAS Haleakala,orange,130.2,11.6,348.7
+60438.3595,ATLAS Haleakala,orange,128.7,11.3,324.9
+60440.2847,Catalina Mt Bigelow 0.7 m,none,159.6,29.6,369.6
+60440.287,Catalina Mt Bigelow 0.7 m,none,145.7,31.3,266.3
+60442.3047,Catalina Mt Bigelow 0.7 m,none,136.9,30.4,290.3
+60442.307,Catalina Mt Bigelow 0.7 m,none,166.1,28.1,292.2
+60445.1794,Catalina Mt Lemmon 1.5 m,none,129.9,4.4,306.7
+60445.1851,Catalina Mt Lemmon 1.5 m,none,137.0,4.2,308.7
+60445.3709,ATLAS Haleakala,orange,144.4,14.7,337.2
+60445.3745,ATLAS Haleakala,orange,138.5,14.6,359.4
+60450.3492,ATLAS Haleakala,orange,168.8,41.5,330.1
+60450.3751,ATLAS Haleakala,orange,152.4,32.9,313.1
+60451.3301,ATLAS Mauna Loa,orange,113.8,29.3,320.8
+60451.3334,ATLAS Mauna Loa,orange,103.2,29.6,359.8
+60452.3246,ATLAS Mauna Loa,orange,180.8,23.4,298.6
+60452.3441,ATLAS Mauna Loa,orange,155.8,22.3,325.8
+60452.3485,ATLAS Haleakala,orange,167.6,24.2,325.8
+60452.3521,ATLAS Haleakala,orange,131.9,25.5,372.9
+60453.3186,ATLAS Haleakala,orange,180.1,28.7,315.1
+60453.3218,ATLAS Haleakala,orange,192.2,27.7,322.5
+60454.327,ATLAS Haleakala,orange,167.4,24.8,367.6
+60454.3443,ATLAS Haleakala,orange,182.5,20.9,326.7
+60455.3236,ATLAS Mauna Loa,orange,111.2,30.2,367.4
+60455.3307,ATLAS Mauna Loa,orange,161.7,24.4,366.0
+60456.2582,Catalina Mt Bigelow 0.7 m,none,216.8,35.2,242.0
+60456.2605,Catalina Mt Bigelow 0.7 m,none,157.7,25.3,313.9
+60456.3339,ATLAS Haleakala,orange,172.2,12.7,363.1
+60456.3371,ATLAS Haleakala,orange,164.1,15.6,330.9
+60457.3245,ATLAS Haleakala,orange,167.8,12.0,352.2
+60457.3349,ATLAS Haleakala,orange,173.1,11.7,323.3
+60458.2571,Catalina Mt Bigelow 0.7 m,none,213.7,31.1,317.9
+60458.2594,Catalina Mt Bigelow 0.7 m,none,209.5,29.3,329.7
+60458.3128,ATLAS Haleakala,orange,202.9,29.1,370.6
+60458.3128,ATLAS Mauna Loa,orange,183.1,19.9,326.1
+60458.3163,ATLAS Mauna Loa,orange,152.6,16.7,336.0
+60458.3427,ATLAS Haleakala,orange,192.7,22.0,345.7
+60459.0956,ATLAS Rio Hurtado,cyan,175.5,19.9,275.4
+60459.1029,ATLAS Rio Hurtado,cyan,195.8,19.3,242.6
+60459.3119,ATLAS Mauna Loa,orange,179.8,11.2,320.5
+60459.3324,ATLAS Mauna Loa,orange,175.5,11.3,341.6
+60460.2702,Catalina Mt Bigelow 0.7 m,none,203.0,35.8,283.8
+60460.3264,ATLAS Mauna Loa,orange,186.9,13.9,367.9
+60460.3371,ATLAS Haleakala,orange,187.8,15.1,352.9
+60460.3403,ATLAS Haleakala,orange,179.8,16.7,365.8
+60460.3528,ATLAS Mauna Loa,orange,180.5,13.1,344.5
+60461.3105,ATLAS Haleakala,orange,141.6,18.9,320.6
+60461.3136,ATLAS Haleakala,orange,171.8,14.7,378.4
+60462.2815,Catalina Mt Bigelow 0.7 m,none,237.7,25.6,340.1
+60462.2838,Catalina Mt Bigelow 0.7 m,none,164.8,30.6,282.9
+60462.3238,ATLAS Haleakala,orange,215.3,14.8,330.9
+60462.3293,ATLAS Haleakala,orange,163.4,13.7,324.2
+60463.3154,ATLAS Mauna Loa,orange,196.8,10.2,359.0
+60463.3379,ATLAS Mauna Loa,orange,198.9,12.2,356.3
+60464.213,Catalina Mt Lemmon 1.5 m,none,193.0,3.8,310.3
+60464.2187,Catalina Mt Lemmon 1.5 m,none,197.3,3.6,306.4
+60464.2522,Catalina Mt Bigelow 0.7 m,none,307.7,46.1,278.6
+60464.3112,ATLAS Mauna Loa,orange,185.3,13.3,343.6
+60464.3226,ATLAS Mauna Loa,orange,192.5,11.4,329.3
+60465.3068,ATLAS Haleakala,orange,182.5,12.9,332.7
+60465.3275,ATLAS Haleakala,orange,187.5,12.3,329.5
+60466.2557,Catalina Mt Bigelow 0.7 m,none,203.2,28.1,225.4
+60467.3605,ATLAS Mauna Loa,orange,174.5,12.0,339.7
+60467.3637,ATLAS Mauna Loa,orange,202.9,12.1,332.5
+60468.2993,ATLAS Mauna Loa,orange,201.0,13.3,367.0
+60468.3094,ATLAS Mauna Loa,orange,202.8,12.9,335.7
+60469.3303,ATLAS Haleakala,orange,184.1,12.9,333.8
+60469.3334,ATLAS Haleakala,orange,212.2,11.6,327.6
+60470.2819,ATLAS Haleakala,orange,188.6,12.8,331.5
+60470.2856,ATLAS Haleakala,orange,209.4,12.9,365.7
+60471.2792,ATLAS Mauna Loa,orange,176.7,12.4,345.4
+60471.3032,ATLAS Mauna Loa,orange,201.9,10.8,343.7
+60472.2826,ATLAS Mauna Loa,orange,191.6,12.0,310.9
+60472.2986,ATLAS Mauna Loa,orange,190.7,10.8,352.6
+60473.2707,ATLAS Haleakala,orange,176.0,13.2,336.0
+60473.2777,ATLAS Haleakala,orange,205.2,12.8,327.4
+60474.2692,ATLAS Haleakala,orange,198.6,17.5,324.3
+60474.2808,ATLAS Haleakala,orange,190.9,15.6,350.1
+60475.2684,ATLAS Mauna Loa,orange,148.3,23.4,369.9
+60475.2875,ATLAS Mauna Loa,orange,124.9,17.6,361.9
+60477.2879,ATLAS Haleakala,orange,196.3,22.4,334.8
+60477.2965,ATLAS Haleakala,orange,220.7,20.5,366.1
+60481.1582,Catalina Mt Lemmon 1.5 m,none,184.7,6.1,308.4
+60481.1644,Catalina Mt Lemmon 1.5 m,none,186.2,6.6,299.0
+60487.0759,ATLAS Rio Hurtado,orange,194.3,25.0,281.1
+60487.079,ATLAS Rio Hurtado,orange,210.8,23.0,352.8
+60487.2648,ATLAS Mauna Loa,orange,156.6,11.7,337.6
+60487.2732,ATLAS Mauna Loa,orange,189.8,9.4,350.2
+60488.3346,ATLAS Mauna Loa,orange,198.5,13.0,339.1
+60488.3398,ATLAS Mauna Loa,orange,158.6,12.9,333.2
+60489.284,ATLAS Haleakala,orange,188.4,10.5,348.0
+60489.2976,ATLAS Haleakala,orange,159.1,12.6,346.9
+60491.0146,ATLAS Rio Hurtado,orange,155.8,15.8,326.7
+60491.021,ATLAS Rio Hurtado,orange,194.9,14.3,351.6
+60492.286,ATLAS Mauna Loa,orange,186.3,11.7,351.7
+60492.2893,ATLAS Mauna Loa,orange,170.7,10.5,324.4
+60494.2734,ATLAS Haleakala,orange,159.9,12.9,335.3
+60494.2904,ATLAS Haleakala,orange,139.2,14.1,325.1
+60495.2687,ATLAS Mauna Loa,orange,177.7,10.1,346.1
+60495.2793,ATLAS Mauna Loa,orange,168.1,12.6,332.9
+60496.2691,ATLAS Mauna Loa,orange,167.9,12.5,331.0
+60496.2798,ATLAS Mauna Loa,orange,183.0,11.6,327.5
+60497.2783,ATLAS Haleakala,orange,164.6,13.1,337.4
+60497.2842,ATLAS Haleakala,orange,188.2,16.8,336.1
+60498.266,ATLAS Haleakala,orange,184.5,13.2,334.2
+60498.2719,ATLAS Haleakala,orange,177.7,13.5,352.1
+60500.2595,ATLAS Mauna Loa,orange,165.6,12.9,357.8
+60500.2776,ATLAS Mauna Loa,orange,152.6,10.9,338.4
+60504.2514,ATLAS Mauna Loa,orange,179.0,30.1,387.1
+60504.2713,ATLAS Mauna Loa,orange,152.0,15.4,310.7
+60505.3156,ATLAS Haleakala,orange,150.5,27.0,282.8
+60505.3188,ATLAS Haleakala,orange,190.1,24.3,343.7
+60506.2992,ATLAS Haleakala,orange,166.1,23.6,373.6
+60506.3046,ATLAS Haleakala,orange,183.9,22.8,345.5
+60623.5194,Catalina Mt Bigelow 0.7 m,none,183.7,28.0,323.5
+60623.522,Catalina Mt Bigelow 0.7 m,none,198.5,28.5,384.4
+60626.6217,ATLAS Haleakala,orange,166.5,23.8,332.8
+60626.6394,ATLAS Haleakala,orange,151.7,21.3,312.5
+60632.6362,ATLAS Mauna Loa,orange,115.6,23.3,344.9
+60632.6409,ATLAS Mauna Loa,orange,170.9,22.2,329.0
+60641.6246,ATLAS Haleakala,cyan,122.2,19.6,289.5
+60641.6428,ATLAS Haleakala,cyan,118.9,19.2,328.7
+60643.5363,Catalina Mt Bigelow 0.7 m,none,117.1,32.0,277.7
+60643.5376,Catalina Mt Bigelow 0.7 m,none,177.9,29.8,315.2
+60647.6353,ATLAS Mauna Loa,orange,143.5,11.7,330.5
+60647.6451,ATLAS Mauna Loa,orange,150.2,12.4,340.1
+60653.4703,Catalina Mt Bigelow 0.7 m,none,194.4,24.0,385.1
+60653.4726,Catalina Mt Bigelow 0.7 m,none,141.9,17.1,313.1
+60653.6279,ATLAS Haleakala,cyan,152.9,16.6,272.4
+60653.6331,ATLAS Haleakala,cyan,141.3,23.3,328.6
+60655.5965,ATLAS Mauna Loa,orange,147.3,11.5,340.6
+60655.5997,ATLAS Mauna Loa,orange,125.6,12.4,338.5
+60661.4719,Catalina Mt Bigelow 0.7 m,none,171.2,28.2,289.9
+60661.4742,Catalina Mt Bigelow 0.7 m,none,175.5,25.7,337.2
+60661.5913,ATLAS Haleakala,orange,104.3,23.0,328.5
+60661.6051,ATLAS Haleakala,orange,55.2,46.9,306.2
+60667.444,Catalina Mt Bigelow 0.7 m,none,162.2,27.3,330.1
+60667.4464,Catalina Mt Bigelow 0.7 m,none,154.2,32.1,357.2
+60667.6069,ATLAS Mauna Loa,orange,142.7,14.8,322.1
+60667.6144,ATLAS Mauna Loa,orange,129.5,16.7,342.2
+60673.5233,Catalina Mt Bigelow 0.7 m,none,162.6,20.8,370.3
+60673.5254,Catalina Mt Bigelow 0.7 m,none,193.7,21.3,352.3
+60673.5353,Catalina Mt Lemmon 1.5 m,none,126.9,3.6,334.2
+60673.5415,Catalina Mt Lemmon 1.5 m,none,129.9,3.6,338.9
+60673.5905,ATLAS Haleakala,orange,120.6,13.9,341.1
+60673.6001,ATLAS Haleakala,orange,138.0,11.5,348.2
+60677.0428,ATLAS Sutherland,cyan,126.0,19.1,276.4
+60677.0596,ATLAS Sutherland,cyan,102.7,21.7,293.3
+60679.574,ATLAS Mauna Loa,orange,147.8,10.0,350.8
+60679.5768,ATLAS Mauna Loa,orange,141.5,10.4,335.6
+60680.5431,Catalina Mt Bigelow 0.7 m,none,162.4,19.8,346.5
+60680.5452,Catalina Mt Bigelow 0.7 m,none,177.9,17.0,355.2
+60686.5759,ATLAS Haleakala,orange,89.2,47.6,318.4
+60687.4032,Catalina Mt Bigelow 0.7 m,none,116.7,29.3,280.1
+60687.4055,Catalina Mt Bigelow 0.7 m,none,175.1,28.1,340.9
+60695.5569,ATLAS Mauna Loa,orange,188.9,18.8,367.4
+60695.5592,ATLAS Mauna Loa,orange,160.4,15.8,343.5
+60696.5459,Catalina Mt Bigelow 0.7 m,none,172.8,28.1,359.4
+60696.5461,Catalina Mt Bigelow 0.7 m,none,172.1,29.4,365.9
+60699.4707,Catalina Mt Lemmon 1.5 m,none,123.1,3.9,334.7
+60699.476,Catalina Mt Lemmon 1.5 m,none,125.8,3.8,334.7
+60702.5065,Catalina Mt Bigelow 0.7 m,none,194.1,16.9,357.4
+60702.5086,Catalina Mt Bigelow 0.7 m,none,155.2,15.4,359.8
+60703.634,ATLAS Mauna Loa,orange,132.7,10.7,355.8
+60703.6381,ATLAS Mauna Loa,orange,126.8,11.8,357.1
+60708.4983,ATLAS Haleakala,cyan,114.8,18.2,268.3
+60708.5145,Catalina Mt Bigelow 0.7 m,none,156.4,20.7,373.2
+60708.5166,Catalina Mt Bigelow 0.7 m,none,186.5,18.7,355.2
+60708.5209,Catalina Mt Lemmon 1.5 m,none,125.6,3.8,334.0
+60708.5261,Catalina Mt Lemmon 1.5 m,none,126.4,4.1,333.8
+60710.4474,ATLAS Mauna Loa,orange,133.6,13.9,341.4
+60715.4144,Catalina Mt Bigelow 0.7 m,none,150.8,27.9,327.3
+60716.459,ATLAS Haleakala,orange,106.1,22.0,373.1
+60716.4677,ATLAS Haleakala,orange,132.2,22.9,336.9
+60717.333,Catalina Mt Lemmon 1.5 m,none,136.0,9.1,333.6
+60717.3381,Catalina Mt Lemmon 1.5 m,none,124.4,8.3,326.3
+60724.4182,Catalina Mt Bigelow 0.7 m,none,178.5,24.9,356.7
+60724.4205,Catalina Mt Bigelow 0.7 m,none,165.6,24.4,369.2
+60724.4994,ATLAS Mauna Loa,orange,116.8,13.1,339.2
+60727.3455,Catalina Mt Lemmon 1.5 m,none,133.5,3.4,339.9
+60727.3508,Catalina Mt Lemmon 1.5 m,none,136.5,3.5,335.2
+60730.3689,ATLAS Haleakala,orange,148.2,13.5,328.5
+60730.3803,ATLAS Haleakala,orange,134.2,13.0,326.9
+60730.4173,Catalina Mt Bigelow 0.7 m,none,167.4,18.6,312.8
+60730.4196,Catalina Mt Bigelow 0.7 m,none,184.5,14.6,355.0
+60735.3454,Catalina Mt Lemmon 1.5 m,none,122.3,4.0,328.1
+60735.3506,Catalina Mt Lemmon 1.5 m,none,136.4,3.7,335.6
+60736.4738,ATLAS Haleakala,orange,143.8,11.9,312.9
+60736.4804,ATLAS Haleakala,orange,142.2,13.0,313.5
+60737.0332,ATLAS Sutherland,cyan,79.6,54.6,257.5
+60737.0364,ATLAS Sutherland,cyan,107.5,41.5,247.1
+60739.3566,Catalina Mt Bigelow 0.7 m,none,171.6,14.6,351.1
+60739.359,Catalina Mt Bigelow 0.7 m,none,150.0,17.4,313.6
+60742.431,ATLAS Haleakala,orange,121.6,15.1,340.8
+60742.4386,ATLAS Haleakala,orange,160.7,16.0,332.1
+60745.3146,Catalina Mt Bigelow 0.7 m,none,174.1,30.4,385.5
+60756.4648,ATLAS Mauna Loa,orange,134.3,10.6,353.0
+60756.4701,ATLAS Mauna Loa,orange,117.4,11.3,353.2
+60757.3174,Catalina Mt Lemmon 1.5 m,none,132.2,3.4,339.6
+60757.3227,Catalina Mt Lemmon 1.5 m,none,125.1,3.7,336.1
+60757.4602,ATLAS Haleakala,cyan,113.1,16.1,257.5
+60757.4889,ATLAS Haleakala,cyan,138.0,15.6,308.5
+60759.3798,Catalina Mt Bigelow 0.7 m,none,170.4,20.8,347.1
+60759.3821,Catalina Mt Bigelow 0.7 m,none,166.9,16.1,387.6
+60770.3471,ATLAS Haleakala,orange,162.7,28.1,371.3
+60770.4894,ATLAS Haleakala,orange,148.0,21.0,302.6
+60787.1421,ATLAS Rio Hurtado,orange,135.4,15.8,334.4
+60787.1485,ATLAS Rio Hurtado,orange,150.4,16.7,373.3
+60789.2479,Catalina Mt Lemmon 1.5 m,none,116.3,5.3,327.5
+60789.2535,Catalina Mt Lemmon 1.5 m,none,122.4,3.7,334.3
+60790.5132,ATLAS Mauna Loa,cyan,154.6,21.9,250.6
+60790.5265,ATLAS Mauna Loa,cyan,146.9,22.8,295.1
+60795.3429,Catalina Mt Bigelow 0.7 m,none,159.0,17.1,347.6
+60795.3452,Catalina Mt Bigelow 0.7 m,none,205.8,21.1,365.8
+60800.8273,ATLAS Sutherland,orange,125.4,21.8,304.1
+60800.8629,ATLAS Sutherland,orange,129.2,23.4,335.7
+60811.2779,Catalina Mt Bigelow 0.7 m,none,126.6,26.9,323.6
+60811.2801,Catalina Mt Bigelow 0.7 m,none,140.6,29.6,359.3
+60812.2426,Catalina Mt Lemmon 1.5 m,none,126.5,4.4,337.1
+60812.2499,Catalina Mt Lemmon 1.5 m,none,120.0,4.5,335.8
+60813.3434,ATLAS Haleakala,cyan,44.8,16.5,313.5
+60813.3635,ATLAS Haleakala,cyan,117.1,16.2,305.1
+60815.3446,ATLAS Mauna Loa,orange,121.7,14.4,315.6
+60815.3521,ATLAS Mauna Loa,orange,148.1,13.4,319.5
+60827.2227,Catalina Mt Bigelow 0.7 m,none,113.7,30.0,335.8
+60829.3208,ATLAS Haleakala,orange,179.0,22.6,354.9
+60829.3304,ATLAS Haleakala,orange,160.8,18.1,319.1
+60835.1972,Catalina Mt Lemmon 1.5 m,none,141.7,9.0,322.8
+60835.2028,Catalina Mt Lemmon 1.5 m,none,125.9,8.7,345.6
+60841.2484,Catalina Mt Bigelow 0.7 m,none,154.3,30.9,294.5
+60841.2506,Catalina Mt Bigelow 0.7 m,none,172.7,28.7,293.1
+60843.267,ATLAS Haleakala,orange,123.9,13.6,319.2
+60843.286,ATLAS Haleakala,orange,98.7,27.9,347.5
+60844.283,ATLAS Mauna Loa,cyan,144.1,12.9,323.5
+60844.3006,ATLAS Mauna Loa,cyan,149.1,14.3,279.8
+60857.2624,ATLAS Haleakala,orange,102.0,14.8,331.8
+60857.2706,ATLAS Haleakala,orange,104.8,15.3,314.7
+60872.2628,ATLAS Mauna Loa,orange,148.8,14.3,361.4
+60872.2755,ATLAS Mauna Loa,orange,127.9,14.0,328.8
+60874.2548,ATLAS Haleakala,cyan,102.6,34.4,272.7
+60874.2658,ATLAS Haleakala,cyan,154.7,25.3,301.0
+60887.2456,ATLAS Mauna Loa,orange,111.1,30.0,353.2
+60887.2545,ATLAS Mauna Loa,orange,124.1,17.7,334.2
+60988.6302,ATLAS Mauna Loa,orange,137.0,24.9,320.1
+60988.6339,ATLAS Mauna Loa,orange,101.9,23.9,347.5
+60995.6398,ATLAS Haleakala,cyan,114.2,18.8,273.3
+60995.644,ATLAS Haleakala,cyan,94.2,20.3,293.8
+61004.5112,Catalina Mt Bigelow 0.7 m,none,163.7,21.3,339.5
+61004.5135,Catalina Mt Bigelow 0.7 m,none,186.7,22.0,361.9
+61006.6216,ATLAS Mauna Loa,orange,139.1,11.4,347.4
+61006.6398,ATLAS Mauna Loa,orange,137.5,11.8,337.0
+61009.6294,ATLAS Haleakala,cyan,149.7,21.0,294.9
+61009.6467,ATLAS Haleakala,cyan,76.5,18.8,281.7
+61019.4667,Catalina Mt Bigelow 0.7 m,none,194.4,32.4,365.0
+61019.469,Catalina Mt Bigelow 0.7 m,none,140.9,32.1,362.9
+61020.6266,ATLAS Haleakala,orange,120.0,21.9,349.7
+61020.647,ATLAS Haleakala,orange,93.6,19.6,341.2
+61042.5465,ATLAS Mauna Loa,orange,130.9,21.8,350.2
+61042.5713,ATLAS Mauna Loa,orange,134.8,22.3,333.5
+61054.4092,Catalina Mt Bigelow 0.7 m,none,146.3,12.5,367.4
+61054.4115,Catalina Mt Bigelow 0.7 m,none,144.8,14.3,343.2
+61056.5653,ATLAS Haleakala,cyan,134.2,15.2,270.3
+61056.5757,ATLAS Haleakala,cyan,115.3,17.0,314.3
+61058.5261,ATLAS Mauna Loa,orange,138.7,9.3,334.4
+61058.5289,ATLAS Mauna Loa,orange,142.4,10.3,338.0
+61070.383,Catalina Mt Bigelow 0.7 m,none,182.4,26.9,420.1
+61070.3851,Catalina Mt Bigelow 0.7 m,none,146.5,20.6,361.3
+61077.5912,ATLAS Haleakala,orange,159.2,28.7,286.0
+61077.616,ATLAS Haleakala,orange,152.5,28.2,335.9
+61086.9771,ATLAS Sutherland,cyan,124.1,15.2,283.7
+61086.983,ATLAS Sutherland,cyan,103.7,19.9,289.0
+61087.4781,Catalina Mt Bigelow 0.7 m,none,159.0,16.0,320.4
+61087.4805,Catalina Mt Bigelow 0.7 m,none,181.7,17.4,354.9
+61093.3463,Catalina Mt Lemmon 1.5 m,none,129.3,17.1,312.0
+61093.4486,Catalina Mt Lemmon 1.5 m,none,100.7,18.0,341.8
+61096.444,ATLAS Mauna Loa,orange,137.3,13.9,350.8
+61096.468,ATLAS Mauna Loa,orange,144.6,12.4,358.3
+61107.4226,Catalina Mt Bigelow 0.7 m,none,155.0,23.5,401.5
+61107.4249,Catalina Mt Bigelow 0.7 m,none,165.6,21.8,337.7
+61107.4418,Catalina Mt Lemmon 1.5 m,none,133.4,5.9,335.4
+61107.447,Catalina Mt Lemmon 1.5 m,none,120.8,6.3,326.8
+61111.0166,ATLAS Sutherland,orange,132.7,18.0,357.2
+61111.0194,ATLAS Sutherland,orange,134.8,19.1,332.2
+61121.3545,Catalina Mt Bigelow 0.7 m,none,148.2,14.2,335.4
+61121.3568,Catalina Mt Bigelow 0.7 m,none,179.9,15.4,359.9
+61126.389,ATLAS Mauna Loa,orange,115.9,36.1,288.1
+61126.3922,ATLAS Mauna Loa,orange,147.6,17.8,351.5
+61127.2222,Catalina Mt Lemmon 1.5 m,none,114.2,8.1,316.7
+61127.2278,Catalina Mt Lemmon 1.5 m,none,112.5,7.3,335.6
+61137.1657,Catalina Mt Bigelow 0.7 m,none,160.1,19.4,321.2
+61137.168,Catalina Mt Bigelow 0.7 m,none,168.9,17.1,332.7
+61141.2566,Catalina Mt Lemmon 1.5 m,none,126.1,3.9,327.9
+61141.2622,Catalina Mt Lemmon 1.5 m,none,129.3,3.9,329.6
+61151.3886,ATLAS Haleakala,orange,141.5,19.9,310.8
+61151.3923,ATLAS Haleakala,orange,144.7,11.7,345.5
+61152.3566,Catalina Mt Bigelow 0.7 m,none,142.5,18.4,358.8
+61152.3588,Catalina Mt Bigelow 0.7 m,none,123.3,15.0,328.5
+61155.1896,Catalina Mt Lemmon 1.5 m,none,122.1,5.5,327.7
+61155.1953,Catalina Mt Lemmon 1.5 m,none,116.0,6.8,327.3
+61165.356,ATLAS Haleakala,orange,122.7,14.9,327.9
+61165.3592,ATLAS Haleakala,orange,174.2,14.0,331.0
+61167.2911,Catalina Mt Bigelow 0.7 m,none,126.1,16.8,336.7
+61167.2934,Catalina Mt Bigelow 0.7 m,none,157.1,19.0,324.7
+61167.348,ATLAS Haleakala,cyan,131.2,17.7,282.9
+61167.3517,ATLAS Haleakala,cyan,127.1,18.8,283.4
+61172.2104,Catalina Mt Lemmon 1.5 m,none,127.2,3.4,342.9
+61172.22,Catalina Mt Lemmon 1.5 m,none,125.6,3.2,333.6
+61180.3192,ATLAS Haleakala,cyan,155.5,18.9,323.6
+61180.322,ATLAS Haleakala,cyan,119.1,17.4,303.0
+61181.2855,Catalina Mt Bigelow 0.7 m,none,151.1,18.4,373.9
+61181.2877,Catalina Mt Bigelow 0.7 m,none,126.7,17.4,340.8
+61181.3232,ATLAS Haleakala,orange,127.6,12.2,321.1
+61181.327,ATLAS Haleakala,orange,125.7,13.6,375.2
+61183.2089,Catalina Mt Bigelow 0.7 m,none,140.3,20.6,357.5
+61183.2112,Catalina Mt Bigelow 0.7 m,none,142.2,20.3,324.1
+61186.3172,ATLAS Haleakala,orange,201.3,39.6,298.1
+61186.3307,ATLAS Mauna Loa,orange,126.3,21.5,373.5
+61186.3313,ATLAS Haleakala,orange,87.4,28.6,307.7
+61188.3107,ATLAS Haleakala,orange,122.5,23.1,317.3
+61188.3204,ATLAS Haleakala,orange,121.9,23.0,326.1
+61189.3223,ATLAS Haleakala,orange,140.7,29.8,289.0
+61189.3293,ATLAS Haleakala,orange,103.4,24.8,352.9
+61190.2104,Catalina Mt Lemmon 1.5 m,none,120.9,6.3,340.5
+61190.2156,Catalina Mt Lemmon 1.5 m,none,119.8,7.2,334.4
+61190.2499,Catalina Mt Bigelow 0.7 m,none,143.0,28.1,317.1
+61190.2522,Catalina Mt Bigelow 0.7 m,none,171.6,29.6,342.1
+61192.3179,ATLAS Mauna Loa,orange,162.0,18.4,283.8
+61192.3213,ATLAS Mauna Loa,orange,146.4,18.6,343.4
+61195.3216,ATLAS Haleakala,orange,130.8,13.5,339.5
+61195.3271,ATLAS Haleakala,orange,141.4,13.4,347.2
+61196.2403,Catalina Mt Bigelow 0.7 m,none,151.6,19.9,355.3
+61196.2426,Catalina Mt Bigelow 0.7 m,none,134.6,23.3,329.4
+61197.381,ATLAS Haleakala,orange,145.4,13.5,351.3
+61197.3856,ATLAS Haleakala,orange,125.3,15.4,359.9
+61198.2403,Catalina Mt Bigelow 0.7 m,none,163.8,16.1,343.8
+61198.2425,Catalina Mt Bigelow 0.7 m,none,135.6,14.7,332.8
+61198.3406,ATLAS Haleakala,orange,127.3,14.3,329.8
+61198.3439,ATLAS Haleakala,orange,145.9,13.3,306.4
+61199.2895,ATLAS Haleakala,orange,138.5,11.7,322.3
+61199.2947,ATLAS Haleakala,orange,105.8,11.9,333.6
+61202.1903,Catalina Mt Bigelow 0.7 m,none,154.5,16.9,355.0
+61202.1926,Catalina Mt Bigelow 0.7 m,none,148.1,15.2,336.7
+61207.2403,Catalina Mt Bigelow 0.7 m,none,191.7,19.1,349.0
+61207.2426,Catalina Mt Bigelow 0.7 m,none,156.2,17.8,343.7
+61210.2787,ATLAS Mauna Loa,orange,128.6,13.7,325.4
+61210.311,ATLAS Mauna Loa,orange,111.4,14.3,375.8
+61210.3689,ATLAS Haleakala,orange,153.1,21.6,377.5
+61210.3717,ATLAS Haleakala,orange,135.9,20.1,331.8
+61211.2316,Catalina Mt Bigelow 0.7 m,none,180.6,21.4,342.2
+61211.2338,Catalina Mt Bigelow 0.7 m,none,130.1,16.3,369.5
+61211.289,ATLAS Haleakala,orange,139.7,21.4,313.1
+61211.2991,ATLAS Haleakala,orange,133.5,21.4,334.9
+61213.2903,ATLAS Haleakala,orange,169.9,25.2,362.0
+61213.2935,ATLAS Haleakala,orange,67.5,23.6,397.5
+61216.2613,ATLAS Mauna Loa,orange,155.0,22.4,361.3
+61216.2714,ATLAS Mauna Loa,orange,144.7,17.4,324.3
+61216.2896,ATLAS Haleakala,orange,113.3,20.3,388.8
+61216.2929,ATLAS Haleakala,orange,97.9,20.9,353.2
+61217.2966,ATLAS Haleakala,orange,111.4,21.4,343.5
+61217.2998,ATLAS Haleakala,orange,145.8,22.9,334.6
+61218.1923,Catalina Mt Bigelow 0.7 m,none,211.2,28.3,389.5
+61219.2885,ATLAS Haleakala,orange,138.8,22.1,327.7
+61219.2917,ATLAS Haleakala,orange,112.5,19.0,317.7
+61220.1656,Catalina Mt Bigelow 0.7 m,none,140.0,27.9,376.2
+61220.1679,Catalina Mt Bigelow 0.7 m,none,179.2,24.1,319.7
+61222.2594,ATLAS Mauna Loa,orange,134.0,19.7,329.4
+61222.2649,ATLAS Mauna Loa,orange,126.1,20.6,367.7
+61223.2665,ATLAS Haleakala,orange,145.5,15.2,320.9
+61223.2724,ATLAS Haleakala,orange,132.1,15.0,352.2
+61224.2014,Catalina Mt Bigelow 0.7 m,none,151.4,21.7,354.7
+61224.2037,Catalina Mt Bigelow 0.7 m,none,160.9,24.6,365.2
+61224.272,ATLAS Haleakala,orange,106.9,17.3,340.9
+61224.2891,ATLAS Haleakala,orange,130.4,14.6,314.5
+61226.7067,ATLAS Sutherland,orange,142.5,15.3,347.6
+61226.7171,ATLAS Sutherland,orange,143.8,13.2,342.6
+61230.2712,ATLAS Haleakala,cyan,138.8,22.0,311.9
+61230.2744,ATLAS Haleakala,cyan,125.1,19.8,313.6
+61234.2946,ATLAS Haleakala,cyan,113.6,33.7,289.0
+61234.2984,ATLAS Haleakala,cyan,85.3,42.8,329.6
+61236.2632,ATLAS Haleakala,cyan,299.2,314.4,128.9
+61236.2686,ATLAS Haleakala,cyan,143.1,23.7,260.3
+61237.2631,ATLAS Haleakala,cyan,-20.2,466.1,556.0
+61237.2686,ATLAS Haleakala,cyan,129.0,26.9,266.5
+61246.2611,ATLAS Mauna Loa,orange,70.3,19.8,312.8
+61246.2666,ATLAS Mauna Loa,orange,132.1,19.9,362.6
+61247.2622,ATLAS Haleakala,orange,147.7,25.7,372.3
+61247.2725,ATLAS Haleakala,orange,132.6,25.1,324.7
+61248.2842,ATLAS Haleakala,orange,141.8,27.1,419.0
+61248.2894,ATLAS Haleakala,orange,128.0,26.2,330.6
+61254.2568,ATLAS Haleakala,orange,121.2,21.7,368.7
+61254.2678,ATLAS Haleakala,orange,114.7,20.2,337.6
+61255.2567,ATLAS Haleakala,orange,130.8,17.6,324.5
+61255.2673,ATLAS Haleakala,orange,131.7,17.4,354.0
+61354.5108,Catalina Mt Bigelow 0.7 m,none,164.5,20.9,342.2
+61354.5131,Catalina Mt Bigelow 0.7 m,none,124.8,18.5,338.5
+61356.4919,Catalina Mt Bigelow 0.7 m,none,162.4,22.4,370.8
+61356.4941,Catalina Mt Bigelow 0.7 m,none,133.3,25.3,331.1

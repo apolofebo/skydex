@@ -1,0 +1,5 @@
+id,band,n_nights,chi2_vs_constant,p_chi2,intrinsic_scatter_mag,von_neumann_eta,eta_1pct_null,p_eta_perm,pass_all_three
+VST6822-e3-13876,i,23,284.9,1.3686457343530225e-47,0.207,1.369,1.055,0.0626,False
+VST6822-e3-13876,r,32,702.3,7.782491421458228e-128,0.386,0.93,1.207,0.00055,True
+VST6822-e7-7222,i,23,2019.1,0.0,0.119,0.466,1.098,5e-05,True
+VST6822-e7-7222,r,38,3797.5,0.0,0.147,0.256,1.276,5e-05,True

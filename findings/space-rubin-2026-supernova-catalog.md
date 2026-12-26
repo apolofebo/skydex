@@ -4,7 +4,7 @@ name: "89 supernova and transient candidates from Rubin, Roman, Euclid, JWST and
 batch_count: 89
 short_description: "89 unclassified supernova and transient candidates from public Rubin, Roman, Euclid, JWST and Hubble images"
 subtitle: "6 Rubin · 2 Roman · 68 Euclid · 8 JWST · 5 Hubble · none has a spectrum"
-claim: "Public images from Rubin, Roman, Euclid, JWST and Hubble contain 89 point sources that are present at one time and absent or much fainter at another, with no Transient Name Server entry within 10 arcsec: 87 supernova candidates, one nova candidate and one generic transient. None has a spectrum. The 52 single-visit Euclid sources come from a test that recovered 25 of 33 known supernovae, below its preset 90 percent requirement."
+claim: "Public images from Rubin, Roman, Euclid, JWST and Hubble contain 89 point sources that are present at one time and absent or much fainter at another, with no earlier Transient Name Server entry within 10 arcsec: 87 supernova candidates, one nova candidate and one generic transient. None has a spectrum. Fifteen now have official AT names. The 52 single-visit Euclid sources come from a test that recovered 25 of 33 known supernovae, below its preset 90 percent requirement."
 claim_type: archival survey
 status: candidate
 kind: archival-survey
@@ -35,7 +35,26 @@ images:
     - src: findings/assets/space-rubin-2026-supernova-catalog/euclid_dr1_sne_mosaic.webp
       label: "Fifteen of the 52 single-visit Euclid sources, with the sky positions, brightness and host offsets of all 68"
 coords: null
+identifiers:
+  - AT 2026apty
+  - AT 2026aptx
+  - AT 2024aimn
+  - AT 2024aimm
+  - AT 2024aims
+  - AT 2024aimo
+  - AT 2025anfg
+  - AT 2025anff
+  - AT 2024aimr
+  - AT 2025anfi
+  - AT 2024aimt
+  - AT 2024aimq
+  - AT 2024aimp
+  - AT 2024aimu
+  - AT 2025anfh
 summary_rows:
+  - label: Official names
+    value: "15 of the 89 now have AT names"
+    dim: "2 Roman and 13 Euclid deep-field candidates, reported to the Transient Name Server on 2026-12-24"
   - label: Rubin, 2026
     value: "6 candidates, r, g or i = 20.8 to 23.2 at first detection"
     dim: "Five are supernova candidates; RUBIN-26-02 is a generic transient"
@@ -65,13 +84,13 @@ known_check:
     - Transient Name Server public catalogue (local copy, 217,622 entries, to 2026-12-24 04:00 UTC)
     - Skydex findings and their data files
     - Minor Planet Center orbits (Euclid single-visit set)
-  result: "No remaining candidate is within 10 arcsec of a Transient Name Server entry; the nearest is 17.2 arcsec away. One JWST source 3.3 arcsec from AT 2023jyg was removed. One Roman source was removed because it is already on Skydex as hltds1062_86927 in roman-commissioning-tde-search-null (@pmcao, Anna Cao, Alex Cao; 2026-12-12). SIMBAD and NED checks were not completed for every object. Unpublished or privately reported discoveries would not be found."
-reported_to: "not yet"
+  result: "Before our own reports, no remaining candidate was within 10 arcsec of a Transient Name Server entry; the nearest was 17.2 arcsec away. One JWST source 3.3 arcsec from AT 2023jyg was removed. One Roman source was removed because it is already on Skydex as hltds1062_86927 in roman-commissioning-tde-search-null (@pmcao, Anna Cao, Alex Cao; 2026-12-12). SIMBAD and NED checks were not completed for every object. Unpublished or privately reported discoveries would not be found."
+reported_to: "Transient Name Server, 2026-12-24 (reports 302282 and 302283): 15 of the 89 candidates, named in the Results table. We have not reported the others."
 reproduce:
   command: "python3 findings/code/space-rubin-2026-supernova-catalog/verify.py"
   files:
     - path: findings/code/space-rubin-2026-supernova-catalog/catalog.csv
-      label: All 89 candidates with positions, times, magnitudes, comparison limits, flags and remarks
+      label: All 89 candidates with positions, times, magnitudes, comparison limits, flags, remarks and AT names
     - path: findings/code/space-rubin-2026-supernova-catalog/verify.py
       label: Checks the counts, separations and flags quoted here (standard library only)
   repo: null
@@ -114,6 +133,28 @@ There are 87 supernova candidates. HST-SN26-006 is a nova candidate in NGC 4618,
 
 One Roman source from our search is omitted because Cao et al. had already posted it on Skydex.
 
+### Official names
+
+We reported 15 candidates to the Transient Name Server on 2026-12-24. An AT name registers a transient; it does not confirm a supernova. Nine more Rubin candidates reported the same day have [their own page](https://skydex.org/rubin-nine-supernova-candidates-2026).
+
+| Candidate | Official name |
+|---|---|
+| ROMAN-EDFS-26-R111 | [AT 2026apty](https://www.wis-tns.org/object/2026apty) |
+| ROMAN-COS-26B2 | [AT 2026aptx](https://www.wis-tns.org/object/2026aptx) |
+| EUCLID-DEEP-S12 | [AT 2024aimn](https://www.wis-tns.org/object/2024aimn) |
+| EUCLID-DEEP-S03 | [AT 2024aimm](https://www.wis-tns.org/object/2024aimm) |
+| EUCLID-DEEP-S20 | [AT 2024aims](https://www.wis-tns.org/object/2024aims) |
+| EUCLID-DEEP-S01 | [AT 2024aimo](https://www.wis-tns.org/object/2024aimo) |
+| EUCLID-DEEP-N10 | [AT 2025anfg](https://www.wis-tns.org/object/2025anfg) |
+| EUCLID-DEEP-N03 | [AT 2025anff](https://www.wis-tns.org/object/2025anff) |
+| EUCLID-DEEP-N14 | [AT 2024aimr](https://www.wis-tns.org/object/2024aimr) |
+| EUCLID-DEEP-N06 | [AT 2025anfi](https://www.wis-tns.org/object/2025anfi) |
+| EUCLID-DEEP-N20 | [AT 2024aimt](https://www.wis-tns.org/object/2024aimt) |
+| EUCLID-DEEP-N15 | [AT 2024aimq](https://www.wis-tns.org/object/2024aimq) |
+| EUCLID-DEEP-N16 | [AT 2024aimp](https://www.wis-tns.org/object/2024aimp) |
+| EUCLID-DEEP-N04 | [AT 2024aimu](https://www.wis-tns.org/object/2024aimu) |
+| EUCLID-DEEP-N05 | [AT 2025anfh](https://www.wis-tns.org/object/2025anfh) |
+
 ## Discussion
 
 **Euclid single visits are the least certain group.** The same test recovered 25 of 33 known supernovae (75.8%), below its preset 90% requirement, so these 52 are not certified. No known asteroid matched, but an uncatalogued object moving at 0.10″ per hour or slower could pass.
@@ -123,3 +164,7 @@ One Roman source from our search is omitted because Cao et al. had already poste
 **Hubble:** the search recovered 9 of 12 known events, below its 80% goal, and four of the five candidates have one filter. HST-SN26-001 could be a nova in the halo of M104.
 
 Active galactic nuclei and unusual variable stars also remain possible. Spectra are most urgent for the 2026 events. For the older ones, host redshifts and later images are the best tests.
+
+## Corrections
+
+- **2026-12-24:** Added the official AT names of 15 candidates to this page and to `catalog.csv`. Positions, first-detection times and magnitudes are unchanged. Limits in the Transient Name Server reports are 5-sigma values, so for most of these candidates they are brighter than the comparison limits listed here.

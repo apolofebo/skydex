@@ -1,0 +1,39 @@
+run,atmosphere,what,mass_median,mass_16,mass_84,mass_2.5,mass_97.5,radius_median,radius_16,radius_84,distance_median,distance_16,distance_84,p_below_1.0,p_below_1.17
+a,carbatm,"main: everything free, distance from the absorption map",1.28,1.04,1.53,0.8,1.89,9.1,7.5,11.0,2.25,1.96,2.69,0.12,0.32
+a,nsx,"main: everything free, distance from the absorption map",1.23,0.98,1.45,0.7,1.83,8.3,7.1,10.1,2.23,1.96,2.7,0.17,0.39
+b,carbatm,"same, distance 2.50 +0.14 -0.12 kpc",1.4,1.18,1.55,0.93,1.68,9.8,8.3,11.1,2.46,2.34,2.59,0.04,0.15
+b,nsx,"same, distance 2.50 +0.14 -0.12 kpc",1.35,1.06,1.47,0.77,1.57,8.8,7.9,10.3,2.46,2.34,2.58,0.13,0.23
+aold,carbatm,main with the public pn response files,1.24,0.97,1.5,0.72,1.88,9.1,7.6,11.0,2.26,1.99,2.72,0.19,0.4
+aold,nsx,main with the public pn response files,1.23,0.89,1.49,0.66,1.87,8.4,7.1,10.6,2.32,2.04,2.89,0.22,0.4
+bold,carbatm,2.5 kpc with the public pn response files,1.35,1.08,1.52,0.79,1.64,9.8,8.2,11.2,2.47,2.35,2.59,0.1,0.24
+bold,nsx,2.5 kpc with the public pn response files,1.31,0.93,1.44,0.68,1.55,8.8,7.7,10.4,2.47,2.36,2.59,0.21,0.32
+e,carbatm,"main, radius held at 12.2 +- 0.8 km",1.41,1.04,1.81,0.79,2.13,11.8,11.1,12.6,2.78,2.4,3.23,0.13,0.27
+e,nsx,"main, radius held at 12.2 +- 0.8 km",1.28,0.91,1.82,0.69,2.06,11.8,11.0,12.6,3.01,2.6,3.5,0.24,0.41
+eb,carbatm,"2.5 kpc, radius held at 12.2 +- 0.8 km",1.2,0.98,1.42,0.76,1.6,11.6,10.9,12.2,2.53,2.41,2.64,0.18,0.45
+eb,nsx,"2.5 kpc, radius held at 12.2 +- 0.8 km",0.95,0.77,1.16,0.64,1.39,11.3,10.7,11.8,2.56,2.44,2.68,0.59,0.85
+d15,carbatm,main plus 2014 pn from 1.5 keV,1.47,1.11,1.89,0.76,2.23,10.4,8.2,13.2,2.56,2.16,3.34,0.11,0.2
+d15,nsx,main plus 2014 pn from 1.5 keV,1.41,1.23,1.73,1.05,2.06,8.4,7.2,10.4,2.38,2.08,3.07,0.02,0.09
+d10,carbatm,main plus 2014 pn from 1 keV,1.46,1.02,1.92,0.72,2.26,11.3,9.1,14.0,2.67,2.19,3.47,0.15,0.25
+d10,nsx,main plus 2014 pn from 1 keV,1.43,1.22,1.79,0.87,2.08,8.9,7.4,11.6,2.53,2.13,3.34,0.05,0.12
+c0_w,carbatm,"2022 recipe, refitted",0.71,0.56,0.9,0.44,1.12,10.2,9.4,11.1,2.47,2.26,2.72,0.93,0.98
+c1_w,carbatm,"2022 recipe, only the pn response repaired",0.9,0.71,1.12,0.55,1.33,10.0,9.1,11.0,2.46,2.25,2.69,0.67,0.88
+c2_w,carbatm,the same plus extra pn errors,1.05,0.86,1.24,0.68,1.42,9.8,9.0,10.8,2.46,2.25,2.71,0.39,0.74
+c0_w,nsx,"2022 recipe, refitted",0.52,0.42,0.68,0.34,1.32,9.3,8.6,10.1,2.45,2.24,2.72,0.93,0.95
+c3_w,carbatm,2022 recipe with image dust,0.83,0.66,1.04,0.52,1.41,10.2,9.4,11.1,2.31,2.14,2.53,0.79,0.93
+c1_w,nsx,"2022 recipe, only the pn response repaired",0.63,0.5,0.85,0.39,1.19,9.4,8.7,10.2,2.43,2.24,2.68,0.92,0.97
+c2_w,nsx,the same plus extra pn errors,0.94,0.68,1.23,0.52,1.4,9.0,8.0,9.9,2.45,2.26,2.68,0.56,0.76
+c4_w,carbatm,"image dust and repaired pn response, all light",1.01,0.81,1.23,0.65,1.45,10.0,9.0,11.0,2.29,2.11,2.5,0.48,0.77
+c3_w,nsx,2022 recipe with image dust,0.62,0.48,0.86,0.39,1.3,9.4,8.6,10.2,2.29,2.12,2.48,0.89,0.93
+c5_w,carbatm,the same plus extra pn errors,1.16,0.96,1.33,0.78,1.49,9.4,8.5,10.4,2.27,2.11,2.46,0.2,0.52
+c4_w,nsx,"image dust and repaired pn response, all light",0.75,0.58,1.0,0.46,1.31,9.6,8.8,10.4,2.29,2.12,2.49,0.84,0.93
+c5_w,nsx,the same plus extra pn errors,0.91,0.71,1.14,0.56,1.35,9.4,8.6,10.1,2.29,2.12,2.51,0.66,0.87
+a_s7,carbatm,"main, other random start",1.28,1.03,1.53,0.79,1.92,9.0,7.5,11.0,2.23,1.96,2.68,0.13,0.33
+r12,carbatm,"main, 1.2-5 keV",1.26,0.99,1.55,0.73,1.96,9.5,8.0,11.8,2.28,2.01,2.86,0.17,0.36
+r07,carbatm,"main, 0.7-5 keV",1.28,1.05,1.53,0.8,1.9,9.1,7.6,10.9,2.23,1.98,2.62,0.12,0.31
+a_xp6,carbatm,"main, dust curve from Gaia XP stars",1.28,1.02,1.57,0.77,1.92,9.6,8.1,11.5,2.33,2.0,2.78,0.14,0.34
+a_decaps12,carbatm,"main, dust curve from a wider area",1.28,1.04,1.51,0.8,2.07,9.0,7.5,10.7,2.23,1.96,2.58,0.12,0.31
+a_s7,nsx,"main, other random start",1.21,0.94,1.42,0.68,1.78,8.3,7.1,10.2,2.22,1.97,2.68,0.2,0.42
+r12,nsx,"main, 1.2-5 keV",1.21,0.9,1.45,0.66,1.79,8.4,7.1,10.4,2.26,1.99,2.77,0.23,0.43
+r07,nsx,"main, 0.7-5 keV",1.22,0.94,1.44,0.7,1.79,8.3,7.0,10.2,2.23,1.98,2.64,0.2,0.4
+a_xp6,nsx,"main, dust curve from Gaia XP stars",1.25,0.99,1.48,0.68,1.81,8.4,7.1,10.3,2.31,1.99,2.74,0.17,0.36
+a_decaps12,nsx,"main, dust curve from a wider area",1.22,0.94,1.41,0.69,1.83,8.3,7.0,10.2,2.22,1.97,2.62,0.2,0.41

@@ -288,7 +288,7 @@ known_check:
   date: '2026-12-20'
   sources:
   - SkyDex
-  - SIMBAD
+  - SIMBAD (last successful submission check 2026-12-17)
   - WDS
   - MSC
   - El-Badry et al.
@@ -336,3 +336,9 @@ Subaru gives 0.7775–0.7856 arcsec across g and r templates, consistent with Ga
 ## Discussion
 
 Blending could bias B’s motion, and C’s positions vary with scan angle. The inferred outer speed depends on the fit, so gravitational binding remains uncertain. Resolved velocities and independent imaging over time could test binding and distinguish a moving interloper.
+
+Claude Opus 5.6 served as an AI reviewer of the analysis and write-up. This is not independent scientific confirmation.
+
+## Corrections
+
+- 2026-12-25: The SIMBAD check listed under 2026-12-20 did not complete that day. SIMBAD was last checked successfully on 2026-12-17. The claim is unchanged.

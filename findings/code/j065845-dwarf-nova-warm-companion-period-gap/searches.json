@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-23",
+ "target": {
+  "name": "Gaia DR3 5483860113784288384",
+  "ra_deg": 104.68928,
+  "dec_deg": -57.73008
+ },
+ "positions": [
+  {
+   "source": "AAVSO VSX (VizieR copy B/vsx)",
+   "radius_arcsec": 60,
+   "result": "nothing; control VW Hyi found"
+  },
+  {
+   "source": "Ritter and Kolb (B/cb)",
+   "radius_arcsec": 60,
+   "result": "nothing; control VW Hyi found"
+  },
+  {
+   "source": "Downes et al. (V/123A)",
+   "radius_arcsec": 60,
+   "result": "nothing; control VW Hyi found"
+  },
+  {
+   "source": "GCVS (B/gcvs)",
+   "radius_arcsec": 60,
+   "result": "nothing; control VW Hyi found"
+  },
+  {
+   "source": "ASAS-SN variable stars (II/366)",
+   "radius_arcsec": 60,
+   "result": "nothing; control VW Hyi found"
+  },
+  {
+   "source": "ZTF periodic variables (J/ApJS/249/18, table 2)",
+   "radius_arcsec": 60,
+   "result": "nothing (declination outside the survey)"
+  },
+  {
+   "source": "CRTS cataclysmic variables (J/MNRAS/443/3174), ATLAS variable stars (J/AJ/156/241)",
+   "radius_arcsec": 60,
+   "result": "nothing"
+  },
+  {
+   "source": "Gaia DR3 variability classes (I/358/vclassre)",
+   "radius_arcsec": 60,
+   "result": "nothing"
+  },
+  {
+   "source": "Gaia DR4",
+   "result": "listed as VARIABLE; no class; vari_classifier_feature gives ls_frequency = model_frequency = 18.249117 per day (1.31513 hours, the wave), log10 of the false-alarm chance -1.99 (asked 23 December 2026); not in the tables of eclipsing binaries, short-timescale variables or compact companions"
+  },
+  {
+   "source": "Gaia Science Alerts, full list",
+   "radius_arcsec": 120,
+   "result": "nothing among 27,076 alerts"
+  },
+  {
+   "source": "20 published lists of cataclysmic variables (Open CV Catalog, superhump lists, ASAS-SN, CRTS, eROSITA, Sloan, Gaia era)",
+   "radius_arcsec": 60,
+   "result": "not in any; not among the 2-minute or 20-second TESS targets on which arXiv:2603.03539 and arXiv:2607.08727 rest"
+  },
+  {
+   "source": "Zenodo tables 25292580 (grades A, B, C), 25451082 and 25457142 (fifteen probable cataclysmic variables from Gaia DR4)",
+   "result": "star not in them; record 25013090 (four eclipsing binaries): only its description was read"
+  },
+  {
+   "source": "Skydex main, all positions in text files (copy of 2026-12-23, 10:42 UT)",
+   "radius_arcsec": 4,
+   "result": "nothing; control TIC 272824008 found"
+  }
+ ],
+ "text": [
+  {
+   "source": "arXiv",
+   "queries": [
+    "5483860113784288384",
+    "J065845",
+    "\"evolved donor\" AND \"period gap\" AND cataclysmic",
+    "\"evolved donor\" AND \"dwarf nova\"",
+    "\"cataclysmic variables\" AND \"Gaia DR4\"",
+    "TESSELLATE AND TESS"
+   ],
+   "result": "no paper on this star"
+  },
+  {
+   "source": "Zenodo, exact phrases",
+   "queries": [
+    "5483860113784288384",
+    "J065845.4-574348",
+    "J0658-5743",
+    "J065845",
+    "\"evolved donor\" AND TESS",
+    "\"dwarf nova\" AND \"period gap\"",
+    "\"dwarf nova\"",
+    "\"cataclysmic variables\" AND TESS"
+   ],
+   "result": "no record on this star"
+  },
+  {
+   "source": "Skydex, names",
+   "queries": [
+    "5483860113784288384",
+    "J065845",
+    "J0658-57"
+   ],
+   "result": "nothing"
+  }
+ ],
+ "images": [
+  {
+   "source": "NASA PDS Small Bodies Node, CATCH",
+   "result": "2,558 ATLAS images from Chile and South Africa, 2021-12-30 to 2026-11-13; 744 used"
+  },
+  {
+   "source": "SkyMapper DR4",
+   "result": "19 magnitudes, 2014 to 2021, star at rest"
+  },
+  {
+   "source": "NOIRLab archive",
+   "result": "DECam images 2014 to 2024, none during the three outbursts; not measured here"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD (no answer for this position from its mirror)",
+  "NED (service unavailable)"
+ ],
+ "not_searched_yet": [
+  "ASAS-SN light curves",
+  "Transient Name Server and ATel"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"5483860113784288384\" OR full:\"TIC 766139128\" OR full:\"TIC766139128\" OR full:\"766139128\" OR full:\"AllWISE J065845.43-574348.4\" OR full:\"CatWISE2020 J065845.40-574348.3\" OR full:\"SMSS J065845.44-574348.3\" OR full:\"J065845.4-574348\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J065845\" OR full:\"J065845.43\" OR full:\"J065845.40\" OR full:\"J065845.44\" OR full:\"J065845.4\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "((full:\"J0658-5743\" OR full:\"J0659-5744\") OR (full:J065845* AND full:5743*) OR (full:\"06 58 45\" AND full:\"57 43 48\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"TESS\") AND (abs:\"superhump\" OR abs:\"superhumps\" OR abs:\"superoutburst\" OR abs:\"outburst\" OR abs:\"orbital period\" OR abs:\"orbital periods\") AND year:2025-2027",
+    "papers": 86
+   },
+   {
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"eclipsing\") AND year:2025-2027",
+    "papers": 78
+   },
+   {
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"period gap\" OR abs:\"period minimum\" OR abs:\"warm donor\" OR abs:\"evolved donor\") AND year:2025-2027",
+    "papers": 59
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2603.03539\") OR identifier:\"arXiv:2603.03539\")",
+    "papers": 9
+   }
+  ]
+ }
+}

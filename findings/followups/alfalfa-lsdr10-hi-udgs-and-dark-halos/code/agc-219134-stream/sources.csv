@@ -1,0 +1,10 @@
+file,url,sha256
+0711.0684.pdf,https://arxiv.org/pdf/0711.0684,008d507cfd00b2a5f6d706fdc7f8646dba3e55607772f882441c4bee1818f6d8
+219134.fits,https://ned.ipac.caltech.edu/spc1/2018/2018ApJ...861...49H/25/AGC_219134:S:HI:hgk2018.fits.gz,563561cd3a7c0dc97de67a824e434bf0d933dc2632b75969d088faa0e1ffe47d
+alfalfa.csv,https://egg.astro.cornell.edu/alfalfa/data/a100files/a100.code12.table2.190808.csv,a029d2786d0c41098777f1c2a17d2a4c993d1654a5144618b7998a537d6bdcd6
+fashi2.csv,https://pan.cstcloud.cn/s/api/shareDownload?shareId=XfSZ82LQc4&fid=2292176801235116,9c612acac23776b99630f72330f818ca01b6e76517d0107a7872b056b703db4a
+ls.fits,https://www.legacysurvey.org/viewer/fits-cutout?ra=174.125&dec=19.927&layer=ls-dr10&pixscale=1.5&size=990&bands=grz,ea5c15e5681cfc3abb5f74911e6ec2fc141d062c84452097f91f55a7bed2e86f
+spec-2502-54180-0550.fits,https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/lite/2502/spec-2502-54180-0550.fits,71bf3241690d37f8ae535cf505c493c12f812cf44ebf0973d644e5ebcb143821
+spec-2502-54180-0559.fits,https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/lite/2502/spec-2502-54180-0559.fits,0635f0bd35a13fe1202adf42d9f0e018e7e8e9892517d21a5dff1f0768db02be
+A1367.tsv,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F665%2FA155&-out.max=unlimited&-out.all=,30c6022f08d83889a45588528d2e6c45ece7fffba204c7bafc097bd6ef6b4c52
+A1367original.tsv,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F383%2F1519&-out.max=unlimited&-out.all=,44cf571036db44be6a985922d446a2390cf6ca635c4a9cf22f2f9b23b5d2946e

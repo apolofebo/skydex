@@ -1,0 +1,24 @@
+round,test,rule,result,outcome
+1,"Formula for absolute magnitude from flicker and colour: Milky Way stars held out","error below every rival with 4 or fewer constants","0.315 mag against 0.337 (plane in flicker and colour)",passed
+1,"same formula, Large Magellanic Cloud","distance modulus within 0.15 mag","-0.57 to -0.59 mag",FAILED
+1,"same formula, Small Magellanic Cloud","distance modulus within 0.20 mag","-0.75 to -0.77 mag","FAILED, formula dropped: its error follows stellar age"
+2,"One-constant law, K2 seismology","median within 0.04 dex and lowest error among 4 or fewer constants","+0.0325 dex, lowest",passed
+2,"One-constant law, 35,296 Milky Way stars, APOGEE DR17, gravities as published, numax 0.2 to 12","median within 0.05 dex and lowest error among 4 or fewer constants","+0.038 dex, lowest",passed
+2,"One-constant law, Milky Way stars with [Fe/H] below -1","median within 0.10 dex","0.099 dex","passed, barely"
+2,"One-constant law, Large Magellanic Cloud","median within 0.08 dex","+0.220 dex",FAILED
+2,"One-constant law, Small Magellanic Cloud","median within 0.08 dex","+0.229 dex",FAILED
+2,"Power of gravity refitted on the DR17 stars down to numax 0.2","within 0.05 of 1/2","0.68","FAILED: flicker rises above the law below numax 1, where the law had not been trained"
+2,"Power of temperature refitted on the same stars","within 0.6 of 4","3.74",passed
+3,"Two-constant version, 30,952 new SDSS DR20 stars, numax 0.2 to 12","median within 0.05 dex and lowest error among 4 or fewer constants","-0.023 dex, 0.1385 dex, lowest",passed
+3,"Two-constant version, Magellanic Clouds, new stars","median within 0.08 dex","no unused star exists there","could not be tested"
+3,"Two-constant version, Clouds, stars already seen, DR17 gravities","reported only","LMC -0.090, SMC -0.010 dex",mixed
+3,"Two-constant version, Clouds, stars already seen, DR20 gravities","reported only","LMC -0.281, SMC -0.109 dex","off: the two spectroscopic gravity scales disagree"
+after,"One-constant law, Clouds above numax 1, gravities from the known distances","reported only","LMC +0.085, SMC +0.104 dex","off by about 25%"
+after,"One-constant law, 23,756 new SDSS DR20 stars with numax 1 to 12","lower limit set after the Clouds failed; it is the limit of the training stars","-0.018 dex, 0.1149 dex","rivals with 1 to 3 constants 11 to 35% worse"
+after,"One-constant law, 29,162 APOGEE DR17 stars with numax 1 to 12, gravities on the seismic scale","limit and gravity scale set after round 2","-0.016 dex, 0.1115 dex","rivals with 1 to 3 constants 9 to 52% worse; 10-constant polynomial 2% better"
+after,"Gravity shuffled between DR20 stars","error should grow","0.207 dex",passed
+after,"Temperature shuffled between DR20 stars","error should grow","0.172 dex",passed
+after,"Mass added to the free fit on Kepler stars","reported only","power -0.065 +- 0.017","small but not zero"
+after,"Noise floor changed by 10%","reported only","median +0.008 and -0.047 dex","law depends mildly on the noise floor"
+after,"DR20 stars with [Fe/H] below -1.5","reported only","-0.123 dex (DR17: -0.045)","law too high for the most metal-poor giants"
+after,"Mass of single stars from their departure from the law","reported only","0.13 dex error against 0.14 dex true spread","does not work"

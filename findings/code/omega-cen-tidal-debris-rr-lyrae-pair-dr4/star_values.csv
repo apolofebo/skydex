@@ -1,0 +1,3 @@
+gaia_dr4_source_id,type,ra_deg,dec_deg,sep_arcmin,period_d,phi31,phi31_err,a2_mag,feh,feh_err,feh_source,distance_kpc,distance_err_kpc,pm_residual_masyr,rv_kms,rv_err_kms,verdict
+6087150294136685696,RRc,200.801656,-45.460671,126.65,0.3101066,1.796452,0.389608,0.009543,-1.52,0.38,this work,4.956,0.40,0.458,243.1,13.3,ambiguous
+6087791412495649152,RRab,199.670069,-45.762558,132.62,0.6502648,2.7516747,,,-1.39,0.28,Gaia DR4 catalogue,5.422,0.45,0.403,238.0,3.8,ambiguous

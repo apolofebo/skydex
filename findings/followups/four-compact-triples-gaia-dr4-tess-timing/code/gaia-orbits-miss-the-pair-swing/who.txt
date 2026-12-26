@@ -1,0 +1,35 @@
+
+## 152625504 Pe 3.83408
+velocities n 37: raw sd 13.2; outer only chi2 51 rms 6.3 K 26.8; + eclipse period chi2 43 rms 5.9 outer 26.1 sin 3.1 cos 2.1; random periods as good 0.037
+   timing light time  chi2 227 sizes min ['-18.95+-0.56'] (Gaia line orbit 2.63)
+   timing dynamical   chi2 40 sizes min ['16.49+-0.45'] 
+   timing both        chi2 30 sizes min ['-3.91+-1.21', '13.69+-0.98'] 
+   timing both + P/2  chi2 28 sizes min ['-5.01+-1.81', '12.56+-1.54', '-0.80+-0.68', '-0.08+-0.76'] 
+   Gaia photometry n 90; faintest: [(-0.494, 0.015), (-0.011, 0.015), (-0.488, 0.015), (0.489, 0.012), (-0.483, 0.006), (0.493, 0.005), (-0.492, 0.005), (-0.236, 0.002), (-0.413, 0.002), (0.071, 0.002), (-0.4, 0.002), (0.153, 0.002)] scatter 0.0008
+
+## 329854172 Pe 3.07450
+velocities n 15: raw sd 13.9; outer only chi2 72 rms 6.2 K 24.9; + eclipse period chi2 53 rms 5.4 outer 24.0 sin -5.7 cos 0.7; random periods as good 0.220
+   timing light time  chi2 43 sizes min ['-14.53+-0.66'] (Gaia line orbit 3.63)
+   timing dynamical   chi2 19 sizes min ['8.96+-0.40'] 
+   timing both        chi2 13 sizes min ['-4.62+-1.91', '6.34+-1.15'] 
+   timing both + P/2  chi2 12 sizes min ['-5.37+-2.33', '6.27+-1.52', '-0.24+-0.45', '-0.60+-0.70'] 
+   Gaia photometry n 66; faintest: [(0.015, 0.053), (0.491, 0.012), (0.042, 0.008), (0.099, 0.004), (0.17, 0.004), (0.212, 0.004), (-0.057, 0.003), (0.22, 0.003), (0.291, 0.003), (-0.484, 0.003), (-0.428, 0.003), (0.04, 0.003)] scatter 0.0030
+   light orbit 0.3410 AU; shift 0.00+-0.00 used 0 of 45 [] noise 0.011
+
+## 192089589 Pe 3.46700
+velocities n 51: raw sd 14.7; outer only chi2 847 rms 12.9 K 10.2; + eclipse period chi2 60 rms 3.7 outer 14.8 sin -21.5 cos 1.1; random periods as good 0.000
+   timing light time  chi2 77 sizes min ['11.33+-0.56'] (Gaia line orbit 1.35)
+   timing dynamical   chi2 135 sizes min ['7.63+-0.41'] 
+   timing both        chi2 71 sizes min ['15.77+-1.97', '-3.36+-1.43'] 
+   timing both + P/2  chi2 70 sizes min ['14.54+-2.46', '-2.70+-1.63', '-0.07+-0.58', '-0.53+-0.47'] 
+   Gaia photometry n 111; faintest: [(0.017, 0.025), (-0.0, 0.021), (-0.01, 0.02), (-0.005, 0.019), (0.021, 0.018), (-0.009, 0.017), (0.012, 0.016), (-0.06, 0.016), (-0.06, 0.015), (0.007, 0.014), (0.025, 0.014), (-0.031, 0.013)] scatter 0.0043
+   light orbit 0.2160 AU; shift 0.53+-3.44 used 4 of 79 [(-0.0, 0.019, 0.56), (0.021, 0.017, 0.56), (-0.005, 0.018, -0.26), (-0.01, 0.018, 0.01)] noise 0.039
+
+## 219406758 Pe 4.17000
+velocities n 38: raw sd 37.1; outer only chi2 1608 rms 30.5 K 25.9; + eclipse period chi2 89 rms 10.7 outer 15.4 sin -42.9 cos 1.2; random periods as good 0.001
+   timing light time  chi2 220 sizes min ['0.23+-0.21'] (Gaia line orbit 1.44)
+   timing dynamical   chi2 130 sizes min ['11.09+-1.16'] 
+   timing both        chi2 130 sizes min ['-0.02+-0.22', '11.10+-1.17'] 
+   timing both + P/2  chi2 108 sizes min ['0.09+-0.22', '11.08+-1.17', '-0.86+-0.21', '0.44+-0.22'] 
+   Gaia photometry n 72; faintest: [(-0.008, 0.13), (0.015, 0.116), (0.021, 0.109), (0.035, 0.07), (0.188, 0.029), (-0.254, 0.021), (-0.192, 0.018), (0.162, 0.012), (0.076, 0.011), (-0.188, 0.01), (0.485, 0.007), (0.44, 0.006)] scatter 0.0024
+   light orbit 0.1409 AU; shift -1.60+-1.45 used 6 of 67 [(0.188, 0.026, -0.03), (0.015, 0.101, 0.22), (0.035, 0.062, -0.06), (0.021, 0.095, 0.0), (-0.008, 0.113, -0.01), (-0.192, 0.017, -0.03)] noise 0.010

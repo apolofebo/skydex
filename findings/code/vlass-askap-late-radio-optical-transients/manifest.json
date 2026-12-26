@@ -14,8 +14,8 @@
     },
     {
       "path": "searches.json",
-      "bytes": 3849,
-      "sha256": "cb0b44ed2bdf116458a37634af4d91560dfdd8f40a017342b0a9ee5dfc8c5e8b"
+      "bytes": 4999,
+      "sha256": "b47b32f0b8bf4527af8876975b0aba57b5896228f44f618c03067e99d13d14f6"
     },
     {
       "path": "verify.py",

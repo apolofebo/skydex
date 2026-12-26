@@ -1,0 +1,11 @@
+P 18.66 rms 18.30 km/s e 0.95 K 43.6
+P 24.89 rms 17.15 km/s e 0.84 K -31.1
+P 37.33 rms 18.76 km/s e 0.86 K 16.9
+P 49.77 rms 18.95 km/s e 0.93 K 29.8
+P 74.66 rms 1.64 km/s e 0.15 K 31.6
+P 111.99 rms 19.84 km/s e 0.91 K -20.6
+P 149.32 rms 16.20 km/s e 0.87 K 62.5
+P 223.98 rms 18.53 km/s e 0.92 K -49.0
+P 298.64 rms 18.49 km/s e 0.85 K 26.7
+P 373.30 rms 18.84 km/s e 0.93 K 46.7
+40 shuffled at 74.66: best rms 17.3

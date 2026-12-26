@@ -1,0 +1,27 @@
+parameter,value,uncertainty,units,notes
+tic_id,333640020,,id,TIC v8.2
+gaia_dr4_id,2529398706966241280,,id,ESA Gaia DR4
+ra_deg,13.171190,,deg,J2000
+dec_deg,-2.827028,,deg,J2000
+tess_mag,11.500,,mag,TIC v8.2
+gaia_g_mag,11.970,,mag,Gaia DR4
+parallax_mas,3.8893,0.0079,mas,Gaia DR4 (257.1 pc / 839 ly)
+teff_k,5720,122,K,Gaia DR4 / TIC v8.2
+r_star_rsun,0.954,0.046,R_sun,TIC v8.2
+m_star_msun,1.02,0.13,M_sun,TIC v8.2
+ruwe,1.006,,dimensionless,Gaia DR4
+period_days,15.201664,0.000064,days,7 transits (S30 S42 S70 S97)
+t0_bjd_tdb,2460048.0213,0.0035,BJD_TDB,Mid-transit epoch
+depth_ppm,1380,130,ppm,Mid-transit model depth (0.138%)
+duration_hours,4.4,0.2,hours,First to last contact (T14)
+rp_over_rstar,0.03477,0.00165,dimensionless,Transit fit
+r_planet_rearth,3.62,0.25,R_earth,Includes stellar radius uncertainty
+impact_parameter,0.37,0.32,dimensionless,Range 0.11-0.69
+inclination_deg,89.15,0.70,deg,Transit fit
+a_over_rstar,24.8,5.3,dimensionless,Transit fit
+semi_major_axis_au,0.1209,0.0050,AU,Kepler third law
+insolation_searth,59.7,10.0,S_earth,Incident flux
+teq_albedo0_k,773,30,K,Bond albedo 0 full redistribution
+teq_albedo03_k,708,27,K,Bond albedo 0.3 full redistribution
+triceratops_fpp,0.0084,,probability,Conditional FPP (pooled range 0.0049-0.0136)
+out_of_sample_p,4.5e-6,,probability,3/3 predicted transits empirical bootstrap

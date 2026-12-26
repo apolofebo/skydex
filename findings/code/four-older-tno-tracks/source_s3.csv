@@ -1,0 +1,5 @@
+fmg_name,catalogue_name,evidence_level,report_class,data_set,region,search_sample,n_det,n_nights,n_seasons,arc_yr,a_au,a_err_au,e,e_err,i_deg,i_err_deg,q_au,r_bary_au,H_V,H_V_err,mag_r_est,indep_archive_status,other_search_id,note
+FMG1463,HSC0863,L1,first_orbit_of_reported_tracklets,HSC,HSC_spring,new_sky,8,6,2,1.94,45.5465,0.0032,0.0437,0.0035,4.4959,0.0004,43.55,44.046,6.67,0.1,23.45,0 indep. nights,,
+FMG1503,HSC1109,L1,first_orbit_of_reported_tracklets,HSC,HSC_autumn,new_sky,15,12,3,2.29,42.2005,0.003,0.13921,0.00013,18.1037,0.0002,36.3259,36.7158,8.25,0.09,23.81,0 indep. nights,,
+FMG1505,HSC1111,L1,first_orbit_of_reported_tracklets,HSC,HSC_autumn,new_sky,16,12,3,2.35,43.773,0.004,0.06464,0.0002,1.6085,0.0001,40.944,41.0585,7.38,0.1,23.54,0 indep. nights,,
+FMG1540,HSC1251,L1,first_orbit_of_reported_tracklets,HSC,HSC_autumn,new_sky,11,6,2,0.96,57.9,1.8,0.462,0.027,4.4633,0.0023,31.1,42.7456,7.77,0.13,24.17,0 indep. nights,,

@@ -37,9 +37,9 @@ summary_rows:
   - label: ASKAP mid epoch
     value: 2.25 ± 0.30 mJy/beam (7.6σ)
     dim: RACS_2004+32 (2024-10-31)
-  - label: Optical peak (ATLAS)
-    value: o = 12.35 mag (2023-03-26)
-    dim: ZTF r = 12.85 (2022-11-20)
+  - label: Optical peak
+    value: I = 10.16 mag (2022-12-26)
+    dim: arXiv:2606.12532
   - label: Optical-radio match
     value: 0.10″ (VLASS vs ZTF22abazrjk)
     dim: 0.17″ vs VSX PGIR22akgylf
@@ -113,7 +113,7 @@ We extracted VLASS Epochs 1.2–3.2 (QL) and native CASDA ASKAP RACS forced phot
 
 ## Results
 
-ASKAP `RACS_2004+37` (`1367.5 MHz`) rises `+7.44σ` (`SB20613`→`SB75397`), independently corroborated by `RACS_2004+32` (`SB20681`→`SB67358`, `+6.57σ`), with `943.5 MHz` non-detections (`SB55736`; `SB60295`, `0.14 ± 0.38 mJy/beam`). VLASS 3 GHz was empty pre-eruption (`0.04±0.13` in 2019; `−0.11±0.15` in 2021 forced) before jumping on `2024-07-11` (`+695 d` post-discovery; `+473 d` after the ATLAS `o = 12.35` peak) to `2.93 mJy/beam` forced (`3.24` peak, `3.89 mJy` integrated), matching `ZTF22abazrjk` to `0.10″` (`0.17″` from VSX). Non-simultaneous indices are `α = +0.46 ± 0.18` (`112 d`) and `+0.13 ± 0.13` (`391 d`).
+ASKAP `RACS_2004+37` (`1367.5 MHz`) rises `+7.44σ` (`SB20613`→`SB75397`), independently corroborated by `RACS_2004+32` (`SB20681`→`SB67358`, `+6.57σ`), with `943.5 MHz` non-detections (`SB55736`; `SB60295`, `0.14 ± 0.38 mJy/beam`). VLASS 3 GHz was empty pre-eruption (`0.04±0.13` in 2019; `−0.11±0.15` in 2021 forced) before jumping on `2024-07-11` (`+695 d` post-discovery; `+563 d` after the optical peak of `2022-12-26`) to `2.93 mJy/beam` forced (`3.24` peak, `3.89 mJy` integrated), matching `ZTF22abazrjk` to `0.10″` (`0.17″` from VSX). Non-simultaneous indices are `α = +0.46 ± 0.18` (`112 d`) and `+0.13 ± 0.13` (`391 d`).
 
 | Date | Survey (GHz) | mJy/beam | S/N |
 |---|---|---:|---:|

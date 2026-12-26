@@ -1,0 +1,114 @@
+{
+ "object": "Gaia23clq = AT 2023tfp = ZTF22abmstyc = Gaia DR4 3403818138212572032 = 2MASS J05342822+2200307",
+ "date": "2026-12-25",
+ "question": "Is a fade of this star before 2023, a link to a filament of the Crab Nebula or a spectrum already known?",
+ "nasa_ads": [
+  {
+   "query": "full text: Gaia23clq, AT 2023tfp, ZTF22abmstyc",
+   "papers": 1,
+   "which": "the discovery report of Gaia Alerts to the Transient Name Server (2023)"
+  },
+  {
+   "query": "abstracts with Crab Nebula and background star, occultation, extinction curve, globules; titles with Crab and dust, globules, extinction, filaments; titles with Crab and background star, field star",
+   "papers": "none on a star behind the nebula"
+  },
+  {
+   "query": "control: a well-known Gaia black hole by its Gaia number",
+   "papers": 19
+  }
+ ],
+ "searches": [
+  {
+   "service": "Gaia Science Alerts",
+   "query": "by name",
+   "result": "Gaia23clq, 15 September 2023, 'Dimming and reddening of a Gaia source in the Crab nebula'"
+  },
+  {
+   "service": "arXiv",
+   "query": "Gaia23clq; Crab Nebula + background star; Crab + dust + occultation; supernova remnant + background star + dimming",
+   "result": "0 papers each"
+  },
+  {
+   "service": "arXiv",
+   "query": "abstracts with Crab Nebula + dust + extinction",
+   "result": "7 papers, none on a star; arXiv:1610.08449 and arXiv:2406.00172 are cited"
+  },
+  {
+   "service": "Papers searched for a fading star",
+   "query": "arXiv:2406.00172, arXiv:2502.19632, arXiv:2512.11103",
+   "result": "none mentioned"
+  },
+  {
+   "service": "arXiv",
+   "query": "newest paper on dust in the Crab, arXiv:2612.13885",
+   "result": "polarisation of the dust; no star in its abstract"
+  },
+  {
+   "service": "SIMBAD (CfA mirror)",
+   "query": "72 arcseconds around the star",
+   "result": "2MASS J05342822+2200307, type star; its papers were not listed (service busy)"
+  },
+  {
+   "service": "VSX (VizieR copy)",
+   "query": "10 arcseconds",
+   "result": "Gaia23clq, type NL/VY:, G 16.8 to 18.2, no period"
+  },
+  {
+   "service": "VizieR (CfA)",
+   "query": "by position",
+   "result": "general catalogues only"
+  },
+  {
+   "service": "Gaia DR4",
+   "query": "source 3403818138212572032",
+   "result": "NON_VARIABLE; no fade within its dates"
+  },
+  {
+   "service": "Skydex",
+   "query": "positions in entries and tables",
+   "result": "no entry. Control: TYC 7662-1647-1 is found"
+  }
+ ],
+ "archives_searched_for_a_spectrum_or_more_images": [
+  {
+   "archive": "MAST",
+   "result": "Hubble images 1994 to 2024; JWST programme 1714 (NIRCam October 2022, MIRI February 2023); no spectrum of the star"
+  },
+  {
+   "archive": "ESO",
+   "result": "2,411 exposures around the pulsar; spectra of the pulsar, knots and gas, none of the star"
+  },
+  {
+   "archive": "Keck",
+   "result": "LRIS, ESI, DEIMOS, NIRSPEC, NIRC2 and others: none within 30 arcseconds in spectroscopy"
+  },
+  {
+   "archive": "Gemini",
+   "result": "191 images of the pulsar with NIRI and Alopeke; no spectrum"
+  },
+  {
+   "archive": "CADC",
+   "result": "CFHT SITELLE cubes of 2016 to 2022 cover the star (gas velocity used here; star too faint for a type); Mont-Megantic near-infrared images of 12 March 2012 too shallow"
+  },
+  {
+   "archive": "NOIRLab Astro Data Archive",
+   "result": "SOAR images of 2010 to 2013 used here"
+  },
+  {
+   "archive": "LAMOST DR12",
+   "result": "one star within 2 arcminutes, not this one"
+  },
+  {
+   "archive": "Catalina surveys",
+   "result": "area not covered"
+  },
+  {
+   "archive": "XMM-Newton optical monitor catalogue",
+   "result": "13 dates, 2001 to 2022; not usable inside the nebula"
+  }
+ ],
+ "not_checked": [
+  "images of the WIYN consortium of December 2011 and January 2012 (not public)",
+  "Swift UVOT (archive did not answer)"
+ ]
+}

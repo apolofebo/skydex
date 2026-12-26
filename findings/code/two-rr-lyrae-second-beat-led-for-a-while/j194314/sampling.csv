@@ -1,0 +1,9 @@
+telescope,planted,usual_in,visitor_in,trials,usual_out,usual_sd,visitor_out,visitor_sd,largest_lead_of_visitor,lead_of_0p10_or_more
+ztf,"usual beat alone, as strong as in 2025",0.47,0,300,0.469,0.018,0.018,0.009,-0.373,0
+ztf,"both, as in 2025",0.47,0.08,300,0.468,0.012,0.08,0.014,-0.333,0
+ztf,both equal,0.27,0.27,300,0.269,0.011,0.268,0.011,0.066,0
+ztf,visitor alone,0,0.34,300,0.019,0.008,0.338,0.011,0.366,300
+atlas,"usual beat alone, as strong as in 2025",0.47,0,300,0.463,0.023,0.018,0.009,-0.371,0
+atlas,"both, as in 2025",0.47,0.08,300,0.467,0.014,0.081,0.013,-0.32,0
+atlas,both equal,0.27,0.27,300,0.269,0.012,0.269,0.011,0.042,0
+atlas,visitor alone,0,0.34,300,0.019,0.009,0.339,0.011,0.351,300

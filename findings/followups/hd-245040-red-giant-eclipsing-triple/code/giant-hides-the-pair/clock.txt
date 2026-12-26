@@ -1,0 +1,42 @@
+## aperture 1.5 trend piece 1.5
+S6 half 0 t 1473.6 measured 3.65 +- 0.92 min | Gaia orbit 2.86 steady change 2.50 steady clock 0 | depth/template 1.04
+S6 half 1 t 1485.1 measured 1.64 +- 0.83 min | Gaia orbit 1.95 steady change 2.35 steady clock 0 | depth/template 1.05
+S43 half 0 t 2480.1 measured 225.18 +- 102.54 min | Gaia orbit -10.69 steady change -5.77 steady clock 0 | depth/template -50.72
+S43 half 1 t 2493.0 measured -10.20 +- 28.45 min | Gaia orbit -11.54 steady change -5.80 steady clock 0 | depth/template -48.76
+S45 half 0 t 2531.4 measured -28.44 +- 37.65 min | Gaia orbit -13.53 steady change -5.87 steady clock 0 | depth/template -88.16
+S45 half 1 t 2544.8 measured 36.88 +- 7905.69 min | Gaia orbit -14.04 steady change -5.90 steady clock 0 | depth/template -30.70
+S71 half 0 t 3241.0 measured -2.23 +- 0.53 min | Gaia orbit -1.94 steady change -4.20 steady clock 0 | depth/template 1.01
+S71 half 1 t 3254.3 measured -2.54 +- 0.53 min | Gaia orbit -3.28 steady change -4.12 steady clock 0 | depth/template 0.96
+S72 half 0 t 3268.8 measured -5.37 +- 0.65 min | Gaia orbit -4.75 steady change -4.01 steady clock 0 | depth/template 0.95
+S72 half 1 t 3281.5 measured -5.83 +- 0.66 min | Gaia orbit -6.00 steady change -3.93 steady clock 0 | depth/template 1.03
+S98 half 0 t 4005.3 measured 5.08 +- 0.46 min | Gaia orbit 5.12 steady change 4.16 steady clock 0 | depth/template 0.96
+S98 half 1 t 4034.1 measured 3.24 +- 0.50 min | Gaia orbit 3.68 steady change 4.60 steady clock 0 | depth/template 1.03
+S1751 half 0 t 4060.6 measured -0.14 +- 1.71 min | Gaia orbit 1.68 steady change 5.02 steady clock 0 | depth/template 0.98
+## aperture 2.3 trend piece 1.5
+S6 half 0 t 1473.6 measured 3.02 +- 0.74 min | Gaia orbit 2.86 steady change 2.50 steady clock 0 | depth/template 1.01
+S6 half 1 t 1485.1 measured 2.53 +- 0.63 min | Gaia orbit 1.95 steady change 2.35 steady clock 0 | depth/template 1.04
+S43 half 0 t 2480.1 measured 10.75 +- 29.89 min | Gaia orbit -10.69 steady change -5.77 steady clock 0 | depth/template -47.81
+S43 half 1 t 2493.0 measured 4.40 +- 32.17 min | Gaia orbit -11.54 steady change -5.80 steady clock 0 | depth/template -36.34
+S45 half 0 t 2531.4 measured -5.85 +- 76.83 min | Gaia orbit -13.53 steady change -5.87 steady clock 0 | depth/template 14.95
+S45 half 1 t 2544.8 measured 105.20 +- 49.53 min | Gaia orbit -14.04 steady change -5.90 steady clock 0 | depth/template -48.85
+S71 half 0 t 3241.0 measured -2.24 +- 0.37 min | Gaia orbit -1.94 steady change -4.20 steady clock 0 | depth/template 1.03
+S71 half 1 t 3254.3 measured -3.19 +- 0.39 min | Gaia orbit -3.28 steady change -4.12 steady clock 0 | depth/template 0.97
+S72 half 0 t 3268.8 measured -5.29 +- 0.47 min | Gaia orbit -4.75 steady change -4.01 steady clock 0 | depth/template 0.97
+S72 half 1 t 3281.5 measured -5.25 +- 0.53 min | Gaia orbit -6.00 steady change -3.93 steady clock 0 | depth/template 1.02
+S98 half 0 t 4005.3 measured 5.27 +- 0.41 min | Gaia orbit 5.12 steady change 4.16 steady clock 0 | depth/template 0.98
+S98 half 1 t 4034.1 measured 3.58 +- 0.37 min | Gaia orbit 3.68 steady change 4.60 steady clock 0 | depth/template 1.03
+S1751 half 0 t 4060.6 measured 0.99 +- 0.74 min | Gaia orbit 1.68 steady change 5.02 steady clock 0 | depth/template 0.91
+## aperture 1.5 trend piece 1.0
+S6 half 0 t 1473.6 measured 2.86 +- 0.92 min | Gaia orbit 2.86 steady change 2.50 steady clock 0 | depth/template 0.99
+S6 half 1 t 1485.1 measured 0.66 +- 0.72 min | Gaia orbit 1.95 steady change 2.35 steady clock 0 | depth/template 1.01
+S43 half 0 t 2480.1 measured -43.96 +- 7905.69 min | Gaia orbit -10.69 steady change -5.77 steady clock 0 | depth/template -37.13
+S43 half 1 t 2493.0 measured -14.67 +- 24.42 min | Gaia orbit -11.54 steady change -5.80 steady clock 0 | depth/template -58.56
+S45 half 0 t 2531.4 measured -39.49 +- 30.35 min | Gaia orbit -13.53 steady change -5.87 steady clock 0 | depth/template -108.39
+S45 half 1 t 2544.8 measured 36.04 +- 7905.69 min | Gaia orbit -14.04 steady change -5.90 steady clock 0 | depth/template -27.24
+S71 half 0 t 3241.0 measured -2.74 +- 0.44 min | Gaia orbit -1.94 steady change -4.20 steady clock 0 | depth/template 1.02
+S71 half 1 t 3254.3 measured -2.97 +- 0.44 min | Gaia orbit -3.28 steady change -4.12 steady clock 0 | depth/template 0.97
+S72 half 0 t 3268.8 measured -4.99 +- 0.56 min | Gaia orbit -4.75 steady change -4.01 steady clock 0 | depth/template 0.99
+S72 half 1 t 3281.5 measured -5.28 +- 0.48 min | Gaia orbit -6.00 steady change -3.93 steady clock 0 | depth/template 1.04
+S98 half 0 t 4005.3 measured 3.36 +- 0.37 min | Gaia orbit 5.12 steady change 4.16 steady clock 0 | depth/template 0.96
+S98 half 1 t 4034.1 measured 2.77 +- 0.39 min | Gaia orbit 3.68 steady change 4.60 steady clock 0 | depth/template 1.01
+S1751 half 0 t 4060.6 measured -3.85 +- 1.92 min | Gaia orbit 1.68 steady change 5.02 steady clock 0 | depth/template 0.98

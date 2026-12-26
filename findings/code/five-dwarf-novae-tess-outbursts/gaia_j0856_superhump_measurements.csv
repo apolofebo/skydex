@@ -1,0 +1,4 @@
+measurement,period_h,error_h,half_amplitude_percent,range_mag,offset_of_periodic_light_arcsec,highest_of_300_shuffles_over_star,note
+A,2.132,0.005,12,0.26,1.0,0.17,quoted in the text; mean over BTJD 3851.5 to 3854.8; amplitude once grown
+B,2.135,0.01,10,,,,amplitude over the whole outburst; 0 of 20000 shuffles reach the star
+C,2.1325,0.003,10.6,0.25,4.0,0.29,light curve in tess_sector93_gaia_j0856.csv; BTJD 3852.0 to 3854.6; 23 comparison places reach at most 0.05 of the star at this period

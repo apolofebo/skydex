@@ -1,0 +1,4 @@
+line,flux_1e-17_erg_s_cm2,err,fwhm_single_gauss_kms,peak1_kms,peak2_kms,chi2_one_gauss,chi2_two_gauss,dof_one_gauss
+Halpha,572.9,11.7,2403,-590,758,1672.8,1506.1,1084
+Hbeta,161.4,15.6,2265,-708,704,289.3,253.2,235
+[O III] 5007,6.2,3.4,,,,,,

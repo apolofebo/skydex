@@ -1,0 +1,99 @@
+{
+ "search": {
+  "auswahl": "40 zufällige Zeigerichtungen |b|<5°, l 10–235°, Dec>-25° (Seed 20261211); daraus 159 Quadranten der Primärfelder, zufällige Reihenfolge, die ersten 60 bearbeitet",
+  "quadranten_ok": 54,
+  "quadranten_uebersprungen_zu_gross": [
+   "f000384_c06_q1",
+   "f000384_c06_q2",
+   "f000488_c02_q1",
+   "f000488_c10_q3",
+   "f000590_c13_q2",
+   "f000686_c14_q1"
+  ],
+  "felder": 31,
+  "sterne_durchsucht": 1539682,
+  "kriterien_stern": "Median r 17–20, >=150 gute Epochen (catflags=0, magerr<0.25)",
+  "belichtungen": 103858,
+  "schlechte_belichtungen_maskiert": 21267,
+  "hinweis": "Vollständige Durchsuchung aller Sterne der Quadranten (keine Vorauswahl nach Katalog-Variabilität); bereits katalogisierte Variable werden erst im Abgleich ausgesondert."
+ },
+ "stages_dips": {
+  "stufe1_mehrnaechtige_dips": 5003,
+  "vorpruefung_grundlinie_kohaerenz_blend": 861,
+  "api_pruefung_stufe_A_oder_B": 64,
+  "davon_periodisch_bedeckungsveraenderlich": 19,
+  "nicht_periodisch": 45,
+  "ohne_gleichtakt_koinzidenz": 16,
+  "nach_sichtpruefung_und_nachbarn": 5
+ },
+ "null_control": {
+  "stufe1_aufhellungen_gleiche_kriterien": 7328,
+  "zufaellige_teilstichprobe_api_geprueft": 582,
+  "stufe_A_oder_B": 53,
+  "nicht_periodisch": 46,
+  "ohne_gleichtakt_koinzidenz": 5,
+  "hochgerechnet_auf_alle_aufhellungen": 63,
+  "zufallssterne_ende_zu_ende_398": {
+   "dip_treffer": 0,
+   "aufhellungs_treffer": 1
+  },
+  "bewertung": "Die automatisch überlebenden Dips (16) sind NICHT häufiger als in der Nullkontrolle (~63 hochgerechnet, Aufhellungen enthalten aber auch echte Ausbrüche/Flares). Aussagen beruhen daher nur auf Einzelfällen mit unabhängiger Bestätigung (Gaia DR4, ZTF-Alert-Pipeline)."
+ },
+ "injection": {
+  "stufe1_im_quadranten": {
+   "n": 28115,
+   "gesamt": 0.228,
+   "tief_gt_0.3_dauer_gt_3d": 0.565,
+   "nach_helligkeit_tief_lang": {
+    "(17, 18]": 0.678623718887262,
+    "(18, 19]": 0.6459044368600683,
+    "(19, 20]": 0.5272240404641476
+   },
+   "tabelle": {
+    "(0.05, 0.1]": {
+     "(0.3, 1.0]": 0.001,
+     "(1.0, 3.0]": 0.004,
+     "(3.0, 10.0]": 0.006,
+     "(10.0, 30.0]": 0.011,
+     "(30.0, 60.0]": 0.011
+    },
+    "(0.1, 0.2]": {
+     "(0.3, 1.0]": 0.034,
+     "(1.0, 3.0]": 0.033,
+     "(3.0, 10.0]": 0.077,
+     "(10.0, 30.0]": 0.113,
+     "(30.0, 60.0]": 0.17
+    },
+    "(0.2, 0.4]": {
+     "(0.3, 1.0]": 0.072,
+     "(1.0, 3.0]": 0.108,
+     "(3.0, 10.0]": 0.231,
+     "(10.0, 30.0]": 0.389,
+     "(30.0, 60.0]": 0.428
+    },
+    "(0.4, 0.8]": {
+     "(0.3, 1.0]": 0.139,
+     "(1.0, 3.0]": 0.216,
+     "(3.0, 10.0]": 0.476,
+     "(10.0, 30.0]": 0.642,
+     "(30.0, 60.0]": 0.646
+    },
+    "(0.8, 1.5]": {
+     "(0.3, 1.0]": 0.173,
+     "(1.0, 3.0]": 0.276,
+     "(3.0, 10.0]": 0.549,
+     "(10.0, 30.0]": 0.688,
+     "(30.0, 60.0]": 0.66
+    }
+   }
+  },
+  "ende_zu_ende_398_zufallssterne": {
+   "n": 1592,
+   "gesamt": 0.144,
+   "tief_gt_0.3_dauer_gt_3d": 0.399,
+   "0.4-1.5mag_10-60d": "0.35-0.56",
+   "lt_0.2mag": "<=0.11",
+   "dauer_lt_3d": "<=0.17"
+  }
+ }
+}

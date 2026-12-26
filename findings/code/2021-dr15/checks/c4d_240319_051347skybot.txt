@@ -1,0 +1,4 @@
+# Flag: 1
+# Ticket: 188554672152408010
+# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) 
+ - | 2021 DR15 | 10 14 43.5594 | +12 40 27.809 | KBO>Detached | 23.1 | 0.211 | 0.067 | -1.3124 | 0.403 | 89.04701466605 | 89.92906235760 | 0.30 | 27.78 | -78.859050786 | 38.54169112 | 19.55443966 | -0.000988506 | -0.000497864 | -0.000985166 | 2460380

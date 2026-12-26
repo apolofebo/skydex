@@ -1,0 +1,7 @@
+star,other_names,ra_deg,dec_deg,type,tess_sector,top_btjd,top_utc_date,top_tess_mag,quiet_i_mag_ab,rise_mag,superhump_1_h,superhump_1_err_h,superhump_2_h,superhump_2_err_h,second_telescope,known_before,type_confidence
+J143705.3-415945,,219.2722,-41.9958,WZ Sagittae star candidate,11,1603.88,2019-04-30,17.68,>24.1,>6.0,,,,,ATLAS,no,middle
+J023100.5-791320,AT 2022ttr; ATLAS22begs,37.75191,-79.22224,SU Ursae Majoris star,94,3860.12,2025-07-03,17.6,22.49,4.5,2.399,0.005,2.33,0.003,ATLAS,"AT 2022ttr, reported by ATLAS on 6 September 2022, no type",high
+J054712.5-522121,Gaia DR4 4792243802148929152,86.80204,-52.35586,SU Ursae Majoris star,6,1472.88,2018-12-20,15.99,21.34,5.0,1.6347,0.0009,1.6285,0.0011,Gaia; NEOWISE,no,high
+J063440.4-481213,Gaia DR3 5552034821163959936; TIC 737740655; GALEX J063440.2-481211,98.668406,-48.203677,SU Ursae Majoris star,87,3679.37,2025-01-03,16.44,20.96,4.2,1.7565,0.0018,1.7495,0.0007,DECam,no,high
+J045733.6-360218,Gaia DR4 4824608029990558208,74.390167,-36.038384,dwarf nova,106,4257.38,2026-08-04,17.44,21.19,3.4,,,,,Gaia; ASAS-SN; DECam,"cataclysmic variable in Gaia DR4 (automatic class, score 0.999)",high
+J034712.2-825447,NSC DR2 195780_4121,56.80103,-82.91309,dwarf nova,95,3886.12,2025-07-29,17.22,21.57,4.0,,,,,ATLAS,no,high

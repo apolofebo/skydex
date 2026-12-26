@@ -31,7 +31,7 @@ identifiers:
   - "Henleywillis et al. 2018 (233 Chandra sources)"
   - "Colom i Bernadich et al. 2026 (A&A 715, A312; 19 TRAPUM pulsars)"
   - "Zhao & Heinke 2023"
-  - "OCS Paper G v1.33 (last revised 2026-12-17), doi:10.5281/zenodo.25385963"
+  - "OCS Paper G v1.35 (last revised 2026-12-23), doi:10.5281/zenodo.25569664"
   - "Chen et al. 2026 (arXiv:2610.30604; multiwavelength classification of the cluster's Chandra sources)"
 summary_rows:
   - label: Catalogue size
@@ -39,7 +39,7 @@ summary_rows:
     dim: "Henleywillis+ 2018 (Chandra)"
   - label: Dec frame shift
     value: "+0.42 arcsec"
-    dim: "Chandra vs radio timing"
+    dim: "Henleywillis+ 2018 list vs radio timing"
   - label: Tier-1 MSP matches
     value: "5 / 8"
     dim: "up from 3/8 (0.018-0.340 arcsec)"
@@ -73,7 +73,7 @@ credit:
   found_by: "Tim Swanson (@collectrix), with AI assistance disclosed in source manuscript"
 data:
   survey: "Chandra X-ray + MeerKAT TRAPUM timing"
-  release: "OCS Paper G v1.33 (last revised 2026-12-17), Zenodo doi:10.5281/zenodo.25385963 (2026-12-18); public mirror PostOakLabs/OCS papers/source/census-paper.tex"
+  release: "OCS Paper G v1.35 (last revised 2026-12-23), Zenodo doi:10.5281/zenodo.25569664 (2026-12-24); public mirror PostOakLabs/OCS papers/source/census-paper.tex"
   usage_rules: "Derived table from published catalogues; no proprietary data."
 known_check:
   date: "2026-12-18"
@@ -85,22 +85,27 @@ known_check:
     - "Chen et al. 2026 (arXiv:2610.30604)"
     - "arXiv / OpenAlex / Zenodo (2026-12-18)"
   result: "No prior Skydex entry reporting the post-TRAPUM registered X-ray census of omega Cen; nearest Skydex entry is post-csc-chandra-serendipitous-dwarf-imbh-candidates (dwarf galaxies, unrelated). No new omega Cen X-ray census in arXiv/OpenAlex/Zenodo since 2026-12-01. Related prior work, already cited in Paper G v1.33: Chen et al. (arXiv:2610.30604, posted 2026-10-22) cross-match and machine-learning-classify more than 200 of the cluster's Chandra sources; its abstract describes cross-matching and classification, with no ranked residual follow-up list. ADS was not queried (no API token in this session)."
-reported_to: "Zenodo deposit doi:10.5281/zenodo.25385963 (2026-12-18); no journal submission recorded"
+reported_to: "Zenodo deposit doi:10.5281/zenodo.25569664 (2026-12-24, v1.2; first deposit 2026-12-18); no journal submission recorded"
 ---
 
 ## Plain-language summary
-The Chandra X-ray map of Omega Centauri sits slightly offset from the very precise radio positions of its pulsars. Correcting that offset lets more pulsars be matched to their X-ray counterparts and gives a ranked list of unexplained X-ray sources worth checking for new pulsars.
+The published list of Chandra X-ray sources in Omega Centauri sits slightly offset from the very precise radio positions of its pulsars. Correcting that offset lets more pulsars be matched to their X-ray counterparts and gives a ranked list of unexplained X-ray sources worth checking for new pulsars.
 
 ## Introduction
 MeerKAT's TRAPUM survey (Colom i Bernadich et al. 2026) raised the omega Cen pulsar census to 19 with timing positions. Matching those positions to the 233-source Chandra catalogue of Henleywillis et al. (2018) tests both the X-ray astrometry and how many X-ray binaries and pulsars remain unidentified.
 
 ## Methods
-We measured the Chandra-to-radio frame offset from pulsar anchors, re-matched all eight probes with timing positions inside the X-ray field, and estimated chance coincidence with three separate estimators. The pipeline was first run blind on 47 Tucanae as a control. Sources were then ranked for follow-up by a rule fixed before the ranking was computed (membership probability times one minus chance probability).
+We measured the offset between the catalogue positions and the radio frame from pulsar anchors, re-matched all eight probes with timing positions inside the X-ray field, and estimated chance coincidence with three separate estimators. The pipeline was first run blind on 47 Tucanae as a control. Sources were then ranked for follow-up by a rule fixed before the ranking was computed (membership probability times one minus chance probability).
 
 ## Results
-The Chandra frame sits +0.42 arcsec in declination from the radio frame, comparable to the 0.36-0.49 arcsec tier-1 match radii; registering it raises tier-1 matches from 3/8 to 5/8. The five registered associations lie 0.018-0.340 arcsec from their pulsars (unmatched probes: 1.83-23.3 arcsec), with chance probabilities below 2.3e-3 under each estimator, though the anchors also fix the registration and are not independent of it. The 47 Tuc control recovers 18 of 21 known counterparts. Inside the colour-flux region of the confirmed counterparts, 39 catalogue-unidentified sources remain (15-39 under anchor leave-one-out).
+The Henleywillis et al. (2018) source list sits +0.42 arcsec in declination from the radio frame, comparable to the 0.36-0.49 arcsec tier-1 match radii; registering it raises tier-1 matches from 3/8 to 5/8. The five registered associations lie 0.018-0.340 arcsec from their pulsars (unmatched probes: 1.83-23.3 arcsec), with chance probabilities below 2.3e-3 under each estimator, though the anchors also fix the registration and are not independent of it. The offset belongs to that source list and should not be applied to other Chandra positions: the same five anchors in the Chandra Source Catalog 2.1 sit at +0.22 arcsec in declination. About half of the offset therefore arises in the published list, and the origin of the rest is not established. The 47 Tuc control recovers 18 of 21 known counterparts. Inside the colour-flux region of the confirmed counterparts, 39 catalogue-unidentified sources remain (15-39 under anchor leave-one-out).
 
 ## Discussion
 The 39 sources are a follow-up priority list, not a population detection: the count of unidentified sources above the flux limit exceeds the log N-log S background by -1.9 (-70.5, +52.6), consistent with zero, no AGN screen was applied, and four pool members are already matched to TRAPUM pulsars in the attached table. Targeted radio pulsar searches and deep optical or ultraviolet imaging of the top-ranked sources are the next test. The full paper is mirrored publicly in PostOakLabs/OCS (papers/source/census-paper.tex).
 
 *AI assistance: archive queries, coding, citation checks and drafting were done with substantial help from large language models (Claude, Anthropic; Gemini, Google) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2026-12-18: first posted.
+- 2026-12-24: the +0.42 arcsec declination offset is now assigned to the source list of Henleywillis et al. (2018). The first version assigned it to the Chandra astrometric frame. The offset applied, the matches, the probabilities and the source counts are unchanged. The entry now cites Paper G v1.35.

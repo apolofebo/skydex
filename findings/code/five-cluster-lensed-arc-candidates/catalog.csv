@@ -1,0 +1,8 @@
+candidate,lens_ra_deg,lens_dec_deg,lens_photoz,streak,streak_ra_deg,streak_dec_deg,separation_arcsec,streak_photoz,photoz_95_low,photoz_95_high,sharpest_image
+C1,8.5461,-30.58749,0.338,A,8.54421,-30.58496,10.9,1.10,0.85,1.39,Euclid VIS
+C2,13.0066,-20.0387,0.563,A,13.00928,-20.03909,9.2,1.11,0.90,1.39,Subaru HSC
+C2,13.0066,-20.0387,0.563,B,13.00828,-20.04017,7.8,,,,Subaru HSC
+C2,13.0066,-20.0387,0.563,C,13.00447,-20.03971,8.1,1.01,0.34,1.96,Subaru HSC
+C3,202.72179,-27.31966,0.33,A,202.7248,-27.3168,14,1.13,0.85,1.51,Legacy DR10
+C4,73.68717,-37.63947,0.52,A,73.68744,-37.63654,10.6,,,,Euclid VIS
+C5,39.32533,-41.82983,0.41,A,39.32861,-41.82905,9.2,,,,Euclid VIS

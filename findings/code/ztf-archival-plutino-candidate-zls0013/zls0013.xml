@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ades version="2022">
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>T14</mpcCode>
+      </observatory>
+      <submitter>
+        <name>PLACEHOLDER-NAME</name>
+        <institution>PLACEHOLDER-INSTITUTION</institution>
+      </submitter>
+      <observers>
+        <name>C. Wipper</name>
+        <name>D. Woodworth</name>
+      </observers>
+      <measurers>
+        <name>PLACEHOLDER-NAME</name>
+      </measurers>
+      <telescope>
+        <design>Reflector</design>
+        <aperture>3.6</aperture>
+        <detector>CCD</detector>
+      </telescope>
+      <comment>
+        <line>Candidate body beyond Neptune in public archival images.</line>
+        <line>All eight lines SENT on 2026-12-25.</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>zls0013</trkSub>
+        <mode>CCD</mode>
+        <stn>T14</stn>
+        <obsTime>2015-10-15T10:54:44.4Z</obsTime>
+        <ra>86.792925</ra>
+        <dec>+13.567321</dec>
+        <rmsRA>0.032</rmsRA>
+        <rmsDec>0.034</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.2</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>Sr</band>
+        <remarks>single 60 s exposure, S/N 17.8, 1837823p</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0013</trkSub>
+        <mode>CCD</mode>
+        <stn>T14</stn>
+        <obsTime>2015-10-15T13:44:11.1Z</obsTime>
+        <ra>86.791951</ra>
+        <dec>+13.566646</dec>
+        <rmsRA>0.035</rmsRA>
+        <rmsDec>0.039</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.1</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>Sr</band>
+        <remarks>single 60 s exposure, S/N 17.1, 1837863p</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0013</trkSub>
+        <mode>CCD</mode>
+        <stn>T14</stn>
+        <obsTime>2015-10-15T14:53:35.0Z</obsTime>
+        <ra>86.791557</ra>
+        <dec>+13.566375</dec>
+        <rmsRA>0.026</rmsRA>
+        <rmsDec>0.037</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.1</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>Sr</band>
+        <remarks>single 60 s exposure, S/N 25.6, 1837893p</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0013</trkSub>
+        <mode>CCD</mode>
+        <stn>T14</stn>
+        <obsTime>2015-10-18T10:19:15.4Z</obsTime>
+        <ra>86.767127</ra>
+        <dec>+13.550223</dec>
+        <rmsRA>0.078</rmsRA>
+        <rmsDec>0.080</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.1</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Sr</band>
+        <remarks>single 60 s exposure, S/N 9.7, 1838170p</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0013</trkSub>
+        <mode>CCD</mode>
+        <stn>T14</stn>
+        <obsTime>2015-10-18T10:22:32.2Z</obsTime>
+        <ra>86.767062</ra>
+        <dec>+13.550171</dec>
+        <rmsRA>0.051</rmsRA>
+        <rmsDec>0.057</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.1</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>Sr</band>
+        <remarks>single 60 s exposure, S/N 12.5, 1838171p</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0013</trkSub>
+        <mode>CCD</mode>
+        <stn>T14</stn>
+        <obsTime>2015-10-18T11:46:10.8Z</obsTime>
+        <ra>86.766501</ra>
+        <dec>+13.549869</dec>
+        <rmsRA>0.033</rmsRA>
+        <rmsDec>0.035</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.1</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>Sr</band>
+        <remarks>single 60 s exposure, S/N 18.3, 1838207p</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0013</trkSub>
+        <mode>CCD</mode>
+        <stn>T14</stn>
+        <obsTime>2015-10-18T13:12:43.6Z</obsTime>
+        <ra>86.765907</ra>
+        <dec>+13.549529</dec>
+        <rmsRA>0.030</rmsRA>
+        <rmsDec>0.035</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.1</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>Sr</band>
+        <remarks>single 60 s exposure, S/N 21.0, 1838240p</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0013</trkSub>
+        <mode>CCD</mode>
+        <stn>T14</stn>
+        <obsTime>2015-10-18T14:43:45.9Z</obsTime>
+        <ra>86.765283</ra>
+        <dec>+13.549158</dec>
+        <rmsRA>0.029</rmsRA>
+        <rmsDec>0.030</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.2</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>Sr</band>
+        <remarks>single 60 s exposure, S/N 20.2, 1838267p</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>W84</mpcCode>
+      </observatory>
+      <submitter>
+        <name>PLACEHOLDER-NAME</name>
+        <institution>PLACEHOLDER-INSTITUTION</institution>
+      </submitter>
+      <observers>
+        <name>C. Smith</name>
+        <name>A. Rest</name>
+        <name>D. James</name>
+      </observers>
+      <measurers>
+        <name>PLACEHOLDER-NAME</name>
+      </measurers>
+      <telescope>
+        <design>Reflector</design>
+        <aperture>4.0</aperture>
+        <detector>CCD</detector>
+      </telescope>
+      <comment>
+        <line>Candidate body beyond Neptune in public archival images.</line>
+        <line>NOT SENT to the Minor Planet Center: three single positions of their nights.</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>zls0013</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-03-28T23:49:49.1Z</obsTime>
+        <ra>79.436922</ra>
+        <dec>+13.805367</dec>
+        <rmsRA>0.056</rmsRA>
+        <rmsDec>0.063</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.2</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>Sr</band>
+        <remarks>single 150 s exposure, S/N 13.9, c4d_140328_235157</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0013</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-02-06T02:25:19.1Z</obsTime>
+        <ra>81.832898</ra>
+        <dec>+13.479714</dec>
+        <rmsRA>0.033</rmsRA>
+        <rmsDec>0.039</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.1</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>VR</band>
+        <remarks>single 150 s exposure, S/N 20.1, c4d_150206_022725</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0013</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2016-03-03T00:44:52.6Z</obsTime>
+        <ra>84.088758</ra>
+        <dec>+13.472250</dec>
+        <rmsRA>0.036</rmsRA>
+        <rmsDec>0.044</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.2</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>VR</band>
+        <remarks>single 150 s exposure, S/N 23.9, c4d_160303_004657</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+</ades>

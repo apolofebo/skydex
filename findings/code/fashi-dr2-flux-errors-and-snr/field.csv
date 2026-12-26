@@ -1,0 +1,3 @@
+file,name,provider,ra,dec,scale,url,sha256,asset
+20260100594-core-ls-dr10.jpg,20260100594-core,ls-dr10,170.83139,-3.13085,0.166,https://www.legacysurvey.org/viewer/jpeg-cutout?ra=170.83139&dec=-3.13085&pixscale=0.166&layer=ls-dr10&size=640&bands=grz,22a730fb737adba23ea39d93c4ffbc4174bc211119cb7e005bf7f9528a714be0,sky
+20260100594-core-ps1.jpg,20260100594-core,ps1,170.83139,-3.13085,0.166,https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FPanSTARRS%2FDR1%2Fcolor-z-zg-g&width=640&height=640&fov=0.029511111111111113&projection=TAN&coordsys=icrs&ra=170.83139&dec=-3.13085&format=jpg,e55beb9152ca605023775d595d0556ea3b3802dd1694aa5de6895b5050c6f02d,panstarrs

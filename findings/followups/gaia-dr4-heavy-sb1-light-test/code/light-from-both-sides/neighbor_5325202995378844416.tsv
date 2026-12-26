@@ -1,0 +1,61 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-25T01:19:13 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-25T01:19:13	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=136.141945152+-49.246789145&-c.rs=45&-out.max=500&-out=_r%2CSource%2CRA_ICRS%2CDE_ICRS%2CGmag%2CBP-RP%2CVarFlag	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=136.141945-49.246789,rs=45.	
+#Constraint -out=_r,Source,RA_ICRS,DE_ICRS,Gmag,BP-RP,VarFlag
+
+#RESOURCE=yCat_1355
+#Name: I/355
+#Title: Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1355....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/355	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1355	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-12-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_355_gaiadr3:
+#Name: I/355/gaiadr3
+#Title: Gaia DR3 source catalog (1811709771 sources)
+#Column	_r	(F6.3)	Distance from center (136.14194515200-49.24678914500)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	Source	(I19)	Unique source identifier (unique within a particular Data Release) (source_id)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Gmag	(F9.6)	? G-band mean magnitude (phot_g_mean_mag)	[ucd=phot.mag;em.opt]
+#Column	BP-RP	(F9.6)	? BP-RP colour (bp_rp)	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	VarFlag	(a13)	Photometric variability flag (phot_variable_flag)	[ucd=meta.code;src.var]
+_r	Source	RA_ICRS	DE_ICRS	Gmag	BP-RP	VarFlag
+arcsec	 	deg	deg	mag	mag	
+------	-------------------	---------------	---------------	---------	---------	-------------
+36.867	5325202750562533760	136.14294595242	-49.25700907141	20.467480	 2.054358	NOT_AVAILABLE
+42.407	5325202784922273152	136.15986543760	-49.24540798250	20.505148	 2.579861	NOT_AVAILABLE
+39.701	5325202789220139264	136.15825582058	-49.24966190446	16.204967	 1.749937	NOT_AVAILABLE
+32.926	5325202956717554560	136.12816705109	-49.24513022604	18.009690	 1.859064	NOT_AVAILABLE
+43.286	5325202961015163904	136.12404859530	-49.24963385567	20.090477	 2.025204	NOT_AVAILABLE
+30.544	5325202961015165184	136.13247349025	-49.24097947868	20.864014	 1.369932	NOT_AVAILABLE
+42.505	5325202961015171072	136.13811323015	-49.25832812230	20.922573	         	NOT_AVAILABLE
+44.494	5325202961018830464	136.13730093862	-49.25877092968	15.725130	 1.581937	NOT_AVAILABLE
+38.880	5325202961020128000	136.12940288565	-49.25383280593	20.595340	 1.563005	NOT_AVAILABLE
+25.878	5325202991080701696	136.14004484887	-49.23970859407	20.949291	 1.644659	NOT_AVAILABLE
+36.501	5325202991080702848	136.14950956664	-49.23793388103	20.813791	 2.799427	NOT_AVAILABLE
+40.895	5325202991080703104	136.15436696510	-49.23883457044	20.068764	 2.783628	NOT_AVAILABLE
+41.411	5325202995378569728	136.15710999303	-49.24093183995	16.937126	 2.730806	NOT_AVAILABLE
+ 2.146	5325202995378844288	136.14270817960	-49.24646181911	16.606144	         	NOT_AVAILABLE
+ 0.011	5325202995378844416	136.14194913706	-49.24679057108	11.653094	 1.188614	VARIABLE
+37.737	5325203029734640768	136.12850543585	-49.24105304257	20.828997	 2.727243	NOT_AVAILABLE
+40.534	5325203059796772992	136.13233678194	-49.23743890377	17.970034	 2.554537	NOT_AVAILABLE
+

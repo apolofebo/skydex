@@ -1,0 +1,210 @@
+{
+ "masses": {
+  "comment": "median, 68% low, 68% high, in Suns; \"published\", \"same_distance\" and \"all_free\" hold camera errors too, the others photon noise only (tables/masses.csv, tables/masses_free.csv)",
+  "published": [
+   0.77,
+   0.6,
+   0.97
+  ],
+  "as_published_refit": [
+   0.71,
+   0.56,
+   0.89
+  ],
+  "dust_fixed": [
+   1.07,
+   0.88,
+   1.25
+  ],
+  "camera_fixed": [
+   1.25,
+   1.08,
+   1.36
+  ],
+  "both_fixed": [
+   1.4,
+   1.25,
+   1.51
+  ],
+  "same_distance": [
+   1.38,
+   1.13,
+   1.53
+  ],
+  "all_free": [
+   1.26,
+   1.01,
+   1.5
+  ]
+ },
+ "reference": {
+  "lightest precise mass": 1.174,
+  "lightest precise name": "companion of PSR J0453+1559",
+  "usual range": [
+   1.17,
+   2.0
+  ]
+ },
+ "telescopes": {
+  "comment": "counts seen over counts predicted by one model fitted to the MOS spectra, set to 1 at 1.5 to 4 keV; rows: energy from, to (keV), ratio, counting error",
+  "XMM-Newton pn": [
+   [
+    0.8,
+    0.95,
+    1.64,
+    0.1
+   ],
+   [
+    0.95,
+    1.1,
+    1.33,
+    0.05
+   ],
+   [
+    1.1,
+    1.2,
+    1.12,
+    0.04
+   ],
+   [
+    1.2,
+    1.35,
+    1.05,
+    0.02
+   ],
+   [
+    1.35,
+    1.5,
+    1.04,
+    0.02
+   ],
+   [
+    1.5,
+    2.0,
+    1.01,
+    0.01
+   ]
+  ],
+  "XMM-Newton MOS": [
+   [
+    0.8,
+    0.95,
+    0.96,
+    0.09
+   ],
+   [
+    0.95,
+    1.1,
+    0.93,
+    0.05
+   ],
+   [
+    1.1,
+    1.2,
+    1.05,
+    0.04
+   ],
+   [
+    1.2,
+    1.35,
+    1.03,
+    0.02
+   ],
+   [
+    1.35,
+    1.5,
+    0.98,
+    0.02
+   ],
+   [
+    1.5,
+    2.0,
+    1.0,
+    0.01
+   ]
+  ],
+  "Chandra": [
+   [
+    0.8,
+    0.95,
+    1.13,
+    0.14
+   ],
+   [
+    0.95,
+    1.1,
+    0.86,
+    0.06
+   ],
+   [
+    1.1,
+    1.2,
+    0.9,
+    0.04
+   ],
+   [
+    1.2,
+    1.35,
+    0.93,
+    0.03
+   ],
+   [
+    1.35,
+    1.5,
+    0.95,
+    0.02
+   ],
+   [
+    1.5,
+    2.0,
+    0.97,
+    0.01
+   ]
+  ],
+  "Suzaku": [
+   [
+    0.8,
+    0.95,
+    1.1,
+    0.2
+   ],
+   [
+    0.95,
+    1.1,
+    1.01,
+    0.09
+   ],
+   [
+    1.1,
+    1.2,
+    0.99,
+    0.06
+   ],
+   [
+    1.2,
+    1.35,
+    0.91,
+    0.03
+   ],
+   [
+    1.35,
+    1.5,
+    0.99,
+    0.03
+   ],
+   [
+    1.5,
+    2.0,
+    1.0,
+    0.01
+   ]
+  ]
+ },
+ "mass_radius": {
+  "comment": "an ordinary neutron star: mass (Suns), radius (km)",
+  "ordinary": [
+   1.4,
+   12.0
+  ]
+ }
+}

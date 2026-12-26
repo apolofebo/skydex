@@ -1,0 +1,71 @@
+test,data,value,comparison
+blind period,catalina 2005-2008.6,0.36242,
+blind period,catalina 2008.6-2014,0.36241,
+blind period,panstarrs 2010-2014.5,0.36238,
+blind period,gaia_dr4 2014-2017.2,0.36142,
+blind period,ztf 2018.5-2019.5,0.36144,
+blind period,ztf 2019.5-2020.5,0.36785,
+blind period,ztf 2020.5-2021.5,0.36784,
+blind period,ztf 2021.5-2022.5,0.36795,
+blind period,ztf 2022.5-2023.5,0.36794,
+blind period,ztf 2023.5-2024.5,0.36791,
+blind period,ztf 2024.5-2025.5,0.34568,
+"two strongest waves, blind",tess 8,0.3615 and 0.3674,
+"two strongest waves, blind",tess 34,0.3608 and 0.3685,
+"two strongest waves, blind",tess 61,0.3615 and 0.3682,
+"two strongest waves, blind",tess 88,0.3455 and 0.3668,
+"steady star, 0.362 over 0.368",ztf 2018/19 to 2022/23,1.27 to 0.41,0 of 300
+"steady star, 0.346 over 0.368",ztf 2022/23 to 2024/25,0.31 to 1.13,0 of 300
+"steady star, 0.362 over 0.368",tess 2019 to 2023,1.19 to 0.40,0 of 300
+"steady star, 0.346 over 0.368",tess 2023 to 2025,0.26 to 0.92,0 of 300
+"steady star, 0.362 over 0.368",tess 2019 to 2021,1.19 to 0.76,0 of 300
+"0.362-day beat alone (unsteady), largest false 0.368","ztf, 7 seasons, 100 trials",0.059,
+"0.362-day beat alone (unsteady), largest false 0.346","ztf, 7 seasons, 100 trials",0.060,
+chi-square: two steady waves (6 numbers) or one drifting wave (19 numbers),"ztf 2020/21, 192 images",216,703
+sum wave 0.362 + 0.368,tess 8,0.65,"0 of 333 other places stronger, highest 0.36"
+sum wave 0.368 + 0.346,tess 8,0.12,"216 of 334 other places stronger, highest 0.65"
+sum wave 0.362 + 0.346,tess 8,0.14,"174 of 334 other places stronger, highest 0.65"
+opposite of 0.368 about 0.362,tess 8,1.03,"0 of 538 other places stronger, highest 0.38"
+sum wave 0.362 + 0.368,tess 34,0.92,"0 of 333 other places stronger, highest 0.35"
+sum wave 0.368 + 0.346,tess 34,0.24,"25 of 334 other places stronger, highest 0.92"
+sum wave 0.362 + 0.346,tess 34,0.13,"147 of 334 other places stronger, highest 0.92"
+opposite of 0.368 about 0.362,tess 34,0.82,"0 of 538 other places stronger, highest 0.35"
+sum wave 0.362 + 0.368,tess 61,0.20,"41 of 333 other places stronger, highest 0.38"
+sum wave 0.368 + 0.346,tess 61,0.38,"0 of 334 other places stronger, highest 0.30"
+sum wave 0.362 + 0.346,tess 61,0.10,"203 of 334 other places stronger, highest 0.30"
+opposite of 0.368 about 0.362,tess 61,0.83,"0 of 538 other places stronger, highest 0.40"
+sum wave 0.362 + 0.368,tess 88,0.37,"5 of 333 other places stronger, highest 0.45"
+sum wave 0.368 + 0.346,tess 88,0.36,"1 of 334 other places stronger, highest 0.37"
+sum wave 0.362 + 0.346,tess 88,0.44,"0 of 334 other places stronger, highest 0.37"
+opposite of 0.368 about 0.362,tess 88,0.92,"0 of 538 other places stronger, highest 0.34"
+sum wave 0.362 + 0.368,ztf 2018.5-2019.5,0.062,"0 of 347 other places stronger, highest 0.049"
+sum wave 0.362 + 0.368,ztf 2019.5-2020.5,0.020,"64 of 347 other places stronger, highest 0.074"
+sum wave 0.362 + 0.368,ztf 2020.5-2021.5,0.053,"1 of 347 other places stronger, highest 0.066"
+sum wave 0.362 + 0.368,ztf 2021.5-2022.5,0.027,"99 of 347 other places stronger, highest 0.059"
+sum wave 0.362 + 0.368,ztf 2022.5-2023.5,0.037,"19 of 347 other places stronger, highest 0.054"
+sum wave 0.362 + 0.368,ztf 2023.5-2024.5,0.013,"231 of 347 other places stronger, highest 0.054"
+sum wave 0.362 + 0.368,ztf 2024.5-2025.5,0.013,"82 of 347 other places stronger, highest 0.024"
+opposite of 0.368 about 0.362,ztf 2018/19 to 2020/21,0.038,0 of 139 other places stronger
+opposite of 0.346 about 0.362,ztf 2018/19 to 2020/21,0.019,44 of 139 other places stronger
+opposite of 0.346 about 0.368,ztf 2018/19 to 2020/21,0.011,113 of 139 other places stronger
+opposite of 0.368 about 0.362,ztf 2021/22 to 2024/25,0.034,0 of 139 other places stronger
+opposite of 0.346 about 0.362,ztf 2021/22 to 2024/25,0.019,41 of 139 other places stronger
+opposite of 0.346 about 0.368,ztf 2021/22 to 2024/25,0.017,82 of 139 other places stronger
+"0.362 over 0.368, periods varied",tess 8,1.15 to 1.25,
+"0.346 over 0.368, periods varied",tess 8,0.21 to 0.30,
+"0.362 over 0.368, periods varied",tess 34,0.67 to 0.81,
+"0.346 over 0.368, periods varied",tess 34,0.19 to 0.20,
+"0.362 over 0.368, periods varied",tess 61,0.39 to 0.42,
+"0.346 over 0.368, periods varied",tess 61,0.26 to 0.27,
+"0.362 over 0.368, periods varied",tess 88,0.54 to 0.60,
+"0.346 over 0.368, periods varied",tess 88,0.91 to 0.98,
+"0.362 over 0.368, side wave fitted too",tess 8,0.99,1.19 without
+"0.346 over 0.368, side wave fitted too",tess 8,0.12,0.23 without
+"0.362 over 0.368, side wave fitted too",tess 34,0.77,0.76 without
+"0.346 over 0.368, side wave fitted too",tess 34,0.21,0.19 without
+"0.362 over 0.368, side wave fitted too",tess 61,0.39,0.40 without
+"0.346 over 0.368, side wave fitted too",tess 61,0.28,0.26 without
+"0.362 over 0.368, side wave fitted too",tess 88,0.52,0.57 without
+"0.346 over 0.368, side wave fitted too",tess 88,0.95,0.92 without
+"0.362 over 0.368, side wave fitted too",ztf 2018/19,1.44,1.34 without
+three beats in autumn 2025,"ztf, 23 images",0.02 0.09 0.20,errors 0.05 0.04 0.05

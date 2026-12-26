@@ -1,0 +1,12 @@
+{
+ "transits": 76,
+ "orbit_chi2": 55.9,
+ "single_plus_scan": {
+  "chi2": 406.3,
+  "orbit_better_by_BIC": 346.1
+ },
+ "jerk_plus_scan": {
+  "chi2": 85.6,
+  "orbit_better_by_BIC": 42.6
+ }
+}

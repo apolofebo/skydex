@@ -1,7 +1,7 @@
 ---
 id: gaia-dr4-heavy-sb1-light-test
-name: "87 Gaia binary orbits look too small for a dark companion"
-short_description: "Starlight moves less than the measured velocities predict in 87 of 204 binaries"
+name: "Gaia measures less motion than a dark companion model predicts in 87 binaries"
+short_description: "The center of light moves less than predicted in 87 of 204 selected binaries and 4 of 204 matched controls."
 claim: "Of 204 Gaia DR4 AstroSpectroSB1 systems with f(M) ≥ 1 solar mass and selected orbit precision, 87 have a photocentre orbit smaller than the visible star's inferred orbit throughout a box of three quoted errors per parameter. Only 4 of 204 matched lower-mass-function systems fail the same check."
 claim_type: audit
 kind: binary-orbit-audit
@@ -120,3 +120,5 @@ The short orbits challenge a simple dark binary interpretation. Light from a sec
 2026-12-24 — Added a second star field and two orbital models. Retained the 408 plotted values and updated the AI acknowledgment. The measurements and conclusions are unchanged.
 
 2026-12-24 — Moved the three scatter series to mass-function-plot.json so the orbital animation can occupy the right panel. All 408 data points and the original chart settings are available in the download. The analysis is unchanged.
+
+2026-12-26 — Identified the measured orbit as that of the center of light and added the control count.

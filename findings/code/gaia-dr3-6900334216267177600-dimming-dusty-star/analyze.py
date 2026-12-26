@@ -202,22 +202,139 @@ for b_ in "gr":
     t_, m_, e_ = np.array([[float(r[k]) for k in ("mjd", "mag", "error")] for r in O if r["band"] == b_]).T
     print(f"  ZTF {b_}: {m_.size} points, MJD {t_.min():.0f}-{t_.max():.0f}, {m_.min():.2f}-{m_.max():.2f} mag, error {np.median(e_):.3f}")
 
-# 6. Is the star fainter when the dust is brighter? V median around each NEOWISE visit against W2
-mjd = np.array([float(r["mjd"]) for r in R if r["star"] == "target"])
-for win in (5, 8, 12, 20, 30):
-    use = [j for j in range(nv) if (abs(tv - mjd[j]) < win).sum() > 1 and np.isfinite(D[1, 0, j])]
-    vv = np.array([np.median(v[abs(tv - mjd[j]) < win]) for j in use])
-    r0 = np.corrcoef(vv, D[1, 0, use])[0, 1]
-    pr = np.mean([abs(np.corrcoef(rng.permutation(vv), D[1, 0, use])[0, 1]) >= abs(r0) for _ in range(20000)])
-    rc = [np.corrcoef(vv, D[1, i, use])[0, 1] for i in range(1, len(stars)) if np.isfinite(D[1, i, use]).all()]
-    print(f"V against W2 within +-{win} d: {len(use)} visits, r {r0:.2f}, shuffled {100 * pr:.1f} %, controls up to |r| {max(np.abs(rc)):.2f}")
+# 5b. Older light curves. Catalina: nightly medians, corrected by the median deviation of the control stars in the same night
+def by_star(name, value):
+    out = {}
+    for r in rows(name):
+        out.setdefault(r["star"], []).append((float(r["mjd"]), float(r[value])))
+    return {k: np.array(x) for k, x in out.items()}
 
-use = np.array([j for j in range(nv) if (abs(tv - mjd[j]) < 12).sum() > 1 and np.isfinite(D[1, 0, j])])
-vv = np.array([np.median(v[abs(tv - mjd[j]) < 12]) for j in use])
-rest = ~((year[use] > 2016.6) & (year[use] < 2018))
-turn = [np.corrcoef(vv, np.roll(D[1, 0, use], s))[0, 1] for s in range(1, use.size)]
-print(f"  caution: without the episode of late 2016 to 2017 r is {np.corrcoef(vv[rest], D[1, 0, use][rest])[0, 1]:.2f} ({rest.sum()} visits); "
-      f"shifting W2 by whole visits gives r {min(turn):.2f} to {max(turn):.2f} in {len(turn)} trials. Shuffling ignores the slow changes and overstates the case")
+
+C = by_star("catalina_nightly.csv", "v")
+ctl = {k: x for k, x in C.items() if k != "target"}
+
+
+def corrected(x, skip=None):
+    out = []
+    for t_, m_ in x:
+        d = np.array([y[j, 1] - np.median(y[:, 1]) for k, y in ctl.items() if k != skip
+                      for j in [abs(y[:, 0] - t_).argmin()] if abs(y[j, 0] - t_) < 0.05])
+        good = d.size >= 12 and (abs(d - np.median(d)) > 0.3).sum() <= 2      # drops one disturbed night in 2012
+        out.append(m_ - np.median(d) if good else np.nan)
+    return np.array(out)
+
+
+yr_of = lambda t_: 2000 + (np.asarray(t_) - 51544.5) / 365.25
+cv = corrected(C["target"])
+cat = np.column_stack([C["target"][:, 0], cv])[np.isfinite(cv)]
+cs = []
+for k, x in ctl.items():
+    e_ = corrected(x, k)
+    e_ = e_[np.isfinite(e_)]
+    cs.append((mad(e_), np.mean(abs(e_ - np.median(e_)) > 0.05)))
+cs = np.array(cs)
+print(f"Catalina V: {len(cat)} nights, {yr_of(cat[0, 0]):.1f}-{yr_of(cat[-1, 0]):.1f}, robust scatter {mad(cat[:, 1]):.3f} mag, "
+      f"range {cat[:, 1].min():.2f}-{cat[:, 1].max():.2f}; {len(ctl)} controls median {np.median(cs[:, 0]):.3f}, "
+      f"{(cs[:, 1] > 0.1).sum()} of them also vary (more than 10 % of nights off by 0.05 mag)")
+print("  yearly median (faintest night): " + ", ".join(f"{y} {np.median(m_):.2f} ({m_.max():.2f})" for y in range(2005, 2016)
+      for m_ in [cat[np.floor(yr_of(cat[:, 0])) == y, 1]] if m_.size))
+# CTIO 0.9 m, R filter: zero point of each image from nine field stars, then nightly medians on the Catalina scale
+I = {}
+for r in rows("ctio_photometry.csv"):
+    I.setdefault((float(r["mjd"]), r["image"]), {})[r["star"]] = float(r["instrumental_mag"])
+keys = sorted(I)
+names = ["target"] + sorted({s for x in I.values() for s in x} - {"target"})
+A = np.array([[I[k][s] for s in names] for k in keys])
+zp = np.zeros(len(A))
+for _ in range(10):
+    mean = np.median(A - zp[:, None], axis=0)
+    zp = np.median((A - mean)[:, 1:], axis=1)
+dev = A - zp[:, None] - mean
+ni = np.floor([k[0] for k in keys])
+cn = np.unique(ni)
+cm = np.array([np.median(dev[ni == x], axis=0) for x in cn])
+ct = np.array([np.mean([k[0] for k in keys if np.floor(k[0]) == x]) for x in cn])
+jc = np.array([abs(cat[:, 0] - x).argmin() for x in ct])
+gap = abs(cat[jc, 0] - ct)
+print(f"CTIO R: {len(keys)} images, {cn.size} nights, {yr_of(ct[0]):.1f}-{yr_of(ct[-1]):.1f}: nightly scatter {cm[:, 0].std():.3f} mag, "
+      f"range {np.ptp(cm[:, 0]):.2f}; {len(names) - 1} field stars at most {cm[:, 1:].std(axis=0).max():.3f}")
+for lim_ in (5, 15, 30):
+    k = gap < lim_
+    print(f"  against Catalina within {lim_} d: {k.sum()} pairs, r {np.corrcoef(cm[k, 0], cat[jc[k], 1])[0, 1]:.2f}, "
+          f"scatter {np.std(cat[jc[k], 1] - cm[k, 0]):.3f} mag")
+ctio = np.column_stack([ct, cm[:, 0] + np.median((cat[jc, 1] - cm[:, 0])[gap < 5])])
+# Common scale (Catalina V): ASAS-SN from shared nights, ZTF through Pan-STARRS magnitudes of field stars at BP-RP 0.825
+an = np.column_stack([[tv[night == x].mean() for x in nt], vn])
+d_ = [c_[1] - an[j, 1] for c_ in cat for j in [abs(an[:, 0] - c_[0]).argmin()] if abs(an[j, 0] - c_[0]) < 1.2]
+off_a = np.median(d_)
+print(f"zero points against Catalina V: ASAS-SN {off_a:+.3f} ({len(d_)} shared nights, scatter {np.std(d_):.3f})", end="")
+ZP = [r for r in rows("zero_point_stars.csv")]
+parts = [cat, an + [0, off_a]]
+for b_ in "gr":
+    x, y = np.array([(float(r["bp_rp"]) - 0.825, float(r[f"ps1_{b_}"]) - float(r["catalina_v"])) for r in ZP if r[f"ps1_{b_}"]]).T
+    k = np.ones(x.size, bool)
+    for _ in range(4):
+        a_ = np.polyfit(x[k], y[k], 1)
+        e_ = y - np.polyval(a_, x)
+        k = abs(e_) < max(0.05, 2.5 * mad(e_[k]))
+    print(f", ZTF {b_} {-a_[1]:+.3f} ({k.sum()} stars)", end="")
+    t_, m_ = np.array([[float(r["mjd"]), float(r["mag"])] for r in O if r["band"] == b_]).T
+    parts.append(np.array([[t_[np.floor(t_) == x].mean(), np.median(m_[np.floor(t_) == x]) - a_[1]] for x in np.unique(np.floor(t_))]))
+print()
+VIS = np.vstack(parts)
+VIS = VIS[VIS[:, 0].argsort()]
+
+# 6. Is the star fainter when the dust is brighter? AllWISE 2010 (put on the NEOWISE scale with the control stars) and all
+#    NEOWISE visits against the median visible brightness around each epoch
+mjd = np.array([float(r["mjd"]) for r in R if r["star"] == "target"])
+w2 = D[1, 0] + np.nanmean(M[1, 0])
+AC = {r["star"]: float(r["w2"]) for r in rows("allwise_controls.csv")}
+sh = [AC[s] - np.nanmean(M[1, i]) for i, s in enumerate(stars) if s in AC]
+T10 = 51544.5 + 10.6 * 365.25
+EP = np.vstack([[[T10, W2 - np.median(sh)]], np.column_stack([mjd, w2])])
+EP = EP[np.isfinite(EP[:, 1])]
+print(f"AllWISE minus NEOWISE W2, {len(sh)} controls: {np.median(sh):+.3f}, scatter {mad(np.array(sh)):.3f}")
+
+
+def pairs(win):
+    out = []
+    for t_, m_ in EP:
+        k = abs(VIS[:, 0] - t_) < (200 if t_ == T10 else win)      # AllWISE averages two visits half a year apart
+        if k.sum() >= 2:
+            out.append((t_, m_, np.median(VIS[k, 1])))
+    return np.array(out)
+
+
+def chance(t_, r0, n=20000):
+    """Largest two-sided chance of |r| >= |r0| for two unrelated slowly varying curves (damped random walks)."""
+    worst = 0
+    for tau_v, tau_w in ((200, 200), (200, 600), (400, 1000), (800, 1600)):
+        x, y = (np.linalg.cholesky(np.exp(-abs(t_[:, None] - t_) / tau) + 1e-6 * np.eye(t_.size)) @ rng.standard_normal((t_.size, n))
+                for tau in (tau_v, tau_w))
+        x, y = x - x.mean(axis=0), y - y.mean(axis=0)
+        worst = max(worst, np.mean(abs((x * y).sum(axis=0) / np.sqrt((x**2).sum(axis=0) * (y**2).sum(axis=0))) >= abs(r0)))
+    return worst
+
+
+cc = lambda p_: np.corrcoef(p_[:, 1], p_[:, 2])[0, 1]
+for win in (10, 15, 20, 30, 45, 60, 80):
+    p_ = pairs(win)
+    y_ = yr_of(p_[:, 0])
+    ep = (y_ > 2016.6) & (y_ < 2018)
+    lo = [cc(np.delete(p_, i, axis=0)) for i in range(len(p_))]
+    print(f"visible against W2 within +-{win} d: {len(p_)} epochs, r {cc(p_):.2f}, without late 2016 to 2017 {cc(p_[~ep]):.2f}, "
+          f"leaving one out {min(lo):.2f} to {max(lo):.2f}, chance at most {100 * chance(p_[:, 0], cc(p_)):.1f} %")
+p_ = pairs(45)
+y_ = yr_of(p_[:, 0])
+faint = p_[:, 2] > 13.8
+print("  epochs (year W2 visible): " + ", ".join(f"{a:.1f} {b_:.2f} {c_:.2f}" for a, (_, b_, c_) in zip(y_, p_)))
+print(f"  separate bright or faint spells: {1 + (np.diff(faint.astype(int)) != 0).sum()}; r within faint {cc(p_[faint]):.2f}, within bright {cc(p_[~faint]):.2f}")
+bare = flux(2, p2)
+dust = [flux(2, p_[k, 1]).mean() - bare * 10 ** (-0.4 * (p_[k, 2].mean() - p_[~faint, 2].mean())) for k in (~faint, faint)]
+print(f"  W2 dust light: bright spells {dust[0]:.1f} mJy, faint spells {dust[1]:.1f} mJy, ratio {dust[1] / dust[0]:.2f}")
+old = (y_ > 2011) & (y_ < 2019)
+fit = np.polyfit(p_[old, 2], p_[old, 1], 1)
+print("  2014-2018 alone predicts W2 in 2010, 2020 and 2022 to " + ", ".join(f"{q_:+.2f}" for q_ in p_[~old, 1] - np.polyval(fit, p_[~old, 2])) + " mag")
 
 # 7. Position: a blended source would pull the AllWISE position away from the star
 Q = rows("position_offsets.csv")

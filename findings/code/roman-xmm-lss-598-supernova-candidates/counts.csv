@@ -1,0 +1,11 @@
+# live supernova candidates per square degree brighter than the F087 AB limit; found = number found in 11.08 square degrees, corrected = divided by the share of planted stars recovered
+F087_limit,found_main,found_main_plus_doubtful,corrected_main_plus_doubtful,error,corrected_main_only,forecast,forecast_unscaled_rate
+22.00,4,4,0.5,0.2,0.5,1.1,0.9
+22.50,12,12,1.5,0.4,1.5,2.2,1.9
+23.00,34,40,5.0,0.8,4.2,4.5,3.8
+23.50,71,77,9.7,1.1,9.0,9.0,7.7
+24.00,132,145,18.8,1.6,17.0,18.0,15.3
+24.50,219,235,31.4,2.1,29.1,32.2,27.4
+25.00,342,369,56.9,3.3,52.2,54.4,46.0
+25.25,424,463,76.9,4.1,69.6,68.4,57.0
+25.50,497,545,96.9,4.8,86.6,83.9,69.1

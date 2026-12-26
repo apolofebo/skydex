@@ -1,0 +1,17 @@
+no,object,ra_deg,dec_deg,group,change,reading,status
+1,NGC 1084 star,41.50082,-7.57279,eruption of a luminous star,"F814W 24.10 (2010) to 21.72 (2016), 21.81 (2019)",LBV-like probable; MUSE 2017 shows no LBV emission,unreported
+2,NGC 3810 star,175.24095,11.46809,eruption of a luminous star,F555W 24.20 (2002) to 22.31 (Jan 2025),LBV-like probable; still bright at last image,unreported
+3,NGC 4303 star,185.48152,4.46862,eruption of a luminous star,"F555W 24.33 (2020), 23.80 (2021) to about 22.6 (Apr-Jun 2023)",LBV-like probable,unreported
+4,NGC 1566 star,64.99722,-54.93083,eruption of a luminous star,"F555W 24.01 (May 2013) to 22.35 (2017), 24.0 (2023/24)",LBV-like probable; eruption over,unreported
+5,NGC 1309 star 1,50.52469,-15.39632,eruption of a luminous star,"F555W 23.6 (2005) to 22.3 (2010-2014), 22.5 (Oct 2025)",LBV probable,unreported
+6,NGC 1309 star 2,50.51932,-15.40872,eruption of a luminous star,"F555W 25.4 (2005) to 23.5 (2013/14), 25.9 (2025)",LBV probable; complete eruption,unreported
+7,NGC 1309 star 3,50.52376,-15.40629,eruption of a luminous star,"F555W 25.3 (2005) to 23.5 (2016), 23.8 (Oct 2025)",LBV probable,unreported
+8,NGC 1309 star 4,50.52959,-15.39783,eruption of a luminous star,F555W 25.4 (2005) to 24.0 (Oct 2025),LBV probable; at maximum in last image,unreported
+9,NGC 1309 star 5,50.53474,-15.39851,eruption of a luminous star,F555W 26.6 (2005/06) to 25.1 (since 2010),LBV-like possible; blend of two stars not excluded,unreported
+10,NGC 1672 star,71.46073,-59.22902,eruption of a luminous star,F555W 24.72 (2019) to 23.29 (June 2023); F814W 25.94 (2005),LBV probable; brightest in last image,unreported
+11,M31N 2021-07d,10.50242,41.14673,eclipsed outburst,"two total eclipses 900 d apart (2021, Oct 2023 - Jan 2024)",nature open; featureless spectrum (ATel 15815),known transient (AT 2020adbp); eclipses unreported
+12,M31N 2024-08d,11.20255,41.70332,eclipsed outburst,three-year rise; drop to about 11% of outburst flux from 5 Dec 2025,symbiotic nova candidate,known nova candidate (AT 2024rsq); eclipse unreported
+13,M31 J004525.49+413601.0,11.35621,41.60027,eclipsed outburst,outburst since 2022; eclipse Sep 2024 to spring 2025,symbiotic star candidate; dust not excluded,known variable; eclipse unreported
+14,VIRAC2 15218525002675,250.04901,-48.78151,infrared outburst,"Ks 16.13 (2013.5) to 13.10 (2017.5), 13.48 (2019.6)","young star in RCW 108, lights up a nebula",automatic LPV class in VIVACE; outburst unreported
+15,VIRAC2 15948054001347,223.42163,-60.2326,infrared outburst,"Ks 16.46 (2010) to 13.67 (2014.5), 13.33 (2019.6)",young star or return from obscuration,automatic LPV class in VIVACE; outburst unreported
+16,VIRAC2 16038117002059,214.0087,-61.96196,infrared outburst,Ks 17.58 (2010) to 13.63 (2019.6),young star candidate; still rising,automatic LPV class in VIVACE; outburst unreported

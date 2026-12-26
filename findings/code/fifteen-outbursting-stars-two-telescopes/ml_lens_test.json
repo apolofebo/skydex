@@ -1,0 +1,26 @@
+{
+ "KMT-2017-BLG-1653, 2017": {
+  "t0": 7986.93,
+  "tE_days": 90.0,
+  "u0": 0.061,
+  "nights": 157,
+  "rms_misfit_mag": 0.266,
+  "median_misfit_mag": 0.238,
+  "largest_misfit_mag": 0.461,
+  "night_to_night_scatter_mag": 0.077,
+  "chi2_per_night_in_event": 44.7,
+  "chi2_per_night_outside": 6.7
+ },
+ "CX154, 2019": {
+  "t0": 8744.91,
+  "tE_days": 216.6,
+  "u0": 0.0303,
+  "nights": 218,
+  "rms_misfit_mag": 0.37,
+  "median_misfit_mag": 0.291,
+  "largest_misfit_mag": 0.639,
+  "night_to_night_scatter_mag": 0.048,
+  "chi2_per_night_in_event": 141.0,
+  "chi2_per_night_outside": 53.8
+ }
+}

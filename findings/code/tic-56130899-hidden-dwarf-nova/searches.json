@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-25",
+ "searches": [
+  {
+   "where": "NASA ADS",
+   "what": "full text: TIC 56130899, GSC 05324-01381, TYC 5324-1381-1, 2MASS J04441852-1024256, 1eRASS J044418.4-102425, GALEX J044418.5-102425, ZTF18acuxwwc, ZTF24abqqgfo, Gaia 3184318611867438720",
+   "result": "no paper; a control search for a known object found 19"
+  },
+  {
+   "where": "VSX (VizieR copy, 18 October 2026)",
+   "what": "71.07739 -10.40722",
+   "result": "not listed; controls SS Cyg and VW Hyi found"
+  },
+  {
+   "where": "Ritter & Kolb and Downes et al. catalogues (VizieR)",
+   "what": "71.07739 -10.40722",
+   "result": "not listed; control SS Cyg found"
+  },
+  {
+   "where": "Lists of cataclysmic variables in the literature (173 files)",
+   "what": "71.07739 -10.40722",
+   "result": "not listed; known dwarf novae found as controls in the readable ones"
+  },
+  {
+   "where": "Transient Name Server, 70 stored lists",
+   "what": "71.07739 -10.40722",
+   "result": "not listed; control AT 2019rj found"
+  },
+  {
+   "where": "Yearly lists of supernovae and other transients, 2000 to 2026 (rochesterastronomy.org), 162,823 rows",
+   "what": "71.07739 -10.40722, 60 arcsec",
+   "result": "not listed; control SN 2023ixf found"
+  },
+  {
+   "where": "ALeRCE",
+   "what": "71.07739 -10.40722",
+   "result": "ZTF18acuxwwc and ZTF24abqqgfo, without a class"
+  },
+  {
+   "where": "Freund et al. 2024, J/A+A/684/A121 (VizieR)",
+   "what": "71.07739 -10.40722",
+   "result": "1eRASS J044418.4-102425 paired with the G star, probability of a corona 0.97"
+  },
+  {
+   "where": "eRASS1 main catalogue",
+   "what": "71.07739 -10.40722",
+   "result": "1eRASS J044418.4-102425, 2.1 arcsec away"
+  },
+  {
+   "where": "GALEX all-sky survey (VizieR II/335)",
+   "what": "71.07739 -10.40722",
+   "result": "GALEX J044418.5-102424, FUV 17.69, NUV 17.32"
+  },
+  {
+   "where": "Shariat et al. 2025, 2025PASP..137g4201S (arXiv:2501.14025), Tables 2 and 3",
+   "what": "all 48 rows",
+   "result": "not listed; closest pair V1108 Her, 1.05 arcsec"
+  },
+  {
+   "where": "Washington Double Star Catalog (VizieR)",
+   "what": "71.07739 -10.40722",
+   "result": "not listed"
+  },
+  {
+   "where": "ExoFOP",
+   "what": "TIC 56130899",
+   "result": "no sharp images, no spectra"
+  },
+  {
+   "where": "EC 19314-5915 (V345 Pav): VSX (VizieR copy), Downes et al. (VizieR), abstract of Buckley et al. 1992 (NASA NTRS 19920074008)",
+   "what": "name and position",
+   "result": "deeply eclipsing, 4.75 hours; spectrum also shows a late-G star, which the authors call a third star"
+  },
+  {
+   "where": "Web search",
+   "what": "TIC 56130899",
+   "result": "nothing"
+  },
+  {
+   "where": "SIMBAD (CfA mirror, 25 December 2026)",
+   "what": "71.07739 -10.40722, 20 arcsec",
+   "result": "nothing; control VW Hyi found"
+  },
+  {
+   "where": "Archives of ESO (raw data), HST, Keck (NIRC2) and Gemini, for sharp images",
+   "what": "71.07739 -10.40722, 60 arcsec",
+   "result": "none in any of the four; controls found (HR 8799 and VW Hyi, for Gemini Proxima)"
+  },
+  {
+   "where": "SOAR speckle lists",
+   "what": "",
+   "result": "not searched"
+  }
+ ]
+}

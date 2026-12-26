@@ -1,0 +1,4 @@
+sector,points,first_bjd_minus_2400000.5,last_bjd_minus_2400000.5,period_seconds_blind,period_error,log10_false_alarm,half_swing_electrons_per_second,half_swing_error
+66,13986,60097.4291,60121.3199,2314.10,0.10,-39,1.075,0.075
+93,15079,60830.0756,60854.3483,2314.13,0.09,-41,1.060,0.071
+104,15383,61178.9705,61204.0493,2314.04,0.08,-55,0.939,0.056

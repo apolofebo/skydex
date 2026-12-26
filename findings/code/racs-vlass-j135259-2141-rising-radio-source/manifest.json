@@ -1,31 +1,31 @@
 {
   "slug": "racs-vlass-j135259-2141-rising-radio-source",
-  "generated": "2026-12-18",
+  "generated": "2026-12-26",
   "files": [
     {
       "path": "archive.json",
-      "bytes": 1343,
-      "sha256": "131e97949d7fa754b8f6cee8d36d98a42b2e286c8ed00ac748be56bc6f73698b"
+      "bytes": 1559,
+      "sha256": "b0721c9fe0896ce4cac26f653940969e05702f14e2f7e5d20a54832952555dbf"
     },
     {
       "path": "measurements.json",
-      "bytes": 2028,
-      "sha256": "bb94621ec7c051f9a109fcf87a8f6d2e5a0795da52fec4a8f700ce7710b13d61"
+      "bytes": 3004,
+      "sha256": "75dc5b7ef0f98620b61d6e67183c2e1dc3ebfeb3037f58e3707f00866e1bdf3d"
     },
     {
       "path": "radio_photometry.csv",
-      "bytes": 6840,
-      "sha256": "59f4f3f27d3cfdf7123387041a39e8b58d3d02557dca73c08a1f617d36de0e6d"
+      "bytes": 9124,
+      "sha256": "e089e863b8d0e5bb32088ffa15a8b29a066e64f4d954034f32b2e491095a4c69"
     },
     {
       "path": "searches.json",
-      "bytes": 2695,
-      "sha256": "7d813e704ef795695d1dac622f685804bbe3d17f146c77a40f7543eb987af4fc"
+      "bytes": 3177,
+      "sha256": "16e46d6e490744d9f50244bbd55786e1d2fbb99937644e017d775eafbf6749e8"
     },
     {
       "path": "verify.py",
-      "bytes": 3382,
-      "sha256": "8ab4c5ae096ef493d8e1b583b577c2a55ac96d6e595adc0f1cc5c2febe76bdcb"
+      "bytes": 6615,
+      "sha256": "383a6f90e9dcf95186330ed9acf85301c86fe6c850492a03de2355cb0a6fc86d"
     }
   ]
 }

@@ -1,0 +1,24 @@
+{
+ "objects": "SN 2004et, PTF10xfl, SN 2024pkt",
+ "date": "2026-12-25",
+ "question": "Has anyone published the late radio rise of SN 2004et, the late radio light of PTF10xfl or the second rise of SN 2024pkt?",
+ "nasa_ads": {
+  "date": "2026-12-25",
+  "queries": [
+   {"names": "SN 2004et with words for radio light", "papers": 13, "which": "newest from 2019; early radio and VLBI of 2004 to 2008; no late radio brightening in any title"},
+   {"names": "PTF10xfl", "papers": 1, "which": "2015ApJ...811..117S, a search for outbursts before the explosion"},
+   {"names": "SN 2024pkt, ZTF24aawakwl", "papers": 2, "which": "TNS reports"},
+   {"names": "same kind of event", "papers": 2, "which": "2026RNAAS..10..103A and ATel 17830 on SN 2007it"}
+  ]
+ },
+ "searches": [
+  {"service": "arXiv", "query": "all fields, SN 2004et (newest 30 titles); late radio light of supernovae with VLASS or ASKAP; SN 2007it; 25 December 2026", "result": "nothing on late radio of SN 2004et; the works cited in the entry"},
+  {"service": "OpenAlex full text", "query": "SN 2004et with VLASS, Sky Survey or late-time radio; PTF10xfl", "result": "no late radio light of either"},
+  {"service": "SIMBAD (CfA mirror)", "query": "20 arcseconds around each place, 25 December 2026", "result": "SN 2004et (562 papers), PTF 10xfl (2 papers), SN 2024pkt (1 paper), all as supernovae. Control: SN 2017eaw is found"},
+  {"service": "VizieR (CfA mirror)", "query": "RACS-low and RACS-mid at PTF10xfl; list of late radio supernovae in VLASS (arXiv:2106.09737)", "result": "PTF10xfl is a catalogued source in both RACS catalogues and is not in the list. It is also in RACS-low3 (J/other/PASA/43.89), not in RACS-high (J/other/PASA/42.38)"},
+  {"service": "VizieR (CfA mirror)", "query": "SN 2004et in the list of radio measurements of supernovae (Bietenholz et al. 2021, J/ApJ/908/75)", "result": "13 values at 8.4 to 8.5 GHz, 30 September 2004 to 20 February 2005, none later"},
+  {"service": "arXiv full text", "query": "SN 2004et, NGC 6946 and PTF10xfl in arXiv:2106.09737, 2410.01375 and 2604.20076", "result": "none is named"},
+  {"service": "Lists of bright transients 2000 to 2026", "query": "30 arcseconds around each place, 25 December 2026", "result": "only the three supernovae themselves. Controls: SN 2017eaw, SN 2024ox and AT 2026vfv are found"},
+  {"service": "Skydex", "query": "by position, copy of 25 December 2026", "result": "none of the three. Control: TYC 7662-1647-1 is found under its own entry"}
+ ]
+}

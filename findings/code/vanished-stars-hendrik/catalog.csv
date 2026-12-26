@@ -1,0 +1,8 @@
+no,object,ra_deg,dec_deg,bright_state,faint_state,status_last_seen,reading
+1,Star in NGC 1637,70.37316,-2.8606,V 22.90 AB (2001-11-20),"F814W 25.68, F555W > 25.84 AB (2024-08-03)",not recovered 2010-2024; faint infrared source remains,vanished yellow supergiant candidate
+2,VIRAC2 13890488010919,263.65298,-32.73967,Ks 14.03 (2010),"Ks > 17.7 (2018.6, 2022.5; 5 sigma)",not recovered,"faded, probably red giant; dust suspected"
+3,VIRAC2 13394913007565,267.31703,-27.56164,"K 14.37 (2007), Ks 14.59 (2010)","Ks > 17.5 (2018.55), > 17.3 (2022)",not recovered,faded; dust suspected
+4,VIRAC2 13247465013744,267.99279,-26.02088,"K 14.54 (2007), Ks 14.7-14.8 (2010-2014)",Ks 17.67 +- 0.24 (2022),weak trace left,faded; dust suspected
+5,VIRAC2 16109210004177,205.31931,-63.33741,Ks 14.81 (2010),Ks 18.34 +- 0.31 (2019.5),still fading at last epoch,faded; missed nova shortly before 2010 not excluded
+6,Star in Vela (2MASS bright state),135.01619,-46.57529,Ks 11.47 (1999),Ks 17.06 +- 0.10 (2019.2),recovering in the mid-infrared since 2016,obscuration likely; young or evolved star
+7,VIRAC2 13509592007932,266.555,-28.71385,"K 12.2 (2000), 12.93 (2006)",Ks 17.10 +- 0.17 (2015.6),returned: Ks 12.09 (2022.4),"decade-long dimming, dust suspected"

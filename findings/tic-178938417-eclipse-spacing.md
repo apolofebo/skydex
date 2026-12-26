@@ -1,7 +1,7 @@
 ---
 id: tic-178938417-eclipse-spacing
-name: Changing eclipse spacing in TIC 178938417
-short_description: Two eclipses in the same orbit occurred about 24 minutes farther apart in 2026 than in 2020
+name: Changing eclipse spacing in the binary star TIC 178938417
+short_description: From 2020 to 2026 the interval from a broad eclipse to the next narrow eclipse grew by about 24 minutes.
 claim: The median broad-to-narrow eclipse separation in TIC 178938417 increased by 23.66 min between TESS sector 32 and sectors 106–109. The timing change is a candidate for independent follow-up.
 claim_type: candidate
 kind: eclipse timing variation
@@ -146,3 +146,5 @@ If the 5.4 km/s velocity amplitude in a [provisional Gaia outer-orbit fit](https
 2026-12-22 — Corrected the attribution to Chakraborty, Wheeler and Kipping and added the earlier eclipse observations. The measurements are unchanged.
 
 2026-12-24 — Added a sky image and fitted eclipse profiles and retained the original control plot in Results. Updated the AI acknowledgment. The science results are unchanged.
+
+2026-12-26 — Named the two eclipses that define the measured time interval.

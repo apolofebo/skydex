@@ -1,0 +1,6 @@
+52254063 n 41 scatter: raw 70.6, outer orbit only 59.9 (K 25.6), + inner period 61.3 inner K 11.0 (sin -4.5 cos 10.1), outer K then 31.0 | random periods as good 0.226 | timing sign 1 Gaia err 43.056118
+302811582 n 35 scatter: raw 69.3, outer orbit only 65.7 (K 2.8), + inner period 61.9 inner K 31.3 (sin -9.1 cos 30.0), outer K then 11.4 | random periods as good 0.384 | timing sign -1 Gaia err 16.777596
+390061183 n 41 scatter: raw 42.0, outer orbit only 45.1 (K 3.2), + inner period 20.5 inner K 46.4 (sin -46.1 cos -5.4), outer K then 7.3 | random periods as good 0.000 | timing sign 1 Gaia err 7.5926204
+265237996 n 53 scatter: raw 10.1, outer orbit only 5.8 (K 13.3), + inner period 5.7 inner K 1.9 (sin -1.7 cos -0.8), outer K then 13.9 | random periods as good 0.212 | timing sign -1 Gaia err 6.271148
+101816646 n 10 scatter: raw 117.8, outer orbit only 114.1 (K -20.8), + inner period 68.1 inner K 121.1 (sin -75.4 cos -94.8), outer K then -61.6 | random periods as good 0.356 | timing sign 1 Gaia err 9.0657245
+273241608 n 38 scatter: raw 91.9, outer orbit only 87.1 (K 15.9), + inner period 63.3 inner K 63.0 (sin -62.6 cos 7.0), outer K then 37.2 | random periods as good 0.040 | timing sign 1 Gaia err 17.4695665

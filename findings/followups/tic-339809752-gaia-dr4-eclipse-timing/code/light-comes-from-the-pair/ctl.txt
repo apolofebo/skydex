@@ -1,0 +1,16 @@
+planted pair -1.87 -> [-2.22 -1.85 -1.37] share at or below real value 0.88
+planted third star 3.87 -> [2.54 3.47 4.46] share at or below real value 0.0
+planted none 0 -> [-0.42  0.    0.4 ] share at or below real value 0.0
+main eclipses only 15 shift -1.59+-0.22
+second eclipses only 6 shift -1.65+-0.76
+velocity scatter without pair 47.4, with pair 25.3; random periods as good 0.0005
+pair speed on the outer orbit 6.3 km/s
+mod zero -1.2 calibration scatter 3.6 2025-26: [(3713, np.float64(0.2), 2.3), (3884, np.float64(0.7), 1.1), (4153, np.float64(0.7), 1.6), (4259, np.float64(-2.1), 1.1)]
+lin zero 4.6 calibration scatter 7.0 2025-26: [(3713, np.float64(-7.5), 2.3), (3884, np.float64(-12.8), 1.1), (4153, np.float64(-19.6), 1.6), (4259, np.float64(-22.6), 1.1)]
+published model amplitude [-7.23] {'P': 1505.59, 'P_sd': 18.501, 'Tp': 1348.46, 'Tp_sd': 29.67, 'e': 0.156, 'e_sd': 0.019, 'w_deg': 141.0, 'w_sd': 7.0}
+r 2.87 mf 0.161
+ B 0.30 third 1.79 pair 4.18 light pair side 0.20, third side 0.40
+ B 0.35 third 1.32 pair 2.44 light pair side 0.23, third side 0.47
+ B 0.40 third 1.01 pair 1.51 light pair side 0.26, third side 0.54
+ B 0.45 third 0.80 pair 0.97 light pair side 0.29, third side 0.61
+ B 0.50 third 0.64 pair 0.64 light pair side 0.33, third side 0.67

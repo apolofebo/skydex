@@ -1,7 +1,7 @@
 {
   "id": "tic-632386014-wd-binary",
   "decision": "CATALOGUE-BATCH",
-  "novelty_status": "CLEAR (all reachable catalogs + 3 SIMBAD bibcodes resolved via CfA sim-id: non-variability WD/XP catalog papers)",
+  "novelty_status": "Confirmation (period listed in Gaia DR4 vari_classifier_feature; no other catalogue + 3 SIMBAD bibcodes resolved via CfA sim-id: non-variability WD/XP catalog papers)",
   "date": "2026-12-18",
   "identifiers": [
     "TIC 632386014",
@@ -26,7 +26,12 @@
       "detail": "Zero hits."
     },
     {
-      "source": "Gaia DR4 TAP (vari_*/NSS)",
+      "source": "Gaia DR4 TAP (vari_classifier_feature)",
+      "result": "HIT",
+      "detail": "ls_frequency=9.139454 per day (0.1094157 d), log10 FAP=-8.8; unvetted input of the automatic classifier, without comment."
+    },
+    {
+      "source": "Gaia DR4 TAP (other vari_* tables and NSS)",
       "result": "NO_PERIOD",
       "detail": "VARIABLE, best_class=WD (prob_wd=0.9271, prob_ecl=0.0514, prob_ell=0.0400, score=0.99984); absent from vari_short_timescale, vari_eclipsing_binary, vari_compact_companion, and nss_two_body_orbit."
     },

@@ -1,0 +1,21 @@
+{
+  "object": "WISE J0458+6434AB",
+  "other_names": ["WISEP J045853.90+643452.6", "WISEPA J045853.89+643452.9", "WISEPA J045853.90+643451.9", "WISEA J045853.91+643452.6", "WISE J045853.90+643451.9", "CWISE J045854.08+643454.1", "WISE 0458+6434", "EQ J0458+6434", "CNS5 1242", "WDS J04589+6435AB", "** GNO 1"],
+  "date": "2026-12-25",
+  "question": "Has anyone reported this pair as a radio source, or a limit on its radio emission? Which T dwarfs are radio sources?",
+  "searches": [
+    {"service": "NASA ADS full text", "query": "names of the pair together with radio, LOFAR, VLA, VLASS, Very Large Array or radio emission", "result": "three texts: the review 2026ARA&A..64..409F names the pair for its JWST spectrum; arXiv:1502.01346 for its infrared light curve (radio emission there: other dwarfs); the thesis 2015PhDT.......216A is on Virtual Observatory searches. Among the nine texts of 2025 and later that name the pair, none is a radio paper"},
+    {"service": "NASA ADS abstracts", "query": "radio with Y dwarf, T9 dwarf, T8.5 or ultracool dwarfs, 2023 and later; radio emission or detection with T dwarf, coldest or brown dwarf, 2024 and later", "result": "the newest 25 titles of each list read: the latest type detected is T8 (PASA 43, 143 = arXiv:2610.36336)"},
+    {"service": "Crossref and OpenAlex", "query": "reference list of 2026ARA&A..64..409F (Observed Characteristics of Brown Dwarf Atmospheres); titles found for 194 of 236 references", "result": "the radio papers named are general ones (2015Natur.523..568H, arXiv:1511.03661, arXiv:1708.02942); none is about this pair. The article itself could not be read"},
+    {"service": "arXiv", "query": "listings: brown dwarf / ultracool / T dwarf / Y dwarf with radio, LOFAR, VLASS, polarised; names of the pair", "result": "four papers on the pair, none in the radio: arXiv:1110.4664, 1502.01346, 1907.07798, 2502.13610"},
+    {"service": "arXiv full text, searched for the pair by name and position", "query": "arXiv:2301.01003, 2306.15219, 2306.16460 with tables, 2403.08860 with tables, 2206.01754, 2506.21169, 2312.07162, 1608.03852, 1608.02480, 2601.04158, 2602.10333, 2602.15949, 2607.11507, 2607.19642, 2509.21467, 2510.25475, 2610.09854, 2610.36336, 2612.38427", "result": "in none; arXiv:2301.01003 searched LOFAR data of ten T and Y dwarfs and names only the one it detected; the 14,915 dwarfs of arXiv:2506.21169 are types M7.5 to L4"},
+    {"service": "SIMBAD (Harvard mirror)", "query": "by position; reference list", "result": "found as WISE J045853.89+643452.5, type BD*, T8.5; 34 references, none on radio emission"},
+    {"service": "VizieR (Harvard mirror)", "query": "10 arcsec around the pair", "result": "nothing in VLASS epoch 1 (J/ApJS/255/30), NVSS (VIII/65), WENSS (VIII/62), TGSS (J/A+A/598/A78), Gaia DR3; each radio catalogue does list sources within 15 arcmin. Nearest Pan-STARRS DR1 object to the LOFAR place: 11.9 arcsec"},
+    {"service": "V-LoTSS (J/A+A/670/A124) and Sydney Radio Star Catalogue (J/other/PASA/41.84)", "query": "whole tables", "result": "nearest source 28 and 4.6 degrees away"},
+    {"service": "LoTSS DR3 catalogue (vo.astron.nl)", "query": "by position", "result": "ILTJ045854.31+643455.8, peak 0.90 +- 0.09 mJy, no identification given"},
+    {"service": "Zenodo", "query": "name of the pair; radio with brown dwarf or ultracool dwarfs", "result": "nothing under the name; 15 and 16 general records, none on this pair by title; the slides of record 23966820 do not contain it"},
+    {"service": "Skydex", "query": "by position and name", "result": "only in tables of jwst-brown-dwarf-phosphine-census (infrared spectra) and roman-1085-vega-wide-companions-null (brightness of known cold dwarfs). lotss-dr3-stokes-v-pulsar-candidates-radio-stars, a search of LoTSS DR3 for circular polarisation, does not list it"},
+    {"service": "web search", "query": "names of the pair with radio, LOFAR, VLA; radio detection of T9 or Y dwarfs", "result": "no radio detection of the pair; no radio detection of a type later than T8"}
+  ],
+  "not_reachable": "NRAO archive (offline), so an unpublished pointed VLA observation cannot be excluded"
+}

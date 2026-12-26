@@ -1,0 +1,141 @@
+{
+ "object": "ASASSN-V J183007.85-124008.1 = TIC 432506294 = 2MASS J18300785-1240080 = Gaia DR3 and DR4 4152927814080345728 (277.532721, -12.668930)",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that this Cepheid's swing changes?",
+ "answer": "No earlier report found. The star is a known Cepheid with one period and one swing in each catalogue.",
+ "searches": [
+  {
+   "service": "VizieR, all tables by position (Harvard mirror)",
+   "query": "3 arcsec",
+   "result": "273 tables and catalogues answer; those with a statement on the variability are named below"
+  },
+  {
+   "service": "VSX (VizieR copy, version 2026-10-18)",
+   "query": "15 arcsec",
+   "result": "ASASSN-V J183007.85-124008.1, type DCEPS (overtone Cepheid), 5.2313 d, V 12.030 to 12.220"
+  },
+  {
+   "service": "Gaia DR4 vari_cepheid (copy)",
+   "query": "source number",
+   "result": "DCEP, fundamental, 5.233309 d, one swing of 0.158 mag in G"
+  },
+  {
+   "service": "Gaia DR3 (I/355, I/358)",
+   "query": "5 arcsec",
+   "result": "VARIABLE; class LPV (long-period variable), frequency 0.0036 a day; not in vari_cepheid"
+  },
+  {
+   "service": "Gavras et al. (J/A+A/674/A22), Holl et al. (J/A+A/674/A25), Maiz Apellaniz et al. (J/A+A/677/A137)",
+   "query": "3 arcsec",
+   "result": "repeat VSX (DCEP, 5.2313 d) or give one scatter; no statement on a changing swing"
+  },
+  {
+   "service": "ASAS-SN variable stars (II/366), LSP stars in ASAS-SN and Gaia (J/A+A/682/A88), large-amplitude variables (J/A+A/648/A44), Gaia DR1 and DR2 Cepheids, NSVS, EROS",
+   "query": "3 to 15 arcsec",
+   "result": "no row"
+  },
+  {
+   "service": "SIMBAD (mirror simbad.idia.ac.za)",
+   "query": "5 arcsec (control: R CrB, found)",
+   "result": "2MASS J18300785-1240080, type LP* (long-period variable candidate), 1 paper: 2023A&A...674A..15L, the Gaia DR3 list of long-period variables"
+  },
+  {
+   "service": "OGLE list of classical Cepheids in the Milky Way (allGalCep.listID, 3,640 rows)",
+   "query": "whole list, 120 arcsec and Gaia number (controls: V473 Lyr and ASAS J160125-5150.3, found)",
+   "result": "not listed. ASAS J160125-5150.3: first overtone, 5.0204150 d"
+  },
+  {
+   "service": "ASAS-SN Sky Patrol V3",
+   "query": "60 arcsec, then light curves of the star and of comparison stars",
+   "result": "4,966 measurements of the star, 2015 to 2026"
+  },
+  {
+   "service": "Bochum Galactic Disk Survey (GAVO data centre, bgds2.lc_r and lc_i)",
+   "query": "12.6 arcsec",
+   "result": "92 nights in r, 90 in i; star and neighbour are separate sources; no type or period given"
+  },
+  {
+   "service": "MAST TESScut",
+   "query": "sectors at the position",
+   "result": "80 and 92"
+  },
+  {
+   "service": "Yearly lists of transients 2000 to 2026",
+   "query": "position in 162,823 objects of 2000 to 2024 and 46,585 positions of 2025 and 2026 (controls: SN 2011fe, SN 2023ixf, found)",
+   "result": "nothing within 50 arcmin"
+  },
+  {
+   "service": "arXiv",
+   "query": "exact phrases, 11 seconds apart: ASASSN-V J183007.85-124008.1; J183007.85-124008.1; 183008-1240.1; 4152927814080345728; J18300785-1240080; 387-096786; TIC 432506294 (control V473 Lyr: 5 papers)",
+   "result": "0 hits each"
+  },
+  {
+   "service": "arXiv:2612.03559 (Gaia DR4 Cepheids), arXiv:2510.05017 (overtone Cepheids with TESS), arXiv:2106.02872 (modulated Milky Way Cepheids in OGLE), full text",
+   "query": "names, TIC and Gaia numbers",
+   "result": "star not named; the electronic tables were not opened"
+  },
+  {
+   "service": "arXiv:1406.0494, arXiv:2405.19840, arXiv:1703.05358",
+   "query": "abstracts",
+   "result": "V473 Lyrae: cycles of 3.3 and 14.5 years; ASAS J103158-5814.7: overtone Cepheid with changing swings; Magellanic Clouds: 51 fundamental Cepheids with cycles of 70 to 300 days and changes of a few percent"
+  },
+  {
+   "service": "Zenodo",
+   "query": "exact phrases: the same seven names (control RR Lyrae: 205 hits)",
+   "result": "0 hits each"
+  },
+  {
+   "service": "Web search",
+   "query": "ASASSN-V J183007.85-124008.1, J183007.85-124008.1, Cepheid amplitude modulation",
+   "result": "no page on this star"
+  },
+  {
+   "service": "Skydex main, copy of 2026-12-23, 20:07 EST",
+   "query": "position in 14,975 text files (control: TYC 7662-1647-1, found); 85 files too big to read",
+   "result": "no entry"
+  },
+  {
+   "service": "Not searched",
+   "query": "KELT and SuperWASP light curves, Harvard plates (the neighbour is brighter than the star in blue light)",
+   "result": ""
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no paper names the star; the five papers found by the parts of its position are about other objects; no paper on modulated Cepheids or citing V473 Lyrae, ASAS J103158-5814.7 or ASAS J160125-5150.3 has it as its subject",
+  "queries": [
+   {
+    "query": "(full:\"ASASSN-V J183007.85-124008.1\" OR full:\"J183007.85-124008.1\" OR full:\"ASAS J183008-1240.2\" OR full:\"ASAS J183008-1240.1\" OR full:\"183008-1240.2\" OR full:\"183008-1240.1\" OR full:\"4152927814080345728\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J183007\" OR full:\"J183008\") AND database:astronomy",
+    "papers": 4
+   },
+   {
+    "query": "((full:\"J1830-1240\") OR (full:J183007* AND full:1240*) OR (full:J183008* AND full:1240*) OR (full:\"18 30 07\" AND full:\"12 40 08\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(abs:\"Cepheid\" OR abs:\"Cepheids\") AND (abs:\"modulated amplitude\" OR abs:\"amplitude modulation\" OR abs:\"strongly modulated\" OR abs:\"amplitude changes\" OR abs:\"amplitude variations\" OR abs:\"variable amplitude\" OR abs:\"Blazhko\" OR abs:\"modulated pulsation\" OR abs:\"amplitude growth\") AND year:2005-2027",
+    "papers": 163
+   },
+   {
+    "query": "(full:\"V473 Lyr\" OR full:\"V473 Lyrae\") AND year:2012-2027",
+    "papers": 53
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:1406.0494\") OR identifier:\"arXiv:1406.0494\")",
+    "papers": 29
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2405.19840\") OR identifier:\"arXiv:2405.19840\")",
+    "papers": 17
+   },
+   {
+    "query": "(full:\"160125-5150.3\" OR full:\"J160125-5150\")",
+    "papers": 4
+   }
+  ]
+ }
+}

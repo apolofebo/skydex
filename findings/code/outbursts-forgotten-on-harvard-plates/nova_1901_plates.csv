@@ -1,0 +1,12 @@
+plate,telescope,date_ut,seen,mag_b,error,limit_b,offset_from_gaia_arcsec,note
+b27765,8-inch Bache (Arequipa),1901-06-26T05:49,no,,,15.7,,3-sigma limit
+b28043,8-inch Bache (Arequipa),1901-07-27T04:17,no,,,15.6,,3-sigma limit
+b28464,8-inch Bache (Arequipa),1901-09-06T03:28,no,,,14.7,,60-minute plate with scratches; neighbours down to 14.7 are visible and the place is empty
+i27498,8-inch Draper (Cambridge),1901-09-17T03:19,yes,9.40,0.4,,0.3,few stars this bright on the plate: roughly calibrated
+ac01754,1.5-inch Cooke (Cambridge),1901-09-20T04:40,yes,8.82,0.22,,,
+ac01762,1.5-inch Cooke (Cambridge),1901-09-22T04:20,yes,9.59,0.14,,,
+ac01763,1.5-inch Cooke (Cambridge),1901-09-22T05:58,yes,9.73,0.12,,,
+i27672,8-inch Draper (Cambridge),1901-10-04T03:28,yes,13.87,0.11,,1.5,
+b28804,8-inch Bache (Arequipa),1901-11-14T01:13,yes,14.97,0.24,,1.6,
+b30196,8-inch Bache (Arequipa),1902-06-27T05:16,no,,,15.1,,3-sigma limit
+i28966,8-inch Draper (Cambridge),1902-07-07T03:54,no,,,14.7,,3-sigma limit

@@ -1,0 +1,14 @@
+{
+ "star": {"gaia_dr4_source_id": "3403818138212572032", "ra_deg": 83.61763827, "dec_deg": 22.00853931, "g_mag": 16.86},
+ "gas_motion": {
+  "east_arcsec_per_year": -0.0675, "north_arcsec_per_year": -0.0225,
+  "how": "shift of the filament between the Hubble images F631N of 24 October 1999 and 23 February 2024 (24.33 years), both centred on the star; correlation of the two patches 0.95 to 0.99, without a shift 0.18. A second, separate measurement gives -0.066 and -0.021."
+ },
+ "expansion_centre": {"ra_deg": 83.636058, "dec_deg": 22.012865, "source": "arXiv:2502.19632, table 5, first row, placed with the position of the pulsar in the year 1054"},
+ "sitelle": {"radial_velocity_km_s": 565, "fit_error_km_s": 1, "error_used_km_s": 15, "how": "one velocity for H-alpha, [N II], He I 6680 and [S II] in the light within 1 arcsecond of the star, 26 December 2022; in the ring 1.6 to 2.8 arcseconds around it 560"},
+ "distance_kpc": 2.0,
+ "ztf_green_14_september_2023": {"catalogue_magnitude_drop": 2.53, "from_image_subtraction": "1.4 to 2.1 magnitudes fainter than on 17 September 2023, when the star was still about 0.4 below normal", "used": "about 2 to 2.5"},
+ "colour_of_the_dips": {"g_drop_over_r_drop": "1.9 to 2.15 in same-night pairs, by the choice of the normal level", "ordinary_interstellar_dust": 1.43},
+ "soar_5_february_2012": {"fainter_than_january_2013_mag": 0.09, "scatter_of_22_other_stars_mag": 0.05},
+ "gaia_dr4_counts": {"query": "select count(*) from gaiadr4.gaia_source where random_index < 10000000 and phot_g_mean_mag < 17.5", "stars": 1092492, "largest_random_index": 2000033275}
+}

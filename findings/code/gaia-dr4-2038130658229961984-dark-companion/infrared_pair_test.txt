@@ -1,0 +1,32 @@
+
+plx 0.8-1.4 N=197 scatter [0.024 0.031 0.033 0.057 0.059] target excess [-0.059 -0.018 -0.088 -0.043 -0.013] (+ = redder)
+  no companion light: chi2 13.8 /5; field stars worse: 5%
+   pair 2x0.7: expected excess [0.037 0.086 0.104 0.098 0.093] chi2 40.3  best fraction -0.61 +- 0.29
+   pair 2x0.75: expected excess [0.031 0.078 0.095 0.084 0.08 ] chi2 36.8  best fraction -0.66 +- 0.32
+   pair 2x0.8: expected excess [0.027 0.066 0.08  0.065 0.06 ] chi2 31.9  best fraction -0.80 +- 0.38
+
+plx 0.9-1.3 N=121 scatter [0.024 0.03  0.03  0.058 0.058] target excess [-0.058 -0.013 -0.077 -0.057 -0.02 ] (+ = redder)
+  no companion light: chi2 15.6 /5; field stars worse: 3%
+   pair 2x0.7: expected excess [0.035 0.081 0.097 0.106 0.097] chi2 44.8  best fraction -0.63 +- 0.28
+   pair 2x0.75: expected excess [0.029 0.072 0.086 0.095 0.084] chi2 40.7  best fraction -0.70 +- 0.31
+   pair 2x0.8: expected excess [0.024 0.059 0.07  0.077 0.065] chi2 35.2  best fraction -0.88 +- 0.38
+
+plx 0.6-1.8 N=353 scatter [0.025 0.034 0.038 0.064 0.07 ] target excess [-0.059 -0.018 -0.086 -0.049 -0.023] (+ = redder)
+  no companion light: chi2 10.7 /5; field stars worse: 12%
+   pair 2x0.7: expected excess [0.036 0.085 0.102 0.105 0.107] chi2 30.5  best fraction -0.59 +- 0.33
+   pair 2x0.75: expected excess [0.031 0.077 0.093 0.093 0.097] chi2 27.5  best fraction -0.62 +- 0.37
+   pair 2x0.8: expected excess [0.026 0.064 0.077 0.075 0.079] chi2 23.7  best fraction -0.75 +- 0.44
+
+INJECTION: field stars with a fake pair added that look as pair-free as the target
+1.0 2x0.7 target k=-0.57; plain field k 1-99%: [-0.85 -0.01  0.88] injected as low as target: 0 of 353
+1.0 2x0.75 target k=-0.63; plain field k 1-99%: [-1.06  0.    1.16] injected as low as target: 0 of 353
+1.0 2x0.8 target k=-0.83; plain field k 1-99%: [-1.52  0.    1.61] injected as low as target: 0 of 353
+1.0 2x0.9 target k=-1.15; plain field k 1-99%: [-2.24 -0.03  2.61] injected as low as target: 5 of 353
+1.12 2x0.7 target k=-0.52; plain field k 1-99%: [-0.72 -0.01  0.75] injected as low as target: 0 of 353
+1.12 2x0.75 target k=-0.57; plain field k 1-99%: [-0.85 -0.01  0.88] injected as low as target: 0 of 353
+1.12 2x0.8 target k=-0.72; plain field k 1-99%: [-1.08 -0.01  1.1 ] injected as low as target: 0 of 353
+1.12 2x0.9 target k=-1.01; plain field k 1-99%: [-1.52 -0.    1.55] injected as low as target: 0 of 353
+1.25 2x0.7 target k=-0.59; plain field k 1-99%: [-0.79 -0.01  0.84] injected as low as target: 0 of 353
+1.25 2x0.75 target k=-0.62; plain field k 1-99%: [-0.88 -0.01  0.93] injected as low as target: 0 of 353
+1.25 2x0.8 target k=-0.75; plain field k 1-99%: [-1.08 -0.02  1.11] injected as low as target: 0 of 353
+1.25 2x0.9 target k=-1.02; plain field k 1-99%: [-1.57 -0.02  1.57] injected as low as target: 0 of 353

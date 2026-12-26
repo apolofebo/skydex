@@ -1,0 +1,66 @@
+{
+ "object": "J004717.78-251956.9 in NGC 253",
+ "date": "2026-12-23",
+ "question": "Has anyone reported this star with its spectrum, its fading or its false quasar redshifts?",
+ "answer": "No. It stands in brightness catalogues, in Gaia's quasar tables, in Gaia DR4 as a variable active galaxy and, with a very low score, in a list of RR Lyrae candidates.",
+ "searches": [
+  {
+   "service": "SIMBAD (mirror simbad.idia.ac.za), 5 arcsec, control R CrB by name",
+   "result": "no object"
+  },
+  {
+   "service": "NED, 5 arcsec",
+   "result": "server did not answer (503)"
+  },
+  {
+   "service": "VizieR (vizier.cfa.harvard.edu), all catalogues within 2 arcsec",
+   "result": "brightness catalogues (Gaia, Pan-STARRS, DES, SkyMapper, VST ATLAS, VHS, XMM-OM, TIC, Spitzer list J/A+A/587/A121; V 18.88 and I 17.95 in J/ApJ/736/24), Gaia's quasar tables, VII/285 (Gaia DR2 classification), J/AJ/158/16 (DES RR Lyrae candidates, score 0.04)"
+  },
+  {
+   "service": "VizieR, single catalogues",
+   "result": "not in J/A+A/695/A226 (yellow supergiant candidates); J/A+A/709/A218: NGC_253-1971 is 4.9 arcsec away, another source; not in J/A+A/686/A77, J/A+A/714/A90 (Gaia-HELIX), VII/294 (Milliquas), B/vsx, II/366"
+  },
+  {
+   "service": "Gaia archive, DR3 and DR4 tables by number",
+   "result": "quasar candidate in both; DR4: marked as variable, class active galaxy (0.999); class from the low-resolution spectrum alone: star"
+  },
+  {
+   "service": "NOIRLab Source Catalog DR2 at the Astro Data Lab, 2 arcsec",
+   "result": "object 140048_9857, 16 measurements 2014 to 2016, used here"
+  },
+  {
+   "service": "Chandra and XMM-Newton lists: IX/70, IX/69, IX/46, J/ApJS/224/40, J/ApJS/212/21",
+   "result": "no source within 10 arcsec"
+  },
+  {
+   "service": "Latest Supernovae (Rochester), position lists 2000 to 2024 and yearly pages 2024 to 2026, 60 arcsec, controls SN 2011fe, SN 2014J, SN 2023ixf, AT 2024oth found",
+   "result": "none"
+  },
+  {
+   "service": "arXiv:2307.03320 (Maravelias et al. 2023), full text",
+   "result": "NGC253-1 (B[e] supergiant) at 00:47:04.90 -25:20:44.1, 178 arcsec from ours"
+  },
+  {
+   "service": "Zenodo, exact phrases: J name, Gaia number",
+   "result": "nothing"
+  },
+  {
+   "service": "Skydex main, all positions in 14,975 text files (state of 20:07 EST), control TYC 7662-1647-1 found",
+   "result": "none"
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no paper names the star by J name, position, Gaia number or TIC number",
+  "queries": [
+   {
+    "query": "full:\"J004717.78-251956.9\" OR full:\"2344027918470422144\"",
+    "papers": 0
+   },
+   {
+    "query": "(full:J004717* AND full:2519*) OR (full:\"00 47 17\" AND full:\"25 19 5\")",
+    "papers": 1
+   }
+  ]
+ }
+}

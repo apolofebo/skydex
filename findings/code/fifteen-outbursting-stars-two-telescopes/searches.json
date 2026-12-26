@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-25",
+ "groups": {
+  "microlensing_lists": {
+   "objects": "KMT-2017-BLG-1653 = KMT-2021-BLG-2678 = OGLE-II BUL_SC4 193 = Gaia DR4 4056189418262360192; CX154 = OGLE-2019-BLG-1231 = KMT-2019-BLG-1896 = 2CXO J173838.7-283539",
+   "question": "Has anyone reported these brightenings as outbursts, or classed the stars?",
+   "nasa_ads": {
+    "date": "2026-12-25",
+    "by_name": "full text, exact names OGLE-2019-BLG-1231 and KMT-2017-BLG-1653 with their second names: no paper on either (a control name was found)",
+    "CX154": "2014MNRAS.440..365T (arXiv:1310.0224, spectrum and class) and 2014ApJS..214...10B (arXiv:1407.2244, variability of the survey's counterparts)"
+   },
+   "papers_read": {
+    "arXiv:1310.0224": "CX154: H-alpha and He I 6678 emission, donor absorption, changes of 0.5 mag in r in 2010; 'low accretion rate CV or qLMXB', called tentative",
+    "arXiv:1407.2244": "CX154 is not among the 165 variable counterparts of its table 2 (also read as J/ApJS/214/10)"
+   },
+   "simbad": {
+    "server": "simbad.harvard.edu",
+    "CX154": "[JBN2011] 154, three papers: 2014MNRAS.440..365T, 2023A&A...675A.199A, 2024A&A...684A.124F; none is about an outburst",
+    "KMT-2017-BLG-1653": "no object within 5 arcsec; nearest entry a red variable 7.5 arcsec away",
+    "2003PASP..115..193C": "42 objects (eruptive stars from OGLE-II): neither star; the nearest is 0.5 degrees from KMT-2017-BLG-1653",
+    "2004PASP..116..610C": "72 objects (eruptive stars from MACHO): neither star"
+   },
+   "vizier": {
+    "server": "vizier.cfa.harvard.edu",
+    "J/AcA/65/313 (OGLE dwarf novae, arXiv:1601.02617)": "1,059 bulge objects read; nearest 250 arcsec from KMT-2017-BLG-1653 and 1.1 degrees from CX154. The list ends in 2015, before the outburst of CX154",
+    "B/vsx (copy of 18 October 2026)": "nothing within 3 arcsec of either star; control OGLE-BLG-LPV-115954 found",
+    "J/AcA/51/175 (OGLE-II microlensing events)": "sc4 193, 0.66 arcsec from the Gaia DR4 position",
+    "J/AcA/52/129 (OGLE-II variable candidates)": "field 04, number 193, 0.71 arcsec",
+    "J/MNRAS/509/2566 (VIVACE)": "377644, EA/EB with probability 0.76, period 527 days: KMT-2017-BLG-1653",
+    "J/AcA/62/133 (OGLE counterparts of the Chandra survey)": "237 rows; CX154 is not listed",
+    "J/A+A/675/A199 and J/A+A/684/A124 (X-ray binaries)": "CX154 as 'QNS?' and 'candidate'"
+   },
+   "gaia_dr4": "KMT-2017-BLG-1653: marked variable, classifier table without a class. CX154: no source within 3 arcsec",
+   "event_pages": "OGLE page of OGLE-2019-BLG-1231: remarks empty. KMTNet pages: graded as lensing events, clear (KMT-2017-BLG-1653, KMT-2021-BLG-2678) and possible or clear (KMT-2019-BLG-1896); no remark on a variable star",
+   "transient_lists": "yearly lists 2000 to 2026: nothing within 30 arcsec of either star; controls AT 2019rj, AT 2025hop and AT 2026vfv found",
+   "skydex": "by position, copy of 25 December 2026: neither star; control TYC 7662-1647-1 found",
+   "web": "event names and Chandra name with 'outburst': nothing",
+   "arxiv": "searches for KMTNet with cataclysmic, and microlensing with dwarf nova: no paper on either star"
+  },
+  "wz_sagittae_stars": {
+   "objects": "J200349.9-713648, AT 2019rj, AT 2025hop, AT 2019box, J180613.2-680513, J054133.0+345246, AT 2019sbx",
+   "question": "Has anyone published a class, a period or a TESS light curve of these outbursts? Which WZ Sagittae stars have rise, top and early waves in space data?",
+   "nasa_ads": {
+    "date": "2026-12-25",
+    "queries": [
+     {
+      "query": "(full:\"AT 2025hop\" OR full:\"AT2025hop\" OR full:\"2025hop\" OR full:\"GOTO25bxv\" OR full:\"ZTF25aanktst\")",
+      "papers": 1,
+      "which": "2025TNSTR1426....1O"
+     },
+     {
+      "query": "(full:\"AT 2019rj\" OR full:\"AT2019rj\" OR full:\"ZTF19aabaqsq\")",
+      "papers": 1,
+      "which": "2019TNSTR..76....1N"
+     },
+     {
+      "query": "(full:\"AT 2019box\" OR full:\"AT2019box\" OR full:\"ATLAS19dtu\")",
+      "papers": 1,
+      "which": "2019TNSTR.340....1T"
+     },
+     {
+      "query": "(full:\"AT 2019sbx\" OR full:\"AT2019sbx\" OR full:\"Gaia19elv\" OR full:\"ZTF19acbsjgg\")",
+      "papers": 1,
+      "which": "2019TNSTR2015....1H"
+     },
+     {
+      "query": "(full:\"J200349.9-713648\" OR full:\"J200349.90-713648\" OR full:\"J200349.89-713648\" OR full:\"J200349-713648\" OR full:\"J2003-7136\" OR full:\"J2003-713\" OR full:\"J200349.9-713649\")",
+      "papers": 0
+     },
+     {
+      "query": "(full:\"J180613.2-680513\" OR full:\"J1806-6805\" OR full:\"J180613.1-680513\" OR full:\"J180613.3-680513\")",
+      "papers": 0
+     },
+     {
+      "query": "(full:\"J054133.0+345246\" OR full:\"J0541+3452\" OR full:\"J054133.0+345245\" OR full:\"J054133.1+345246\")",
+      "papers": 0
+     },
+     {
+      "query": "(abs:\"WZ Sge\" OR abs:\"WZ Sagittae\" OR abs:\"early superhumps\" OR abs:\"early superhump\") AND abs:TESS AND year:2019-2027",
+      "papers": 8,
+      "which": "among them arXiv:2511.04175, arXiv:2504.20783, 2019MNRAS.490.5551R and the meeting abstract 2025AAS...24521007M on ASASSN-19si, read only by title"
+     },
+     {
+      "query": "(abs:\"WZ Sge\" OR abs:\"WZ Sagittae\") AND year:2026-2027",
+      "papers": 27
+     },
+     {
+      "query": "full:\"4373465352415301632\"",
+      "papers": 19,
+      "which": "control: Gaia BH1 is found"
+     }
+    ]
+   },
+   "searches": [
+    {
+     "service": "Transient Name Server",
+     "query": "stored lists, 155,005 objects, discoveries to 10 November 2026, by position",
+     "result": "the four AT objects, without a class; none of the three J objects"
+    },
+    {
+     "service": "SIMBAD (CfA mirror)",
+     "query": "10 arcseconds around each of the seven, 25 December 2026",
+     "result": "none of the seven. Control: WZ Sge is found"
+    },
+    {
+     "service": "Lists of bright transients 2000 to 2026",
+     "query": "20 arcseconds around each of the seven, 25 December 2026",
+     "result": "the four AT objects, without a type; none of the three J objects"
+    },
+    {
+     "service": "ALeRCE (ZTF alerts)",
+     "query": "5 arcseconds around J054133.0+345246, 25 December 2026",
+     "result": "no object. Control: AT 2019rj is found"
+    },
+    {
+     "service": "VSX",
+     "query": "copy of 18 October 2026, by position",
+     "result": "none of the seven"
+    },
+    {
+     "service": "Papers read",
+     "query": "arXiv:2511.04175 (9 stars), arXiv:2511.16774 (16 targets), arXiv:2504.20783",
+     "result": "none of J200349.9-713648, the four AT objects, J180613.2-680513 and J054133.0+345246"
+    },
+    {
+     "service": "VizieR (CfA)",
+     "query": "positions of the four AT objects and J200349.9-713648",
+     "result": "no cataclysmic variable listed. Control: GW Lib is found"
+    },
+    {
+     "service": "vsnet-alert",
+     "query": "April to June 2025 and June to September 2026",
+     "result": "neither AT 2025hop nor J200349.9-713648"
+    },
+    {
+     "service": "ASAS-SN transients page",
+     "query": "9,638 entries by position",
+     "result": "none of J200349.9-713648, AT 2025hop, AT 2019rj, AT 2019box"
+    },
+    {
+     "service": "eRASS1",
+     "query": "J200349.9-713648, J180613.2-680513",
+     "result": "no X-ray source"
+    },
+    {
+     "service": "Skydex",
+     "query": "positions in entries and tables, December 2026",
+     "result": "none of the seven"
+    }
+   ]
+  },
+  "dwarf_novae": {
+   "objects": "J143705.3-415945, J023100.5-791320, J054712.5-522121, J063440.4-481213, J045733.6-360218, J034712.2-825447",
+   "question": "Has anyone reported these stars as dwarf novae, or an outburst or a period of them?",
+   "nasa_ads": {
+    "date": "2026-12-25",
+    "queries": [
+     {
+      "query": "(full:\"J023100.46-791320.1\" OR full:\"J023100.5-791320\" OR full:\"J0231-7913\" OR full:\"J023100.4-791320\")",
+      "papers": 0
+     },
+     {
+      "query": "(full:\"J054712.5-522121\" OR full:\"J0547-5221\" OR full:\"4792243802148929152\")",
+      "papers": 0
+     },
+     {
+      "query": "(full:\"5552034821163959936\" OR full:\"GALEX J063440.2-481211\" OR full:\"J063440.2-481211\" OR full:\"J063440.17-481211\" OR full:\"J0634-4812\")",
+      "papers": 0
+     },
+     {
+      "query": "(full:\"4824608029990558208\" OR full:\"4824608025695037824\" OR full:\"J045733.6-360218\" OR full:\"J045733.7-360218\" OR full:\"J0457-3602\")",
+      "papers": 0
+     },
+     {
+      "query": "(full:\"J034712.2-825447\" OR full:\"J0347-8254\" OR full:\"J034712\")",
+      "papers": 3,
+      "which": "1999A&A...348..800B, 1999A&AS..134..537Z and 2001A&A...367..218B: by their titles all on brown dwarfs, not this star"
+     },
+     {
+      "query": "(abs:\"SU UMa\" OR abs:superhump OR abs:superhumps) AND abs:\"period gap\" AND year:2022-2027",
+      "papers": 23,
+      "which": "among them 2026ATel18068....1R (Gaia22cax), 2024CoSka..54b.117P (V1006 Cyg) and 2025ARep...69..961P (MASTER OT J212624.16+253827.2), all in the gap; 2026PASP..138k4202K (KSP-OT-201803a, 2.123 hours) lies just below it"
+     },
+     {
+      "query": "(full:\"J143705.3-415945\" OR full:\"J1437-4159\" OR full:\"J143705\")",
+      "papers": 2,
+      "which": "2017A&A...597A..51V means the galaxy SDSS J143705.58+611522.5; 2026ApJ..1009...15G is a list of 6,003 ultracool dwarfs, which this star is not"
+     },
+     {
+      "query": "(full:\"AT 2022ttr\" OR full:\"AT2022ttr\" OR full:\"ATLAS22begs\" OR full:\"J023100.5-791320\")",
+      "papers": 1,
+      "which": "2022TNSTR2611....1T, the ATLAS report"
+     },
+     {
+      "query": "(full:\"195780_4121\" OR full:\"TIC 737740655\")",
+      "papers": 0
+     },
+     {
+      "query": "full:\"4373465352415301632\"",
+      "papers": 19,
+      "which": "control: Gaia BH1 is found"
+     }
+    ]
+   },
+   "searches": [
+    {
+     "service": "Yearly lists of transients 2000 to 2026 (rochesterastronomy.org)",
+     "query": "162,823 rows and 68,758 further positions, by position, 25 December 2026",
+     "result": "J023100.5-791320 = AT 2022ttr = ATLAS22begs, 6 September 2022, magnitude 18.0, no type. None of the other five; nearest object 731 arcseconds away. Controls: SN 2023ixf, AT 2024oth and AT 2025hop are found"
+    },
+    {
+     "service": "Transient Name Server",
+     "query": "stored lists, 155,005 objects, by position",
+     "result": "none of the six; these lists are not complete (AT 2022ttr is not in them)"
+    },
+    {
+     "service": "SIMBAD (CfA mirror)",
+     "query": "30 arcseconds around each of the six, 25 December 2026",
+     "result": "no object. Control: VW Hyi is found"
+    },
+    {
+     "service": "VSX",
+     "query": "copy of 18 October 2026, by position",
+     "result": "none of the six. Controls: VW Hyi and SS Cyg are found"
+    },
+    {
+     "service": "Catalogues of cataclysmic variables",
+     "query": "Open CV Catalog, Ritter & Kolb, Downes et al. and further lists, by position",
+     "result": "none of J023100.5-791320, J054712.5-522121, J063440.4-481213, J045733.6-360218, J034712.2-825447; J143705.3-415945 compared with Ritter & Kolb only. Controls are found"
+    },
+    {
+     "service": "Gaia DR4",
+     "query": "variability classes",
+     "result": "J045733.6-360218 is classed as a cataclysmic variable (score 0.999)"
+    },
+    {
+     "service": "Gaia alerts",
+     "query": "27,076 alerts by position",
+     "result": "neither J023100.5-791320 nor J054712.5-522121"
+    },
+    {
+     "service": "Lists of cataclysmic variables with wide companions",
+     "query": "tables of 2025PASP..137g4201S and arXiv:1907.10068",
+     "result": "J045733.6-360218 is in neither; the first stops at 1 kiloparsec"
+    },
+    {
+     "service": "Web search",
+     "query": "all names",
+     "result": "nothing on the six"
+    },
+    {
+     "service": "Skydex",
+     "query": "every position in entries and tables, state of 25 December 2026, 16:59 UT",
+     "result": "none of the six within 4 arcseconds. Control: TYC 7662-1647-1 is found"
+    }
+   ]
+  }
+ },
+ "not_checked": [
+  "MOA alert pages (no answer)",
+  "OGLE light curves outside the public lists",
+  "ASAS-SN light curves, except for J045733.6-360218",
+  "GOTO's and BlackGEM's own lists",
+  "MAXI, for AT 2019sbx (no answer)",
+  "Transient Name Server itself: only stored lists were read, and AT 2022ttr is missing in them, so they are not complete",
+  "the text of the meeting abstract 2025AAS...24521007M on ASASSN-19si (title only)"
+ ]
+}

@@ -1,0 +1,22 @@
+52254063
+   ('constant', 'used rms 5.29', [])
+   ('Gaia orbit', 'used rms 0.94', [])
+302811582
+   ('constant', 'used rms 7.96', [(14, np.float64(12.0), np.float64(16.5))])
+   ('Gaia orbit', 'used rms 0.84', [(14, np.float64(-1.8), np.float64(1.7))])
+   published model: zero point 1.58 (scatter 0.66) [(14, 'late vs steady 13.9', 'vs published model 0.4 +- 1.6 (x1.5)')] offset me-entry 1.64+-0.57
+390061183
+   ('constant', 'used rms 2.24', [])
+   ('Gaia orbit', 'used rms 0.44', [])
+265237996
+   ('constant', 'used rms 7.46', [(7, np.float64(-11.6), np.float64(23.6))])
+   ('Gaia orbit', 'used rms 0.20', [(7, np.float64(-2.6), np.float64(1.8))])
+   published model: zero point 0.05 (scatter 0.07) [(7, 'late vs steady -11.2', 'vs published model -2.6 +- 4.1 (x1.5)')] offset me-entry 0.02+-0.10
+101816646
+   ('constant', 'used rms 3.08', [(110, np.float64(11.3), np.float64(4.8)), (111, np.float64(11.2), np.float64(4.8))])
+   ('Gaia orbit', 'used rms 0.94', [(110, np.float64(0.3), np.float64(1.5)), (111, np.float64(-0.8), np.float64(1.5))])
+   published model: zero point 2.35 (scatter 0.90) [(110, 'late vs steady 11.3', 'vs published model -0.7 +- 2.6 (x1.5)'), (111, 'late vs steady 11.2', 'vs published model -1.9 +- 2.6 (x1.5)')] offset me-entry 2.38+-0.73
+273241608
+   ('constant', 'used rms 3.22', [])
+   ('Gaia orbit', 'used rms 1.01', [])
+   published model: zero point 3.78 (scatter 0.92) [] offset me-entry 4.37+-2.11

@@ -1,0 +1,640 @@
+{
+ "objects": "Gaia J0856-7423; ZTF20aavtfxl; J114358; AT 2022iwn; ZTF19actnsda",
+ "date": "2026-12-23",
+ "question": "Has anyone reported these stars as dwarf novae, their repeated outbursts, superhumps or a period?",
+ "answers": [
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "answer": "Gaia J0856-7423 is listed as variable without a class. AT 2022iwn was reported once, without a class. ZTF19actnsda has an automatic class CV in Gaia DR4. No report of repeated outbursts, superhumps or a period found."
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "answer": "ATLAS reported it once, in July 2017, as AT 2017fpa, type unknown. No report as a dwarf nova, of repeated outbursts or of superhumps found. ZTF alerts are public, and automatic classifiers of the ALeRCE broker give a supernova or a cataclysmic variable, depending on the classifier."
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "answer": "No report found. The star is known as an X-ray source and as a cataclysmic variable candidate."
+  }
+ ],
+ "searches": [
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source ids in gaia_source, vari_classifier_result, science_alerts, qso_candidates",
+   "result": "all three flagged VARIABLE. Class CV 0.99995 for ZTF19actnsda; no best class for the other two (highest single value: Cepheid 0.70 for AT 2022iwn, 0.56 for Gaia J0856-7423, multi-class run). No science alert. AT 2022iwn and Gaia J0856-7423 are in qso_candidates (quasar probability 0.89 and 0.01)"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "Gaia DR3 (ESA archive)",
+   "query": "source ids in gaia_source, qso_candidates",
+   "result": "ZTF19actnsda is a quasar candidate there (redshift 5.5); no variability flag for any"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "VizieR, CfA mirror",
+   "query": "positions in VSX (VizieR copy of 2026-10-18, 60 arcsec), Ritter & Kolb, Downes et al., GCVS",
+   "result": "none of the three; VSX has an unrelated rotating star 41 arcsec from ZTF19actnsda. Control VW Hyi found in all four"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "VizieR, CfA mirror",
+   "query": "positions in eRASS1 main (J/A+A/682/A34), 20 arcsec",
+   "result": "1eRASS J055323.3-250957, 3.8 arcsec from ZTF19actnsda; none for the other two. Control VW Hyi found"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "VizieR, CfA mirror",
+   "query": "positions in ASAS-SN variables (II/366), ZTF CV lists (J/AJ/159/198, J/AJ/162/94), SDSS CV lists (J/MNRAS/524/4867, J/MNRAS/525/3597), CRTS CV lists (J/MNRAS/441/1186, J/MNRAS/456/4441), ZTF periodic variables (J/ApJS/249/18)",
+   "result": "none of the three. Each table answers for other places"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "VizieR, CfA mirror",
+   "query": "positions in large-amplitude Gaia DR2 variables (J/A+A/648/A44)",
+   "result": "Gaia J0856-7423 is listed, without a class; the other two are not"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "Lists of cataclysmic variables, by position (60 arcsec), name and Gaia number",
+   "query": "Open CV Catalog (14,761); Wang & Takata 2025 (351); superhumps: Kato et al. 2016, 2017, Vogt et al. 2021, arXiv 2609.12461, 2511.04175, 2609.21150, 2511.16774, 2405.11843; ZTF: Szkody et al. 2020, 2021; CRTS: Drake et al. 2014, Coppejans et al. 2016, CRTS-II page; ASAS-SN: Kawash et al. 2021, Otulakowska-Hypka et al. 2016; eROSITA: Schwope et al. 2024, 2026, arXiv 2505.10478; SDSS and DESI: Inight et al. 2023, 2024, arXiv 2607.22836, Hou et al. 2026; Gaia: Canbay et al. 2023, Abrahams et al. 2022, Abril et al. 2020, arXiv 2607.28736; Gaia DR3 variability classifier",
+   "result": "none of the three. Known stars (VW Hyi, EX Dra, WZ Sge, SS Cyg, SU UMa and others) or an overlap with the Open CV Catalog served as controls"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "Target lists of TESS's fast modes, sectors 1 to 110",
+   "query": "60 arcsec around each star",
+   "result": "none of the three, so none can be in the period papers arXiv 2603.03539 and 2607.08727, which use only such targets. Controls VW Hyi, EX Dra, SS Cyg, WZ Sge found"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "ALeRCE",
+   "query": "ZTF19actnsda: detections and classes",
+   "result": "six detections in 2019, 2020, 2022 and 2024; image classifier undecided (bogus 0.54, supernova 0.23)"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "Latest Supernovae pages (list of transients with TNS names)",
+   "query": "AT 2022iwn",
+   "result": "ATLAS22net, 2022-04-28.916, magnitude 18.8, type unknown"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "arXiv",
+   "query": "names; dwarf novae with TESS, newest first; TESSELLATE; cataclysmic variables with eRASS1; full text of 2408.16053 (abstract only), 2504.10794, 2505.10478, 2607.27960, 2608.17242, 2603.03539, 2609.12461 for names, positions and Gaia numbers",
+   "result": "none of the three"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "Zenodo",
+   "query": "names and Gaia numbers as exact phrases; \"dwarf novae\", \"dwarf nova\", \"cataclysmic variables\" with Gaia DR4 or TESS; tables of 25302969, 25457142, 25305464, 25157600, 25091968, 25538727, 24842129 compared by position",
+   "result": "none of the three"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "Web search",
+   "query": "names of the two named objects",
+   "result": "nothing"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "Skydex",
+   "query": "main branch by position (all text files under 400 kB) and by name and Gaia number; titles of 11 open pull requests",
+   "result": "none of the three. Control Gaia DR4 5873531711922525568 found"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "ALeRCE (ZTF alert broker)",
+   "query": "ZTF20aavtfxl",
+   "result": "56 detections, April 2020 to January 2025. Most likely class: supernova in the image classifier 1.0.0 (52%) and the main light-curve classifier (20%); 'bogus' in image classifier 1.0.4; 'CV/Nova' in the two newer beta classifiers from forced photometry (90% and 20%)"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "VSX (live page, and VizieR copy B/vsx)",
+   "query": "position, 36 and 15 arcsec",
+   "result": "0 in both. Control: SS Cyg found live, rows within 30 arcmin in the copy"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "Ritter and Kolb (B/cb), Downes et al. (V/123A)",
+   "query": "position, 15 arcsec",
+   "result": "0. Control: SS Cyg found in both"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "ZTF lists of cataclysmic variables, J/AJ/159/198 and J/AJ/162/94",
+   "query": "position, 15 arcsec",
+   "result": "0. Control: 12 and 4 rows within 10 degrees"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "SDSS cataclysmic variables, J/MNRAS/524/4867 and J/MNRAS/525/3597",
+   "query": "position, 15 arcsec",
+   "result": "0. Control: 2 and 6 rows within 10 degrees"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "ZTF periodic variables J/ApJS/249/18, tables 2 and 3",
+   "query": "position, 15 arcsec",
+   "result": "0. Control: 5 and 27 rows within 20 arcmin"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "Gaia DR3 variables I/358, 2RXS J/A+A/588/A103, 4XMM IX/69, GALEX II/335",
+   "query": "position, 15 arcsec",
+   "result": "0. Control: rows nearby in each"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "ASAS-SN variables II/366, ATLAS variables J/AJ/156/241",
+   "query": "position, 15 arcsec",
+   "result": "0, but the control returned nothing either, so this does not count"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "position, 30 arcsec",
+   "result": "not listed; the neighbour of G 18.8 at 4.6 arcsec is"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "Pan-STARRS DR2 detections, PTF light curves",
+   "query": "position, 3 arcsec",
+   "result": "0"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "Machine search of the ZTF alerts for cataclysmic variables (arXiv:2312.05513) and the thesis that followed",
+   "query": "ZTF20aavtfxl in the text",
+   "result": "0 among 75 and 112 ZTF names"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "TESS study of 30 SU UMa stars (arXiv:2609.12461)",
+   "query": "name and position in the text",
+   "result": "0"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "TESS periods of 2,544 cataclysmic variables and candidates (arXiv:2603.03539)",
+   "query": "does it cover the star? (TESS input catalogue and two-minute light curves at MAST)",
+   "result": "no: it uses two-minute targets only; the star is not in the input catalogue, and its neighbour TIC 219893297 has no such light curve. Control: TIC 25155310 has 66. The full table is not in the paper"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "vsnet-alert archive",
+   "query": "subject lines of November 2018, April and May 2020, March and April 2021 and of the current list",
+   "result": "0. Control: 45 subject lines with 'superhump' in the five months"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "arXiv, Zenodo (exact phrases), web search",
+   "query": "ZTF20aavtfxl, J1729+6939, J1729+69",
+   "result": "0"
+  },
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "ZTF20aavtfxl",
+    "J114358",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "service": "Latest Supernovae pages (rochesterastronomy.org, D. Bishop): lists of transients with TNS names, sorted by place, 2000 to 2024",
+   "query": "position, 20 arcsec, among 162,823 entries",
+   "result": "ZTF20aavtfxl: AT 2017fpa = ATLAS17ivx at 0.6 arcsec, 2017-07-21.389, magnitude 18.3, type unknown, no host. AT 2022iwn: its own entry, ATLAS22net. None for Gaia J0856-7423, J114358 and ZTF19actnsda"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "Skydex",
+   "query": "every position on the main branch, and open pull requests by name",
+   "result": "0. Control: ZTF J051702 found"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "SIMBAD",
+   "query": "mirrors in South Africa, at CfA and at CDS, by position and by name; Sesame by Gaia number",
+   "result": "no answer today, not for the control VW Hyi either"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "VizieR J/A+A/698/A321 (Wang and Takata 2025, table of candidates)",
+   "query": "position, 30 arcsec",
+   "result": "listed, matched to the Swift source 2SXPS J114358.8-690700; the columns for period and VSX name are empty. The text of the paper (arXiv:2504.10794) does not discuss the star"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "VSX (VizieR copy B/vsx)",
+   "query": "position, 60 arcsec",
+   "result": "none. Controls: SS Cyg and VW Hyi found"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "GCVS (B/gcvs), ASAS-SN variables (II/366), Ritter-Kolb (B/cb), Downes (V/123A)",
+   "query": "position, 15 arcsec, VizieR mirror",
+   "result": "none. Control: VW Hyi found in all four"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "ZTF periodic variables (J/ApJS/249/18)",
+   "query": "position",
+   "result": "none; the star is too far south for ZTF"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "X-ray catalogues",
+   "query": "position, 15 arcsec: eRASS1 (J/A+A/682/A34), Swift 2SXPS (IX/58), 4XMM-DR13 (IX/69), 2RXS (J/A+A/588/A103)",
+   "result": "1eRASS J114359.4-690703 at 4.2 arcsec, 2SXPS J114358.8-690700 at 1.0 arcsec; none in the other two"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "Gaia DR4",
+   "query": "source number",
+   "result": "classifier CV with 0.9998; no usable period; epoch photometry read"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "Catalogue of TESS periods of 2,544 cataclysmic variables (arXiv:2603.03539)",
+   "query": "text of version 3; address of the full table given there; VizieR; Zenodo",
+   "result": "the star is not named in the text. The full table could not be read (address gives an error, not on VizieR yet). The paper uses only two-minute light curves of proposed targets, and MAST holds no TESS time series for TIC 906852709 (control TIC 3034524: 14), so the star cannot be expected there"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "arXiv",
+   "query": "J114358, Gaia number, TIC number",
+   "result": "0. Recent papers on superhumps in TESS data (12 and 16 by abstract): none about this star by title"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "Zenodo",
+   "query": "exact phrases: Gaia number, TIC number, 2SXPS and 1eRASS names, J114358.7-690701",
+   "result": "0. Control: SS Cyg, two records"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "Zenodo, recent lists of cataclysmic variables and eclipsing pairs",
+   "query": "records 25457142, 25305464, 25157600, 25091968, 25340833, 25292580, 25013090, 25451082: tables searched by number and position",
+   "result": "not listed"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "Skydex main branch",
+   "query": "every position in 14,390 text files; Gaia and TIC number; open pull requests by Gaia number, J1143, superhump, dwarf nova",
+   "result": "none. Control: the dwarf nova Gaia DR4 5873531711922525568 found"
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "service": "Web search",
+   "query": "names; coordinates with dwarf nova, superhumps, vsnet, May 2023, January 2026",
+   "result": "nothing about this star"
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "service": "arXiv (all fields) and Zenodo",
+   "query": "2017fpa, AT2017fpa, ATLAS17ivx",
+   "result": "0 (control SS Cygni found in both)"
+  }
+ ],
+ "not_reached": [
+  {
+   "stars": [
+    "Gaia J0856-7423",
+    "AT 2022iwn",
+    "ZTF19actnsda"
+   ],
+   "services": [
+    "SIMBAD: Strasbourg, Harvard and the South African mirror gave no answer",
+    "ASAS-SN light curves",
+    "Full tables of arXiv 2603.03539 and 2607.08727 (see target lists)",
+    "Zenodo's search can miss names that stand only inside files"
+   ]
+  },
+  {
+   "stars": [
+    "ZTF20aavtfxl"
+   ],
+   "services": [
+    "SIMBAD by position (three mirrors silent; its name service does not know ZTF20aavtfxl, control SS Cyg found)",
+    "live Transient Name Server",
+    "ASAS-SN and ATLAS light curves"
+   ]
+  },
+  {
+   "stars": [
+    "J114358"
+   ],
+   "services": [
+    "SIMBAD",
+    "live VSX page",
+    "ASAS-SN photometry",
+    "Transient Name Server",
+    "the archives of vsnet and other observer networks themselves (web search only)",
+    "full table of arXiv:2603.03539"
+   ]
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "ZTF20aavtfxl",
+     "J114358",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"TESS\") AND (abs:\"superhump\" OR abs:\"superhumps\" OR abs:\"superoutburst\" OR abs:\"outburst\" OR abs:\"orbital period\" OR abs:\"orbital periods\") AND year:2025-2027",
+    "papers": 86
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "ZTF20aavtfxl",
+     "J114358",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"eclipsing\") AND year:2025-2027",
+    "papers": 78
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "ZTF20aavtfxl",
+     "J114358",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"period gap\" OR abs:\"period minimum\" OR abs:\"warm donor\" OR abs:\"evolved donor\") AND year:2025-2027",
+    "papers": 59
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "ZTF20aavtfxl",
+     "J114358",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "(citations(identifier:\"arXiv:2603.03539\") OR identifier:\"arXiv:2603.03539\")",
+    "papers": 9
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "(full:\"5216957931043790336\" OR full:\"TIC 804953196\" OR full:\"TIC804953196\" OR full:\"804953196\")",
+    "papers": 0
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "(full:\"J085649\" OR full:\"J085650\") AND database:astronomy",
+    "papers": 6
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "((full:\"J0856-7423\" OR full:\"J0857-7423\") OR (full:J085649* AND full:7423*) OR (full:J085650* AND full:7423*) OR (full:\"08 56 49\" AND full:\"74 23 12\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "(full:\"AT 2022iwn\" OR full:\"ATLAS22net\" OR full:\"SMSS J164932.75-890712.8\" OR full:\"5764660132090980480\" OR full:\"AT2022iwn\" OR full:\"2022iwn\")",
+    "papers": 1
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "(full:\"J164932\" OR full:\"J164933\" OR full:\"J164932.75\") AND database:astronomy",
+    "papers": 4
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "((full:\"J1649-8907\" OR full:\"J1650-8907\") OR (full:J164932* AND full:8907*) OR (full:J164933* AND full:8907*) OR (full:\"16 49 32\" AND full:\"89 07 12\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "(full:\"ZTF19actnsda\" OR full:\"2914491002348601216\" OR full:\"TIC 706667206\" OR full:\"TIC706667206\" OR full:\"706667206\" OR full:\"1eRASS J055323.3-250957\" OR full:\"0648-0069641\" OR full:\"GALEX J055323.1-250958\")",
+    "papers": 0
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "(full:\"J055323\" OR full:\"J055323.3\" OR full:\"J055323.1\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "stars": [
+     "Gaia J0856-7423",
+     "AT 2022iwn",
+     "ZTF19actnsda"
+    ],
+    "query": "((full:\"J0553-2509\" OR full:\"J0553-2510\") OR (full:J055323* AND full:2509*) OR (full:\"05 53 23\" AND full:\"25 09 58\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "stars": [
+     "ZTF20aavtfxl"
+    ],
+    "query": "(full:\"ZTF20aavtfxl\" OR full:\"ZTF J172958.54+693952.4\" OR full:\"DESI J262.4939+69.6646\")",
+    "papers": 0
+   },
+   {
+    "stars": [
+     "ZTF20aavtfxl"
+    ],
+    "query": "(full:\"J172958\" OR full:\"J172959\" OR full:\"J172958.54\") AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "stars": [
+     "ZTF20aavtfxl"
+    ],
+    "query": "((full:\"J1729+6939\" OR full:\"J1730+6940\") OR (full:J172958* AND full:6939*) OR (full:J172959* AND full:6939*) OR (full:\"17 29 58\" AND full:\"69 39 52\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "stars": [
+     "J114358"
+    ],
+    "query": "(full:\"5234187759307526912\" OR full:\"TIC 906852709\" OR full:\"TIC906852709\" OR full:\"906852709\" OR full:\"2SXPS J114358.8-690700\" OR full:\"1eRASS J114359.4-690703\" OR full:\"0208-0263509\" OR full:\"WDJ114358.73-690701.04\" OR full:\"J114358.8-690700\")",
+    "papers": 0
+   },
+   {
+    "stars": [
+     "J114358"
+    ],
+    "query": "(full:\"J114358\" OR full:\"J114359\" OR full:\"J114358.8\" OR full:\"J114359.4\" OR full:\"WDJ114358.73\") AND database:astronomy",
+    "papers": 10
+   },
+   {
+    "stars": [
+     "J114358"
+    ],
+    "query": "((full:\"J1143-6907\" OR full:\"J1144-6907\") OR (full:J114358* AND full:6907*) OR (full:J114359* AND full:6907*) OR (full:\"11 43 58\" AND full:\"69 07 01\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "stars": [
+     "ZTF20aavtfxl"
+    ],
+    "query": "full:\"AT 2017fpa\" OR full:\"AT2017fpa\" OR full:\"2017fpa\" OR full:\"ATLAS17ivx\"",
+    "papers": 1,
+    "note": "the alert itself: ATLAS Transient Discovery Report for 2017-07-22 (2017TNSTR.791....1T)"
+   }
+  ]
+ }
+}

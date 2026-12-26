@@ -1,0 +1,19 @@
+{
+ "objects": "M81 J095619.39+690234.3 (star 1, Nova M81 2024-12a?), M81 J095601.44+690416.4 (star 2), M81 J095512.32+685911.9 (star 3)",
+ "date": "2026-12-25",
+ "question": "Has anyone reported the earlier star or the infrared brightening of Nova M81 2024-12a, the fading of star 2 or the swings of star 3?",
+ "nasa_ads": {"date": "2026-12-25", "full_text_by_name": "none of the three names gives a paper; ATel 16961 is the discovery of the probable nova", "control": "found"},
+ "nova_lists": {"source": "rochesterastronomy.org, nova pages of 2024, 2025 and 2026, and its lists of all transients of 2000 to 2024", "result": "star 1: Nova M81 2024-12a? (= PNV J09561933+6902349), 27.225 December 2024, magnitude 20.5, Kamil Hornoch et al., ATel 16961, 0.7 arcsec from the star; no type and no later report. Stars 2 and 3: nothing within 10 arcsec. The telegram itself was not read"},
+ "simbad": {"server": "simbad.harvard.edu", "radius_arcsec": 10, "control": "M 81 found", "result": "none of the three stars has an entry. Nearest: star 1, gas cloud PSK 441 at 2.0 arcsec; star 2, gas cloud PSK 339 at 3.1 arcsec; star 3, SDSS J095512.45+685908.7 at 3.3 arcsec"},
+ "vizier": {"server": "vizier.cfa.harvard.edu", "radius_arcsec": 3, "control": "180 arcsec around the centre of M81 gives rows in every list named here",
+  "star 1": "Spitzer lists J/ApJ/715/1094 and J/ApJS/219/42; arXiv:2504.01232 (J/A+A/709/A218): machine class Wolf-Rayet, 0.69; gas cloud 441 of J/AJ/126/1286",
+  "star 2": "J/AJ/109/1055 object 50565, V 19.17 in 1981; the same Spitzer lists; J/A+A/709/A218: Wolf-Rayet, 0.83; gas cloud 339 of J/AJ/126/1286; SDSS spectrum of the knot in J/A+A/623/A5",
+  "star 3": "J/ApJS/219/42; J/A+A/709/A218: yellow supergiant, 0.78; Gaia DR3 classifier (I/358): AGN, 0.90",
+  "not found": "VSX (copy at VizieR), Chandra Source Catalog 2.1, J/ApJ/735/26 (Chandra sources of M81): none of the three"},
+ "gaia_dr4": {"star 1": "no source within 2.9 arcsec", "star 2": "1070470849923224320: variable, class AGN 0.99945, quasar candidate with redshift 1.31; parallax -0.59 +- 0.57 mas, proper motion -0.26 +- 0.31 and -0.08 +- 0.43 mas/yr", "star 3": "1070468616540275328: variable, class AGN 0.99994, quasar candidate with redshift 0.88; parallax -0.48 +- 0.35 mas, proper motion -0.16 +- 0.18 and 0.08 +- 0.20 mas/yr"},
+ "papers_read": {"arXiv:1811.06559 (luminous and variable stars in NGC 2403 and M81)": "none of the three in its table of M81 members; I1 is another star, 34 arcsec from star 3", "arXiv:1001.3681 and arXiv:1407.7530 (dust-hidden stars with Spitzer)": "star 1 is in the point source catalogues but not in the lists of extreme stars or of candidates"},
+ "arxiv_search": "M81 with luminous variables, nova (since December 2024), massive stars (since 2019), infrared transient, failed supernova: nothing on the three",
+ "images": "MAST: no Hubble broad-band image of star 1 after April 2010 or of star 2 after April 2010; no JWST image covers any of the three",
+ "skydex": {"copy": "25 December 2026, 6.3 million positions", "control": "TYC 7662-1647-1 found", "result": "no entry within 4 arcsec of any of the three"},
+ "not_checked": "the text of ATel 16961; LBT light curves of M81 (not public); the Transient Name Server was not asked"
+}

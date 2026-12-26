@@ -1,0 +1,16 @@
+arch_id,architecture,incremental_cost_millions,det24h_20m_pct,det24h_50m_pct,det24h_100m_pct,mean_miss24h_20_100m_pct,mean_miss12h_20_100m_pct
+rubin_neosurveyor,3. + NASA NEO Surveyor (4.5d cad),0.0,19.62,26.51,46.84,69.01,67.81
+ground_rubin,2. Ground + Rubin LSST (Night+Twil),0.0,0.49,6.21,12.64,93.55,93.14
+ground_baseline,1. Ground Baseline (ATLAS+ZTF+PS+CSS),0.0,0.0,0.06,2.34,99.2,99.2
+plus_heo3_gpu,6a. + HEO/DRO 3-Sat GPU-Radon Swarm,60.0,26.34,30.45,49.5,64.57,54.36
+plus_heo6_gpu,6b. + HEO/DRO 6-Sat GPU-Radon Swarm,110.0,29.91,32.63,51.04,62.14,46.05
+plus_l1_opt_single,5a. + L1 0.5m Opt Look-Back 135-180 (V=23.5),180.0,42.41,44.55,56.68,52.12,12.08
+plus_l1_opt_gpu,5b. + L1 0.5m Opt Look-Back 135-180 (GPU 24.5),200.0,42.21,44.44,56.79,52.19,11.5
+plus_l1_opt_baffle60,5c. + L1 0.5m Uncooled Wide-Baffle 60-180 (GPU),240.0,75.18,75.18,75.95,24.56,0.03
+pair_l1gpu_heo6,Pair: L1 Opt GPU + HEO-6 GPU Swarm,310.0,45.64,46.84,58.19,49.78,10.67
+plus_neomir,4. + ESA NEOMIR (L1 Cryo-IR >=20d),550.0,95.42,98.2,100.0,2.13,0.1
+plus_venus3_gpu,7. + 0.72 AU Venus 3-Sat Constell.,550.0,32.86,58.99,90.48,39.22,38.51
+pair_heo6_venus3,Pair: HEO-6 GPU + Venus-3 Constell.,660.0,41.55,62.42,91.16,34.96,25.48
+pair_neomir_l1gpu,Pair: NEOMIR + L1 Opt GPU,750.0,95.45,98.23,100.0,2.11,0.0
+pair_l1gpu_venus3,Pair: L1 Opt GPU + Venus-3 Constell.,750.0,51.1,68.46,92.11,29.44,6.08
+pair_neomir_venus3,Pair: NEOMIR + Venus-3 Constell.,1100.0,96.28,99.11,100.0,1.54,0.08

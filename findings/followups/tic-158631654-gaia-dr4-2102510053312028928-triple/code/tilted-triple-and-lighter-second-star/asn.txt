@@ -1,0 +1,6 @@
+V depth/TESS 1.022 +- 0.064, change per year 0.0083 +- 0.0091, scatter 0.0124, in eclipse 131, cut 9, days -306..1429
+    camera bb 995 change per year 0.0083 +- 0.0091, in eclipse 131
+g depth/TESS 0.864 +- 0.028, change per year 0.0068 +- 0.0092, scatter 0.0305, in eclipse 416, cut 54, days 1020..4395
+    camera bB 739 change per year 0.0708 +- 0.0243, in eclipse 101
+    camera br 1962 change per year 0.0327 +- 0.0080, in eclipse 226
+    camera cB 760 change per year 0.0091 +- 0.3717, in eclipse 89

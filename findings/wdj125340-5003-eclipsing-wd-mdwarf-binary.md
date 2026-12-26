@@ -2,7 +2,7 @@
 id: wdj125340-5003-eclipsing-wd-mdwarf-binary
 name: Eclipsing 4.28-hour post-common-envelope WD+M-dwarf binary TIC 168168120
 short_description: A nearby white dwarf vanishes for five minutes every four hours behind a cool red-dwarf companion.
-claim: Six sectors of NASA TESS photometry (S11–S101), blind Gaia DR4 period recovery (36.3σ reflection wave plus the 2018-03-28 eclipse), and SkyMapper DR4 (2018-02-13 multi-band ingress) confirm WDJ125340.20-500311.25 (TIC 168168120, 262.0 ± 4.7 pc) as an eclipsing post-common-envelope white-dwarf + M-dwarf binary with P = 0.178356889 ± 0.000000010 d (4.2806 h) and 8.99-minute total primary eclipses. A marginal (+2.7σ) quadratic O–C curvature hints at orbital period drift requiring sub-second timing follow-up.
+claim: Six sectors of NASA TESS photometry (S11–S101), blind Gaia DR4 period recovery (36.3σ reflection wave plus the 2018-03-28 eclipse), and SkyMapper DR4 (2018-02-13 multi-band ingress) confirm WDJ125340.20-500311.25 (TIC 168168120, 262.0 ± 4.7 pc) as an eclipsing post-common-envelope white-dwarf + M-dwarf binary with P = 0.178356889 ± 0.000000010 d (4.2806 h) and 8.99-minute total primary eclipses; Gaia DR4's classifier table lists the same period without eclipse times. A marginal (+2.7σ) quadratic O–C curvature hints at orbital period drift requiring sub-second timing follow-up.
 claim_type: new discovery
 status: candidate
 kind: eclipsing-binary
@@ -142,20 +142,21 @@ known_check:
   sources: NASA ADS, SIMBAD, VizieR, VSX, TESS EB Catalog, Gaia DR4, Gaia DR3 NSS, TNS, HEASARC, eRASS1, Skydex
   result: |
     Cataloged only as a static WD+MS candidate in Gentile Fusillo et al. (2021) and Rebassa-Mansergas
-    et al. (2025), and flagged in Gaia DR4 (2026-12-15) only as an unperiodized VARIABLE/ECL candidate
-    (prob = 0.584, no vari_eclipsing_binary or NSS orbit solution), with zero prior orbital-period,
-    eclipse-ephemeris, VSX, TESS EB, X-ray, or Skydex reports. Known sibling TIC 53206761 (Cavalier+2026)
+    et al. (2025). Gaia DR4 classes it as an eclipsing-binary candidate (prob = 0.584), and its table
+    vari_classifier_feature lists this period (5.60673 per day, 0.178357 d), without eclipse times and with
+    no vari_eclipsing_binary or NSS orbit solution. We found no earlier eclipse ephemeris and no VSX,
+    TESS EB, X-ray, or Skydex report. Known sibling TIC 53206761 (Cavalier+2026)
     was verified and excluded. See findings/code/wdj125340-5003-eclipsing-wd-mdwarf-binary/searches.json.
 reported_to: not yet
 ---
 
 ## Plain-language summary
 
-A compact white dwarf `262 pc` away vanishes completely behind an M-dwarf companion for nearly five minutes every `4.28` hours across four independent surveys. Eclipsing detached post-common-envelope binaries provide model-independent masses, radii, and tests of binary angular-momentum loss.
+A compact white dwarf `262 pc` away vanishes completely behind an M-dwarf companion for nearly five minutes every `4.28` hours in TESS; Gaia ([strip by strip](https://skydex.org/wdj125340-5003-eclipsing-wd-mdwarf-binary#followup-gaia-ccd-egress)) and SkyMapper each caught one partial fade. Eclipsing detached post-common-envelope binaries provide model-independent masses, radii, and tests of binary angular-momentum loss.
 
 ## Introduction
 
-White-dwarf + M-dwarf catalogs (Gentile Fusillo et al. 2021; Rebassa-Mansergas et al. 2025) listed `WDJ125340.20-500311.25` (`TIC 168168120`) as an unresolved pair with no published orbital period, and Gaia DR4 flags it only as an unperiodized `VARIABLE/ECL` candidate (`prob = 0.584`). Deep total eclipses turn it into a rare detached post-common-envelope calibrator.
+White-dwarf + M-dwarf catalogs (Gentile Fusillo et al. 2021; Rebassa-Mansergas et al. 2025) listed `WDJ125340.20-500311.25` (`TIC 168168120`) as an unresolved pair without an orbital period. Gaia DR4 classes it as an eclipsing-binary candidate (`prob = 0.584`) and its classifier table lists this period (`0.178357 d`), without eclipse times. Deep total eclipses turn it into a rare detached post-common-envelope calibrator.
 
 ## Methods
 

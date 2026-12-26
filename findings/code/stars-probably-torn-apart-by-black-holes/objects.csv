@@ -1,0 +1,5 @@
+object,ra_deg,dec_deg,redshift,redshift_kind,status,what_flared,instruments,first_report
+AT 2022czy,185.50471,16.99556,0.109,spectrum (TNS),confirmed tidal disruption event; second flare new here,"visible and ultraviolet light May to July 2024; X-rays gone between 12 and 26 May 2024","ATLAS; Catalina; Swift; NICER; VLASS","ATLAS22gtw, 22 February 2022 (TNS)"
+AT 2022jai,141.55134,4.83106,0.1868,spectrum (SDSS-V DR20),candidate,"visible light April to June 2022; soft X-rays December 2022; infrared","ZTF; XMM-Newton; WISE","ZTF22aaillsm, 28 April 2022 (TNS, no class)"
+2MASX J13042654-2027357,196.11075,-20.45999,0.0534,spectrum (published redshift surveys),candidate,"visible light January 2012 to June 2013; X-rays January 2013; infrared January 2014 and July 2015","Pan-STARRS; WISE; XMM-Newton","X-ray source XMMSL3 J130426.7-202732 (XMM-Newton slew catalogue)"
+WISEA J061745.68-581822.6,94.44037,-58.30630,0.073,photometric (+- 0.008),candidate,"infrared from October 2022; X-rays August 2023","WISE; XMM-Newton","X-ray source XMMSL3 J061745.7-581823 (XMM-Newton slew catalogue)"

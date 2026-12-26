@@ -1,0 +1,118 @@
+{
+ "objects": "Gaia DR3 2005611845916644480; ZTF J200905.57+361313.8; ZTF J193719.08+172522.4; ZTF J220228.46+542411.0; ZTF J193906.01+274047.3",
+ "date": "2026-12-23",
+ "question": "Has anyone reported that the orbits of these binaries are oval or turning (apsidal motion)?",
+ "answer": "No report found. All five were known as eclipsing binaries.",
+ "searches": [
+  {
+   "service": "VSX (VizieR B/vsx, version of 2026-10-18)",
+   "query": "5 arcsec at the five positions",
+   "result": "all five listed as eclipsing (E or EA); no remark on an oval or turning orbit; period of Gaia DR3 2005611845916644480 given as 8.3544 d"
+  },
+  {
+   "service": "VizieR J/ApJS/249/18, ZTF catalogue of periodic variables",
+   "query": "5 arcsec",
+   "result": "four in the main table as EA with the period used here; ZTFJ220124.34+543246.0 (= Gaia DR3 2005611845916644480) in the table of suspected variables, 1.0445 d"
+  },
+  {
+   "service": "VizieR I/358/veb, Gaia DR3 eclipsing binaries",
+   "query": "5 arcsec",
+   "result": "four listed; ZTF J220228.46+542411.0 not"
+  },
+  {
+   "service": "Gaia DR4 vari_eclipsing_binary (public files)",
+   "query": "by source id",
+   "result": "all five; periods 2.08857, 1.88935, 1.83725, 2.18328, 2.31444 d"
+  },
+  {
+   "service": "VizieR J/AJ/156/241, ATLAS variable stars",
+   "query": "5 arcsec",
+   "result": "ZTF J220228.46+542411.0 as dubious, 2.18336 d; the entry 4.1 arcsec from ZTF J200905.57+361313.8 is its brighter neighbour"
+  },
+  {
+   "service": "VizieR J/ApJ/932/118, anomalies in the ZTF catalogue",
+   "query": "3 arcsec",
+   "result": "ranking of all ZTF catalogue stars; no remark on the orbit"
+  },
+  {
+   "service": "VizieR J/MNRAS/378/179, eccentric binaries",
+   "query": "10 arcsec",
+   "result": "none; control BW Aqr found"
+  },
+  {
+   "service": "VizieR J/ApJS/235/41, Galactic eccentric binaries",
+   "query": "10 arcsec",
+   "result": "none; control OT And found"
+  },
+  {
+   "service": "VizieR J/A+A/619/A85, 54 eccentric binaries",
+   "query": "10 arcsec",
+   "result": "none; control V1137 Cas found"
+  },
+  {
+   "service": "VizieR J/ApJS/279/50, TESS Ten Thousand Catalog",
+   "query": "15 arcsec",
+   "result": "none; control TIC 8636 found"
+  },
+  {
+   "service": "VizieR J/ApJS/258/16, J/A+A/652/A120, J/ApJ/912/123, J/MNRAS/517/2190, J/A+A/682/A164",
+   "query": "5 arcsec",
+   "result": "none"
+  },
+  {
+   "service": "VizieR, all catalogues",
+   "query": "3 arcsec at the five positions",
+   "result": "general catalogues only besides those above; no list of oval or turning orbits"
+  },
+  {
+   "service": "SIMBAD (mirror)",
+   "query": "4 arcsec",
+   "result": "all five EB*; papers: 2020ApJS..249...18C, 2022ApJ...932..118C, 2023A&A...674A..16M; control R CrB found"
+  },
+  {
+   "service": "NASA ADS full text",
+   "query": "names and positions of the five",
+   "result": "0 papers; control Gaia BH1 found"
+  },
+  {
+   "service": "NASA ADS abstracts",
+   "query": "apsidal motion and eclipsing binaries with ZTF, TESS or Gaia, 2020-2027",
+   "result": "65 papers, all titles read: single known stars or other samples"
+  },
+  {
+   "service": "NASA ADS abstracts",
+   "query": "eclipse depth or timing and eccentric eclipsing binaries, 2018-2027",
+   "result": "74 papers, all titles read: none about these stars"
+  },
+  {
+   "service": "arXiv",
+   "query": "the five names; apsidal motion with ZTF, TESS, Gaia or surveys; eccentric eclipsing binaries",
+   "result": "0 for the names; 56 titles read, none a list that holds these stars"
+  },
+  {
+   "service": "Zenodo",
+   "query": "the five names, their TIC numbers; apsidal motion and ZTF",
+   "result": "0 for the names; 25171139 (17 binaries) searched for the Gaia numbers: none"
+  },
+  {
+   "service": "Zenodo tables 25292580, 25013090, 25451082",
+   "query": "positions",
+   "result": "none"
+  },
+  {
+   "service": "Web search",
+   "query": "the five names",
+   "result": "nothing"
+  },
+  {
+   "service": "Yearly lists of transients 2000 to 2026 (Rochester)",
+   "query": "60 arcsec",
+   "result": "none; controls SN 2023ixf and AT 2019ejn found"
+  },
+  {
+   "service": "Skydex",
+   "query": "60 arcsec, all text files",
+   "result": "none; control TIC 272824008 found"
+  }
+ ]
+}

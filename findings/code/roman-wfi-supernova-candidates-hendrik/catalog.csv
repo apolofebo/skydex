@@ -1,0 +1,10 @@
+object,ra_deg,dec_deg,programme,change,reading,note,caveat
+Roman J173514.8+733304,263.81188,73.55126,1084,F087 0.70 (12-06) to 1.98 (12-22) uJy,supernova candidate,0.9 arcsec from the nucleus of an edge-on galaxy (photometric z 0.32 +- 0.07),one night after the rise
+Roman J173059.0+725600,262.74597,72.9335,1084,F087 0.29 (10-14) to 0.69 (12-22) uJy,supernova candidate,0.5 arcsec from the nucleus of a round galaxy; rises over three epochs,F158 blended with the nucleus
+Roman J173819.0+725017,264.57927,72.83816,1084,F087 0.14 (12-06) to 0.57 (12-22) uJy,supernova or nuclear flare candidate,0.1-0.25 arcsec from the brightest point of a faint galaxy,nuclear flare not excluded
+Roman J174311.7+730446,265.799,73.07956,1084,F087 0.11 (12-06) to 0.26 (12-22) uJy,supernova candidate,steady rise in F158 since November; host barely visible,two exposures per filter on 22 December
+Roman J173836.1+723739,264.6508,72.62773,1084,F087 1.04 (12-06) to 0.82 (12-22) uJy,fading supernova candidate,0.55 arcsec from the nucleus,maximum not observed
+Roman J175048.3+645114,267.70163,64.85411,1042,F062 0.73 (10-27) to 1.39 (12-23) uJy,supernova candidate,in the arm of a spiral galaxy; rises over two epochs,two exposures per epoch
+Roman J175251.7+645329,268.21555,64.89159,1042,F062 0.24 (12-17) to 0.39 (12-23) uJy,very young supernova candidate,"constant to 17 December, brighter on 23 December",one epoch after the rise; F062 is noisier on 1 and 15 November
+Roman J175412.4+644913,268.55186,64.82051,1042,F062 0.10 (12-06) to 0.27 (12-23) uJy,supernova candidate,very faint host; brighter on 17 and 23 December,F184 shows no clear change; roll angle changed between 6 and 17 December
+Roman J175416.3+644802,268.56828,64.80061,1042,F062 1.64 (11-01) to 0.68 (12-23) uJy,fading supernova candidate,next to a galaxy; fades and turns redder,the rise came before the first epoch

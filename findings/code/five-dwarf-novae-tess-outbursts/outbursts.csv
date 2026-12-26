@@ -1,0 +1,49 @@
+star,outburst,date,mjd,telescope,band,magnitude,error,source
+Gaia J0856-7423,1,2014-08-25,56894.2556,Gaia,G,17.17,0.01,Gaia DR4 epoch photometry
+Gaia J0856-7423,2,2015-04-07,57119.9268,Gaia,G,17.24,0.01,Gaia DR4 epoch photometry
+Gaia J0856-7423,3,2015-11-22,57348.1247,Gaia,G,17.62,0.01,Gaia DR4 epoch photometry
+Gaia J0856-7423,4,2017-05-04,57877.5759,Gaia,G,16.92,0.01,Gaia DR4 epoch photometry
+Gaia J0856-7423,5,2018-11-19,58441.2764,Gaia,G,17.51,0.01,Gaia DR4 epoch photometry
+Gaia J0856-7423,6,2019-04-02,58575.9,TESS,T,16.8,0.2,TESS sector 10
+Gaia J0856-7423,7,2019-07-03,58667.4818,Gaia,G,16.71,0.01,Gaia DR4 epoch photometry
+Gaia J0856-7423,8,2023-04-08,60042.3,TESS,T,17.4,0.1,TESS sector 64
+Gaia J0856-7423,9,2023-06-06,60101.3,TESS,T,17.2,0.2,TESS sector 66
+Gaia J0856-7423,10,2025-06-24,60850.6,TESS,T,16.8,0.2,TESS sector 93: long outburst with superhumps; began 2025-06-23 17:31 TDB
+ZTF20aavtfxl,1,2017-07-21,57955.389,ATLAS,unknown,18.3,,"alert AT 2017fpa (ATLAS17ivx): reported value, not measured here; length unknown"
+ZTF20aavtfxl,2,2018-11-21,58443.1188,ZTF,r,17.32,0.02,ZTF images; seen again 2018-12-05 at g 18.61: long outburst
+ZTF20aavtfxl,3,2020-04-23,58962.01,TESS,,,,beginning (half way up); first light 2020-04-22; TESS sector 24: long outburst with superhumps
+ZTF20aavtfxl,3,2020-04-24,58963.3863,ZTF,g,17.31,0.01,"ZTF images on 16 nights, brightest one"
+ZTF20aavtfxl,4,2021-03-24,59297.3264,ZTF,g,19.00,0.12,ZTF images of one night: short outburst
+ZTF20aavtfxl,5,2021-04-04,59308.4038,ZTF,g,17.81,0.02,"ZTF images on 12 nights from 2021-04-02, brightest one: long outburst"
+ZTF20aavtfxl,6,2022-02-19,59629.14,TESS,,,,beginning (half way up); first light 2022-02-18; TESS sector 48: short outburst
+ZTF20aavtfxl,6,2022-02-19,59629.4483,ZTF,g,17.45,0.03,"ZTF images on two nights, brightest one"
+ZTF20aavtfxl,7,2023-03-17,60020.5059,ZTF,g,18.77,0.03,ZTF images of one night: length unknown
+ZTF20aavtfxl,8,2024-04-20,60420.12,TESS,,,,beginning (half way up); first light 2024-04-19; TESS sectors 77 and 78: long outburst with superhumps
+ZTF20aavtfxl,8,2024-04-21,60421.4751,ZTF,g,17.42,0.01,"ZTF images on four nights, brightest one"
+ZTF20aavtfxl,9,2025-01-18,60693.5309,ZTF,g,18.45,0.04,ZTF images of one night: short outburst
+J114358,1,2014-11-27,56988.7551,Gaia,G,15.12,0.01,Gaia DR4 epoch photometry (second pass 1.8 h later: 15.26)
+J114358,2,2015-08-18,57252.3884,Gaia,BP,15.29,0.01,"Gaia DR4 epoch photometry, one pass without G value (RP 14.95); on-board detector: G about 15.2"
+J114358,3,2019-05-11,58614.09,TESS,T,15.6,0.15,beginning (a tenth of the top); TESS sector 11: about 3 days
+J114358,4,2023-05-16,60080.39,TESS,T,15.0,0.15,"beginning (a tenth of the top); TESS sector 65: long outburst with superhumps, 14.5 days"
+J114358,5,2026-01-05,61045.64,TESS,T,15.3,0.15,"first image, already fading; TESS sector 99: long outburst with superhumps, ended between 15 and 22 January 2026"
+AT 2022iwn,1,2015-05-05,57147.4829,Gaia,G,18.29,0.01,Gaia DR4 epoch photometry
+AT 2022iwn,2,2015-12-13,57369.5580,Gaia,G,17.32,0.01,Gaia DR4 epoch photometry
+AT 2022iwn,3,2016-12-06,57728.6717,Gaia,G,17.67,0.01,Gaia DR4 epoch photometry
+AT 2022iwn,4,2018-04-10,58218.4491,Gaia,G,18.27,0.01,Gaia DR4 epoch photometry
+AT 2022iwn,5,2018-11-21,58443.0371,Gaia,G,18.55,0.10,Gaia DR4 epoch photometry
+AT 2022iwn,6,2019-04-18,58591.4960,SkyMapper,i,17.72,0.02,SkyMapper DR4
+AT 2022iwn,6,2019-04-18,58591.4974,SkyMapper,z,17.78,0.02,SkyMapper DR4
+AT 2022iwn,6,2019-04-22,58595.9226,Gaia,G,18.27,0.01,Gaia DR4 epoch photometry
+AT 2022iwn,7,2020-07-05,59035.8,TESS,T,18.1,0.2,TESS sector 27: end of a long outburst; already bright in the first image and gone by 2020-07-10
+AT 2022iwn,8,2022-04-28,59697.916,ATLAS,unknown,18.8,,discovery report of AT 2022iwn
+AT 2022iwn,9,2023-06-04,60099.3,TESS,T,17.5,0.2,TESS sector 66
+ZTF19actnsda,1,2017-01-10,57763.3443,Gaia,G,17.35,0.01,Gaia DR4 epoch photometry (second pass 1.8 h later: 17.59)
+ZTF19actnsda,2,2019-11-18,58805.4844,ZTF,g,16.27,0.02,ZTF light curve; Gaia at G 20.19 a week later (2019-11-25) may be the tail
+ZTF19actnsda,3,2020-12-06,59189.12,TESS,T,16.7,0.2,TESS sector 32
+ZTF19actnsda,3,2020-12-10,59193.3342,ZTF,g,18.25,0.04,ZTF light curve
+ZTF19actnsda,3,2020-12-11,59194.3561,ZTF,r,19.05,0.08,ZTF light curve
+ZTF19actnsda,4,2022-12-23,59936.2932,ZTF,r,17.92,0.03,ZTF light curve
+ZTF19actnsda,4,2022-12-23,59936.3345,ZTF,g,18.20,0.04,ZTF light curve
+ZTF19actnsda,5,2024-03-19,60388.1488,ZTF,g,16.86,0.02,ZTF light curve
+ZTF19actnsda,5,2024-03-19,60388.1717,ZTF,r,17.16,0.02,ZTF light curve
+ZTF19actnsda,6,2026-10-19,61332.9,TESS,T,16.8,0.2,TESS sector 109

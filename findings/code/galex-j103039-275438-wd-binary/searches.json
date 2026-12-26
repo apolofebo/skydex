@@ -1,7 +1,7 @@
 {
   "id": "galex-j103039-275438-wd-binary",
   "decision": "CATALOGUE-BATCH",
-  "novelty_status": "KEEP-NEW-MEASUREMENT (first published period; TESS+ZTF variability & spectroscopy already in Kosakowski+2023 Table A2)",
+  "novelty_status": "Confirmation (period listed in Gaia DR4 vari_classifier_feature and on Skydex since 19 December 2026; TESS+ZTF variability & spectroscopy already in Kosakowski+2023 Table A2)",
   "date": "2026-12-18",
   "identifiers": [
     "GALEX J103039.6-275438",
@@ -22,7 +22,17 @@
       "detail": "Table A2: Flag=a,b (TESS high-cadence + ZTF periodic photometric variability), pure-H Teff=32,020±800 K, log g=7.75±0.16, G=18.31, BP-RP=-0.04±0.02, plx=1.31±0.18 mas, spectrum at Zenodo doi:10.5281/zenodo.7849976; NOT in orbit_table (no period published)."
     },
     {
-      "source": "Gaia DR4 TAP (vari_*/NSS)",
+      "source": "Gaia DR4 TAP (vari_classifier_feature)",
+      "result": "HIT",
+      "detail": "ls_frequency=5.987718 per day (0.1670085 d), log10 FAP=-41.6; unvetted input of the automatic classifier, without comment."
+    },
+    {
+      "source": "Skydex white-dwarf-periodic-candidates-gaia-dr4-ztf-tess (follow-up fainter-batch-g18-19)",
+      "result": "HIT",
+      "detail": "0.167009 d from Gaia DR4 and ZTF, 19 December 2026, listed before this entry."
+    },
+    {
+      "source": "Gaia DR4 TAP (other vari_* tables and NSS)",
       "result": "NO_PERIOD",
       "detail": "VARIABLE, best_class=ECL (prob=0.9180, prob_ell=0.0203, prob_wd=0.0027, score=0.99988); absent from vari_short_timescale, vari_eclipsing_binary, vari_compact_companion, and nss_two_body_orbit."
     },
@@ -69,5 +79,5 @@
       "detail": "Public spectrum not inspected for emission lines, TiO bands, or RV shifts."
     }
   ],
-  "notes": "SIMBAD local audit recorded 2 bibcodes (>=1 is Kosakowski+2023). First published period of a known TESS+ZTF variable."
+  "notes": "SIMBAD local audit recorded 2 bibcodes (>=1 is Kosakowski+2023). The TESS detection of the period is new."
 }

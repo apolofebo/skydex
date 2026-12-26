@@ -1,0 +1,3 @@
+file,name,provider,ra,dec,scale,url,sha256,asset
+TIC401855239-core-decaps.jpg,TIC401855239-core,decaps,136.141945,-49.246789,0.625,https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDECaPS%2FDR2%2Fcolor&width=640&height=640&fov=0.1111111111111111&projection=TAN&coordsys=icrs&ra=136.141945&dec=-49.246789&format=jpg,667b1fc67659e3dd15066fff316294ae44a533a8b590821eb9a3d131a953efb7,sky
+TIC401855239-core-2mass.jpg,TIC401855239-core,2mass,136.141945,-49.246789,0.625,https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2F2MASS%2Fcolor&width=640&height=640&fov=0.1111111111111111&projection=TAN&coordsys=icrs&ra=136.141945&dec=-49.246789&format=jpg,f66b566febd5a61244933179778c406833949e3fa30dff3638590d948c8329bb,infrared

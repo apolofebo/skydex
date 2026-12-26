@@ -1,0 +1,2 @@
+start,end,points,main,main_err,side,side_err,mirror,mirror_err,far,far_err,side_over_main,ratio_err,main_without_mirrors,side_without_mirrors,highest_wave_455_to_470
+2022.0,2022.07,3384,0.1904,0.0009,0.0669,0.0008,0.0268,0.0008,0.0008,0.0006,0.351,0.005,0.1927,0.0686,0.002

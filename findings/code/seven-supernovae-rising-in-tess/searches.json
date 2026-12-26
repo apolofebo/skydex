@@ -1,0 +1,38 @@
+{
+ "objects": "AT 2026vfv, SN 2026icy, AT 2026ymf, SN 2019fmb, AT 2018jgq, AT 2020tgp, SN 2024ox",
+ "date": "2026-12-25",
+ "question": "Has anyone published the early rise of these supernovae in TESS, or a class for the four without one?",
+ "nasa_ads": {
+  "date": "2026-12-25",
+  "queries": [
+   {"query": "(full:\"AT 2026vfv\" OR full:\"AT2026vfv\" OR full:\"SN 2026vfv\" OR full:\"SN2026vfv\" OR full:\"2026vfv\" OR full:\"GOTO26gwx\")", "papers": 1, "which": "2026TNSTR2980....1O"},
+   {"query": "(full:\"SN 2026icy\" OR full:\"SN2026icy\" OR full:\"AT 2026icy\" OR full:\"2026icy\" OR full:\"ATLAS26drb\")", "papers": 3, "which": "2026TNSTR1398....1T, 2026TNSAN..94....1S, 2026TNSCR1558....1S (POISE classification)"},
+   {"query": "(full:\"AT 2026ymf\" OR full:\"AT2026ymf\" OR full:\"SN 2026ymf\" OR full:\"SN2026ymf\" OR full:\"2026ymf\" OR full:\"ATLAS26jth\")", "papers": 1, "which": "2026TNSTR3241....1T"},
+   {"query": "(full:\"SN 2019fmb\" OR full:\"SN2019fmb\" OR full:\"2019fmb\" OR full:\"ZTF19aavyvbn\" OR full:\"PS19ahl\" OR full:\"ATLAS19bbhu\")", "papers": 4, "which": "2021ApJ...907...99S, 2024A&A...686A.231R, 2019TNSTR.796....1C, 2020TNSCR.603....1G"},
+   {"query": "the same names AND full:TESS", "papers": 0},
+   {"query": "(full:\"AT 2018jgq\" OR full:\"AT2018jgq\" OR full:\"SN 2018jgq\" OR full:\"2018jgq\" OR full:\"Gaia18dzi\")", "papers": 1, "which": "2018TNSTR1847....1D"},
+   {"query": "(full:\"AT 2020tgp\" OR full:\"AT2020tgp\" OR full:\"SN 2020tgp\" OR full:\"2020tgp\" OR full:\"Gaia20enl\" OR full:\"J020623.28-584206.4\")", "papers": 1, "which": "2020TNSTR2804....1P"},
+   {"query": "(full:\"SN 2024ox\" OR full:\"SN2024ox\" OR full:\"AT 2024ox\" OR full:\"2024ox\" OR full:\"ZTF24aaartcf\" OR full:\"ATLAS24azx\")", "papers": 3, "which": "2024TNSTR..50....1F, 2024TNSAN..91....1W, 2024TNSCR.936....1W"},
+   {"query": "(full:\"ESO 354-G022\" OR full:\"ESO 354-G22\" OR full:\"ESO 354-22\" OR full:\"AM 0154-353\")", "papers": 0},
+   {"query": "abs:TESS AND (title:supernova OR title:supernovae) AND (abs:\"early light curve\" OR abs:\"early light curves\" OR abs:\"shock cooling\" OR abs:\"shock breakout\" OR abs:\"first light\" OR abs:\"early-time\") AND year:2019-2027", "papers": 20},
+   {"query": "full:\"DNTTM-SN1\"", "papers": 1, "which": "2018TNSTR1847....1D"},
+   {"query": "(full:\"PS24abr\" OR full:\"SN 2024ox\" OR full:\"SN2024ox\")", "papers": 2, "which": "2024TNSAN..91....1W, 2024TNSCR.936....1W"},
+   {"query": "(full:\"ESO 139-G025\" OR full:\"ESO 139-G25\") with the names of SN 2026icy", "papers": 3, "which": "the three above"},
+   {"query": "(full:\"MCG +09-20-180\" OR full:\"MCG +09-28-017\" OR full:\"J07170471-6837420\" OR full:\"J02062365-5841589\")", "papers": 1, "which": "2018ATel12256....1D, Possible Supernova in IRAS 07171-6832 (= AT 2018jgq); title and first lines seen, full text not read"},
+   {"query": "full:\"4373465352415301632\"", "papers": 19, "which": "control: Gaia BH1 is found"}
+  ]
+ },
+ "searches": [
+  {"service": "Transient Name Server", "query": "stored lists, December 2026", "result": "AT 2026vfv, AT 2026ymf, AT 2018jgq, AT 2020tgp without a class; SN 2019fmb Type IIn"},
+  {"service": "Latest Supernovae lists (Rochester)", "query": "names, 25 December 2026", "result": "SN 2026icy Ic, SN 2019fmb IIn, SN 2024ox Ia-02cx; the other four of unknown type"},
+  {"service": "TESS transients pages at MIT", "query": "tess.mit.edu/public/tesstransients/light_curves, 25 December 2026", "result": "automatic light curves of AT 2018jgq (sector 5), AT 2020tgp (sector 29) and SN 2024ox (sectors 73 and 74), with the same rises as ours; none of SN 2019fmb. The pages end at sector 92, before the three supernovae of 2026"},
+  {"service": "Papers on early supernova light in TESS", "query": "tables of arXiv:2010.06596 (20 supernovae), arXiv:1904.02171 (24) and arXiv:2307.11815 (307)", "result": "AT 2026vfv, AT 2026ymf, SN 2019fmb, AT 2018jgq and AT 2020tgp not listed; SN 2024ox not listed in arXiv:2307.11815 and younger than all three; SN 2026icy not looked up, younger than all three"},
+  {"service": "Papers on SN 2019fmb", "query": "arXiv:2010.11196, arXiv:2403.10398, arXiv:2411.07287", "result": "none mentions TESS data of it"},
+  {"service": "arXiv", "query": "titles and abstracts: 2026icy, ATLAS26drb, 2024ox", "result": "none. Control: 2023ixf is found"},
+  {"service": "ESO archive", "query": "positions of AT 2026vfv and SN 2026icy", "result": "AT 2026vfv: no exposure. SN 2026icy: one spectrum of 6 May 2026, not public until 6 May 2027"},
+  {"service": "NED", "query": "hosts, 25 December 2026", "result": "measured redshifts for the hosts of SN 2026icy, AT 2026ymf and SN 2019fmb; photometric ones for those of AT 2018jgq and AT 2020tgp; none for that of SN 2024ox"},
+  {"service": "Host redshift of AT 2026vfv", "query": "NED; VizieR VII/259, J/ApJS/199/26, VII/250, VII/291, VII/292", "result": "no measured one; 0.022 and 0.056 +/- 0.009 from colours"},
+  {"service": "Skydex", "query": "positions in entries and tables, main branch of 25 December 2026, 16:59 UTC", "result": "none of the seven. Control: TYC 7662-1647-1 is found"}
+ ],
+ "not_checked": ["WISeREP and other archives of spectra", "ATLAS forced photometry server", "full text of ATel 12256"]
+}

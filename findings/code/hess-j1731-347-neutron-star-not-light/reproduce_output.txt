@@ -1,0 +1,125 @@
+a. THE GLOW TEST
+
+Photons of 1.0 to 2.6 keV in both Chandra images (2008 and 2021), background 0.0594 per square arcsec taken off
+  ring, arcsec     seen     2022 sheet  evenly spread   three sheets        no dust
+    11 to   14      105            269             89            105             13
+    14 to   18      136            377            107            134             12
+    18 to   23      155            524            134            170             13
+    23 to   29      132            603            154            183             12
+    29 to   36      177            623            175            193             12
+    36 to   45      216            630            216            224             12
+    45 to   56      197            554            254            250             12
+      11 to 56     1117           3581           1129           1260             86
+counting error of the sum: 41
+with the strength of the grain formula too: 2022 sheet 3846, evenly spread 1193
+
+Best strength (1 = the column of the X-ray absorption, NH 2.1e22) from these two images, rings out to 210 arcsec:
+  2022 sheet     best 0.32 (0.30 to 0.32), -2 ln L 244; at strength 1: 1709
+  evenly spread  best 0.96 (0.94 to 1.00), -2 ln L 286; at strength 1: 287
+  three sheets   best 0.90 (0.86 to 0.92), -2 ln L 234; at strength 1: 242
+
+XMM-Newton: light inside 50 over light inside 20 arcsec, 1.0 where the dust spreads nothing
+  camera  keV          seen            2022 sheet  even   |  own formula: 2022 sheet  even  three sheets
+  pn     1.00-1.20  1.144 +- 0.017    1.350       1.104  |                   1.430  1.104    1.130
+  pn     1.20-1.35  1.105 +- 0.012    1.294       1.089  |                   1.347  1.087    1.106
+  pn     1.35-1.50  1.101 +- 0.010    1.257       1.081  |                   1.310  1.082    1.096
+  pn     1.50-1.70  1.087 +- 0.007    1.216       1.072  |                   1.258  1.073    1.083
+  pn     1.70-2.00  1.070 +- 0.005    1.166       1.062  |                   1.183  1.060    1.065
+  pn     2.00-2.40  1.066 +- 0.006    1.125       1.053  |                   1.133  1.053    1.055
+  pn     2.40-3.00  1.067 +- 0.007    1.081       1.041  |                   1.078  1.042    1.041
+  MOS    1.00-1.20  1.116 +- 0.021    1.358       1.106  |                   1.430  1.104    1.130
+  MOS    1.20-1.35  1.075 +- 0.013    1.301       1.090  |                   1.347  1.087    1.106
+  MOS    1.35-1.50  1.088 +- 0.011    1.262       1.082  |                   1.310  1.082    1.096
+  MOS    1.50-1.70  1.073 +- 0.008    1.218       1.073  |                   1.258  1.073    1.083
+  MOS    1.70-2.00  1.063 +- 0.006    1.167       1.062  |                   1.183  1.060    1.065
+  MOS    2.00-2.40  1.066 +- 0.006    1.125       1.053  |                   1.133  1.053    1.055
+  MOS    2.40-3.00  1.056 +- 0.007    1.081       1.041  |                   1.078  1.042    1.041
+  pn   chi-square of 9 bands, photon noise only, 2022 sheet        1421
+  pn   chi-square of 9 bands, photon noise only, evenly spread       71
+  MOS  chi-square of 9 bands, photon noise only, 2022 sheet        1406
+  MOS  chi-square of 9 bands, photon noise only, evenly spread       22
+
+
+b. THE MASSES (Suns; radius in km), from thinned samples
+
+The four steps (50 arcsec circle, 2.5 kpc)
+  as_2022                          0.71  68% 0.56 to 0.89  95% 0.45 to 1.07  P(<1.0) 0.94  P(<1.17) 1.00  radius 10.4 (9.8 to 10.9)
+  dust_put_right                   1.07  68% 0.88 to 1.25  95% 0.73 to 1.39  P(<1.0) 0.36  P(<1.17) 0.71  radius 10.8 (10.0 to 11.5)
+  pn_from_1.2_keV                  1.25  68% 1.08 to 1.36  95% 0.90 to 1.45  P(<1.0) 0.08  P(<1.17) 0.30  radius  9.0 (8.1 to 9.9)
+  both                             1.40  68% 1.25 to 1.51  95% 1.10 to 1.59  P(<1.0) 0.00  P(<1.17) 0.06  radius  9.7 (8.8 to 10.6)
+  both_camera_errors               1.32  68% 1.10 to 1.47  95% 0.84 to 1.60  P(<1.0) 0.08  P(<1.17) 0.24  radius 10.0 (8.7 to 11.1)
+
+A second analysis that fixed its method before fitting a mass
+  main                             1.42  68% 1.14 to 1.60  95% 0.84 to 1.74  P(<1.0) 0.08  P(<1.17) 0.19  radius 10.1 (8.5 to 11.8)
+  nsx                              1.34  68% 0.99 to 1.49  95% 0.72 to 1.61  P(<1.0) 0.17  P(<1.17) 0.29  radius  9.4 (8.1 to 11.0)
+  1.8_kpc                          1.07  68% 0.87 to 1.21  95% 0.69 to 1.32  P(<1.0) 0.35  P(<1.17) 0.74  radius  7.9 (6.8 to 8.9)
+  2.0_kpc                          1.19  68% 0.96 to 1.33  95% 0.72 to 1.43  P(<1.0) 0.20  P(<1.17) 0.46  radius  8.5 (7.2 to 9.7)
+  3.2_kpc                          1.74  68% 1.45 to 1.94  95% 1.09 to 2.10  P(<1.0) 0.01  P(<1.17) 0.04  radius 12.4 (10.7 to 14.1)
+  only_2014                        0.89  68% 0.72 to 1.16  95% 0.62 to 1.56  P(<1.0) 0.68  P(<1.17) 0.84  radius 13.6 (12.5 to 14.9)
+  with_2014                        1.15  68% 0.81 to 1.54  95% 0.65 to 1.74  P(<1.0) 0.35  P(<1.17) 0.52  radius 12.0 (10.1 to 13.1)
+  with_2014_chandra                1.12  68% 0.81 to 1.50  95% 0.65 to 1.73  P(<1.0) 0.37  P(<1.17) 0.54  radius 12.2 (10.5 to 13.2)
+
+Mass against distance, carbatm (20 arcsec, image dust, pn above 1.2 keV)
+  1.5_kpc                          0.93  68% 0.81 to 1.02  95% 0.65 to 1.09  P(<1.0) 0.78  P(<1.17) 1.00  radius  6.7 (6.1 to 7.5)
+  1.81_kpc                         1.10  68% 0.95 to 1.20  95% 0.76 to 1.28  P(<1.0) 0.24  P(<1.17) 0.76  radius  7.8 (7.0 to 8.6)
+  2.0_kpc                          1.19  68% 1.03 to 1.29  95% 0.83 to 1.38  P(<1.0) 0.12  P(<1.17) 0.44  radius  8.5 (7.7 to 9.4)
+  2.25_kpc                         1.31  68% 1.16 to 1.42  95% 0.97 to 1.51  P(<1.0) 0.03  P(<1.17) 0.17  radius  9.3 (8.1 to 10.3)
+  2.5_kpc                          1.42  68% 1.24 to 1.54  95% 1.07 to 1.64  P(<1.0) 0.01  P(<1.17) 0.09  radius 10.2 (9.2 to 11.2)
+  2.8_kpc                          1.54  68% 1.35 to 1.68  95% 1.13 to 1.79  P(<1.0) 0.00  P(<1.17) 0.04  radius 11.2 (10.0 to 12.3)
+  3.2_kpc                          1.72  68% 1.51 to 1.86  95% 1.28 to 1.98  P(<1.0) 0.00  P(<1.17) 0.01  radius 12.3 (10.9 to 13.6)
+  4.0_kpc                          2.06  68% 1.77 to 2.23  95% 1.44 to 2.36  P(<1.0) 0.00  P(<1.17) 0.00  radius 14.7 (13.0 to 16.4)
+
+Mass against distance, nsx (the same)
+  1.5_kpc                          0.92  68% 0.70 to 0.99  95% 0.51 to 1.04  P(<1.0) 0.88  P(<1.17) 1.00  radius  6.0 (5.4 to 7.0)
+  1.81_kpc                         1.07  68% 0.85 to 1.15  95% 0.62 to 1.21  P(<1.0) 0.30  P(<1.17) 0.91  radius  6.9 (6.2 to 8.1)
+  2.0_kpc                          1.15  68% 0.95 to 1.24  95% 0.72 to 1.31  P(<1.0) 0.20  P(<1.17) 0.56  radius  7.5 (6.6 to 8.5)
+  2.25_kpc                         1.26  68% 1.04 to 1.36  95% 0.80 to 1.44  P(<1.0) 0.13  P(<1.17) 0.29  radius  8.3 (7.4 to 9.4)
+  2.5_kpc                          1.36  68% 1.09 to 1.46  95% 0.79 to 1.55  P(<1.0) 0.10  P(<1.17) 0.21  radius  9.0 (8.0 to 10.4)
+  2.8_kpc                          1.48  68% 1.20 to 1.59  95% 0.91 to 1.68  P(<1.0) 0.05  P(<1.17) 0.14  radius 10.0 (8.8 to 11.4)
+  3.2_kpc                          1.61  68% 1.25 to 1.75  95% 0.95 to 1.86  P(<1.0) 0.04  P(<1.17) 0.12  radius 11.3 (9.9 to 12.8)
+  4.0_kpc                          1.87  68% 1.48 to 2.07  95% 1.12 to 2.19  P(<1.0) 0.01  P(<1.17) 0.03  radius 13.6 (11.9 to 15.3)
+
+Plan set C, the 2014 observation alone (20 arcsec, image dust)
+  carbatm_pn_from_0.4              0.41  68% 0.13 to 0.59  95% 0.10 to 0.78  P(<1.0) 1.00  P(<1.17) 1.00  radius 10.4 (6.5 to 11.9)
+  carbatm_pn_from_1.2              1.45  68% 0.97 to 1.75  95% 0.68 to 1.98  P(<1.0) 0.18  P(<1.17) 0.28  radius 12.2 (9.8 to 14.0)
+  nsx_pn_from_0.4                  0.17  68% 0.12 to 0.27  95% 0.10 to 0.42  P(<1.0) 1.00  P(<1.17) 1.00  radius 11.3 (10.1 to 12.6)
+  nsx_pn_from_1.2                  1.51  68% 0.95 to 1.69  95% 0.22 to 1.85  P(<1.0) 0.17  P(<1.17) 0.22  radius 10.1 (8.5 to 12.1)
+
+Plan set D, everything together (20 arcsec, image dust)
+  carbatm_pn_from_0.4              0.75  68% 0.60 to 0.96  95% 0.52 to 1.20  P(<1.0) 0.88  P(<1.17) 0.97  radius 12.2 (11.6 to 13.0)
+  carbatm_pn_from_1.2              1.48  68% 1.27 to 1.60  95% 1.00 to 1.72  P(<1.0) 0.02  P(<1.17) 0.08  radius 10.4 (9.4 to 11.6)
+  nsx_pn_from_0.4                  0.34  68% 0.17 to 0.59  95% 0.11 to 0.86  P(<1.0) 0.99  P(<1.17) 1.00  radius 11.3 (10.6 to 12.3)
+  nsx_pn_from_1.2                  1.45  68% 1.35 to 1.54  95% 1.15 to 1.63  P(<1.0) 0.01  P(<1.17) 0.03  radius  8.8 (8.1 to 9.7)
+
+The plan exactly as written (50 arcsec, 2022 dust, all light)
+  set_A                            0.69  68% 0.55 to 0.87  95% 0.46 to 1.06  P(<1.0) 0.96  P(<1.17) 1.00  radius  9.7 (9.0 to 10.4)
+  set_B                            0.68  68% 0.55 to 0.90  95% 0.46 to 1.01  P(<1.0) 0.97  P(<1.17) 1.00  radius 10.1 (9.6 to 10.6)
+  set_C                            0.37  68% 0.34 to 0.41  95% 0.31 to 0.46  P(<1.0) 1.00  P(<1.17) 1.00  radius 10.0 (9.6 to 10.5)
+  set_D                            0.40  68% 0.37 to 0.44  95% 0.33 to 0.49  P(<1.0) 1.00  P(<1.17) 1.00  radius 10.2 (9.9 to 10.7)
+
+Largest difference between a median here and in the full chain: 0.001 Suns
+
+
+c. OTHER TELESCOPES AT 0.9 TO 1.1 keV
+
+Counts over what a smooth model fitted to the MOS cameras predicts (scaled at 1.5 to 4 keV)
+  XMM MOS 0.90 +- 0.05, XMM pn 1.37 +- 0.05
+  Chandra 11234     186 counts,  19.6 background, 178.3 expected: 0.94 +0.08 -0.07 (counting only)
+  Chandra 9139       57 counts,   3.5 background,  72.2 expected: 0.75 +0.11 -0.10 (counting only)
+  Chandra 22423      28 counts,   2.2 background,  33.3 expected: 0.80 +0.17 -0.15 (counting only)
+  Chandra 22968      34 counts,   6.7 background,  27.5 expected: 1.01 +0.22 -0.20 (counting only)
+  Chandra 23146      10 counts,   2.7 background,   6.9 expected: 1.11 +0.51 -0.42 (counting only)
+  Suzaku XIS0+1+3   317 counts, 106.4 background, 207.4 expected: 1.02 +0.09 -0.08 (counting only)
+  Swift XRT           4 counts,   0.6 background,   5.3 expected: 0.77 +0.47 -0.34 (counting only)
+  Chandra       0.89 +0.12 -0.10 with 10% calibration error; ln likelihood MOS over pn 5.5
+  Suzaku        1.03 +0.15 -0.13 with 10% calibration error; ln likelihood MOS over pn 2.0
+  Swift         0.78 +0.49 -0.35 with 10% calibration error; ln likelihood MOS over pn 0.9
+  all together  0.93 +0.09 -0.08 with 10% calibration error; ln likelihood MOS over pn 7.9
+  all other telescopes, band by band (counting errors only):
+    0.8-0.95  keV  MOS 0.96 +- 0.09   pn 1.64 +- 0.10   others 1.10 +- 0.12
+    0.95-1.1  keV  MOS 0.93 +- 0.05   pn 1.33 +- 0.05   others 0.92 +- 0.05
+    1.1-1.2   keV  MOS 1.05 +- 0.04   pn 1.12 +- 0.04   others 0.94 +- 0.04
+    1.2-1.35  keV  MOS 1.03 +- 0.02   pn 1.05 +- 0.02   others 0.92 +- 0.02
+    1.35-1.5  keV  MOS 0.98 +- 0.02   pn 1.04 +- 0.02   others 0.97 +- 0.02
+    1.5-2     keV  MOS 1.00 +- 0.01   pn 1.01 +- 0.01   others 0.98 +- 0.01
+    2-4       keV  MOS 1.00 +- 0.01   pn 0.99 +- 0.01   others 1.02 +- 0.01

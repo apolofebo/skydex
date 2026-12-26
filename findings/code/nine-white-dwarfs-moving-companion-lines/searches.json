@@ -1,0 +1,308 @@
+{
+ "object": "MGAB-V1222, J0528-0722, J1610+5613, HE 1346-0632, J2026+4116, J0509+0206, BMAM-V446, J2144-0409, J0934-0251",
+ "date": "2026-12-23",
+ "question": "Has anyone reported a moving companion line or an orbit for any of these white dwarfs? Were the periods and companions known?",
+ "answer": "Every period was known or suspected. Seven stars were listed as pairs and one as a reflection variable. We found no earlier report of a moving companion line or an orbit, with the gaps listed at the end.",
+ "searches": [
+  {
+   "service": "arXiv 2609.04314 (Swan et al. 2026, DESI DR1 white dwarfs), full text, table F1 and public class table",
+   "query": "all nine by WDJ name",
+   "result": "Period and reflection effect: HE 1346-0632 0.21065283 d, BMAM-V446 0.155592750 d, J2144-0409 0.30317725 d. Class white dwarf with main-sequence star: J1610+5613, HE 1346-0632, BMAM-V446, J2144-0409. J0934-0251 classed as a plain white dwarf (its DESI spectrum shows the dark side). No orbit and no speed of a companion"
+  },
+  {
+   "service": "VSX (VizieR copy B/vsx)",
+   "query": "5 arcsec",
+   "result": "MGAB-V1222 0.1300346 d, type R (reflection); BMAM-V446 0.1555929 d, type R; J0528-0722 0.1019333 d; J2026+4116 0.25579 d; HE 1346-0632 0.421302 d and J0509+0206 0.948293 d (both twice our value); J0934-0251 0.2785038 d (one-day alias of ours). J1610+5613 and J2144-0409 not listed"
+  },
+  {
+   "service": "VizieR I/358 (Gaia DR3 variability, 2022)",
+   "query": "5 arcsec",
+   "result": "Short-period table, same period as ours: J0528-0722 9.81034, J2026+4116 3.90946, J0509+0206 2.10906, BMAM-V446 6.42706 and J0934-0251 4.59334 per day. J0934-0251 is also classed as an eclipsing binary with an ellipsoidal model at twice our period; HE 1346-0632 is classed as a variable white dwarf. No orbit from spectra"
+  },
+  {
+   "service": "VizieR J/ApJS/249/18 (Chen et al. 2020), tables 2 and 3",
+   "query": "5 arcsec",
+   "result": "Suspected variables, period in r: J1610+5613 0.35318 d, HE 1346-0632 0.21066 d, MGAB-V1222 0.13004 d, BMAM-V446 0.1556 d, J0509+0206 0.9029 d. None in table 2"
+  },
+  {
+   "service": "VizieR J/A+A/712/A243 (Jestin et al. 2026)",
+   "query": "5 arcsec",
+   "result": "J0509+0206 2.10902087 per day; BMAM-V446 6.42703499 per day, white dwarf with main-sequence star; MGAB-V1222, J2026+4116 and J2144-0409 not periodic"
+  },
+  {
+   "service": "VizieR J/A+A/699/A153 (Rebassa-Mansergas et al. 2025, white dwarfs with main-sequence stars from Gaia DR3)",
+   "query": "5 arcsec",
+   "result": "HE 1346-0632, J2026+4116, J0509+0206, J2144-0409, with fitted white dwarf masses of 0.36, 0.35, 0.37 and 0.52 suns"
+  },
+  {
+   "service": "VizieR J/MNRAS/433/3398 (Rebassa-Mansergas et al. 2013)",
+   "query": "5 arcsec",
+   "result": "J0934-0251, chosen by its colours; no spectrum"
+  },
+  {
+   "service": "VizieR J/A+A/505/441 (Koester et al. 2009)",
+   "query": "HE 1346-0632 only, 5 arcsec",
+   "result": "HE 1346-0632; cited by Swan et al. as the source of the pair"
+  },
+  {
+   "service": "VizieR J/MNRAS/477/4641 (Ren et al. 2018), all four tables, by position and by name",
+   "query": "all nine and PB 6914",
+   "result": "None of the nine. PB 6914: seven H alpha speeds from SDSS spectra of 2010, -41 to -114 km/s; it is left out and used as a control"
+  },
+  {
+   "service": "arXiv 2509.02906 (Adamane Pallathadka et al. 2025, SDSS-V white dwarfs with changing speeds), text and table of 63 candidates",
+   "query": "all nine by Gaia number and name",
+   "result": "None of the nine"
+  },
+  {
+   "service": "arXiv 2407.13525 (Li & Zhang 2024), 2611.36036 and 2307.03721, full text",
+   "query": "all nine by name",
+   "result": "None of the nine"
+  },
+  {
+   "service": "VizieR, further lists of pairs and velocities: J/MNRAS/402/620, J/MNRAS/458/3808, J/A+A/570/A107, J/A+A/496/191, J/AJ/134/741, J/AJ/131/1674, J/AJ/144/93, J/MNRAS/445/1331, J/A+A/536/A43, J/MNRAS/504/2420, J/ApJ/889/49, J/A+A/638/A131 (last one for HE 1346-0632 only)",
+   "query": "5 arcsec",
+   "result": "None of the nine"
+  },
+  {
+   "service": "VizieR, other lists: J/A+A/688/A168 (infrared), J/MNRAS/417/1210, J/ApJS/197/38, J/AJ/156/241 (ATLAS), II/366 (ASAS-SN catalogue, VizieR copy), J/MNRAS/482/4570",
+   "query": "5 arcsec",
+   "result": "J/A+A/688/A168 finds J2026+4116, BMAM-V446 and J2144-0409 brighter in the infrared than a white dwarf alone, and no excess for J0934-0251. Brightness changes listed for HE 1346-0632, J0509+0206, BMAM-V446 and J0934-0251 (ATLAS) and HE 1346-0632 (ASAS-SN catalogue). No orbit"
+  },
+  {
+   "service": "Zenodo, exact phrases",
+   "query": "nine Gaia numbers and the names HE 1346-0632, MGAB-V1222, BMAM-V446, J214454.8-040918, with J1611+4017's Gaia number as a control",
+   "result": "Nothing for the nine; the control finds record 24720702"
+  },
+  {
+   "service": "arXiv, exact names (search by the names of the stars, with a control before each block)",
+   "query": "Gaia, TIC, WDJ, USNO-B1.0, GALEX, UVEX and CRTS names",
+   "result": "Nothing for the nine; the controls worked"
+  },
+  {
+   "service": "arXiv, by topic",
+   "query": "SDSS-V with white dwarf binaries; post-common-envelope with SDSS-V or ZTF; reflection effect with DESI; irradiated brown dwarfs with SDSS",
+   "result": "No paper on these stars found"
+  },
+  {
+   "service": "Web search",
+   "query": "names of the brighter stars with orbit, velocity, emission line",
+   "result": "Nothing"
+  },
+  {
+   "service": "Skydex main, state of 2026-12-23 17:37 UTC (3.5 million positions; 84 files above 400 kB not read)",
+   "query": "all nine by position, with BSO 29 and J1611+4017 as controls",
+   "result": "MGAB-V1222, J2026+4116, J0509+0206, BMAM-V446 and J2144-0409: rows in the data of white-dwarf-periodic-candidates-gaia-dr4-ztf-tess, with periods; J0934-0251 in its follow-up (0.21771 d). Both controls found"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD (no answer from three servers)",
+  "Kruckow et al. 2021 (ApJ 920, 86; not on VizieR)"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(citations(identifier:\"arXiv:2407.13525\") OR identifier:\"arXiv:2407.13525\")",
+    "papers": 6
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2609.04314\") OR identifier:\"arXiv:2609.04314\")",
+    "papers": 9
+   },
+   {
+    "query": "(citations(bibcode:\"2018MNRAS.477.4641R\") OR bibcode:\"2018MNRAS.477.4641R\")",
+    "papers": 53
+   },
+   {
+    "query": "(full:\"MGAB-V1222\" OR full:\"WDJ065759.51-050454.23\" OR full:\"2MASS J06575948-0504545\" OR full:\"TIC 32846072\" OR full:\"TIC32846072\" OR full:\"32846072\" OR full:\"3101596034218137728\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J065759\" OR full:\"J065800\" OR full:\"WDJ065759.51\" OR full:\"J06575948\" OR full:\"WDJ065759\" OR full:\"SDSSJ065759\") AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "((full:\"J0657-0504\" OR full:\"J0658-0505\") OR (full:J065759* AND full:0504*) OR (full:WDJ065759* AND full:0504*) OR (full:SDSSJ065759* AND full:0504*) OR (full:J065800* AND full:0504*) OR (full:WDJ065800* AND full:0504*) OR (full:SDSSJ065800* AND full:0504*) OR (full:\"06 57 59\" AND full:\"05 04 54\")) AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "(full:\"WDJ052821.12-072254.87\" OR full:\"TIC 710304270\" OR full:\"TIC710304270\" OR full:\"710304270\" OR full:\"3016593267011757952\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J052821\" OR full:\"WDJ052821.12\" OR full:\"WDJ052821\" OR full:\"SDSSJ052821\") AND database:astronomy",
+    "papers": 18
+   },
+   {
+    "query": "((full:\"J0528-0722\" OR full:\"J0528-0723\") OR (full:J052821* AND full:0722*) OR (full:WDJ052821* AND full:0722*) OR (full:SDSSJ052821* AND full:0722*) OR (full:\"05 28 21\" AND full:\"07 22 55\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"GALEX J161003.8+561350\" OR full:\"WDJ161003.84+561351.20\" OR full:\"TIC 1201166062\" OR full:\"TIC1201166062\" OR full:\"1201166062\" OR full:\"1621878538298121984\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J161003\" OR full:\"J161004\" OR full:\"J161003.8\" OR full:\"WDJ161003.84\" OR full:\"WDJ161003\" OR full:\"SDSSJ161003\") AND database:astronomy",
+    "papers": 6
+   },
+   {
+    "query": "((full:\"J1610+5613\" OR full:\"J1610+5614\") OR (full:J161003* AND full:5613*) OR (full:WDJ161003* AND full:5613*) OR (full:SDSSJ161003* AND full:5613*) OR (full:J161004* AND full:5613*) OR (full:WDJ161004* AND full:5613*) OR (full:SDSSJ161004* AND full:5613*) OR (full:\"16 10 03\" AND full:\"56 13 51\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J134848\" OR full:\"WDJ134848.36\" OR full:\"J134848.3\" OR full:\"J13484835\" OR full:\"WDJ134848\" OR full:\"SDSSJ134848\") AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "((full:\"J1348-0647\" OR full:\"J1349-0647\") OR (full:J134848* AND full:0647*) OR (full:WDJ134848* AND full:0647*) OR (full:SDSSJ134848* AND full:0647*) OR (full:\"13 48 48\" AND full:\"06 47 21\")) AND database:astronomy",
+    "papers": 7
+   },
+   {
+    "query": "(full:\"UVEX J202659.21+411644.1\" OR full:\"WDJ202659.18+411643.87\" OR full:\"SDSS J202659.19+411643.9\" OR full:\"TIC 15131739\" OR full:\"TIC15131739\" OR full:\"15131739\" OR full:\"2067689237315646848\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J202659\" OR full:\"J202659.21\" OR full:\"WDJ202659.18\" OR full:\"J202659.19\" OR full:\"WDJ202659\" OR full:\"SDSSJ202659\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "((full:\"J2026+4116\" OR full:\"J2027+4117\") OR (full:J202659* AND full:4116*) OR (full:WDJ202659* AND full:4116*) OR (full:SDSSJ202659* AND full:4116*) OR (full:\"20 26 59\" AND full:\"41 16 44\")) AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "(full:\"J050943\" OR full:\"J050944\" OR full:\"J050943.9\" OR full:\"WDJ050943.91\" OR full:\"J05094389\" OR full:\"WDJ050943\" OR full:\"SDSSJ050943\") AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "((full:\"J0509+0206\" OR full:\"J0510+0207\") OR (full:J050943* AND full:0206*) OR (full:WDJ050943* AND full:0206*) OR (full:SDSSJ050943* AND full:0206*) OR (full:J050944* AND full:0206*) OR (full:WDJ050944* AND full:0206*) OR (full:SDSSJ050944* AND full:0206*) OR (full:\"05 09 43\" AND full:\"02 06 51\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"BMAM-V446\" OR full:\"GALEX J181824.3+465721\" OR full:\"WDJ181824.35+465721.46\" OR full:\"TIC 1551006932\" OR full:\"TIC1551006932\" OR full:\"1551006932\" OR full:\"2121629147470776704\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J181824\" OR full:\"J181824.3\" OR full:\"WDJ181824.35\" OR full:\"WDJ181824\" OR full:\"SDSSJ181824\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "((full:\"J1818+4657\") OR (full:J181824* AND full:4657*) OR (full:WDJ181824* AND full:4657*) OR (full:SDSSJ181824* AND full:4657*) OR (full:\"18 18 24\" AND full:\"46 57 21\")) AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "(full:\"GALEX J214454.8-040918\" OR full:\"WDJ214454.89-040918.07\" OR full:\"SDSS J214454.89-040918.2\" OR full:\"2MASS J21445491-0409180\" OR full:\"TIC 269427296\" OR full:\"TIC269427296\" OR full:\"269427296\" OR full:\"2672992211134257152\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J214454\" OR full:\"J214455\" OR full:\"J214454.8\" OR full:\"WDJ214454.89\" OR full:\"J214454.89\" OR full:\"J21445491\" OR full:\"WDJ214454\" OR full:\"SDSSJ214454\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "((full:\"J2144-0409\" OR full:\"J2145-0409\") OR (full:J214454* AND full:0409*) OR (full:WDJ214454* AND full:0409*) OR (full:SDSSJ214454* AND full:0409*) OR (full:J214455* AND full:0409*) OR (full:WDJ214455* AND full:0409*) OR (full:SDSSJ214455* AND full:0409*) OR (full:\"21 44 54\" AND full:\"04 09 18\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"J093441\" OR full:\"J093442\" OR full:\"J093441.7\" OR full:\"WDJ093441.60\" OR full:\"J093441.60\" OR full:\"WDJ093441\" OR full:\"SDSSJ093441\") AND database:astronomy",
+    "papers": 2
+   },
+   {
+    "query": "((full:\"J0934-0251\" OR full:\"J0935-0252\") OR (full:J093441* AND full:0251*) OR (full:WDJ093441* AND full:0251*) OR (full:SDSSJ093441* AND full:0251*) OR (full:J093442* AND full:0251*) OR (full:WDJ093442* AND full:0251*) OR (full:SDSSJ093442* AND full:0251*) OR (full:\"09 34 41\" AND full:\"02 51 41\")) AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"MGAB-V1222\" OR full:\"HE 1346-0632\" OR full:\"BMAM-V446\" OR full:\"J161003.8\" OR full:\"J1610+5613\" OR full:\"J202659.21\" OR full:\"J2026+4116\" OR full:\"J050943.9\" OR full:\"J0509+0206\" OR full:\"J181824.3\" OR full:\"J1818+4657\" OR full:\"J214454.8\" OR full:\"J2144-0409\" OR full:\"J093441.7\" OR full:\"J093441.60\" OR full:\"J0934-0251\" OR full:\"J052821.12\" OR full:\"J0528-0722\") AND (full:\"emission line\" OR full:\"emission lines\" OR full:\"reflection effect\" OR full:\"radial velocity\" OR full:\"radial velocities\" OR full:\"post-common-envelope\") AND database:astronomy",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"HE 1346-0632\")",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"WDJ134848.36-064720.90\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"GALEX J134848.3-064720\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"2MASS J13484835-0647208\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"EPIC 212756842\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC 187311138\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC187311138\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"187311138\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"3620040196483894400\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"WDJ050943.91+020651.11\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"GALEX J050943.9+020651\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"2MASS J05094389+0206506\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC 455072135\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC455072135\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"455072135\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"3234830931961892224\")",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"WDJ093441.60-025141.73\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"SDSS J093441.60-025141.7\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC 841921867\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"TIC841921867\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"841921867\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"3825733494618293248\")",
+    "papers": 0
+   }
+  ]
+ }
+}

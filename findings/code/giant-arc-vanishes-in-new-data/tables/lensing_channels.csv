@@ -1,0 +1,43 @@
+volume,channel,extra_density,scatter,random_places
+Big Ring,"both, 2020 maps",-0.136,0.283,200
+Big Ring,"temperature, 2020 maps",-0.133,0.34,200
+Big Ring,"polarisation, 2020 maps",-0.55,0.541,200
+Big Ring,"temperature, 2018 maps",-0.237,0.354,200
+Big Ring,"polarisation, 2018 maps",-0.612,0.614,200
+Big Ring,"temperature minus polarisation, 2020 maps",0.417,0.606,200
+Giant Arc,"both, 2020 maps",0.392,0.23,200
+Giant Arc,"temperature, 2020 maps",0.562,0.275,200
+Giant Arc,"polarisation, 2020 maps",0.277,0.409,200
+Giant Arc,"temperature, 2018 maps",0.486,0.276,200
+Giant Arc,"polarisation, 2018 maps",0.259,0.472,200
+Giant Arc,"temperature minus polarisation, 2020 maps",0.285,0.455,200
+Giant Ring,"both, 2020 maps",0.539,0.209,200
+Giant Ring,"temperature, 2020 maps",0.637,0.235,200
+Giant Ring,"polarisation, 2020 maps",0.636,0.427,200
+Giant Ring,"temperature, 2018 maps",0.581,0.235,200
+Giant Ring,"polarisation, 2018 maps",0.568,0.444,200
+Giant Ring,"temperature minus polarisation, 2020 maps",0.001,0.461,200
+Giant Ring without the arc,"both, 2020 maps",0.726,0.237,200
+Giant Ring without the arc,"temperature, 2020 maps",0.837,0.276,200
+Giant Ring without the arc,"polarisation, 2020 maps",0.765,0.505,200
+Giant Ring without the arc,"temperature, 2018 maps",0.844,0.28,200
+Giant Ring without the arc,"polarisation, 2018 maps",0.806,0.541,200
+Giant Ring without the arc,"temperature minus polarisation, 2020 maps",0.072,0.555,200
+Huge-LQG,"both, 2020 maps",0.111,0.141,200
+Huge-LQG,"temperature, 2020 maps",-0.07,0.163,200
+Huge-LQG,"polarisation, 2020 maps",0.633,0.25,200
+Huge-LQG,"temperature, 2018 maps",-0.068,0.168,200
+Huge-LQG,"polarisation, 2018 maps",0.646,0.304,200
+Huge-LQG,"temperature minus polarisation, 2020 maps",-0.703,0.279,200
+U1.11,"both, 2020 maps",-0.125,0.157,200
+U1.11,"temperature, 2020 maps",-0.167,0.185,200
+U1.11,"polarisation, 2020 maps",0.354,0.34,200
+U1.11,"temperature, 2018 maps",-0.193,0.191,200
+U1.11,"polarisation, 2018 maps",0.487,0.402,200
+U1.11,"temperature minus polarisation, 2020 maps",-0.521,0.348,200
+U1.28,"both, 2020 maps",-0.022,0.164,200
+U1.28,"temperature, 2020 maps",-0.075,0.183,200
+U1.28,"polarisation, 2020 maps",0.22,0.335,200
+U1.28,"temperature, 2018 maps",-0.175,0.195,200
+U1.28,"polarisation, 2018 maps",0.105,0.386,200
+U1.28,"temperature minus polarisation, 2020 maps",-0.296,0.341,200

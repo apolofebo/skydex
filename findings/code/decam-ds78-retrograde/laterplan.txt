@@ -1,0 +1,2 @@
+Use the same frozen orbit and scoring procedure as the earlier forecast for a forward test of 2026 DS78 after March 2026. For this second check use all accessible subsequently dated broad-band frames from the 12 selected in future.csv. Compute the score also at the published-only fit, which can be close to the candidate path.
+Sat Dec 26 03:26:34 UTC 2026

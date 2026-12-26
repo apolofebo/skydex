@@ -1,0 +1,70 @@
+# ECOS09 in earlier DECam images
+
+Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
+
+## Scope and provenance
+
+[David Jiménez Alba](https://doi.org/10.5281/zenodo.25100526) reported ECOS09 in Euclid DR1 COSMOS VIS exposures of 22–27 November 2024. The earlier [Subaru linkage](https://skydex.org/euclid-dr1-cosmos-18-tnos/followups/ecos09-subaru-2016), [near-infrared check](https://skydex.org/euclid-dr1-cosmos-18-tnos/followups/ecos09-infrared) and [DECam search](https://skydex.org/euclid-dr1-cosmos-18-tnos/followups/ecos09-decam-season) supply the two hypotheses. Positions and observer vectors for 22 Euclid and nine proposed 2016 H364715 positions are in positions.csv. The adjusted path was selected from 313 trials using 73 DECam images from 2025–26. An additional 119 images were analyzed in that study. Neither trajectory is fitted to any pixels presented here.
+
+solutions.csv gives the two published states, original first and selected second. predict.py projects these states using arc.py, DE440s planetary positions at eight-day intervals with cubic interpolation, numerical integration, light time and observer displacements. Tracks use midpoint UTC, ICRS-like geometric directions in degrees, and east and north offsets in arcseconds. In tracks.csv pta and ptd are original, alt_ra and alt_dec are selected. The extra pointing and uncertainty columns describe earlier planning only. No astrometric measurements of ECOS09 are derived here.
+
+## Reproduction
+
+Run commands from this directory in a working copy. The simple offline check uses Python 3, NumPy and pandas.
+
+    python3 -B replay.py
+
+This verifies overlap, exposure counts, locations, weights, paired samples, masks, robust scores, translated ranks, night draws, PS1 results and image centers from the supplied measurements. To redraw the two panels install Pillow and DejaVu Sans, then run python3 -B art.py. maps.csv stores 97 × 97 samples per column in units of 0.002, clipped for display at ±32, increasing east across each row and north with row number. The 12 arcsecond maps have a common center fixed before inspection. A maximum displaced from that center does not change any score.
+
+For a fresh download of the underlying public observations add SciPy, Astropy and requests. Use a clean writable copy, allow a few GB of free space, and run
+
+    python3 -B rebuild.py
+
+This fetches the specified NOIRLab primary headers and selected detectors, DESI viewer FITS templates and STScI MAST byte ranges. It remeasures the accepted sample, writes intermediate data locally, repeats the statistical checks and regenerates the figures. The manifest specifies the exact public products and rejects. The script checks SHA-256 of each selected CCD after decoding to little-endian float32, and checks PS1 strip digests. Viewer output may change as products are regenerated. The Gaia rows and catalog selection lists are cached inputs. Archive rate limits, changes to byte-range support, stars near a threshold or different FITS versions can affect a rebuild. Restart with intact cached files or remove a corrupted local download before retrying. No authentication is required.
+
+To check the dynamics independently, add jplephem and place [de440s.bsp](https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp) here. The file used has SHA-256 c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2.
+
+    python3 -B predict.py
+    python3 -B known.py
+
+The second command is optional and fetches the changing MPC Distant.txt when a local file is absent. Save a copy of nearest.csv before that check.
+
+## Exposure selection
+
+The primary interval is 2015 through February 2024. The local plan in plan.txt records the pre-measurement choices. It has no third-party timestamp. Begin with the earlier archive inventory of 21,435 InstCal products, RA 133 to 153 degrees, Dec −1 to 8 degrees, exposures 45 to 2,500 seconds. Select pointings within 1.05 degrees, likely CCD overlap with an estimated margin above 65 pixels, and exposure keys absent from both preceding studies. The earlier keys, including failed measurements, are in overlap.csv. This geometric preselection can miss real coverage. Use tracks.csv as the exact starting sample. All 74 earlier selections have a status in manifest.csv. Three failed the footprint, margin or star checks. Registration uses local Gaia DR3 stars from VizieR catalog I/355/gaiadr3 in seven arcminute fields, propagated to the exposure epoch, with G from 16 to 20, valid motion and RUWE below 1.4. Require 109 pixels of detector margin and reference scatter at most 0.18 arcseconds in the registration convention implemented in psf.py. The observed star profiles provide a positive control on the detector selection and sky transform.
+
+The other groups are exploratory. The middle sample covers part of the Euclid observing season and the later sets include additional 2026 dates. Acquisition of these ancillary exposures was incomplete and subject to the stopping rule in secondary.txt. Only tested rows in manifest.csv enter their statistics. Reference images are used for the static-sky test only.
+
+## Primary statistic and robustness
+
+Use a 21-pixel-wide empirical star profile with its mean removed to measure light, subtracting the local median and dividing by 1.4826 times the median absolute deviation in a 4 to 16 arcsecond annulus about the original position. Reject fields with more than eight percent of response pixels beyond five local scatter units. Sample both predictions and the same 308 translations at integer arcsecond offsets whose squared radius is 9 through 104. The alt and nom files store responses times 1,000 in frames.csv order, divided into consecutive row blocks. Column zero is the exact prediction.
+
+For each track reject absolute responses above four. Clip remaining values to ±2, sum with weights w, and divide by the root sum of squared retained weights. The weight is estimated flux for the assumed band magnitude divided by local noise. bands.csv contains approximate magnitudes and Gaia G zeropoint adjustments for weighting only. Standardize the resulting statistic by the median and scaled median absolute deviation across the 308 translations. preference.csv uses the difference of the two unstandardized statistics followed by the same normalization. The random check independently samples one nonzero translation per UTC date, keeping all exposures within a date together. The seed is 20261226 and draws_ge of −1 means no draws were run. The offsets sample correlated sky and the date draws recombine finite values. These ranks estimate local behavior conditional on two inherited paths and a particular object. Neither calibration provides a global false-positive rate or Gaussian significance.
+
+As an independent extraction method, aperture.py integrates each registered image within a radius of 0.75 arcseconds and subtracts a scaled sky ring from 1.5 to 2.5 arcseconds. The radii are inherited from the earlier study. Standardize by the translated values within each exposure and round to 0.001, then apply the same weights, clipping, rejection and control score. The combined aperture score is +4.19 versus +1.48 on the original path. The same 71 images supply both extractions. In years.csv deleting any individual year retains the candidate as the highest of 309 positions in both extractions. The ten images through 2018 alone provide weak evidence, particularly after masking. No earliest individual detection can be assigned.
+
+nights.csv reports the effective signal and squared weight by date. Two nights have zero retained candidate weight. The 19 positive nights are counted among all 24 calendar dates. In seasons.csv the season runs from August through July, labeled by the year containing January. Omitting each of eight seasons in turn leaves a score from 3.86 to 5.38, with no translated track as high. The 2016 season alone scores −0.40. The individual 2022 and 2024 stacks are strongest. Secondary cuts removing January 7 and February 6 retain 50 images and a combined score of 4.60 versus 0.23. Among the 24 images retained in winter 2024 alone the candidate scores 2.42, with four shifted tracks as high. These foreground exclusions were chosen after inspection.
+
+Two candidate positions in different exposures are masked in the primary test. Both have strong negative responses near independent sky features. Check omissions.csv for each date omitted once. checks.csv also includes uniform and capped weights, altered clipping and fixed exposure subsets with weak template light at the target. In screens.csv apply each mask afresh to every trial position without the absolute-four rejection. Clip-only scores remain high. Completely unbounded stacking is sensitive to foregrounds and gives a weaker result. The HSC DR3 and Legacy DR10 masks exclude absolute template response at or above two, and exclude missing data. The templates are smoothed with a Gaussian based on seeing and locally standardized. N540 uses g and r, N708 uses the two channels after g, and HSC i uses r and z. These deep images can contain photons from the target itself, and Legacy may include individual DECam exposures.
+
+## Independent check of stationary light
+
+The winter map contains a strong off-center feature, so the following subtraction is a diagnostic devised after inspection. For each UTC date and filter compare the target patches to other dates in the same band. The five January visits register against each other. February 6 uses separate exposures of the field from February 2023, listed in febcontrol.csv and identified by reference status in manifest.csv. Each patch has an independently measured registration, profile and sky noise. January frames are reused as references at other sky positions, so avoid counting these as additional detections.
+
+Resample 161 × 161 patches to 0.263 arcseconds per pixel and taper their outer 14 pixels. In each Fourier mode let K be the vector of noise-scaled star profiles multiplied by expected signal, H the same vector shifted to predicted offsets on the target day and zero otherwise. Set the DC signal to zero. Eliminate a shared unknown static sky by subtracting K times (K†H)/(K†K) from H. Correlate this residual template against the image vector and transform back. paired.py verifies zero response to the stationary model and unit amplitude for an injected ideal signal. This is a linear algebra check. Interpolation, PSF mismatch, variable sources and calibration errors can produce residuals. See [Zackay, Ofek & Gal-Yam 2016](https://doi.org/10.3847/0004-637X/830/1/27) for related Fourier subtraction.
+
+paired.csv gives signal sums at each translation and the gain for unit response by date, filter and path. Residual, raw and sky are different calculations on the same data. differences.csv divides total response by summed gain for amplitudes and reports robust scores separately. contrasts.csv tests the difference in fitted amplitudes at equal translations. No additional paths or image maxima are optimized. The initial 3.5 arcsecond displacement refers to the clipped, filtered stack. The separate Fourier subtraction uses different weights. Before projection its raw, unbounded map is dominated by a stationary source 4.65 arcseconds from center. The high January 7 signal on the original path drops from 5.37 to 2.78 after projection but remains larger than the 2.14 candidate response on that night. The direct candidate minus original difference after projection across all six nights is modest, scoring 2.11 with 12 of 308 shifts at least as high. The broader 71-exposure direct comparison scores 3.28 with none as high, conditional on the two paths.
+
+The Subaru panel uses the HSC grz reference, with z displayed in red, r in green and g in blue.
+
+## Separate survey and identity checks
+
+Query STScI ps1filenames.py for warp products at 40-day samples along the approximate path between MJD 55000 and 57200. Restrict to unflagged g, r and i records with nominal separation below 0.19 degrees, deduplicate filenames and times, and use the compressed FITS headers for actual footprints. panlist.csv and pansurvey.csv record the 58 selected warp products and their outcomes. Eight passed coverage, finite patch, registration and noise checks. panvalues.csv stores candidate rows then original rows at the same offsets and factor of 1,000. The observation set is shallow for this object. A null PS1 result is weak evidence either way.
+
+On December 26, 2026 a nominal screen of 9,805 elliptical MPC distant objects with a ≥ 12 au and 35000 < epoch MJD < 61700 found no trajectory within 1,000 arcseconds on the three representative dates. Distant.txt SHA-256 was 20702837d3446829a79cfd934d2e0d540457313fe0d3e2f1d96304d4a35a2d69. Uncertainty regions, aliases, unreported linkages and other catalogs remain outside that screen.
+
+Identifier searches in arXiv, OpenAlex and Zenodo cannot establish priority. [Hrishikesh Waikar](https://doi.org/10.5281/zenodo.25136357) reports extensive overlap with the parent Euclid sample. Restricted files prevent a full object-level comparison. See also the related [ECM-04](https://doi.org/10.5281/zenodo.25136360) and [ECM-03/23](https://doi.org/10.5281/zenodo.25152309) archival work. The result here concerns predictive light on a published path. It is insufficient to report an individual precovery, a new body or an orbit update.
+
+## Acknowledgements
+
+Observations come from the Blanco 4-m telescope and DECam via NSF NOIRLab's Astro Data Archive, operated by AURA. tracks.csv records observing proposals. Other inputs include Subaru HSC-SSP DR3 and DESI Legacy Imaging Surveys DR10 via the [Legacy Surveys viewer](https://www.legacysurvey.org/viewer/), Pan-STARRS1 via STScI MAST, ESA Gaia and DPAC via CDS VizieR, ESA Euclid and the Euclid Consortium with NASA participation, the Subaru observers who reported H364715 to the Minor Planet Center, MPC observer constants and JPL DE440s. The earlier cited work provides the astrometry, predictions and original object identification.

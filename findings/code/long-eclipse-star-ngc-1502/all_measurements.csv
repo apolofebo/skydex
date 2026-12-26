@@ -1,0 +1,2179 @@
+mjd,date,source,band,brightness,brightness_err,depth_factor,visible_share,level_err,date_err_days,note
+13083.3422,1894-09-12,Harvard plates,B plate,0.9182,0.4132,1.1,1.0,0.05,0.0,plate i11446
+13178.0045,1894-12-16,Harvard plates,B plate,1.161,0.3615,1.1,1.0,0.05,0.0,plate i12076
+13628.0868,1896-03-10,Harvard plates,B plate,0.4825,0.174,1.1,1.0,0.05,0.0,plate i14618
+13932.0691,1897-01-08,Harvard plates,B plate,1.1284,0.3545,1.1,1.0,0.05,0.0,plate i17008
+13965.0109,1897-02-10,Harvard plates,B plate,0.9672,0.3787,1.1,1.0,0.05,0.0,plate i17281
+14246.351,1897-11-18,Harvard plates,B plate,0.9443,0.2769,1.1,1.0,0.05,0.0,plate i19600
+14275.2116,1897-12-17,Harvard plates,B plate,1.1783,0.4132,1.1,1.0,0.05,0.0,plate i19770
+15028.0202,1900-01-09,Harvard plates,B plate,3.0546,1.1463,1.1,1.0,0.05,0.0,plate i24404
+15784.0517,1902-02-04,Harvard plates,B plate,1.2949,0.2663,1.1,1.0,0.05,0.0,plate i28391
+16909.04,1905-03-05,Harvard plates,B plate,0.9422,0.2127,1.1,1.0,0.05,0.0,plate i32816
+17147.3192,1905-10-29,Harvard plates,B plate,1.1852,0.2199,1.1,1.0,0.05,0.0,plate i33586
+17147.3725,1905-10-29,Harvard plates,B plate,1.2349,0.2381,1.1,1.0,0.05,0.0,plate i33587
+17651.0588,1907-03-17,Harvard plates,B plate,1.1087,0.3184,1.1,1.0,0.05,0.0,plate i34585
+18626.3028,1909-11-16,Harvard plates,B plate,1.061,0.1519,1.1,1.0,0.05,0.0,plate ma00902
+21547.2325,1917-11-15,Harvard plates,B plate,0.9999,0.0833,1.1,1.0,0.05,0.0,plate mc14359
+21578.1328,1917-12-16,Harvard plates,B plate,0.9154,0.0972,1.1,1.0,0.05,0.0,plate mc14443
+21578.157,1917-12-16,Harvard plates,B plate,0.8941,0.0955,1.1,1.0,0.05,0.0,plate mc14444
+23792.0778,1924-01-08,Harvard plates,B plate,0.8071,0.2248,1.1,1.0,0.05,0.0,plate i43030
+25266.0222,1928-01-21,Harvard plates,B plate,5.3792,8.0253,1.1,1.0,0.05,0.0,plate rh00016
+27088.0546,1933-01-16,Harvard plates,B plate,0.9405,0.1886,1.1,1.0,0.05,0.0,plate rh04811
+27363.2718,1933-10-18,Harvard plates,B plate,1.1824,0.4445,1.1,1.0,0.05,0.0,plate i52427
+27366.283,1933-10-21,Harvard plates,B plate,1.1426,0.1492,1.1,1.0,0.05,0.0,plate i52440
+27371.2431,1933-10-26,Harvard plates,B plate,1.1188,0.2346,1.1,1.0,0.05,0.0,plate rh05460
+27371.2662,1933-10-26,Harvard plates,B plate,0.679,0.1824,1.1,1.0,0.05,0.0,plate i52446
+27393.1838,1933-11-17,Harvard plates,B plate,0.9198,0.5516,1.1,1.0,0.05,0.0,plate rh05546
+27417.1504,1933-12-11,Harvard plates,B plate,1.4076,0.3819,1.1,1.0,0.05,0.0,plate rh05593
+27421.1018,1933-12-15,Harvard plates,B plate,0.9924,0.4093,1.1,1.0,0.05,0.0,plate rh05610
+27425.1115,1933-12-19,Harvard plates,B plate,1.2885,0.4194,1.1,1.0,0.05,0.0,plate i52563
+27425.1689,1933-12-19,Harvard plates,B plate,0.9364,0.284,1.1,1.0,0.05,0.0,plate i52565
+27713.3575,1934-10-03,Harvard plates,B plate,1.9967,2.051,1.1,1.0,0.05,0.0,plate rh06221
+27719.2677,1934-10-09,Harvard plates,B plate,1.0174,0.3434,1.1,1.0,0.05,0.0,plate rh06239
+27726.2334,1934-10-16,Harvard plates,B plate,2.0935,1.4848,1.1,1.0,0.05,0.0,plate rh06249
+27781.1781,1934-12-10,Harvard plates,B plate,3.4782,2.8031,1.1,1.0,0.05,0.0,plate rh06336
+27801.1331,1934-12-30,Harvard plates,B plate,1.3366,1.4805,1.1,1.0,0.05,0.0,plate rh06367
+27840.134,1935-02-07,Harvard plates,B plate,1.3281,0.3025,1.1,1.0,0.05,0.0,plate md27644
+27862.0615,1935-03-01,Harvard plates,B plate,1.1142,0.1985,1.1,1.0,0.05,0.0,plate md27660
+28067.2954,1935-09-22,Harvard plates,B plate,1.1315,0.2385,1.1,1.0,0.05,0.0,plate rl00575
+28069.3246,1935-09-24,Harvard plates,B plate,2.1663,1.3104,1.1,1.0,0.05,0.0,plate rl00589
+28078.2165,1935-10-03,Harvard plates,B plate,2.3946,0.7581,1.1,1.0,0.05,0.0,plate rl00606
+28078.3041,1935-10-03,Harvard plates,B plate,0.9319,0.9965,1.1,1.0,0.05,0.0,plate rl00608
+28080.2668,1935-10-05,Harvard plates,B plate,1.0449,0.3526,1.1,1.0,0.05,0.0,plate rh06821
+28083.2842,1935-10-08,Harvard plates,B plate,0.8717,0.1004,1.1,1.0,0.05,0.0,plate rl00609
+28083.3265,1935-10-08,Harvard plates,B plate,0.9741,0.5467,1.1,1.0,0.05,0.0,plate rh06826
+28100.2482,1935-10-25,Harvard plates,B plate,0.9653,0.2115,1.1,1.0,0.05,0.0,plate md27942
+28125.2084,1935-11-19,Harvard plates,B plate,1.105,0.1918,1.1,1.0,0.05,0.0,plate rh06892
+28125.2284,1935-11-19,Harvard plates,B plate,1.0764,0.1539,1.1,1.0,0.05,0.0,plate rl00661
+28128.2241,1935-11-22,Harvard plates,B plate,0.5428,0.612,1.1,1.0,0.05,0.0,plate rh06900
+28131.1186,1935-11-25,Harvard plates,B plate,1.1327,0.7287,1.1,1.0,0.05,0.0,plate rh06902
+28131.2065,1935-11-25,Harvard plates,B plate,0.9007,0.3606,1.1,1.0,0.05,0.0,plate rh06903
+28155.0565,1935-12-19,Harvard plates,B plate,0.7116,0.3373,1.1,1.0,0.05,0.0,plate rh06929
+28155.0745,1935-12-19,Harvard plates,B plate,0.9713,0.2348,1.1,1.0,0.05,0.0,plate rl00694
+28158.0137,1935-12-22,Harvard plates,B plate,0.9112,0.3485,1.1,1.0,0.05,0.0,plate md28036
+28158.0594,1935-12-22,Harvard plates,B plate,1.4468,0.6058,1.1,1.0,0.05,0.0,plate md28037
+28161.064,1935-12-25,Harvard plates,B plate,0.7636,0.6678,1.1,1.0,0.05,0.0,plate rl00720
+28161.1565,1935-12-25,Harvard plates,B plate,3.1821,3.7862,1.1,1.0,0.05,0.0,plate rh06947
+28188.1361,1936-01-21,Harvard plates,B plate,0.8502,0.6653,1.1,1.0,0.05,0.0,plate rl00762
+28197.0395,1936-01-30,Harvard plates,B plate,1.8528,0.7718,1.1,1.0,0.05,0.0,plate rh07008
+28218.0548,1936-02-20,Harvard plates,B plate,0.6267,0.5357,1.1,1.0,0.05,0.0,plate rl00803
+28431.2721,1936-09-20,Harvard plates,B plate,1.9475,2.2081,1.1,1.0,0.05,0.0,plate rl01005
+28462.2737,1936-10-21,Harvard plates,B plate,1.4217,0.906,1.1,1.0,0.05,0.0,plate rl01058
+28466.2427,1936-10-25,Harvard plates,B plate,0.687,0.5787,1.1,1.0,0.05,0.0,plate rh07368
+28466.2863,1936-10-25,Harvard plates,B plate,1.5779,1.0766,1.1,1.0,0.05,0.0,plate rh07369
+28491.1758,1936-11-19,Harvard plates,B plate,0.943,0.1122,1.1,1.0,0.05,0.0,plate mc28602
+28491.1758,1936-11-19,Harvard plates,B plate,0.9227,0.0962,1.1,1.0,0.05,0.0,plate md28602
+28518.2077,1936-12-16,Harvard plates,B plate,9.0983,11.4592,1.1,1.0,0.05,0.0,plate rl01155
+28538.025,1937-01-05,Harvard plates,B plate,0.7505,0.1035,1.1,1.0,0.05,0.0,plate rh07485
+28564.0624,1937-01-31,Harvard plates,B plate,2.7077,2.6041,1.1,1.0,0.05,0.0,plate rh07515
+28568.0182,1937-02-04,Harvard plates,B plate,0.9312,0.4497,1.1,1.0,0.05,0.0,plate rh07519
+28575.0247,1937-02-11,Harvard plates,B plate,0.5746,0.3613,1.1,1.0,0.05,0.0,plate rh07525
+28821.3171,1937-10-15,Harvard plates,B plate,0.9965,0.0959,1.1,1.0,0.05,0.0,plate md29148
+28845.2661,1937-11-08,Harvard plates,B plate,1.0512,0.9854,1.1,1.0,0.05,0.0,plate rh07863
+28848.1685,1937-11-11,Harvard plates,B plate,1.1308,0.353,1.1,1.0,0.05,0.0,plate rh07868
+28849.2489,1937-11-12,Harvard plates,B plate,0.7988,0.7972,1.1,1.0,0.05,0.0,plate rl01490
+28849.2538,1937-11-12,Harvard plates,B plate,0.5347,0.3099,1.1,1.0,0.05,0.0,plate rh07875
+28849.2967,1937-11-12,Harvard plates,B plate,0.9451,0.7005,1.1,1.0,0.05,0.0,plate rh07876
+28868.2137,1937-12-01,Harvard plates,B plate,0.4746,0.4984,1.1,1.0,0.05,0.0,plate rl01511
+28869.2057,1937-12-02,Harvard plates,B plate,0.5333,0.4865,1.1,1.0,0.05,0.0,plate rl01521
+28878.1801,1937-12-11,Harvard plates,B plate,0.5646,0.6091,1.1,1.0,0.05,0.0,plate rl01568
+29223.3199,1938-11-21,Harvard plates,B plate,0.1339,0.2574,1.1,1.0,0.05,0.0,plate ac34579
+29561.1768,1939-10-25,Harvard plates,B plate,1.0403,0.2747,1.1,1.0,0.05,0.0,plate mc30507
+29566.2108,1939-10-30,Harvard plates,B plate,1.1161,0.3691,1.1,1.0,0.05,0.0,plate mc30519
+29569.1893,1939-11-02,Harvard plates,B plate,1.1748,0.4211,1.1,1.0,0.05,0.0,plate mc30528
+29587.2377,1939-11-20,Harvard plates,B plate,0.6245,0.6921,1.1,1.0,0.05,0.0,plate rh09317
+29626.1124,1939-12-29,Harvard plates,B plate,1.0231,0.3052,1.1,1.0,0.05,0.0,plate mc30686
+29877.3317,1940-09-05,Harvard plates,B plate,1.0254,0.1637,1.1,1.0,0.05,0.0,plate ir04077
+29965.1264,1940-12-02,Harvard plates,B plate,2.0715,1.7138,1.1,1.0,0.05,0.0,plate rh10058
+30335.1508,1941-12-07,Harvard plates,B plate,1.2469,0.2057,1.1,1.0,0.05,0.0,plate ir05379
+30336.1685,1941-12-08,Harvard plates,B plate,1.0876,0.1975,1.1,1.0,0.05,0.0,plate mc31852
+30340.1001,1941-12-12,Harvard plates,B plate,0.7749,0.0867,1.1,1.0,0.05,0.0,plate ir05403
+30340.2805,1941-12-12,Harvard plates,B plate,0.9585,0.1428,1.1,1.0,0.05,0.0,plate ir05406
+30347.1817,1941-12-19,Harvard plates,B plate,0.9462,0.1283,1.1,1.0,0.05,0.0,plate ir05416
+30347.2261,1941-12-19,Harvard plates,B plate,0.8544,0.1792,1.1,1.0,0.05,0.0,plate ir05417
+30347.2699,1941-12-19,Harvard plates,B plate,1.0763,0.1572,1.1,1.0,0.05,0.0,plate ir05418
+30350.015,1941-12-22,Harvard plates,B plate,0.9244,1.172,1.1,1.0,0.05,0.0,plate rh10816
+30350.0572,1941-12-22,Harvard plates,B plate,1.4892,1.0017,1.1,1.0,0.05,0.0,plate rh10817
+30350.1001,1941-12-22,Harvard plates,B plate,3.367,1.7781,1.1,1.0,0.05,0.0,plate rh10818
+30373.2458,1942-01-14,Harvard plates,B plate,1.1077,0.1361,1.1,1.0,0.05,0.0,plate ir05545
+30377.0936,1942-01-18,Harvard plates,B plate,2.6165,2.0822,1.1,1.0,0.05,0.0,plate rh10882
+30402.0188,1942-02-12,Harvard plates,B plate,1.7196,1.6354,1.1,1.0,0.05,0.0,plate rh10933
+30404.0133,1942-02-14,Harvard plates,B plate,2.7411,2.7986,1.1,1.0,0.05,0.0,plate rh10944
+30602.3422,1942-08-31,Harvard plates,B plate,0.8875,0.1674,1.1,1.0,0.05,0.0,plate ir06081
+30608.341,1942-09-06,Harvard plates,B plate,0.7282,0.3097,1.1,1.0,0.05,0.0,plate ir06103
+30636.2625,1942-10-04,Harvard plates,B plate,0.8178,0.2159,1.1,1.0,0.05,0.0,plate ir06172
+30674.2765,1942-11-11,Harvard plates,B plate,1.2146,0.1549,1.1,1.0,0.05,0.0,plate ir06323
+30674.3416,1942-11-11,Harvard plates,B plate,1.0119,0.1306,1.1,1.0,0.05,0.0,plate ir06324
+30674.3935,1942-11-11,Harvard plates,B plate,0.9763,0.1953,1.1,1.0,0.05,0.0,plate ir06325
+30682.1293,1942-11-19,Harvard plates,B plate,1.3383,0.191,1.1,1.0,0.05,0.0,plate ir06351
+30682.1885,1942-11-19,Harvard plates,B plate,0.9161,0.1787,1.1,1.0,0.05,0.0,plate ir06352
+30727.0002,1943-01-03,Harvard plates,B plate,0.8811,0.1489,1.1,1.0,0.05,0.0,plate ir06413
+30727.0653,1943-01-03,Harvard plates,B plate,0.8927,0.0795,1.1,1.0,0.05,0.0,plate ir06414
+30731.9775,1943-01-07,Harvard plates,B plate,0.8752,0.2006,1.1,1.0,0.05,0.0,plate ir06420
+30732.044,1943-01-08,Harvard plates,B plate,0.8679,0.1119,1.1,1.0,0.05,0.0,plate ir06421
+30734.9873,1943-01-10,Harvard plates,B plate,1.2458,0.2145,1.1,1.0,0.05,0.0,plate ir06428
+30735.0524,1943-01-11,Harvard plates,B plate,0.8821,0.1774,1.1,1.0,0.05,0.0,plate ir06429
+31008.3209,1943-10-11,Harvard plates,B plate,1.0447,0.138,1.1,1.0,0.05,0.0,plate mc33123
+31099.9883,1944-01-10,Harvard plates,B plate,0.764,0.0947,1.1,1.0,0.05,0.0,plate ir06780
+31383.296,1944-10-20,Harvard plates,B plate,1.8882,0.702,1.1,1.0,0.05,0.0,plate ir07469
+31406.2024,1944-11-12,Harvard plates,B plate,0.9066,0.8621,1.1,1.0,0.05,0.0,plate rh12813
+31435.1454,1944-12-11,Harvard plates,B plate,1.0644,0.0885,1.1,1.0,0.05,0.0,plate ir07537
+31444.0723,1944-12-20,Harvard plates,B plate,1.4259,0.5007,1.1,1.0,0.05,0.0,plate rh12870
+31850.0407,1946-01-30,Harvard plates,B plate,1.0821,1.0337,1.1,1.0,0.05,0.0,plate rh13752
+32096.2849,1946-10-03,Harvard plates,B plate,11.8043,10.0013,1.1,1.0,0.05,0.0,plate rh14075
+32121.2911,1946-10-28,Harvard plates,B plate,1.245,0.1278,1.1,1.0,0.05,0.0,plate ir09377
+32177.1184,1946-12-23,Harvard plates,B plate,0.297,0.1387,1.1,1.0,0.05,0.0,plate ac40022
+32181.1747,1946-12-27,Harvard plates,B plate,1.8493,0.9764,1.1,1.0,0.05,0.0,plate rh14197
+32475.3322,1947-10-17,Harvard plates,B plate,0.8825,0.6956,1.1,1.0,0.05,0.0,plate rh14390
+32481.3417,1947-10-23,Harvard plates,B plate,0.1163,0.2082,1.1,1.0,0.05,0.0,plate ac40486
+32532.8,1947-12-13,Hamburg plates,B,0.9256,0.1,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+32624.0881,1948-03-14,Harvard plates,B plate,2.874,3.4758,1.1,1.0,0.05,0.0,plate ac40646
+32883.2054,1948-11-28,Harvard plates,B plate,0.8835,0.1005,1.1,1.0,0.05,0.0,plate ir10949
+32908.1052,1948-12-23,Harvard plates,B plate,1.1954,1.1253,1.1,1.0,0.05,0.0,plate rh14868
+33179.2815,1949-09-20,Harvard plates,B plate,0.5658,0.4514,1.1,1.0,0.05,0.0,plate rh15098
+33241.2144,1949-11-21,Harvard plates,B plate,1.4776,0.8597,1.1,1.0,0.05,0.0,plate rh15201
+33266.1025,1949-12-16,Harvard plates,B plate,6.9458,9.2436,1.1,1.0,0.05,0.0,plate rh15222
+33570.2528,1950-10-16,Harvard plates,B plate,24.52,20.351,1.1,1.0,0.05,0.0,plate rh15472
+33622.2264,1950-12-07,Harvard plates,B plate,0.5119,0.2586,1.1,1.0,0.05,0.0,plate rh15540
+33643.0403,1950-12-28,Harvard plates,B plate,2.1158,3.1188,1.1,1.0,0.05,0.0,plate rh15548
+33894.311,1951-09-05,Harvard plates,B plate,0.9606,0.6811,1.1,1.0,0.05,0.0,plate rh15737
+33900.2835,1951-09-11,Harvard plates,B plate,1.1195,0.9186,1.1,1.0,0.05,0.0,plate rh15754
+34005.1409,1951-12-25,Harvard plates,B plate,0.2457,0.2113,1.1,1.0,0.05,0.0,plate rh15802
+34366.1961,1952-12-20,Harvard plates,B plate,1.465,0.4482,1.1,1.0,0.05,0.0,plate ir12125
+34747.2,1954-01-05,Palomar survey plates,B,0.9376,0.0786,1.1,1.0,0.03,0.0,survey plate O
+34747.2,1954-01-05,Palomar survey plates,E,0.9489,0.0579,1.0,1.0,0.03,0.0,survey plate 957 (two scans)
+35333.8,1955-08-14,Hamburg plates,B,0.9358,0.1672,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+36600.8,1959-02-01,Hamburg plates,B,1.0,0.0962,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+38497.1336,1964-04-12,Harvard plates,B plate,1.6542,0.3196,1.1,1.0,0.05,0.0,plate mc39050
+38751.8,1964-12-22,Hamburg plates,B+B+B,0.979,0.0532,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+38785.8,1965-01-25,Hamburg plates,B,0.8694,0.0786,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+38791.8,1965-01-31,Hamburg plates,B+B+B,1.0233,0.0698,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+38794.8,1965-02-03,Hamburg plates,B+B+B,1.0139,0.0577,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+39801.1542,1967-11-07,Harvard plates,B plate,0.8372,0.5294,1.1,1.0,0.05,0.0,plate dny00085
+39801.1542,1967-11-07,Harvard plates,B plate,0.3222,0.4434,1.1,1.0,0.05,0.0,plate dnb00161
+40201.8,1968-12-11,Hamburg plates,B+V+U,1.0046,0.0546,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+40202.8,1968-12-12,Hamburg plates,U+V+B,1.0046,0.0546,1.12,1.0,0.03,0.0,APPLAUSE plate scans
+40209.1889,1968-12-19,Harvard plates,B plate,0.8468,0.5407,1.1,1.0,0.05,0.0,plate dnb00233
+40209.1889,1968-12-19,Harvard plates,B plate,1.106,0.7879,1.1,1.0,0.05,0.0,plate dny00151
+40228.8,1969-01-07,Hamburg plates,U+V+B,1.0309,0.0561,1.12,1.0,0.03,0.0,APPLAUSE plate scans
+40234.0938,1969-01-13,Harvard plates,B plate,1.4036,0.8374,1.1,1.0,0.05,0.0,plate dny00155
+40266.8,1969-02-14,Hamburg plates,B+V+U,1.0158,0.0565,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+40542.2486,1969-11-17,Harvard plates,B plate,0.8004,0.4606,1.1,1.0,0.05,0.0,plate dny00203
+40542.2486,1969-11-17,Harvard plates,B plate,0.4015,0.4405,1.1,1.0,0.05,0.0,plate dnb00292
+40645.8,1970-02-28,Hamburg plates,B+V+U,0.9428,0.065,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+40683.8,1970-04-07,Hamburg plates,B+V,0.9665,0.0756,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+40684.8,1970-04-08,Hamburg plates,B,1.2405,0.1927,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+40925.2014,1970-12-05,Harvard plates,B plate,1.2285,1.1589,1.1,1.0,0.05,0.0,plate dny00253
+41243.3333,1971-10-19,Harvard plates,B plate,2.8854,3.2942,1.1,1.0,0.05,0.0,plate dnb00382
+41245.3278,1971-10-21,Harvard plates,B plate,1.6099,2.1748,1.1,1.0,0.05,0.0,plate dnb00385
+41246.3257,1971-10-22,Harvard plates,B plate,1.2877,0.8784,1.1,1.0,0.05,0.0,plate dnb00387
+41680.8,1972-12-29,Hamburg plates,V+V,1.0093,0.0602,1.09,1.0,0.03,0.0,APPLAUSE plate scans
+41976.8,1973-10-21,Hamburg plates,V,1.0656,0.0859,1.09,1.0,0.03,0.0,APPLAUSE plate scans
+42003.8,1973-11-17,Hamburg plates,V,0.9221,0.0758,1.09,1.0,0.03,0.0,APPLAUSE plate scans
+42013.8,1973-11-27,Hamburg plates,B,1.1015,0.0672,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+42014.8,1973-11-28,Hamburg plates,B,1.0549,0.0643,1.1,1.0,0.03,0.0,APPLAUSE plate scans
+42106.8,1974-02-28,Hamburg plates,V,0.8726,0.0876,1.09,1.0,0.03,0.0,APPLAUSE plate scans
+42361.2694,1974-11-10,Harvard plates,B plate,0.5315,0.3392,1.1,1.0,0.05,0.0,plate dnb00837
+42392.1854,1974-12-11,Harvard plates,B plate,0.7638,0.7063,1.1,1.0,0.05,0.0,plate dnb00877
+42476.0288,1975-03-05,Harvard plates,B plate,0.6574,0.7543,1.1,1.0,0.05,0.0,plate dnb00966
+42832.0321,1976-02-24,Harvard plates,B plate,4.1123,6.0737,1.1,1.0,0.05,0.0,plate dnb01289
+43044.3344,1976-09-23,Harvard plates,B plate,1.8652,1.6894,1.1,1.0,0.05,0.0,plate dnb01523
+43050.3568,1976-09-29,Harvard plates,B plate,3.4661,3.0307,1.1,1.0,0.05,0.0,plate dnb01538
+44911.322,1981-11-03,Harvard plates,B plate,1.6092,2.0381,1.1,1.0,0.05,0.0,plate dnb02889
+45207.3244,1982-08-26,Harvard plates,B plate,4.4594,6.0628,1.1,1.0,0.05,0.0,plate dnb03224
+45638.1658,1983-10-31,Harvard plates,B plate,1.2909,1.2037,1.1,1.0,0.05,0.0,plate dnb03801
+45638.2549,1983-10-31,Harvard plates,B plate,1.0966,1.1549,1.1,1.0,0.05,0.0,plate dnb03803
+45643.4,1983-11-05,Palomar survey plates,V,1.0018,0.0972,1.09,1.0,0.03,0.0,survey plate ST744
+45965.2771,1984-09-22,Harvard plates,B plate,2.9837,5.0225,1.1,1.0,0.05,0.0,plate dnb04336
+46031.1619,1984-11-27,Harvard plates,B plate,0.6714,0.6243,1.1,1.0,0.05,0.0,plate dnb04456
+46388.3306,1985-11-19,Harvard plates,B plate,0.3822,0.3104,1.1,1.0,0.05,0.0,plate dnb04995
+46432.1038,1986-01-02,Harvard plates,B plate,0.4606,0.6083,1.1,1.0,0.05,0.0,plate dnb05063
+48536.5,1991-10-07,Palomar survey plates,F,0.9881,0.0576,1.0,1.0,0.03,0.0,survey plate 4277
+48563.4,1991-11-03,Palomar survey plates,N,0.9972,0.0651,0.985,1.0,0.03,0.0,survey plate 4340
+48901.5,1992-10-06,Palomar survey plates,F,0.971,0.0553,1.0,1.0,0.03,0.0,survey plate 4902
+48927.4,1992-11-01,Palomar survey plates,F,0.9585,0.0504,1.0,1.0,0.03,0.0,survey plate 4926 (two scans)
+48944.3,1992-11-18,Palomar survey plates,J,1.0299,0.0847,1.1,1.0,0.03,0.0,survey plate 4947
+49252.5,1993-09-22,Palomar survey plates,J,1.0299,0.0757,1.1,1.0,0.03,0.0,survey plate 5461
+49310.3,1993-11-19,Palomar survey plates,J,0.9647,0.0588,1.1,1.0,0.03,0.0,survey plate 5568 (two scans)
+50035.3,1995-11-14,Palomar survey plates,N,0.9665,0.1028,0.985,1.0,0.03,0.0,survey plate 6570
+50361.5,1996-10-05,Palomar survey plates,N,1.0,0.061,0.985,1.0,0.03,0.0,survey plate 7056 (two scans)
+51188.166,1999-01-10,2MASS,K,1.018,0.0311,0.728,1.0,0.02,0.0,against the SPHEREx level
+51188.166,1999-01-10,2MASS,J,1.0099,0.0356,0.859,1.0,0.02,0.0,against the SPHEREx level
+51188.166,1999-01-10,2MASS,H,1.0024,0.0331,0.792,1.0,0.02,0.0,against the SPHEREx level
+53020.0,2004-01-16,literature CCD,V,0.9854,0.025,1.09,1.0,0.01,15.0,"Paunzen 2005, one night in January 2004, day not known"
+54511.5,2008-02-15,literature CCD,B,1.0018,0.0327,1.1,1.0,0.01,43.5,"Michalska et al. 2009, mean of 12 nights from 3 Jan to 30 Mar 2008"
+55220.4,2010-01-24,Pan-STARRS DR2,y,1.013,0.0267,0.92,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+55254.4744,2010-02-27,WISE,W1,1.0109,0.0132,0.62,1.0,0.03,0.0,"median of 15 exposures, against neighbours"
+55254.4744,2010-02-27,WISE,W2,1.0132,0.0206,0.49,1.0,0.03,0.0,"median of 15 exposures, against neighbours"
+55446.0193,2010-09-07,WISE,W2,1.0132,0.0178,0.49,1.0,0.03,0.0,"median of 15 exposures, against neighbours"
+55446.0193,2010-09-07,WISE,W1,1.0144,0.0135,0.62,1.0,0.03,0.0,"median of 15 exposures, against neighbours"
+55460.4,2010-09-21,Pan-STARRS DR2,z,1.005,0.022,0.96,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+55492.4,2010-10-23,Pan-STARRS DR2,y,1.008,0.0193,0.92,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+55546.4,2010-12-16,Pan-STARRS DR2,i,0.992,0.0191,1.0,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+55561.4,2010-12-31,Pan-STARRS DR2,g,0.999,0.0192,1.1,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+55579.4,2011-01-18,Pan-STARRS DR2,y,1.009,0.0354,0.92,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+55822.4,2011-09-18,Pan-STARRS DR2,z,1.018,0.0194,0.96,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+55880.4,2011-11-15,Pan-STARRS DR2,i,0.99,0.0211,1.0,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+55897.4,2011-12-02,Pan-STARRS DR2,g,1.011,0.0213,1.1,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+55901.4,2011-12-06,Pan-STARRS DR2,i,1.009,0.0193,1.0,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+55933.4,2012-01-07,Pan-STARRS DR2,y,1.0,0.0372,0.92,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+55933.4,2012-01-07,Pan-STARRS DR2,z,1.007,0.0193,0.96,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+56200.4,2012-09-30,Pan-STARRS DR2,y,1.008,0.0213,0.92,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+56259.4,2012-11-28,Pan-STARRS DR2,r,1.015,0.02,1.0,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+56314.4,2013-01-22,Pan-STARRS DR2,z,1.008,0.0193,0.96,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+56314.4,2013-01-22,Pan-STARRS DR2,y,0.989,0.0233,0.92,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+56556.4,2013-09-21,Pan-STARRS DR2,y,0.996,0.0226,0.92,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+56556.4,2013-09-21,Pan-STARRS DR2,z,0.968,0.0188,0.96,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+56559.4,2013-09-24,Pan-STARRS DR2,i,0.999,0.0437,1.0,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+56600.4,2013-11-04,Pan-STARRS DR2,r,0.98,0.0196,1.0,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+56602.4,2013-11-06,Pan-STARRS DR2,g,1.001,0.0192,1.1,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+56658.4,2014-01-01,Pan-STARRS DR2,g,0.995,0.0205,1.1,1.0,0.03,0.0,"night mean, against neighbours of the same night"
+56716.933,2014-02-28,NEOWISE,W1,1.0098,0.0076,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+56716.933,2014-02-28,NEOWISE,W2,0.999,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+56902.0732,2014-09-02,Gaia DR4,G,0.9971,0.0033,1.01,1.0,0.02,0.0,
+56908.062,2014-09-08,NEOWISE,W1,1.0013,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+56908.062,2014-09-08,NEOWISE,W2,1.0324,0.0131,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+57007.3686,2014-12-16,ASAS-SN,V,1.0261,0.0301,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57008.3815,2014-12-17,ASAS-SN,V,0.9559,0.031,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57009.384,2014-12-18,ASAS-SN,V,0.9719,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57010.3817,2014-12-19,ASAS-SN,V,0.989,0.0306,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57011.3797,2014-12-20,ASAS-SN,V,1.0148,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57021.3509,2014-12-30,ASAS-SN,V,0.9719,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57032.3277,2015-01-10,Gaia DR4,G,1.0082,0.0102,1.01,1.0,0.02,0.0,
+57037.338,2015-01-15,ASAS-SN,V,0.9506,0.0311,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57040.3218,2015-01-18,ASAS-SN,V,1.0404,0.0299,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57043.3205,2015-01-21,ASAS-SN,V,1.0452,0.0299,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57044.9049,2015-01-22,Gaia DR4,G,1.0007,0.0031,1.01,1.0,0.02,0.0,
+57045.081,2015-01-23,Gaia DR4,G,0.9991,0.0033,1.01,1.0,0.02,0.0,
+57045.3096,2015-01-23,ASAS-SN,V,0.9936,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57049.3033,2015-01-27,ASAS-SN,V,0.9638,0.0309,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57055.3128,2015-02-02,ASAS-SN,V,0.9917,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57066.2983,2015-02-13,ASAS-SN,V,0.9145,0.0317,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57070.2738,2015-02-17,ASAS-SN,V,0.9454,0.0312,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57076.26,2015-02-23,NEOWISE,W1,0.9883,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+57076.26,2015-02-23,NEOWISE,W2,1.001,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+57115.0228,2015-04-03,Gaia DR4,G,0.9965,0.0032,1.01,1.0,0.02,0.0,
+57115.0968,2015-04-03,Gaia DR4,G,0.9956,0.0032,1.01,1.0,0.02,0.0,
+57137.5255,2015-04-25,Gaia DR4,G,1.0004,0.0031,1.01,1.0,0.02,0.0,
+57137.5995,2015-04-25,Gaia DR4,G,0.9988,0.0034,1.01,1.0,0.02,0.0,
+57202.5979,2015-06-29,Gaia DR4,G,1.0001,0.0033,1.01,1.0,0.02,0.0,
+57202.7741,2015-06-29,Gaia DR4,G,0.999,0.0035,1.01,1.0,0.02,0.0,
+57202.8481,2015-06-29,Gaia DR4,G,0.9972,0.0033,1.01,1.0,0.02,0.0,
+57203.0243,2015-06-30,Gaia DR4,G,0.9997,0.0034,1.01,1.0,0.02,0.0,
+57203.0983,2015-06-30,Gaia DR4,G,0.9978,0.0032,1.01,1.0,0.02,0.0,
+57203.2745,2015-06-30,Gaia DR4,G,0.997,0.0031,1.01,1.0,0.02,0.0,
+57216.0318,2015-07-13,Gaia DR4,G,1.0041,0.0031,1.01,1.0,0.02,0.0,
+57216.1058,2015-07-13,Gaia DR4,G,1.0011,0.0032,1.01,1.0,0.02,0.0,
+57216.282,2015-07-13,Gaia DR4,G,1.0055,0.0033,1.01,1.0,0.02,0.0,
+57221.6152,2015-07-18,ASAS-SN,V,0.9736,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57230.6161,2015-07-27,ASAS-SN,V,1.0177,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57233.6041,2015-07-30,ASAS-SN,V,0.9982,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57243.5886,2015-08-09,ASAS-SN,V,0.9927,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57255.5644,2015-08-21,ASAS-SN,V,1.0356,0.03,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57259.0916,2015-08-25,Gaia DR4,G,0.9989,0.0033,1.01,1.0,0.02,0.0,
+57262.5461,2015-08-28,ASAS-SN,V,1.0,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57270.6102,2015-09-05,ASAS-SN,V,1.0009,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57271.433,2015-09-06,NEOWISE,W2,1.006,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+57271.433,2015-09-06,NEOWISE,W1,0.9951,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+57275.5714,2015-09-10,ASAS-SN,V,1.0423,0.0299,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57287.5173,2015-09-22,ASAS-SN,V,0.9112,0.0318,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57290.5564,2015-09-25,ASAS-SN,V,1.0158,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57293.7462,2015-09-28,Gaia DR4,G,0.9984,0.0032,1.01,1.0,0.02,0.0,
+57293.8202,2015-09-28,Gaia DR4,G,0.9983,0.0031,1.01,1.0,0.02,0.0,
+57307.5214,2015-10-12,ATLAS,c,1.0206,0.0112,1.08,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+57307.5354,2015-10-12,ASAS-SN,V,1.0318,0.03,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57312.7482,2015-10-17,Gaia DR4,G,1.0023,0.0034,1.01,1.0,0.02,0.0,
+57312.8222,2015-10-17,Gaia DR4,G,1.003,0.0032,1.01,1.0,0.02,0.0,
+57314.3833,2015-10-19,ASAS-SN,V,1.1015,0.0293,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57318.3865,2015-10-23,ASAS-SN,V,1.0009,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57320.5837,2015-10-25,ATLAS,o,1.0137,0.0085,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57321.3691,2015-10-26,ASAS-SN,V,0.8978,0.032,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57324.4638,2015-10-29,ASAS-SN,V,1.0686,0.0296,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57328.5078,2015-11-02,ATLAS,o,0.9918,0.0075,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57328.5158,2015-11-02,ASAS-SN,V,0.989,0.0306,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57332.4654,2015-11-06,ASAS-SN,V,0.9674,0.0309,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57344.4383,2015-11-18,ATLAS,c,0.9961,0.0076,1.08,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+57356.3488,2015-11-30,ASAS-SN,V,1.0,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57358.3351,2015-12-02,ASAS-SN,V,1.0018,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57363.5026,2015-12-07,ASAS-SN,V,1.0195,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57364.3967,2015-12-08,ASAS-SN,V,0.9799,0.0307,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57368.3862,2015-12-12,ASAS-SN,V,1.0074,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57372.2891,2015-12-16,ASAS-SN,V,0.9817,0.0307,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57377.3865,2015-12-21,ATLAS,c,1.0021,0.0119,1.08,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+57380.2436,2015-12-24,ASAS-SN,V,1.0356,0.03,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57384.4366,2015-12-28,ASAS-SN,V,1.0102,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57385.3252,2015-12-29,ASAS-SN,V,0.9727,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57386.3637,2015-12-30,ATLAS,o,1.0007,0.0062,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57387.3247,2015-12-31,ASAS-SN,V,1.0055,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57387.3649,2015-12-31,ATLAS,o,0.9988,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57391.4239,2016-01-04,ASAS-SN,V,1.0046,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57395.3669,2016-01-08,ASAS-SN,V,1.0046,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57396.3466,2016-01-09,ATLAS,c,1.0025,0.0079,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57398.3223,2016-01-11,ASAS-SN,V,1.0046,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57403.2443,2016-01-16,ASAS-SN,V,1.0065,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57406.3541,2016-01-19,ASAS-SN,V,1.0337,0.03,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57406.8682,2016-01-19,Gaia DR4,G,0.998,0.0032,1.01,1.0,0.02,0.0,
+57409.3425,2016-01-22,ASAS-SN,V,1.0,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57409.3449,2016-01-22,ATLAS,o,1.0043,0.0062,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57410.8815,2016-01-23,Liverpool,r,1.025,0.0339,1.0,1.0,0.02,0.0,
+57410.882,2016-01-23,Liverpool,r,1.016,0.0346,1.0,1.0,0.02,0.0,
+57413.345,2016-01-26,ATLAS,o,1.0046,0.0066,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57413.3623,2016-01-26,ASAS-SN,V,0.9836,0.0306,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57414.2444,2016-01-27,ASAS-SN,V,1.0158,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57414.3318,2016-01-27,ATLAS,o,0.9996,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57418.2915,2016-01-31,ASAS-SN,V,1.0186,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57418.3188,2016-01-31,ATLAS,o,0.9979,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57419.3086,2016-02-01,ATLAS,o,0.9947,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57421.3399,2016-02-03,ASAS-SN,V,1.0065,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57423.3181,2016-02-05,ASAS-SN,V,0.9489,0.0312,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57423.6928,2016-02-05,Gaia DR4,G,0.9997,0.0032,1.01,1.0,0.02,0.0,
+57428.3131,2016-02-10,ASAS-SN,V,0.9881,0.0306,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57437.2875,2016-02-19,ASAS-SN,V,0.955,0.0311,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57437.954,2016-02-19,NEOWISE,W2,0.9983,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+57437.954,2016-02-19,NEOWISE,W1,1.0029,0.0076,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+57440.2704,2016-02-22,ASAS-SN,V,1.0337,0.03,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57446.2564,2016-02-28,ASAS-SN,V,0.9863,0.0306,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57449.2435,2016-03-02,ASAS-SN,V,1.0394,0.0299,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57453.227,2016-03-06,ASAS-SN,V,0.9772,0.0307,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57454.2348,2016-03-07,ASAS-SN,V,0.9954,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57458.2864,2016-03-11,ATLAS,c,1.0041,0.0088,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57458.338,2016-03-11,Gaia DR4,G,0.9968,0.0033,1.01,1.0,0.02,0.0,
+57462.2628,2016-03-15,ATLAS,c,1.0006,0.0076,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+57466.2641,2016-03-19,ATLAS,o,1.0102,0.0111,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+57470.2532,2016-03-23,ATLAS,o,0.9976,0.0134,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+57482.2561,2016-04-04,ATLAS,c,1.0041,0.015,1.08,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+57496.8172,2016-04-18,Gaia DR4,G,0.9984,0.0032,1.01,1.0,0.02,0.0,
+57496.8912,2016-04-18,Gaia DR4,G,1.0006,0.0031,1.01,1.0,0.02,0.0,
+57497.0674,2016-04-19,Gaia DR4,G,0.9999,0.0032,1.01,1.0,0.02,0.0,
+57513.3238,2016-05-05,Gaia DR4,G,1.0013,0.0034,1.01,1.0,0.02,0.0,
+57513.3978,2016-05-05,Gaia DR4,G,1.0013,0.0031,1.01,1.0,0.02,0.0,
+57513.5739,2016-05-05,Gaia DR4,G,1.0029,0.0031,1.01,1.0,0.02,0.0,
+57513.6479,2016-05-05,Gaia DR4,G,1.0009,0.0032,1.01,1.0,0.02,0.0,
+57578.3971,2016-07-09,Gaia DR4,G,1.0013,0.0032,1.01,1.0,0.02,0.0,
+57578.6472,2016-07-09,Gaia DR4,G,1.0004,0.0033,1.01,1.0,0.02,0.0,
+57578.8234,2016-07-09,Gaia DR4,G,1.002,0.0031,1.01,1.0,0.02,0.0,
+57599.5805,2016-07-30,Gaia DR4,G,1.0011,0.0032,1.01,1.0,0.02,0.0,
+57599.6544,2016-07-30,Gaia DR4,G,1.0007,0.0032,1.01,1.0,0.02,0.0,
+57602.5882,2016-08-02,ASAS-SN,V,1.0252,0.0301,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57606.5867,2016-08-06,ASAS-SN,V,0.9917,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57610.5702,2016-08-10,ASAS-SN,V,0.9982,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57617.5476,2016-08-17,ASAS-SN,V,1.0167,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57621.5419,2016-08-21,ASAS-SN,V,1.0318,0.03,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57637.011,2016-09-06,NEOWISE,W1,0.9998,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+57637.011,2016-09-06,NEOWISE,W2,0.9978,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+57638.5776,2016-09-07,ASAS-SN,V,0.9515,0.0311,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57656.5861,2016-09-25,ASAS-SN,V,0.9845,0.0306,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57660.5081,2016-09-29,ASAS-SN,V,0.9854,0.0306,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57668.511,2016-10-07,ASAS-SN,V,0.9506,0.0311,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57672.4031,2016-10-11,ASAS-SN,V,1.0366,0.03,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57672.8602,2016-10-11,Gaia DR4,G,0.9995,0.0032,1.01,1.0,0.02,0.0,
+57673.5731,2016-10-12,ASAS-SN,V,0.9945,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57674.3982,2016-10-13,ASAS-SN,V,1.0083,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57677.4538,2016-10-16,ASAS-SN,V,1.0252,0.0301,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57681.5353,2016-10-20,ASAS-SN,V,1.0139,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57686.5373,2016-10-25,ASAS-SN,V,1.0252,0.0301,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57687.6146,2016-10-26,Gaia DR4,G,1.0009,0.0031,1.01,1.0,0.02,0.0,
+57687.7907,2016-10-26,Gaia DR4,G,1.0,0.0033,1.01,1.0,0.02,0.0,
+57689.5741,2016-10-28,ASAS-SN,V,1.0102,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57693.3639,2016-11-01,ASAS-SN,V,0.9683,0.0309,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57696.5074,2016-11-04,ASAS-SN,V,1.0037,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57699.4652,2016-11-07,ASAS-SN,V,0.9701,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57702.408,2016-11-10,ASAS-SN,V,0.979,0.0307,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57705.3465,2016-11-13,ASAS-SN,V,0.9908,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57709.412,2016-11-17,ASAS-SN,V,1.0558,0.0297,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57710.4559,2016-11-18,ASAS-SN,V,1.0028,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57718.3299,2016-11-26,ASAS-SN,V,1.0139,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57721.5208,2016-11-29,ASAS-SN,V,1.0102,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57736.4137,2016-12-14,ASAS-SN,V,0.9333,0.0314,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57737.4558,2016-12-15,ASAS-SN,V,1.05,0.0298,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57739.3592,2016-12-17,ASAS-SN,V,0.9845,0.0306,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57745.4544,2016-12-23,ASAS-SN,V,1.0356,0.03,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57749.4373,2016-12-27,ASAS-SN,V,0.9817,0.0307,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57755.3593,2017-01-02,ASAS-SN,V,1.029,0.03,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57757.3628,2017-01-04,ASAS-SN,V,0.9817,0.0307,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57763.277,2017-01-10,ASAS-SN,V,1.0102,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57766.2054,2017-01-13,ASAS-SN,V,1.0549,0.0297,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57767.3209,2017-01-14,ASAS-SN,V,0.971,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57771.3846,2017-01-18,ASAS-SN,V,0.9727,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57772.3788,2017-01-19,ASAS-SN,V,1.0158,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57777.3663,2017-01-24,ASAS-SN,V,0.9881,0.0306,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57779.3591,2017-01-26,ASAS-SN,V,1.0148,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57781.3465,2017-01-28,ASAS-SN,V,0.9036,0.0319,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57781.6606,2017-01-28,Gaia DR4,G,1.0005,0.0031,1.01,1.0,0.02,0.0,
+57781.7346,2017-01-28,Gaia DR4,G,1.0016,0.0032,1.01,1.0,0.02,0.0,
+57783.3503,2017-01-30,ASAS-SN,V,0.9808,0.0307,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57788.2245,2017-02-04,ASAS-SN,V,0.9541,0.0311,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57793.2569,2017-02-09,ASAS-SN,V,0.9454,0.0312,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57797.2543,2017-02-13,ASAS-SN,V,0.989,0.0306,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57801.2706,2017-02-17,ASAS-SN,V,0.9532,0.0311,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57802.204,2017-02-18,NEOWISE,W2,0.9922,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+57802.204,2017-02-18,NEOWISE,W1,0.9919,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+57802.4644,2017-02-18,Gaia DR4,G,0.9969,0.0031,1.01,1.0,0.02,0.0,
+57802.5384,2017-02-18,Gaia DR4,G,0.9986,0.0031,1.01,1.0,0.02,0.0,
+57805.2742,2017-02-21,ASAS-SN,V,0.9701,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57807.2623,2017-02-23,ASAS-SN,V,0.9612,0.031,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57823.22,2017-03-11,ASAS-SN,V,1.0009,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57834.5166,2017-03-22,Gaia DR4,G,0.9986,0.003,1.01,1.0,0.02,0.0,
+57955.1803,2017-07-21,Gaia DR4,G,0.9983,0.0031,1.01,1.0,0.02,0.0,
+57955.2543,2017-07-21,Gaia DR4,G,0.9986,0.0034,1.01,1.0,0.02,0.0,
+57960.6138,2017-07-26,ASAS-SN,V,1.0167,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57966.5926,2017-08-01,ASAS-SN,V,0.9945,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57971.5799,2017-08-06,ASAS-SN,V,1.0,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57972.6237,2017-08-07,ATLAS,o,1.0004,0.0104,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+57975.5704,2017-08-10,ASAS-SN,V,0.9936,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57976.5662,2017-08-11,ASAS-SN,V,1.0055,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57980.5567,2017-08-15,ASAS-SN,V,0.9612,0.031,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57980.7565,2017-08-15,Gaia DR4,G,0.9994,0.0031,1.01,1.0,0.02,0.0,
+57983.5782,2017-08-18,ASAS-SN,V,0.9754,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57992.524,2017-08-27,ASAS-SN,V,1.0195,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57997.5709,2017-09-01,ASAS-SN,V,0.971,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+57998.6322,2017-09-02,ATLAS,o,0.9935,0.0072,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+57999.5047,2017-09-03,ASAS-SN,V,0.9541,0.0311,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58000.6249,2017-09-04,ATLAS,o,0.9959,0.0058,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+58001.5544,2017-09-05,ASAS-SN,V,1.0637,0.0297,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58001.861,2017-09-05,NEOWISE,W1,1.0029,0.0076,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+58001.861,2017-09-05,NEOWISE,W2,1.0284,0.0131,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+58002.4952,2017-09-06,ASAS-SN,V,1.0074,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58002.577,2017-09-06,ATLAS,o,1.0043,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58004.5923,2017-09-08,ATLAS,o,0.9956,0.0079,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58004.6025,2017-09-08,ASAS-SN,V,1.0177,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58006.6238,2017-09-10,ATLAS,o,0.9966,0.0051,1.0,1.0,0.01,0.0,"10 exposures, point-spread-function fit"
+58010.5853,2017-09-14,ATLAS,o,1.0028,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58011.5236,2017-09-15,ASAS-SN,V,0.9945,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58011.9961,2017-09-15,Gaia DR4,G,0.9998,0.0031,1.01,1.0,0.02,0.0,
+58013.4848,2017-09-17,ASAS-SN,V,0.9402,0.0313,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58014.5693,2017-09-18,ATLAS,o,0.9997,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58017.5549,2017-09-21,ASAS-SN,V,0.9845,0.0306,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58021.5711,2017-09-25,ASAS-SN,V,1.0195,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58022.5674,2017-09-26,ATLAS,o,0.9947,0.0056,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58025.44,2017-09-29,ASAS-SN,V,0.9647,0.0309,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58026.5118,2017-09-30,ASAS-SN,V,1.0055,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58026.5863,2017-09-30,ATLAS,o,1.0035,0.0055,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58028.591,2017-10-02,ATLAS,o,0.9873,0.0091,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+58029.4715,2017-10-03,ASAS-SN,V,0.979,0.0307,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58030.5863,2017-10-04,ATLAS,o,1.004,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58036.5867,2017-10-10,ATLAS,o,1.0017,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58036.6084,2017-10-10,ASAS-SN,V,1.0195,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58038.5595,2017-10-12,ATLAS,o,1.0008,0.0049,1.0,1.0,0.01,0.0,"9 exposures, point-spread-function fit"
+58040.555,2017-10-14,ATLAS,o,1.0,0.0067,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+58042.5521,2017-10-16,ATLAS,o,0.9999,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58044.5749,2017-10-18,ATLAS,c,1.0006,0.0064,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58045.4752,2017-10-19,ASAS-SN,V,1.0093,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58046.5469,2017-10-20,ATLAS,o,0.9994,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58051.8831,2017-10-25,Gaia DR4,G,1.0005,0.0031,1.01,1.0,0.02,0.0,
+58051.9572,2017-10-25,Gaia DR4,G,1.0042,0.0032,1.01,1.0,0.02,0.0,
+58054.5328,2017-10-28,ATLAS,o,0.9991,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58055.3733,2017-10-29,ASAS-SN,V,0.9936,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58056.3693,2017-10-30,ASAS-SN,V,0.9799,0.0307,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58058.5211,2017-11-01,ATLAS,o,1.0102,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58059.4741,2017-11-02,ASAS-SN,V,1.051,0.0298,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58060.5252,2017-11-03,ATLAS,o,1.0008,0.0064,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58060.5649,2017-11-03,ASAS-SN,V,0.9763,0.0307,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58062.1382,2017-11-05,Gaia DR4,G,1.0023,0.0033,1.01,1.0,0.02,0.0,
+58062.2122,2017-11-05,Gaia DR4,G,1.0009,0.0032,1.01,1.0,0.02,0.0,
+58062.4511,2017-11-05,ASAS-SN,V,1.0442,0.0299,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58062.4884,2017-11-05,ATLAS,o,1.0035,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58063.4693,2017-11-06,ASAS-SN,V,1.013,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58064.5189,2017-11-07,ATLAS,o,1.0128,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58064.5223,2017-11-07,ASAS-SN,V,1.0195,0.0302,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58065.5143,2017-11-08,ASAS-SN,V,1.0046,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58066.4878,2017-11-09,ASAS-SN,V,0.9497,0.0311,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58066.4971,2017-11-09,ATLAS,o,1.0056,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58067.4915,2017-11-10,ASAS-SN,V,1.0271,0.0301,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58070.5002,2017-11-13,ATLAS,o,1.0004,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58071.4948,2017-11-14,ASAS-SN,V,0.9982,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58073.4352,2017-11-16,ASAS-SN,V,1.0037,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58074.486,2017-11-17,ATLAS,o,1.0084,0.0057,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+58077.384,2017-11-20,ASAS-SN,V,1.029,0.03,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58078.481,2017-11-21,ATLAS,o,1.0075,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58082.2764,2017-11-25,ASAS-SN,V,1.0102,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58084.4934,2017-11-27,ATLAS,o,0.9893,0.0141,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+58091.4306,2017-12-04,ASAS-SN,V,1.0695,0.0296,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58091.4553,2017-12-04,ATLAS,o,0.9646,0.0085,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58094.4232,2017-12-07,ASAS-SN,V,0.9692,0.0309,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58094.449,2017-12-07,ATLAS,o,0.9393,0.0047,1.0,1.0,0.01,0.0,"12 exposures, point-spread-function fit"
+58096.4632,2017-12-09,ATLAS,o,0.916,0.0089,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58098.4468,2017-12-11,ATLAS,o,0.9114,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58100.4786,2017-12-13,ATLAS,o,0.9014,0.0057,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58102.4378,2017-12-15,ATLAS,o,0.8813,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58110.4179,2017-12-23,ATLAS,o,0.7711,0.0044,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58111.3696,2017-12-24,ASAS-SN,V,0.8128,0.0339,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58112.4354,2017-12-25,ATLAS,o,0.7428,0.0048,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58113.3116,2017-12-26,ASAS-SN,V,0.7656,0.0351,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58114.4892,2017-12-27,ATLAS,o,0.7289,0.005,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58116.4021,2017-12-29,ASAS-SN,V,0.7656,0.0351,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58116.4306,2017-12-29,ATLAS,o,0.7168,0.0048,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58118.4672,2017-12-31,ATLAS,o,0.6909,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58120.4363,2018-01-02,ATLAS,o,0.6981,0.0063,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58122.4101,2018-01-04,ATLAS,o,0.6949,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58124.4782,2018-01-06,ATLAS,o,0.677,0.0045,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58126.461,2018-01-08,ATLAS,o,0.6793,0.004,1.0,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+58128.3963,2018-01-10,ATLAS,o,0.6939,0.0048,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58130.451,2018-01-12,ATLAS,o,0.7006,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58132.4347,2018-01-14,ATLAS,o,0.7093,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58134.3842,2018-01-16,ATLAS,o,0.7147,0.0045,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58138.3814,2018-01-20,ATLAS,o,0.7293,0.0048,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58142.397,2018-01-24,ATLAS,o,0.7303,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58148.3821,2018-01-30,ATLAS,o,0.7428,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58150.3496,2018-02-01,ATLAS,o,0.7537,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58152.3799,2018-02-03,ATLAS,o,0.7533,0.0055,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58154.3681,2018-02-05,ATLAS,o,0.764,0.0062,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58156.3645,2018-02-07,ATLAS,o,0.7751,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58157.0118,2018-02-08,Gaia DR4,G,0.7753,0.0025,1.01,1.0,0.02,0.0,
+58157.0858,2018-02-08,Gaia DR4,G,0.7747,0.0026,1.01,1.0,0.02,0.0,
+58157.3266,2018-02-08,ASAS-SN,V,0.8143,0.0338,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58159.291,2018-02-10,NEOWISE,W2,0.8891,0.0129,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+58159.291,2018-02-10,NEOWISE,W1,0.856,0.0073,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+58160.4099,2018-02-11,ATLAS,o,0.7878,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58161.3002,2018-02-12,ASAS-SN,V,0.8272,0.0335,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58162.351,2018-02-13,ATLAS,o,0.7965,0.0043,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58170.3591,2018-02-21,ATLAS,o,0.8148,0.0046,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58181.5771,2018-03-04,Gaia DR4,G,0.8506,0.0027,1.01,1.0,0.02,0.0,
+58187.2276,2018-03-10,ASAS-SN,V,0.9247,0.0316,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58194.2419,2018-03-17,ATLAS,c,0.883,0.0072,1.08,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58206.2926,2018-03-29,ATLAS,o,0.9071,0.0094,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+58211.0645,2018-04-03,Gaia DR4,G,0.9165,0.0031,1.01,1.0,0.02,0.0,
+58216.1472,2018-04-08,ZTF images,r,0.9244,0.0126,1.0,1.0,0.02,0.0,mean of 1 image
+58220.2532,2018-04-12,ATLAS,o,0.9256,0.0056,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58232.2446,2018-04-24,ATLAS,o,0.9456,0.0075,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+58303.4818,2018-07-04,ZTF images,r,0.9694,0.0138,1.0,1.0,0.02,0.0,mean of 1 image
+58312.4489,2018-07-13,ZTF images,r,0.9817,0.0095,1.0,1.0,0.02,0.0,mean of 1 image
+58312.4826,2018-07-13,ZTF images,g,0.9718,0.0135,1.1,1.0,0.02,0.0,mean of 1 image
+58315.4502,2018-07-16,ZTF images,g,0.9951,0.0139,1.1,1.0,0.02,0.0,mean of 1 image
+58315.488,2018-07-16,ZTF images,r,0.9873,0.0104,1.0,1.0,0.02,0.0,mean of 1 image
+58318.6132,2018-07-19,ASAS-SN,V,0.9927,0.0305,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58319.4295,2018-07-20,ZTF images,g,0.9739,0.0131,1.1,1.0,0.02,0.0,mean of 1 image
+58319.4781,2018-07-20,ZTF images,r,0.9778,0.0091,1.0,1.0,0.02,0.0,mean of 1 image
+58322.4714,2018-07-23,ZTF images,g,0.9809,0.0138,1.1,1.0,0.02,0.0,mean of 1 image
+58322.4935,2018-07-23,ZTF images,r,0.9801,0.0105,1.0,1.0,0.02,0.0,mean of 1 image
+58325.4312,2018-07-26,ZTF images,g,0.9793,0.0179,1.1,1.0,0.02,0.0,mean of 1 image
+58325.4794,2018-07-26,ZTF images,r,0.9808,0.0113,1.0,1.0,0.02,0.0,mean of 1 image
+58329.6083,2018-07-30,ASAS-SN,V,1.0111,0.0303,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58331.9802,2018-08-01,Gaia DR4,G,0.9833,0.0034,1.01,1.0,0.02,0.0,
+58337.4233,2018-08-07,ZTF images,g,0.9717,0.0144,1.1,1.0,0.02,0.0,mean of 1 image
+58337.4899,2018-08-07,ZTF images,r,0.9899,0.0129,1.0,1.0,0.02,0.0,mean of 1 image
+58338.6255,2018-08-08,ASAS-SN,V,0.9692,0.0309,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58343.4497,2018-08-13,ZTF images,g,0.9738,0.0172,1.1,1.0,0.02,0.0,mean of 1 image
+58343.493,2018-08-13,ZTF images,r,0.9794,0.0104,1.0,1.0,0.02,0.0,mean of 1 image
+58343.5986,2018-08-13,ASAS-SN,V,0.9656,0.0309,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58346.4486,2018-08-16,ZTF images,r,0.9938,0.0148,1.0,1.0,0.02,0.0,mean of 1 image
+58346.4901,2018-08-16,ZTF images,g,0.9903,0.0114,1.1,1.0,0.02,0.0,mean of 1 image
+58348.598,2018-08-18,ASAS-SN,V,0.9568,0.031,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58349.4496,2018-08-19,ZTF images,g,0.9805,0.017,1.1,1.0,0.02,0.0,mean of 1 image
+58349.4836,2018-08-19,ZTF images,r,0.983,0.0114,1.0,1.0,0.02,0.0,mean of 1 image
+58352.4222,2018-08-22,ZTF images,g,0.9852,0.013,1.1,1.0,0.02,0.0,mean of 1 image
+58352.4849,2018-08-22,ZTF images,r,0.9874,0.0178,1.0,1.0,0.02,0.0,mean of 1 image
+58352.6289,2018-08-22,ATLAS,o,0.9855,0.0115,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+58355.4841,2018-08-25,ZTF images,r,0.9924,0.0191,1.0,1.0,0.02,0.0,mean of 1 image
+58356.3665,2018-08-26,ZTF images,r,0.9804,0.009,1.0,1.0,0.02,0.0,mean of 2 images
+58357.3879,2018-08-27,ZTF images,r,0.9873,0.0089,1.0,1.0,0.02,0.0,mean of 2 images
+58358.4494,2018-08-28,ZTF images,r,0.9847,0.0095,1.0,1.0,0.02,0.0,mean of 1 image
+58359.4046,2018-08-29,ZTF images,r,0.9978,0.014,1.0,1.0,0.02,0.0,mean of 1 image
+58360.6238,2018-08-30,ATLAS,o,0.9795,0.0059,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58360.9754,2018-08-30,Gaia DR4,G,0.9833,0.003,1.01,1.0,0.02,0.0,
+58361.0495,2018-08-31,Gaia DR4,G,0.9859,0.0031,1.01,1.0,0.02,0.0,
+58361.4731,2018-08-31,ZTF images,g,0.9938,0.0149,1.1,1.0,0.02,0.0,mean of 1 image
+58361.4914,2018-08-31,ZTF images,r,0.9833,0.0097,1.0,1.0,0.02,0.0,mean of 1 image
+58362.614,2018-09-01,ATLAS,o,0.9887,0.0055,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58364.4412,2018-09-03,ZTF images,g,0.9818,0.0145,1.1,1.0,0.02,0.0,mean of 1 image
+58364.4872,2018-09-03,ZTF images,r,0.9839,0.0096,1.0,1.0,0.02,0.0,mean of 1 image
+58366.6231,2018-09-05,ATLAS,o,0.9903,0.0064,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+58367.3846,2018-09-06,ZTF images,r,0.9923,0.012,1.0,1.0,0.02,0.0,mean of 1 image
+58367.4245,2018-09-06,ZTF images,g,0.9912,0.011,1.1,1.0,0.02,0.0,mean of 1 image
+58367.5737,2018-09-06,ASAS-SN,V,0.9719,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58368.291,2018-09-07,NEOWISE,W1,0.9779,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+58368.291,2018-09-07,NEOWISE,W2,1.0126,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+58368.6237,2018-09-07,ATLAS,o,0.9816,0.007,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58370.4473,2018-09-09,ZTF images,g,0.9789,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+58370.4852,2018-09-09,ZTF images,r,1.005,0.0138,1.0,1.0,0.02,0.0,mean of 1 image
+58370.6255,2018-09-09,ATLAS,o,0.9847,0.0087,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+58372.5898,2018-09-11,ASAS-SN,V,0.979,0.0307,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58373.4301,2018-09-12,ZTF images,g,0.9827,0.0114,1.1,1.0,0.02,0.0,mean of 1 image
+58373.4719,2018-09-12,ZTF images,r,0.9913,0.0121,1.0,1.0,0.02,0.0,mean of 1 image
+58374.6118,2018-09-13,ATLAS,o,0.9852,0.0048,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58376.4309,2018-09-15,ZTF images,r,0.9654,0.014,1.0,1.0,0.02,0.0,mean of 1 image
+58376.4738,2018-09-15,ZTF images,g,0.9918,0.0134,1.1,1.0,0.02,0.0,mean of 1 image
+58376.619,2018-09-15,ATLAS,c,0.983,0.006,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58378.474,2018-09-17,ASAS-SN,V,0.9719,0.0308,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58378.5844,2018-09-17,ATLAS,o,0.9844,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58379.4291,2018-09-18,ZTF images,r,0.9716,0.0128,1.0,1.0,0.02,0.0,mean of 1 image
+58379.469,2018-09-18,ZTF images,g,0.983,0.0129,1.1,1.0,0.02,0.0,mean of 1 image
+58382.453,2018-09-21,ZTF images,g,0.9838,0.0146,1.1,1.0,0.02,0.0,mean of 1 image
+58382.5098,2018-09-21,ZTF images,r,0.9838,0.0122,1.0,1.0,0.02,0.0,mean of 1 image
+58382.5805,2018-09-21,ATLAS,o,0.9838,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58383.3712,2018-09-22,ZTF images,r,0.9801,0.0119,1.0,1.0,0.02,0.0,mean of 2 images
+58384.3547,2018-09-23,ZTF images,g,0.9796,0.0115,1.1,1.0,0.02,0.0,mean of 2 images
+58384.5594,2018-09-23,ATLAS,o,0.98,0.0064,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58385.4522,2018-09-24,ZTF images,g,0.9787,0.0104,1.1,1.0,0.02,0.0,mean of 2 images
+58385.5052,2018-09-24,ZTF images,r,0.9692,0.0124,1.0,1.0,0.02,0.0,mean of 1 image
+58386.3263,2018-09-25,ZTF images,r,0.9829,0.0097,1.0,1.0,0.02,0.0,mean of 2 images
+58386.6266,2018-09-25,ATLAS,o,0.9757,0.0065,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+58387.3961,2018-09-26,ZTF images,i,0.9862,0.0144,1.0,1.0,0.02,0.0,mean of 1 image
+58387.9693,2018-09-26,Gaia DR4,G,0.9809,0.0033,1.01,1.0,0.02,0.0,
+58388.0434,2018-09-27,Gaia DR4,G,0.9819,0.0058,1.01,1.0,0.02,0.0,
+58388.41,2018-09-27,ZTF images,g,0.9833,0.0104,1.1,1.0,0.02,0.0,mean of 3 images
+58388.4889,2018-09-27,ZTF images,r,0.9887,0.0147,1.0,1.0,0.02,0.0,mean of 1 image
+58389.4138,2018-09-28,ZTF images,g,0.9764,0.0117,1.1,1.0,0.02,0.0,mean of 2 images
+58390.3912,2018-09-29,ZTF images,g,0.9746,0.0097,1.1,1.0,0.02,0.0,mean of 2 images
+58390.5664,2018-09-29,ATLAS,o,0.9816,0.0071,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58394.5596,2018-10-03,ATLAS,o,0.9731,0.0056,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58396.5586,2018-10-05,ATLAS,c,0.9851,0.0083,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58397.3861,2018-10-06,ZTF images,g,0.9861,0.0117,1.1,1.0,0.02,0.0,mean of 1 image
+58397.4269,2018-10-06,ZTF images,r,0.9857,0.0121,1.0,1.0,0.02,0.0,mean of 1 image
+58400.5629,2018-10-09,ATLAS,c,0.9735,0.0057,1.08,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58401.4174,2018-10-10,ASAS-SN,V,0.9585,0.031,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58402.5507,2018-10-11,ATLAS,o,0.979,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58406.4803,2018-10-15,ASAS-SN,V,1.0009,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58408.5448,2018-10-17,ATLAS,o,0.9834,0.0076,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+58412.3865,2018-10-21,ASAS-SN,V,1.0686,0.0296,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58412.554,2018-10-21,ATLAS,o,0.9848,0.0072,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+58414.5127,2018-10-23,ATLAS,o,0.9774,0.005,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58416.4431,2018-10-25,ASAS-SN,V,1.0018,0.0304,1.09,0.76,0.02,0.0,"blended, about 0.76 of the loss is seen"
+58417.3833,2018-10-26,Las Cumbres,B,1.022,0.044,1.1,1.0,0.02,0.0,
+58417.384,2018-10-26,Las Cumbres,V,0.99,0.0327,1.09,1.0,0.02,0.0,
+58420.5338,2018-10-29,ATLAS,o,0.9957,0.0073,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58422.3389,2018-10-31,ZTF images,r,0.9765,0.0096,1.0,1.0,0.02,0.0,mean of 1 image
+58422.4043,2018-10-31,ZTF images,g,0.9781,0.0129,1.1,1.0,0.02,0.0,mean of 1 image
+58423.3377,2018-11-01,ZTF images,r,0.9903,0.0114,1.0,1.0,0.02,0.0,mean of 1 image
+58424.3069,2018-11-02,ZTF images,r,0.9762,0.0115,1.0,1.0,0.02,0.0,mean of 2 images
+58424.5348,2018-11-02,ATLAS,c,0.983,0.007,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58425.3045,2018-11-03,ZTF images,r,0.9833,0.0094,1.0,1.0,0.02,0.0,mean of 3 images
+58425.366,2018-11-03,ZTF images,g,0.9811,0.0149,1.1,1.0,0.02,0.0,mean of 1 image
+58426.3633,2018-11-04,ZTF images,g,0.9818,0.0126,1.1,1.0,0.02,0.0,mean of 1 image
+58426.4922,2018-11-04,ATLAS,o,0.9832,0.0061,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58428.2822,2018-11-06,ZTF images,r,0.983,0.0105,1.0,1.0,0.02,0.0,mean of 1 image
+58428.3026,2018-11-06,ZTF images,g,0.9931,0.0127,1.1,1.0,0.02,0.0,mean of 1 image
+58428.501,2018-11-06,ATLAS,c,0.9825,0.0063,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58429.341,2018-11-07,ZTF images,r,0.9883,0.0124,1.0,1.0,0.02,0.0,mean of 1 image
+58430.3245,2018-11-08,ZTF images,g,0.9872,0.0096,1.1,1.0,0.02,0.0,mean of 2 images
+58430.4831,2018-11-08,ATLAS,o,0.9852,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58431.2798,2018-11-09,ZTF images,r,0.9901,0.0159,1.0,1.0,0.02,0.0,mean of 1 image
+58431.4228,2018-11-09,Gaia DR4,G,0.9854,0.0031,1.01,1.0,0.02,0.0,
+58431.4268,2018-11-09,ZTF images,g,0.995,0.0137,1.1,1.0,0.02,0.0,mean of 1 image
+58431.4968,2018-11-09,Gaia DR4,G,0.9835,0.003,1.01,1.0,0.02,0.0,
+58431.6729,2018-11-09,Gaia DR4,G,0.9858,0.0037,1.01,1.0,0.02,0.0,
+58431.7469,2018-11-09,Gaia DR4,G,0.9866,0.0033,1.01,1.0,0.02,0.0,
+58431.9231,2018-11-09,Gaia DR4,G,0.9877,0.003,1.01,1.0,0.02,0.0,
+58431.9971,2018-11-09,Gaia DR4,G,0.9857,0.003,1.01,1.0,0.02,0.0,
+58432.3058,2018-11-10,ZTF images,r,0.9937,0.0129,1.0,1.0,0.02,0.0,mean of 1 image
+58432.4943,2018-11-10,ATLAS,c,0.9862,0.007,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58434.2752,2018-11-12,ZTF images,g,0.9902,0.016,1.1,1.0,0.02,0.0,mean of 1 image
+58434.3419,2018-11-12,ZTF images,r,0.9837,0.0093,1.0,1.0,0.02,0.0,mean of 1 image
+58434.4789,2018-11-12,ATLAS,o,0.9837,0.0061,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58435.2492,2018-11-13,Gaia DR4,G,0.9889,0.003,1.01,1.0,0.02,0.0,
+58435.3209,2018-11-13,ZTF images,r,0.9898,0.0137,1.0,1.0,0.02,0.0,mean of 1 image
+58435.4254,2018-11-13,Gaia DR4,G,0.9891,0.0033,1.01,1.0,0.02,0.0,
+58435.4994,2018-11-13,Gaia DR4,G,0.9689,0.021,1.01,1.0,0.02,0.0,
+58435.6756,2018-11-13,Gaia DR4,G,0.9876,0.0032,1.01,1.0,0.02,0.0,
+58435.7496,2018-11-13,Gaia DR4,G,0.988,0.0031,1.01,1.0,0.02,0.0,
+58436.2251,2018-11-14,ZTF images,g,0.9668,0.0194,1.1,1.0,0.02,0.0,mean of 1 image
+58436.312,2018-11-14,ZTF images,r,0.9987,0.0159,1.0,1.0,0.02,0.0,mean of 1 image
+58436.4901,2018-11-14,ATLAS,c,0.9861,0.0062,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58437.3451,2018-11-15,ZTF images,r,0.987,0.0088,1.0,1.0,0.02,0.0,mean of 1 image
+58437.4265,2018-11-15,ZTF images,g,0.9939,0.0152,1.1,1.0,0.02,0.0,mean of 1 image
+58438.4698,2018-11-16,ATLAS,o,0.9887,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58439.5338,2018-11-17,ZTF images,g,0.9637,0.0161,1.1,1.0,0.02,0.0,mean of 1 image
+58441.3291,2018-11-19,ZTF images,r,0.9886,0.0116,1.0,1.0,0.02,0.0,mean of 1 image
+58442.2774,2018-11-20,ZTF images,r,0.9806,0.0141,1.0,1.0,0.02,0.0,mean of 1 image
+58442.4632,2018-11-20,ATLAS,o,0.9912,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58443.224,2018-11-21,ZTF images,g,0.9853,0.0119,1.1,1.0,0.02,0.0,mean of 2 images
+58443.28,2018-11-21,ZTF images,r,0.9903,0.0093,1.0,1.0,0.02,0.0,mean of 2 images
+58447.3849,2018-11-25,ZTF images,r,0.9787,0.0109,1.0,1.0,0.02,0.0,mean of 2 images
+58448.4061,2018-11-26,ZTF images,r,0.9859,0.0148,1.0,1.0,0.02,0.0,mean of 1 image
+58449.3715,2018-11-27,ZTF images,r,0.9935,0.0156,1.0,1.0,0.02,0.0,mean of 1 image
+58450.372,2018-11-28,ZTF images,r,0.9818,0.0108,1.0,1.0,0.02,0.0,mean of 1 image
+58450.4056,2018-11-28,ZTF images,g,0.9876,0.0149,1.1,1.0,0.02,0.0,mean of 1 image
+58455.2773,2018-12-03,ZTF images,r,0.9857,0.008,1.0,1.0,0.02,0.0,mean of 2 images
+58457.2244,2018-12-05,ZTF images,r,0.9842,0.0089,1.0,1.0,0.02,0.0,mean of 1 image
+58462.3428,2018-12-10,ZTF images,g,0.9814,0.0148,1.1,1.0,0.02,0.0,mean of 1 image
+58465.2402,2018-12-13,ZTF images,g,0.9763,0.0135,1.1,1.0,0.02,0.0,mean of 1 image
+58465.4762,2018-12-13,ZTF images,r,1.0066,0.0114,1.0,1.0,0.02,0.0,mean of 1 image
+58468.2817,2018-12-16,ZTF images,r,1.0033,0.014,1.0,1.0,0.02,0.0,mean of 1 image
+58468.4022,2018-12-16,ZTF images,g,0.9969,0.0133,1.1,1.0,0.02,0.0,mean of 1 image
+58471.1143,2018-12-19,ZTF images,g,0.9839,0.0164,1.1,1.0,0.02,0.0,mean of 1 image
+58471.2135,2018-12-19,ZTF images,r,0.9892,0.0085,1.0,1.0,0.02,0.0,mean of 2 images
+58472.2202,2018-12-20,ZTF images,g,0.9841,0.0134,1.1,1.0,0.02,0.0,mean of 2 images
+58472.2858,2018-12-20,ZTF images,r,0.9935,0.0101,1.0,1.0,0.02,0.0,mean of 1 image
+58474.114,2018-12-22,ZTF images,g,0.9989,0.0168,1.1,1.0,0.02,0.0,mean of 1 image
+58474.3187,2018-12-22,ZTF images,r,0.9894,0.0121,1.0,1.0,0.02,0.0,mean of 1 image
+58476.3245,2018-12-24,ZTF images,r,0.9762,0.0126,1.0,1.0,0.02,0.0,mean of 1 image
+58478.4416,2018-12-26,ATLAS,o,0.9905,0.0048,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58480.326,2018-12-28,ZTF images,r,0.989,0.0075,1.0,1.0,0.02,0.0,mean of 1 image
+58483.1641,2018-12-31,ZTF images,g,0.99,0.0103,1.1,1.0,0.02,0.0,mean of 2 images
+58484.3508,2019-01-01,Gaia DR4,G,0.9876,0.0033,1.01,1.0,0.02,0.0,
+58484.4248,2019-01-01,Gaia DR4,G,0.9895,0.0031,1.01,1.0,0.02,0.0,
+58484.6009,2019-01-01,Gaia DR4,G,0.9886,0.0033,1.01,1.0,0.02,0.0,
+58484.6749,2019-01-01,Gaia DR4,G,0.9904,0.0033,1.01,1.0,0.02,0.0,
+58486.1355,2019-01-03,ZTF images,r,0.9906,0.0096,1.0,1.0,0.02,0.0,mean of 1 image
+58486.4095,2019-01-03,ATLAS,o,0.9884,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58488.2295,2019-01-05,ZTF images,g,0.9912,0.0152,1.1,1.0,0.02,0.0,mean of 1 image
+58488.4281,2019-01-05,ATLAS,c,0.9876,0.0069,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58490.174,2019-01-07,ZTF images,r,0.9978,0.0106,1.0,1.0,0.02,0.0,mean of 1 image
+58490.265,2019-01-07,ZTF images,g,0.9954,0.0138,1.1,1.0,0.02,0.0,mean of 1 image
+58490.4114,2019-01-07,ATLAS,o,0.9877,0.0048,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58492.4286,2019-01-09,Gaia DR4,G,0.9894,0.0033,1.01,1.0,0.02,0.0,
+58492.4391,2019-01-09,ATLAS,c,0.9832,0.0058,1.08,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58492.6048,2019-01-09,Gaia DR4,G,0.9901,0.0031,1.01,1.0,0.02,0.0,
+58493.2204,2019-01-10,ZTF images,g,0.9936,0.011,1.1,1.0,0.02,0.0,mean of 1 image
+58493.2571,2019-01-10,ZTF images,r,0.9905,0.0105,1.0,1.0,0.02,0.0,mean of 1 image
+58494.3848,2019-01-11,ATLAS,o,0.9936,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58496.4263,2019-01-13,ATLAS,o,0.99,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58498.3807,2019-01-15,ATLAS,o,0.9923,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58500.3782,2019-01-17,ATLAS,o,0.9943,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58502.3762,2019-01-19,ATLAS,o,0.9951,0.006,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58503.1957,2019-01-20,ZTF images,g,0.983,0.0136,1.1,1.0,0.02,0.0,mean of 1 image
+58505.2057,2019-01-22,ZTF images,g,0.9802,0.0135,1.1,1.0,0.02,0.0,mean of 2 images
+58506.2343,2019-01-23,ZTF images,r,0.996,0.0133,1.0,1.0,0.02,0.0,mean of 1 image
+58506.3867,2019-01-23,ATLAS,o,0.9944,0.0055,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58508.3679,2019-01-25,ATLAS,o,0.9916,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58509.1998,2019-01-26,ZTF images,g,0.9939,0.0157,1.1,1.0,0.02,0.0,mean of 1 image
+58510.3429,2019-01-27,ATLAS,o,0.9846,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58514.1385,2019-01-31,ZTF images,r,1.002,0.016,1.0,1.0,0.02,0.0,mean of 1 image
+58514.3437,2019-01-31,ATLAS,o,0.9903,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58518.3585,2019-02-04,ATLAS,o,0.9931,0.0078,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+58523.0938,2019-02-09,Las Cumbres,B,1.038,0.0541,1.1,1.0,0.02,0.0,
+58523.0944,2019-02-09,Las Cumbres,V,0.98,0.023,1.09,1.0,0.02,0.0,
+58523.0951,2019-02-09,Las Cumbres,rp,0.981,0.0247,1.0,1.0,0.02,0.0,
+58523.1359,2019-02-09,ZTF images,g,1.0021,0.0112,1.1,1.0,0.02,0.0,mean of 1 image
+58523.2037,2019-02-09,ZTF images,r,1.0084,0.013,1.0,1.0,0.02,0.0,mean of 1 image
+58524.017,2019-02-10,NEOWISE,W2,1.0225,0.0131,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+58524.017,2019-02-10,NEOWISE,W1,0.994,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+58526.1798,2019-02-12,ZTF images,r,0.9959,0.0111,1.0,1.0,0.02,0.0,mean of 1 image
+58526.3515,2019-02-12,ATLAS,o,0.9941,0.0048,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58530.341,2019-02-16,ATLAS,o,0.9915,0.0062,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58532.5568,2019-02-18,Gaia DR4,G,0.9919,0.0034,1.01,1.0,0.02,0.0,
+58532.6308,2019-02-18,Gaia DR4,G,0.9924,0.0031,1.01,1.0,0.02,0.0,
+58534.1802,2019-02-20,ZTF images,g,0.9934,0.0244,1.1,1.0,0.02,0.0,mean of 1 image
+58534.2021,2019-02-20,ZTF images,r,0.987,0.0152,1.0,1.0,0.02,0.0,mean of 1 image
+58538.1387,2019-02-24,ZTF images,g,0.9817,0.0159,1.1,1.0,0.02,0.0,mean of 1 image
+58538.3458,2019-02-24,ATLAS,o,0.9901,0.0085,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+58540.2795,2019-02-26,ZTF images,r,0.9858,0.0149,1.0,1.0,0.02,0.0,mean of 1 image
+58542.3239,2019-02-28,ATLAS,o,0.993,0.0051,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58546.3114,2019-03-04,ATLAS,o,0.9859,0.006,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58547.1369,2019-03-05,ZTF images,r,1.0012,0.0105,1.0,1.0,0.02,0.0,mean of 1 image
+58550.318,2019-03-08,ATLAS,o,0.9936,0.0055,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58554.2988,2019-03-12,ATLAS,o,0.9949,0.0061,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58556.13,2019-03-14,ZTF images,g,0.9494,0.0238,1.1,1.0,0.02,0.0,mean of 1 image
+58558.308,2019-03-16,ATLAS,o,1.0111,0.0073,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58559.1818,2019-03-17,ZTF images,r,0.9991,0.0117,1.0,1.0,0.02,0.0,mean of 1 image
+58561.043,2019-03-19,Gaia DR4,G,0.9932,0.0031,1.01,1.0,0.02,0.0,
+58561.117,2019-03-19,Gaia DR4,G,0.9926,0.0032,1.01,1.0,0.02,0.0,
+58562.1913,2019-03-20,ZTF images,g,1.0033,0.0244,1.1,1.0,0.02,0.0,mean of 1 image
+58562.2663,2019-03-20,ATLAS,o,0.9953,0.0068,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+58566.2987,2019-03-24,ATLAS,o,0.9927,0.0062,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58567.1582,2019-03-25,ZTF images,g,0.9915,0.0122,1.1,1.0,0.02,0.0,mean of 1 image
+58572.2842,2019-03-30,ATLAS,o,0.9962,0.0061,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58573.1384,2019-03-31,ZTF images,r,0.9956,0.0129,1.0,1.0,0.02,0.0,mean of 1 image
+58573.1583,2019-03-31,ZTF images,g,0.997,0.0172,1.1,1.0,0.02,0.0,mean of 1 image
+58576.2725,2019-04-03,ATLAS,c,0.9966,0.0058,1.08,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58578.2938,2019-04-05,ATLAS,o,0.9964,0.0061,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58580.2688,2019-04-07,ATLAS,c,0.9951,0.0072,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58582.1776,2019-04-09,ZTF images,r,0.9954,0.0112,1.0,1.0,0.02,0.0,mean of 1 image
+58582.2787,2019-04-09,ATLAS,o,0.9943,0.0059,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58586.1428,2019-04-13,ZTF images,r,0.9918,0.0114,1.0,1.0,0.02,0.0,mean of 1 image
+58586.1623,2019-04-13,ZTF images,g,0.9912,0.0166,1.1,1.0,0.02,0.0,mean of 1 image
+58587.2886,2019-04-14,Gaia DR4,G,0.9929,0.0033,1.01,1.0,0.02,0.0,
+58587.3626,2019-04-14,Gaia DR4,G,0.9876,0.0076,1.01,1.0,0.02,0.0,
+58594.2514,2019-04-21,ATLAS,o,0.9957,0.0092,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58678.4453,2019-07-14,ZTF images,g,1.0063,0.014,1.1,1.0,0.02,0.0,mean of 1 image
+58681.4517,2019-07-17,ZTF images,r,0.9929,0.0102,1.0,1.0,0.02,0.0,mean of 1 image
+58681.4738,2019-07-17,ZTF images,g,0.9991,0.0194,1.1,1.0,0.02,0.0,mean of 1 image
+58684.4296,2019-07-20,ZTF images,g,0.9954,0.0178,1.1,1.0,0.02,0.0,mean of 1 image
+58684.4655,2019-07-20,ZTF images,r,0.9953,0.0094,1.0,1.0,0.02,0.0,mean of 1 image
+58690.4326,2019-07-26,ZTF images,r,1.0009,0.0158,1.0,1.0,0.02,0.0,mean of 1 image
+58690.4687,2019-07-26,ZTF images,g,0.995,0.0137,1.1,1.0,0.02,0.0,mean of 1 image
+58693.4323,2019-07-29,ZTF images,g,1.0006,0.0123,1.1,1.0,0.02,0.0,mean of 1 image
+58693.4918,2019-07-29,ZTF images,r,0.9951,0.0116,1.0,1.0,0.02,0.0,mean of 1 image
+58696.424,2019-08-01,ZTF images,g,0.9918,0.0128,1.1,1.0,0.02,0.0,mean of 1 image
+58696.4889,2019-08-01,ZTF images,r,0.9986,0.012,1.0,1.0,0.02,0.0,mean of 1 image
+58699.4642,2019-08-04,ZTF images,g,0.9942,0.0131,1.1,1.0,0.02,0.0,mean of 1 image
+58699.4924,2019-08-04,ZTF images,r,0.9932,0.0151,1.0,1.0,0.02,0.0,mean of 1 image
+58704.4453,2019-08-09,ZTF images,g,0.9996,0.0169,1.1,1.0,0.02,0.0,mean of 1 image
+58704.4645,2019-08-09,ZTF images,r,0.9988,0.0128,1.0,1.0,0.02,0.0,mean of 1 image
+58707.4125,2019-08-12,ZTF images,g,1.0112,0.0167,1.1,1.0,0.02,0.0,mean of 1 image
+58707.4901,2019-08-12,ZTF images,r,1.0015,0.0095,1.0,1.0,0.02,0.0,mean of 1 image
+58710.5815,2019-08-15,ATLAS,o,0.9975,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58712.4499,2019-08-17,ZTF images,r,1.0093,0.0137,1.0,1.0,0.02,0.0,mean of 1 image
+58712.4952,2019-08-17,ZTF images,g,1.0096,0.0174,1.1,1.0,0.02,0.0,mean of 1 image
+58714.5735,2019-08-19,ATLAS,o,0.9898,0.0061,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58715.4526,2019-08-20,ZTF images,r,0.9853,0.0103,1.0,1.0,0.02,0.0,mean of 1 image
+58716.4765,2019-08-21,ZTF images,r,1.0127,0.0207,1.0,1.0,0.02,0.0,mean of 1 image
+58718.4217,2019-08-23,ZTF images,g,0.9955,0.0168,1.1,1.0,0.02,0.0,mean of 1 image
+58718.4865,2019-08-23,ZTF images,r,1.008,0.0087,1.0,1.0,0.02,0.0,mean of 1 image
+58718.7652,2019-08-23,Gaia DR4,G,0.9972,0.0032,1.01,1.0,0.02,0.0,
+58718.9414,2019-08-23,Gaia DR4,G,0.9983,0.0033,1.01,1.0,0.02,0.0,
+58724.4774,2019-08-29,ZTF images,g,0.9829,0.0114,1.1,1.0,0.02,0.0,mean of 1 image
+58724.4918,2019-08-29,ZTF images,r,0.9998,0.0078,1.0,1.0,0.02,0.0,mean of 1 image
+58724.6171,2019-08-29,ATLAS,c,0.9963,0.0058,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58726.6273,2019-08-31,ATLAS,o,0.9971,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58727.4785,2019-09-01,ZTF images,g,0.9991,0.0127,1.1,1.0,0.02,0.0,mean of 1 image
+58727.5039,2019-09-01,ZTF images,r,0.9963,0.013,1.0,1.0,0.02,0.0,mean of 1 image
+58728.6142,2019-09-02,ATLAS,c,1.0003,0.0063,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58732.358,2019-09-06,NEOWISE,W2,0.9987,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+58732.358,2019-09-06,NEOWISE,W1,0.9965,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+58732.4283,2019-09-06,ZTF images,g,0.9999,0.0132,1.1,1.0,0.02,0.0,mean of 1 image
+58732.4933,2019-09-06,ZTF images,r,0.9985,0.0125,1.0,1.0,0.02,0.0,mean of 1 image
+58732.6373,2019-09-06,ATLAS,o,0.9977,0.0067,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58734.4857,2019-09-08,ZTF images,g,0.9932,0.0114,1.1,1.0,0.02,0.0,mean of 2 images
+58735.4566,2019-09-09,ZTF images,g,1.0057,0.0134,1.1,1.0,0.02,0.0,mean of 1 image
+58735.4986,2019-09-09,ZTF images,r,1.0051,0.0097,1.0,1.0,0.02,0.0,mean of 1 image
+58737.4871,2019-09-11,ZTF images,g,0.998,0.0117,1.1,1.0,0.02,0.0,mean of 2 images
+58738.4487,2019-09-12,ZTF images,g,1.0023,0.0143,1.1,1.0,0.02,0.0,mean of 1 image
+58738.5107,2019-09-12,ZTF images,r,1.001,0.0276,1.0,1.0,0.02,0.0,mean of 1 image
+58739.4338,2019-09-13,ZTF images,r,0.9993,0.0124,1.0,1.0,0.02,0.0,mean of 2 images
+58740.4053,2019-09-14,ZTF images,r,0.9963,0.0115,1.0,1.0,0.02,0.0,mean of 2 images
+58741.423,2019-09-15,ZTF images,r,0.9881,0.0096,1.0,1.0,0.02,0.0,mean of 3 images
+58743.5128,2019-09-17,ZTF images,i,1.0069,0.0096,1.0,1.0,0.02,0.0,mean of 1 image
+58744.4428,2019-09-18,ZTF images,r,1.0038,0.0078,1.0,1.0,0.02,0.0,mean of 3 images
+58744.511,2019-09-18,ZTF images,g,1.0018,0.0148,1.1,1.0,0.02,0.0,mean of 1 image
+58744.6109,2019-09-18,ATLAS,o,0.9999,0.0069,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+58745.4267,2019-09-19,ZTF images,r,0.9925,0.0109,1.0,1.0,0.02,0.0,mean of 2 images
+58746.49,2019-09-20,ATLAS,o,1.006,0.0056,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+58746.5089,2019-09-20,ZTF images,g,0.9953,0.0128,1.1,1.0,0.02,0.0,mean of 2 images
+58747.4701,2019-09-21,ZTF images,r,0.998,0.0117,1.0,1.0,0.02,0.0,mean of 1 image
+58747.4928,2019-09-21,ZTF images,g,0.9986,0.0138,1.1,1.0,0.02,0.0,mean of 1 image
+58748.4352,2019-09-22,ZTF images,r,1.003,0.0106,1.0,1.0,0.02,0.0,mean of 2 images
+58748.494,2019-09-22,Gaia DR4,G,0.9941,0.0035,1.01,1.0,0.02,0.0,
+58748.5681,2019-09-22,Gaia DR4,G,0.9968,0.0031,1.01,1.0,0.02,0.0,
+58749.4435,2019-09-23,ZTF images,g,0.9903,0.0128,1.1,1.0,0.02,0.0,mean of 2 images
+58750.3795,2019-09-24,ZTF images,g,0.9998,0.0145,1.1,1.0,0.02,0.0,mean of 1 image
+58750.4716,2019-09-24,ZTF images,r,1.0039,0.0111,1.0,1.0,0.02,0.0,mean of 1 image
+58750.6245,2019-09-24,ATLAS,o,0.998,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58752.5764,2019-09-26,ATLAS,c,0.999,0.0059,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58756.4092,2019-09-30,ZTF images,g,0.9882,0.0141,1.1,1.0,0.02,0.0,mean of 1 image
+58757.2424,2019-10-01,ZTF images,r,1.006,0.013,1.0,1.0,0.02,0.0,mean of 1 image
+58758.4582,2019-10-02,ZTF images,g,0.9918,0.0111,1.1,1.0,0.02,0.0,mean of 2 images
+58758.5934,2019-10-02,ATLAS,o,0.997,0.0054,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58759.3821,2019-10-03,ZTF images,r,1.0049,0.0171,1.0,1.0,0.02,0.0,mean of 1 image
+58759.4256,2019-10-03,ZTF images,g,0.998,0.0137,1.1,1.0,0.02,0.0,mean of 1 image
+58761.4137,2019-10-05,ZTF images,r,1.0084,0.0109,1.0,1.0,0.02,0.0,mean of 2 images
+58762.5592,2019-10-06,ATLAS,o,1.0012,0.0085,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58763.4259,2019-10-07,ZTF images,g,0.9922,0.0154,1.1,1.0,0.02,0.0,mean of 1 image
+58763.4882,2019-10-07,ZTF images,r,1.006,0.0113,1.0,1.0,0.02,0.0,mean of 1 image
+58764.457,2019-10-08,ZTF images,r,0.989,0.012,1.0,1.0,0.02,0.0,mean of 2 images
+58764.5784,2019-10-08,ATLAS,c,0.9998,0.0063,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58765.4846,2019-10-09,ZTF images,g,0.9971,0.0121,1.1,1.0,0.02,0.0,mean of 2 images
+58766.3831,2019-10-10,ZTF images,g,0.9878,0.0095,1.1,1.0,0.02,0.0,mean of 3 images
+58766.5159,2019-10-10,ZTF images,r,0.9983,0.0093,1.0,1.0,0.02,0.0,mean of 1 image
+58768.3777,2019-10-12,ZTF images,g,0.9932,0.0118,1.1,1.0,0.02,0.0,mean of 2 images
+58768.5725,2019-10-12,ATLAS,o,0.9971,0.0062,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58769.3851,2019-10-13,ZTF images,r,1.003,0.0096,1.0,1.0,0.02,0.0,mean of 3 images
+58769.5113,2019-10-13,ZTF images,g,0.9989,0.013,1.1,1.0,0.02,0.0,mean of 1 image
+58770.2862,2019-10-14,ZTF images,r,1.0023,0.0102,1.0,1.0,0.02,0.0,mean of 2 images
+58770.5496,2019-10-14,ATLAS,o,0.9972,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58771.3476,2019-10-15,ZTF images,r,0.9955,0.0101,1.0,1.0,0.02,0.0,mean of 2 images
+58772.3293,2019-10-16,ZTF images,g,0.9867,0.0174,1.1,1.0,0.02,0.0,mean of 3 images
+58772.5861,2019-10-16,ATLAS,o,0.9931,0.0077,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58773.304,2019-10-17,ZTF images,r,0.9924,0.0124,1.0,1.0,0.02,0.0,mean of 2 images
+58774.3085,2019-10-18,ZTF images,r,0.9981,0.0098,1.0,1.0,0.02,0.0,mean of 2 images
+58774.5356,2019-10-18,ATLAS,o,0.9929,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58774.6061,2019-10-18,Gaia DR4,G,0.9989,0.0034,1.01,1.0,0.02,0.0,
+58774.7823,2019-10-18,Gaia DR4,G,0.9912,0.0061,1.01,1.0,0.02,0.0,
+58775.3299,2019-10-19,ZTF images,r,0.9976,0.0098,1.0,1.0,0.02,0.0,mean of 3 images
+58775.4089,2019-10-19,ZTF images,g,0.9979,0.0122,1.1,1.0,0.02,0.0,mean of 1 image
+58776.4487,2019-10-20,ZTF images,r,1.0039,0.0101,1.0,1.0,0.02,0.0,mean of 2 images
+58777.4559,2019-10-21,ZTF images,r,0.9982,0.0096,1.0,1.0,0.02,0.0,mean of 2 images
+58777.5214,2019-10-21,ZTF images,g,0.9896,0.017,1.1,1.0,0.02,0.0,mean of 1 image
+58778.304,2019-10-22,ZTF images,g,0.9831,0.011,1.1,1.0,0.02,0.0,mean of 1 image
+58778.3892,2019-10-22,ZTF images,r,0.9919,0.0107,1.0,1.0,0.02,0.0,mean of 1 image
+58778.5361,2019-10-22,ATLAS,o,1.0025,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58779.4947,2019-10-23,ZTF images,g,0.9945,0.0119,1.1,1.0,0.02,0.0,mean of 2 images
+58781.3874,2019-10-25,ZTF images,g,1.0097,0.0206,1.1,1.0,0.02,0.0,mean of 1 image
+58783.3281,2019-10-27,ZTF images,r,1.0,0.0121,1.0,1.0,0.02,0.0,mean of 2 images
+58784.3836,2019-10-28,ZTF images,r,0.9991,0.0107,1.0,1.0,0.02,0.0,mean of 1 image
+58784.526,2019-10-28,ATLAS,c,0.9994,0.0078,1.08,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58786.29,2019-10-30,ZTF images,g,1.0066,0.0148,1.1,1.0,0.02,0.0,mean of 2 images
+58787.301,2019-10-31,ZTF images,r,0.9953,0.009,1.0,1.0,0.02,0.0,mean of 3 images
+58788.512,2019-11-01,ATLAS,c,1.0031,0.0074,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58789.2848,2019-11-02,ZTF images,r,0.9925,0.011,1.0,1.0,0.02,0.0,mean of 1 image
+58790.3276,2019-11-03,ZTF images,g,0.9926,0.0098,1.1,1.0,0.02,0.0,mean of 2 images
+58790.3604,2019-11-03,ZTF images,r,0.9952,0.0105,1.0,1.0,0.02,0.0,mean of 2 images
+58790.4504,2019-11-03,ATLAS,o,1.0008,0.0057,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+58791.3028,2019-11-04,ZTF images,g,1.0073,0.0142,1.1,1.0,0.02,0.0,mean of 1 image
+58791.366,2019-11-04,ZTF images,r,0.9988,0.0126,1.0,1.0,0.02,0.0,mean of 1 image
+58792.4777,2019-11-05,ZTF images,r,0.9996,0.0141,1.0,1.0,0.02,0.0,mean of 1 image
+58792.4902,2019-11-05,ATLAS,c,0.9976,0.0069,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58794.2633,2019-11-07,ZTF images,g,1.0022,0.0106,1.1,1.0,0.02,0.0,mean of 2 images
+58794.327,2019-11-07,ZTF images,r,0.9962,0.0106,1.0,1.0,0.02,0.0,mean of 2 images
+58795.263,2019-11-08,ZTF images,g,0.9988,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+58795.4368,2019-11-08,ZTF images,r,0.9945,0.0111,1.0,1.0,0.02,0.0,mean of 1 image
+58796.2686,2019-11-09,ZTF images,g,1.0,0.0165,1.1,1.0,0.02,0.0,mean of 1 image
+58796.3059,2019-11-09,ZTF images,r,0.9994,0.0111,1.0,1.0,0.02,0.0,mean of 1 image
+58797.2608,2019-11-10,ZTF images,g,0.9944,0.0097,1.1,1.0,0.02,0.0,mean of 4 images
+58797.3233,2019-11-10,ZTF images,r,1.0061,0.0156,1.0,1.0,0.02,0.0,mean of 1 image
+58798.1776,2019-11-11,ZTF images,g,0.9973,0.0184,1.1,1.0,0.02,0.0,mean of 1 image
+58798.2629,2019-11-11,ZTF images,r,0.9987,0.0086,1.0,1.0,0.02,0.0,mean of 4 images
+58799.2587,2019-11-12,ZTF images,r,1.0028,0.0078,1.0,1.0,0.02,0.0,mean of 4 images
+58799.515,2019-11-12,ZTF images,g,1.0108,0.0188,1.1,1.0,0.02,0.0,mean of 1 image
+58800.2454,2019-11-13,ZTF images,g,0.9942,0.0129,1.1,1.0,0.02,0.0,mean of 2 images
+58800.309,2019-11-13,ZTF images,r,1.0054,0.0103,1.0,1.0,0.02,0.0,mean of 3 images
+58800.4282,2019-11-13,ATLAS,o,1.0023,0.0071,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58801.224,2019-11-14,ZTF images,g,1.0008,0.0201,1.1,1.0,0.02,0.0,mean of 1 image
+58801.3206,2019-11-14,ZTF images,r,0.9963,0.0079,1.0,1.0,0.02,0.0,mean of 4 images
+58802.1951,2019-11-15,ZTF images,g,0.9924,0.0176,1.1,1.0,0.02,0.0,mean of 1 image
+58802.4975,2019-11-15,ATLAS,o,0.9993,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58803.219,2019-11-16,ZTF images,g,1.0033,0.0157,1.1,1.0,0.02,0.0,mean of 1 image
+58803.3023,2019-11-16,ZTF images,r,0.9995,0.012,1.0,1.0,0.02,0.0,mean of 2 images
+58804.2003,2019-11-17,ZTF images,g,1.0058,0.0248,1.1,1.0,0.02,0.0,mean of 1 image
+58804.2438,2019-11-17,ZTF images,r,1.0033,0.0125,1.0,1.0,0.02,0.0,mean of 1 image
+58804.4673,2019-11-17,ATLAS,o,0.9932,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58805.2453,2019-11-18,ZTF images,r,0.9904,0.0102,1.0,1.0,0.02,0.0,mean of 1 image
+58806.3619,2019-11-19,ZTF images,g,1.0115,0.0096,1.1,1.0,0.02,0.0,mean of 2 images
+58811.2204,2019-11-24,ZTF images,g,0.997,0.0148,1.1,1.0,0.02,0.0,mean of 1 image
+58811.3082,2019-11-24,ZTF images,r,0.9959,0.0123,1.0,1.0,0.02,0.0,mean of 1 image
+58812.2522,2019-11-25,ZTF images,r,1.0117,0.0129,1.0,1.0,0.02,0.0,mean of 3 images
+58814.2185,2019-11-27,ZTF images,r,0.9972,0.0084,1.0,1.0,0.02,0.0,mean of 2 images
+58816.401,2019-11-29,ATLAS,c,0.9942,0.0073,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58818.5004,2019-12-01,ATLAS,o,1.0047,0.0069,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58820.4794,2019-12-03,ATLAS,o,0.9946,0.0058,1.0,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+58824.4831,2019-12-07,ATLAS,o,1.0028,0.0059,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+58826.4606,2019-12-09,ATLAS,o,1.0026,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58827.2561,2019-12-10,ZTF images,r,1.0002,0.0076,1.0,1.0,0.02,0.0,mean of 3 images
+58828.12,2019-12-11,TESS,TESS,0.966,0.03,0.98,1.0,0.02,12.520000000000437,"sector 19, level of 24 clean days"
+58828.4382,2019-12-11,ATLAS,o,0.9926,0.0091,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58830.1526,2019-12-13,ZTF images,g,0.9954,0.0106,1.1,1.0,0.02,0.0,mean of 3 images
+58830.2788,2019-12-13,ZTF images,r,0.9985,0.0079,1.0,1.0,0.02,0.0,mean of 3 images
+58830.4152,2019-12-13,ATLAS,o,1.0026,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58831.2348,2019-12-14,ZTF images,g,0.9994,0.0111,1.1,1.0,0.02,0.0,mean of 3 images
+58833.2436,2019-12-16,ZTF images,r,0.9989,0.0075,1.0,1.0,0.02,0.0,mean of 2 images
+58835.4344,2019-12-18,ZTF images,r,0.9953,0.0127,1.0,1.0,0.02,0.0,mean of 1 image
+58836.4211,2019-12-19,ATLAS,o,0.9877,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58836.4276,2019-12-19,ZTF images,r,0.9962,0.0123,1.0,1.0,0.02,0.0,mean of 1 image
+58837.2271,2019-12-20,ZTF images,g,1.001,0.0149,1.1,1.0,0.02,0.0,mean of 1 image
+58837.2487,2019-12-20,ZTF images,r,0.9972,0.011,1.0,1.0,0.02,0.0,mean of 1 image
+58838.3751,2019-12-21,ATLAS,o,1.0002,0.005,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58844.5536,2019-12-27,ATLAS,c,0.9968,0.0071,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58846.2235,2019-12-29,ZTF images,g,0.9972,0.0141,1.1,1.0,0.02,0.0,mean of 1 image
+58846.2637,2019-12-29,ZTF images,r,0.9897,0.0104,1.0,1.0,0.02,0.0,mean of 1 image
+58849.1102,2020-01-01,ZTF images,g,0.9965,0.0103,1.1,1.0,0.02,0.0,mean of 2 images
+58849.175,2020-01-01,ZTF images,r,0.992,0.01,1.0,1.0,0.02,0.0,mean of 2 images
+58852.135,2020-01-04,ZTF images,g,1.0015,0.0126,1.1,1.0,0.02,0.0,mean of 1 image
+58852.1749,2020-01-04,ZTF images,r,0.9843,0.0161,1.0,1.0,0.02,0.0,mean of 1 image
+58853.1595,2020-01-05,ZTF images,r,0.9753,0.0188,1.0,1.0,0.02,0.0,mean of 1 image
+58855.167,2020-01-07,ZTF images,g,1.0037,0.0113,1.1,1.0,0.02,0.0,mean of 2 images
+58856.1577,2020-01-08,ZTF images,r,1.0049,0.0129,1.0,1.0,0.02,0.0,mean of 1 image
+58859.1172,2020-01-11,ZTF images,g,1.0024,0.0212,1.1,1.0,0.02,0.0,mean of 1 image
+58859.2153,2020-01-11,ZTF images,r,0.9939,0.0087,1.0,1.0,0.02,0.0,mean of 2 images
+58860.1751,2020-01-12,ZTF images,r,0.9957,0.0146,1.0,1.0,0.02,0.0,mean of 1 image
+58861.1836,2020-01-13,ZTF images,r,0.9992,0.0126,1.0,1.0,0.02,0.0,mean of 1 image
+58862.2056,2020-01-14,ZTF images,r,0.9949,0.0116,1.0,1.0,0.02,0.0,mean of 1 image
+58864.1355,2020-01-16,ZTF images,g,0.9941,0.0097,1.1,1.0,0.02,0.0,mean of 3 images
+58866.3729,2020-01-18,ATLAS,o,1.0065,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58868.3849,2020-01-20,ATLAS,c,0.9962,0.0069,1.08,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+58870.2602,2020-01-22,ATLAS,o,0.9951,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58871.1807,2020-01-23,ZTF images,g,0.9912,0.0138,1.1,1.0,0.02,0.0,mean of 1 image
+58872.3072,2020-01-24,ATLAS,c,0.9973,0.0061,1.08,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+58873.2082,2020-01-25,ZTF images,r,0.9999,0.0112,1.0,1.0,0.02,0.0,mean of 1 image
+58876.2078,2020-01-28,ZTF images,g,1.0037,0.0149,1.1,1.0,0.02,0.0,mean of 1 image
+58876.3879,2020-01-28,ATLAS,c,1.0016,0.0062,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58877.1581,2020-01-29,ZTF images,r,0.998,0.0117,1.0,1.0,0.02,0.0,mean of 1 image
+58877.1943,2020-01-29,ZTF images,g,0.9923,0.0139,1.1,1.0,0.02,0.0,mean of 1 image
+58878.2696,2020-01-30,ATLAS,o,0.9963,0.0063,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+58880.1367,2020-02-01,ZTF images,g,1.0068,0.0101,1.1,1.0,0.02,0.0,mean of 1 image
+58880.1723,2020-02-01,ZTF images,r,0.9988,0.0108,1.0,1.0,0.02,0.0,mean of 1 image
+58881.1757,2020-02-02,ZTF images,g,1.006,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+58882.1768,2020-02-03,ZTF images,r,1.0032,0.0093,1.0,1.0,0.02,0.0,mean of 1 image
+58882.3653,2020-02-03,ATLAS,o,1.005,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58884.1611,2020-02-05,ZTF images,r,0.9972,0.0087,1.0,1.0,0.02,0.0,mean of 2 images
+58884.2465,2020-02-05,Las Cumbres,rp,1.001,0.0297,1.0,1.0,0.02,0.0,
+58884.2571,2020-02-05,ZTF images,g,1.0065,0.0218,1.1,1.0,0.02,0.0,mean of 1 image
+58884.3722,2020-02-05,ATLAS,o,0.9943,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58885.1669,2020-02-06,ZTF images,r,0.9981,0.0106,1.0,1.0,0.02,0.0,mean of 1 image
+58886.193,2020-02-07,ZTF images,g,0.9922,0.0189,1.1,1.0,0.02,0.0,mean of 1 image
+58887.1364,2020-02-08,ZTF images,r,0.9933,0.0109,1.0,1.0,0.02,0.0,mean of 1 image
+58887.1979,2020-02-08,ZTF images,g,0.9947,0.0141,1.1,1.0,0.02,0.0,mean of 1 image
+58890.1515,2020-02-11,ZTF images,r,0.9975,0.0141,1.0,1.0,0.02,0.0,mean of 1 image
+58890.2391,2020-02-11,ZTF images,g,0.999,0.0137,1.1,1.0,0.02,0.0,mean of 1 image
+58890.54,2020-02-11,NEOWISE,W2,0.9946,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+58890.54,2020-02-11,NEOWISE,W1,1.0039,0.0076,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+58890.8715,2020-02-11,Las Cumbres,V,1.073,0.0704,1.09,1.0,0.02,0.0,
+58890.8743,2020-02-11,Las Cumbres,gp,1.104,0.0744,1.1,1.0,0.02,0.0,
+58890.8757,2020-02-11,Las Cumbres,ip,1.103,0.0639,1.0,1.0,0.02,0.0,
+58890.8764,2020-02-11,Las Cumbres,rp,1.055,0.0543,1.0,1.0,0.02,0.0,
+58890.8792,2020-02-11,Las Cumbres,V,1.1,0.0705,1.09,1.0,0.02,0.0,
+58890.8812,2020-02-11,Las Cumbres,gp,1.097,0.0936,1.1,1.0,0.02,0.0,
+58890.8819,2020-02-11,Las Cumbres,ip,1.096,0.0734,1.0,1.0,0.02,0.0,
+58893.1441,2020-02-14,ZTF images,r,0.9819,0.0187,1.0,1.0,0.02,0.0,mean of 1 image
+58893.1761,2020-02-14,ZTF images,g,0.9877,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+58896.1293,2020-02-17,ZTF images,r,1.0007,0.01,1.0,1.0,0.02,0.0,mean of 1 image
+58896.1763,2020-02-17,ZTF images,g,0.9965,0.0125,1.1,1.0,0.02,0.0,mean of 1 image
+58899.1163,2020-02-20,ZTF images,r,0.9925,0.0132,1.0,1.0,0.02,0.0,mean of 1 image
+58899.1823,2020-02-20,ZTF images,g,0.9935,0.0116,1.1,1.0,0.02,0.0,mean of 1 image
+58900.3362,2020-02-21,ATLAS,c,0.9986,0.0059,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58902.2542,2020-02-23,ATLAS,o,1.0074,0.0061,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58903.1367,2020-02-24,ZTF images,g,1.0048,0.0104,1.1,1.0,0.02,0.0,mean of 1 image
+58903.1619,2020-02-24,ZTF images,r,0.9967,0.0093,1.0,1.0,0.02,0.0,mean of 1 image
+58906.1651,2020-02-27,ZTF images,g,0.997,0.0145,1.1,1.0,0.02,0.0,mean of 1 image
+58906.1853,2020-02-27,ZTF images,r,1.0039,0.0097,1.0,1.0,0.02,0.0,mean of 1 image
+58906.3732,2020-02-27,ATLAS,o,1.0011,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58910.2405,2020-03-02,ATLAS,o,0.986,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58912.1869,2020-03-04,ZTF images,r,0.9975,0.0102,1.0,1.0,0.02,0.0,mean of 1 image
+58912.2462,2020-03-04,ATLAS,o,0.9957,0.0067,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58914.3072,2020-03-06,ATLAS,o,0.9988,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58915.1283,2020-03-07,ZTF images,r,0.9921,0.0087,1.0,1.0,0.02,0.0,mean of 2 images
+58915.1847,2020-03-07,ZTF images,g,1.0122,0.0166,1.1,1.0,0.02,0.0,mean of 1 image
+58918.2266,2020-03-10,ATLAS,o,0.9912,0.0057,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+58932.2779,2020-03-24,ATLAS,c,0.9954,0.0064,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+58941.1565,2020-04-02,ZTF images,g,0.9924,0.0125,1.1,1.0,0.02,0.0,mean of 1 image
+58941.1984,2020-04-02,ZTF images,r,0.9916,0.0126,1.0,1.0,0.02,0.0,mean of 1 image
+58946.2547,2020-04-07,ATLAS,o,1.0026,0.0076,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59033.4727,2020-07-03,ZTF images,r,0.9951,0.0076,1.0,1.0,0.02,0.0,mean of 4 images
+59035.4717,2020-07-05,ZTF images,r,1.002,0.008,1.0,1.0,0.02,0.0,mean of 4 images
+59037.4787,2020-07-07,ZTF images,r,1.0066,0.0085,1.0,1.0,0.02,0.0,mean of 3 images
+59039.4742,2020-07-09,ZTF images,r,1.0002,0.0074,1.0,1.0,0.02,0.0,mean of 4 images
+59041.4777,2020-07-11,ZTF images,r,1.0006,0.0081,1.0,1.0,0.02,0.0,mean of 4 images
+59050.4264,2020-07-20,ZTF images,g,0.9936,0.0122,1.1,1.0,0.02,0.0,mean of 1 image
+59050.4695,2020-07-20,ZTF images,r,1.0084,0.0103,1.0,1.0,0.02,0.0,mean of 1 image
+59053.4306,2020-07-23,ZTF images,g,0.9962,0.0117,1.1,1.0,0.02,0.0,mean of 1 image
+59053.4673,2020-07-23,ZTF images,r,0.9947,0.0106,1.0,1.0,0.02,0.0,mean of 1 image
+59056.4574,2020-07-26,ZTF images,g,0.9989,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+59056.4775,2020-07-26,ZTF images,r,1.0036,0.0103,1.0,1.0,0.02,0.0,mean of 1 image
+59061.4459,2020-07-31,ZTF images,r,0.9932,0.0111,1.0,1.0,0.02,0.0,mean of 1 image
+59063.4092,2020-08-02,ZTF images,r,1.0134,0.01,1.0,1.0,0.02,0.0,mean of 1 image
+59066.4319,2020-08-05,ZTF images,g,1.0002,0.014,1.1,1.0,0.02,0.0,mean of 1 image
+59066.4741,2020-08-05,ZTF images,r,1.0012,0.0099,1.0,1.0,0.02,0.0,mean of 1 image
+59069.463,2020-08-08,ZTF images,r,0.9941,0.0148,1.0,1.0,0.02,0.0,mean of 1 image
+59070.6035,2020-08-09,ATLAS,o,1.0079,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59072.6178,2020-08-11,ATLAS,o,0.9994,0.0059,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+59073.4302,2020-08-12,ZTF images,g,0.9996,0.0128,1.1,1.0,0.02,0.0,mean of 1 image
+59073.4743,2020-08-12,ZTF images,r,1.0043,0.0132,1.0,1.0,0.02,0.0,mean of 1 image
+59076.431,2020-08-15,ZTF images,r,0.9957,0.0084,1.0,1.0,0.02,0.0,mean of 1 image
+59076.4848,2020-08-15,ZTF images,g,1.0051,0.0118,1.1,1.0,0.02,0.0,mean of 1 image
+59080.5919,2020-08-19,ATLAS,c,1.0038,0.0059,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59082.4412,2020-08-21,ZTF images,g,1.0085,0.0175,1.1,1.0,0.02,0.0,mean of 1 image
+59082.4982,2020-08-21,ZTF images,r,0.9987,0.0091,1.0,1.0,0.02,0.0,mean of 1 image
+59082.5817,2020-08-21,ATLAS,o,1.0033,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59084.619,2020-08-23,ATLAS,c,1.0062,0.0065,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59086.4309,2020-08-25,ZTF images,r,0.9883,0.0094,1.0,1.0,0.02,0.0,mean of 2 images
+59086.4905,2020-08-25,ZTF images,g,0.9975,0.0129,1.1,1.0,0.02,0.0,mean of 1 image
+59086.572,2020-08-25,ATLAS,o,1.0081,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59088.6149,2020-08-27,ATLAS,c,1.0065,0.0064,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59092.5991,2020-08-31,ATLAS,o,0.9956,0.0065,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+59096.5649,2020-09-04,ATLAS,o,0.9916,0.0075,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+59097.173,2020-09-05,NEOWISE,W2,0.985,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+59097.173,2020-09-05,NEOWISE,W1,0.9926,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+59098.519,2020-09-06,ATLAS,o,1.0047,0.0055,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59100.6218,2020-09-08,ATLAS,o,1.0057,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59102.3911,2020-09-10,ATLAS,o,0.9935,0.0063,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59104.5947,2020-09-12,ATLAS,o,1.0009,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59106.5659,2020-09-14,ATLAS,o,1.0033,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59108.5627,2020-09-16,ATLAS,c,0.9968,0.0062,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59110.5257,2020-09-18,ATLAS,o,0.998,0.0063,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59112.5422,2020-09-20,ATLAS,c,1.0075,0.0081,1.08,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59114.3452,2020-09-22,ZTF images,g,0.9973,0.0111,1.1,1.0,0.02,0.0,mean of 1 image
+59114.4053,2020-09-22,ZTF images,r,1.0018,0.0116,1.0,1.0,0.02,0.0,mean of 1 image
+59114.5444,2020-09-22,ATLAS,o,0.9961,0.0053,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59115.3724,2020-09-23,ZTF images,r,0.9976,0.0106,1.0,1.0,0.02,0.0,mean of 1 image
+59116.3936,2020-09-24,ZTF images,r,0.9948,0.0129,1.0,1.0,0.02,0.0,mean of 1 image
+59117.4088,2020-09-25,ZTF images,r,1.0077,0.014,1.0,1.0,0.02,0.0,mean of 1 image
+59117.4246,2020-09-25,ZTF images,g,0.9962,0.0102,1.1,1.0,0.02,0.0,mean of 1 image
+59118.5569,2020-09-26,ATLAS,o,0.9959,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59120.4139,2020-09-28,ZTF images,g,1.0049,0.0095,1.1,1.0,0.02,0.0,mean of 2 images
+59120.4923,2020-09-28,ZTF images,r,0.9971,0.0089,1.0,1.0,0.02,0.0,mean of 1 image
+59120.5516,2020-09-28,ATLAS,o,1.002,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59121.3707,2020-09-29,ZTF images,g,1.0053,0.0138,1.1,1.0,0.02,0.0,mean of 1 image
+59122.3455,2020-09-30,ZTF images,g,1.0,0.0148,1.1,1.0,0.02,0.0,mean of 1 image
+59122.3944,2020-09-30,ZTF images,r,1.0014,0.0139,1.0,1.0,0.02,0.0,mean of 1 image
+59122.5687,2020-09-30,ATLAS,o,0.9971,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59123.3743,2020-10-01,ZTF images,r,1.0109,0.0158,1.0,1.0,0.02,0.0,mean of 1 image
+59123.3946,2020-10-01,ZTF images,g,0.9957,0.014,1.1,1.0,0.02,0.0,mean of 1 image
+59124.2919,2020-10-02,ZTF images,r,1.0093,0.0102,1.0,1.0,0.02,0.0,mean of 1 image
+59125.4062,2020-10-03,ZTF images,g,1.0028,0.0133,1.1,1.0,0.02,0.0,mean of 1 image
+59125.4764,2020-10-03,ZTF images,r,1.0037,0.0095,1.0,1.0,0.02,0.0,mean of 1 image
+59126.4762,2020-10-04,ATLAS,o,0.9949,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59129.3424,2020-10-07,ZTF images,g,0.9964,0.0121,1.1,1.0,0.02,0.0,mean of 1 image
+59129.472,2020-10-07,ZTF images,r,0.9919,0.0099,1.0,1.0,0.02,0.0,mean of 1 image
+59131.3491,2020-10-09,ZTF images,g,0.9988,0.0102,1.1,1.0,0.02,0.0,mean of 1 image
+59131.4162,2020-10-09,ZTF images,i,1.0119,0.0095,1.0,1.0,0.02,0.0,mean of 2 images
+59132.5142,2020-10-10,ATLAS,o,1.0012,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59134.386,2020-10-12,ZTF images,g,1.0077,0.0107,1.1,1.0,0.02,0.0,mean of 1 image
+59134.4323,2020-10-12,ZTF images,r,1.0048,0.0089,1.0,1.0,0.02,0.0,mean of 1 image
+59136.4299,2020-10-14,ZTF images,g,0.99,0.012,1.1,1.0,0.02,0.0,mean of 1 image
+59136.4885,2020-10-14,ZTF images,r,0.9865,0.0167,1.0,1.0,0.02,0.0,mean of 1 image
+59136.5017,2020-10-14,ATLAS,c,0.9955,0.006,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59138.5164,2020-10-16,ATLAS,o,1.0189,0.007,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+59139.2957,2020-10-17,ZTF images,r,1.0122,0.0149,1.0,1.0,0.02,0.0,mean of 1 image
+59139.3893,2020-10-17,ZTF images,g,1.0,0.0143,1.1,1.0,0.02,0.0,mean of 1 image
+59140.4853,2020-10-18,ATLAS,c,1.0229,0.0097,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59141.4139,2020-10-19,ZTF images,g,1.0018,0.0113,1.1,1.0,0.02,0.0,mean of 1 image
+59142.3539,2020-10-20,ZTF images,i,0.9974,0.0145,1.0,1.0,0.02,0.0,mean of 1 image
+59143.3191,2020-10-21,ZTF images,r,1.0075,0.0119,1.0,1.0,0.02,0.0,mean of 1 image
+59143.3912,2020-10-21,ZTF images,g,1.0019,0.0107,1.1,1.0,0.02,0.0,mean of 1 image
+59144.4775,2020-10-22,ATLAS,c,1.0044,0.0071,1.08,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59145.3656,2020-10-23,ZTF images,r,1.0192,0.0119,1.0,1.0,0.02,0.0,mean of 1 image
+59145.4155,2020-10-23,ZTF images,g,1.0065,0.0099,1.1,1.0,0.02,0.0,mean of 1 image
+59146.5519,2020-10-24,ATLAS,o,0.9965,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59148.5681,2020-10-26,ATLAS,c,1.003,0.007,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59149.3252,2020-10-27,ZTF images,i,0.9962,0.0081,1.0,1.0,0.02,0.0,mean of 2 images
+59149.4701,2020-10-27,ZTF images,g,0.9975,0.0112,1.1,1.0,0.02,0.0,mean of 1 image
+59150.5659,2020-10-28,ATLAS,o,0.9989,0.0052,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59151.3264,2020-10-29,ZTF images,g,1.011,0.0181,1.1,1.0,0.02,0.0,mean of 1 image
+59151.3389,2020-10-29,ZTF images,r,0.9936,0.0118,1.0,1.0,0.02,0.0,mean of 1 image
+59152.2893,2020-10-30,ZTF images,i,1.0007,0.0099,1.0,1.0,0.02,0.0,mean of 1 image
+59153.3376,2020-10-31,ZTF images,r,1.0019,0.0124,1.0,1.0,0.02,0.0,mean of 1 image
+59153.4041,2020-10-31,ZTF images,g,0.9979,0.0146,1.1,1.0,0.02,0.0,mean of 1 image
+59154.5106,2020-11-01,ATLAS,o,0.9936,0.0057,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59155.2207,2020-11-02,ZTF images,g,1.0021,0.0131,1.1,1.0,0.02,0.0,mean of 1 image
+59155.2899,2020-11-02,ZTF images,r,0.9948,0.0108,1.0,1.0,0.02,0.0,mean of 1 image
+59156.5026,2020-11-03,ATLAS,o,0.9933,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59157.3886,2020-11-04,ZTF images,g,0.9859,0.0159,1.1,1.0,0.02,0.0,mean of 1 image
+59157.4477,2020-11-04,ZTF images,r,0.9947,0.0113,1.0,1.0,0.02,0.0,mean of 1 image
+59158.4053,2020-11-05,ZTF images,i,0.9942,0.009,1.0,1.0,0.02,0.0,mean of 2 images
+59162.5101,2020-11-09,ATLAS,o,1.0031,0.0053,1.0,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+59164.3286,2020-11-11,ZTF images,r,0.998,0.01,1.0,1.0,0.02,0.0,mean of 1 image
+59164.4429,2020-11-11,ZTF images,g,1.0131,0.0111,1.1,1.0,0.02,0.0,mean of 1 image
+59166.4066,2020-11-13,ZTF images,g,1.0114,0.0109,1.1,1.0,0.02,0.0,mean of 1 image
+59166.4298,2020-11-13,ZTF images,r,0.9994,0.0101,1.0,1.0,0.02,0.0,mean of 1 image
+59168.2604,2020-11-15,ZTF images,g,1.0009,0.012,1.1,1.0,0.02,0.0,mean of 1 image
+59168.3227,2020-11-15,ZTF images,r,0.992,0.0118,1.0,1.0,0.02,0.0,mean of 1 image
+59170.2326,2020-11-17,ZTF images,g,1.0013,0.0112,1.1,1.0,0.02,0.0,mean of 1 image
+59170.2784,2020-11-17,ZTF images,r,1.0018,0.0086,1.0,1.0,0.02,0.0,mean of 1 image
+59170.5005,2020-11-17,ATLAS,o,0.9949,0.0056,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59172.2572,2020-11-19,ZTF images,g,0.9951,0.0105,1.1,1.0,0.02,0.0,mean of 1 image
+59172.5261,2020-11-19,ATLAS,c,0.9977,0.007,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59176.4255,2020-11-23,ATLAS,o,1.016,0.0143,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+59176.5406,2020-11-23,ATLAS,c,1.0152,0.0152,1.08,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+59177.388,2020-11-24,ZTF images,g,1.0019,0.0112,1.1,1.0,0.02,0.0,mean of 1 image
+59178.529,2020-11-25,ATLAS,o,0.9929,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59179.3124,2020-11-26,ZTF images,r,0.9962,0.0097,1.0,1.0,0.02,0.0,mean of 1 image
+59179.4254,2020-11-26,ZTF images,g,1.0012,0.0179,1.1,1.0,0.02,0.0,mean of 1 image
+59180.2849,2020-11-27,ZTF images,i,0.9945,0.0201,1.0,1.0,0.02,0.0,mean of 1 image
+59181.2183,2020-11-28,ZTF images,g,1.0038,0.0153,1.1,1.0,0.02,0.0,mean of 1 image
+59181.2806,2020-11-28,ZTF images,r,1.0027,0.0095,1.0,1.0,0.02,0.0,mean of 1 image
+59182.3014,2020-11-29,ZTF images,i,1.0001,0.011,1.0,1.0,0.02,0.0,mean of 2 images
+59182.3555,2020-11-29,ATLAS,o,1.0027,0.0064,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59183.2182,2020-11-30,ZTF images,g,0.9889,0.019,1.1,1.0,0.02,0.0,mean of 1 image
+59185.1976,2020-12-02,ZTF images,g,0.9894,0.0159,1.1,1.0,0.02,0.0,mean of 1 image
+59185.2647,2020-12-02,ZTF images,r,0.995,0.0123,1.0,1.0,0.02,0.0,mean of 1 image
+59186.5035,2020-12-03,ATLAS,o,0.9994,0.0064,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+59187.2032,2020-12-04,ZTF images,g,1.0002,0.0131,1.1,1.0,0.02,0.0,mean of 1 image
+59187.2423,2020-12-04,ZTF images,r,0.9947,0.0108,1.0,1.0,0.02,0.0,mean of 1 image
+59189.2463,2020-12-06,ZTF images,r,1.0022,0.0121,1.0,1.0,0.02,0.0,mean of 1 image
+59190.3357,2020-12-07,ATLAS,o,1.0084,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59192.3664,2020-12-09,ATLAS,c,1.0024,0.006,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59194.2237,2020-12-11,ZTF images,g,1.0057,0.0166,1.1,1.0,0.02,0.0,mean of 1 image
+59194.2613,2020-12-11,ZTF images,r,0.9982,0.0098,1.0,1.0,0.02,0.0,mean of 1 image
+59196.2688,2020-12-13,ZTF images,r,0.9922,0.0116,1.0,1.0,0.02,0.0,mean of 1 image
+59198.2202,2020-12-15,ZTF images,r,0.999,0.0095,1.0,1.0,0.02,0.0,mean of 1 image
+59198.3324,2020-12-15,ZTF images,g,1.0025,0.0107,1.1,1.0,0.02,0.0,mean of 1 image
+59198.3372,2020-12-15,ATLAS,o,1.0139,0.0089,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59200.2429,2020-12-17,ZTF images,r,1.0084,0.0158,1.0,1.0,0.02,0.0,mean of 1 image
+59200.418,2020-12-17,ATLAS,c,1.0012,0.0059,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59202.5548,2020-12-19,ATLAS,c,0.9978,0.0087,1.08,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59203.2214,2020-12-20,ZTF images,r,0.9986,0.0091,1.0,1.0,0.02,0.0,mean of 1 image
+59203.3202,2020-12-20,ZTF images,g,1.0081,0.0147,1.1,1.0,0.02,0.0,mean of 1 image
+59205.153,2020-12-22,ZTF images,r,0.9959,0.013,1.0,1.0,0.02,0.0,mean of 1 image
+59205.2623,2020-12-22,ZTF images,g,0.9995,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+59206.3155,2020-12-23,ATLAS,o,1.0018,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59208.3827,2020-12-25,ATLAS,o,0.998,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59211.1232,2020-12-28,ZTF images,g,1.0139,0.0149,1.1,1.0,0.02,0.0,mean of 1 image
+59211.1583,2020-12-28,ZTF images,r,1.0043,0.0095,1.0,1.0,0.02,0.0,mean of 1 image
+59212.4279,2020-12-29,ATLAS,o,0.9968,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59214.3643,2020-12-31,ATLAS,o,1.0038,0.0063,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+59216.3293,2021-01-02,ATLAS,o,0.9972,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59218.2367,2021-01-04,ZTF images,g,1.002,0.0132,1.1,1.0,0.02,0.0,mean of 1 image
+59218.2882,2021-01-04,ZTF images,r,1.0011,0.0104,1.0,1.0,0.02,0.0,mean of 1 image
+59220.2411,2021-01-06,ZTF images,r,1.0029,0.0098,1.0,1.0,0.02,0.0,mean of 1 image
+59220.2687,2021-01-06,ZTF images,g,1.0024,0.0138,1.1,1.0,0.02,0.0,mean of 1 image
+59220.3999,2021-01-06,ATLAS,c,0.9972,0.006,1.08,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59222.2225,2021-01-08,ZTF images,r,1.0082,0.0096,1.0,1.0,0.02,0.0,mean of 1 image
+59222.2862,2021-01-08,ZTF images,g,1.0107,0.0114,1.1,1.0,0.02,0.0,mean of 1 image
+59222.3265,2021-01-08,ATLAS,c,0.9997,0.0057,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59224.2446,2021-01-10,ZTF images,r,0.9975,0.0081,1.0,1.0,0.02,0.0,mean of 1 image
+59224.3198,2021-01-10,ZTF images,g,1.0107,0.0144,1.1,1.0,0.02,0.0,mean of 1 image
+59226.2157,2021-01-12,ZTF images,g,1.0023,0.0121,1.1,1.0,0.02,0.0,mean of 1 image
+59226.2601,2021-01-12,ZTF images,r,0.9973,0.0092,1.0,1.0,0.02,0.0,mean of 1 image
+59226.3617,2021-01-12,ATLAS,c,1.0017,0.006,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59228.2074,2021-01-14,ZTF images,g,1.0095,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+59228.2173,2021-01-14,ZTF images,r,0.9853,0.0136,1.0,1.0,0.02,0.0,mean of 1 image
+59228.4071,2021-01-14,ATLAS,c,0.9961,0.011,1.08,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59230.2001,2021-01-16,ZTF images,g,1.0053,0.0105,1.1,1.0,0.02,0.0,mean of 1 image
+59230.2204,2021-01-16,ZTF images,r,1.0025,0.0099,1.0,1.0,0.02,0.0,mean of 1 image
+59230.3042,2021-01-16,ATLAS,c,1.0022,0.0057,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59232.1844,2021-01-18,ZTF images,r,1.0079,0.0225,1.0,1.0,0.02,0.0,mean of 1 image
+59232.2283,2021-01-18,ZTF images,g,1.005,0.014,1.1,1.0,0.02,0.0,mean of 1 image
+59238.3049,2021-01-24,ATLAS,o,1.0139,0.0111,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59244.3688,2021-01-30,ATLAS,o,0.9907,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59248.1752,2021-02-03,ZTF images,r,1.001,0.0107,1.0,1.0,0.02,0.0,mean of 1 image
+59248.2152,2021-02-03,ZTF images,g,1.0053,0.0134,1.1,1.0,0.02,0.0,mean of 1 image
+59250.1962,2021-02-05,ZTF images,g,1.0024,0.0122,1.1,1.0,0.02,0.0,mean of 1 image
+59250.2229,2021-02-05,ZTF images,r,1.0024,0.0107,1.0,1.0,0.02,0.0,mean of 1 image
+59252.1843,2021-02-07,ZTF images,r,1.0028,0.0213,1.0,1.0,0.02,0.0,mean of 1 image
+59252.2413,2021-02-07,ZTF images,g,0.9893,0.0121,1.1,1.0,0.02,0.0,mean of 1 image
+59252.3377,2021-02-07,ATLAS,c,1.0001,0.0064,1.08,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59254.1788,2021-02-09,ZTF images,r,1.0015,0.0109,1.0,1.0,0.02,0.0,mean of 1 image
+59254.2155,2021-02-09,ZTF images,g,0.9987,0.0128,1.1,1.0,0.02,0.0,mean of 1 image
+59254.3027,2021-02-09,ATLAS,c,1.0044,0.0054,1.08,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+59254.764,2021-02-09,NEOWISE,W2,1.0215,0.0131,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+59254.764,2021-02-09,NEOWISE,W1,1.009,0.0076,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+59256.1813,2021-02-11,ZTF images,r,1.0013,0.0142,1.0,1.0,0.02,0.0,mean of 1 image
+59256.2724,2021-02-11,ATLAS,c,1.0003,0.006,1.08,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59256.2903,2021-02-11,ZTF images,g,1.007,0.0154,1.1,1.0,0.02,0.0,mean of 1 image
+59258.3141,2021-02-13,ATLAS,c,0.9963,0.0059,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59260.1747,2021-02-15,ZTF images,g,0.9945,0.0112,1.1,1.0,0.02,0.0,mean of 1 image
+59260.2359,2021-02-15,ZTF images,r,1.0009,0.0133,1.0,1.0,0.02,0.0,mean of 1 image
+59262.2615,2021-02-17,ATLAS,o,0.9962,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59263.1572,2021-02-18,ZTF images,g,1.0001,0.0187,1.1,1.0,0.02,0.0,mean of 1 image
+59263.1866,2021-02-18,ZTF images,r,0.9825,0.0128,1.0,1.0,0.02,0.0,mean of 1 image
+59265.1822,2021-02-20,ZTF images,g,1.0044,0.0148,1.1,1.0,0.02,0.0,mean of 1 image
+59265.2242,2021-02-20,ZTF images,r,0.9966,0.0103,1.0,1.0,0.02,0.0,mean of 1 image
+59267.1646,2021-02-22,ZTF images,r,1.0044,0.01,1.0,1.0,0.02,0.0,mean of 1 image
+59267.2194,2021-02-22,ZTF images,g,0.9883,0.0198,1.1,1.0,0.02,0.0,mean of 1 image
+59268.1639,2021-02-23,ZTF images,g,1.0032,0.0146,1.1,1.0,0.02,0.0,mean of 1 image
+59268.2429,2021-02-23,ZTF images,r,1.0206,0.0106,1.0,1.0,0.02,0.0,mean of 1 image
+59268.3348,2021-02-23,ATLAS,o,0.9998,0.0059,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59269.1635,2021-02-24,ZTF images,r,1.0109,0.0179,1.0,1.0,0.02,0.0,mean of 2 images
+59269.2047,2021-02-24,ZTF images,g,0.993,0.0119,1.1,1.0,0.02,0.0,mean of 2 images
+59270.2077,2021-02-25,ZTF images,g,1.005,0.0152,1.1,1.0,0.02,0.0,mean of 1 image
+59271.187,2021-02-26,ZTF images,r,1.0041,0.0087,1.0,1.0,0.02,0.0,mean of 2 images
+59271.2022,2021-02-26,ZTF images,g,1.0109,0.0109,1.1,1.0,0.02,0.0,mean of 2 images
+59272.1434,2021-02-27,ZTF images,g,1.0008,0.014,1.1,1.0,0.02,0.0,mean of 1 image
+59272.2081,2021-02-27,ZTF images,r,1.0041,0.0112,1.0,1.0,0.02,0.0,mean of 1 image
+59272.257,2021-02-27,ATLAS,o,0.9982,0.0059,1.0,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+59273.1459,2021-02-28,ZTF images,g,1.0055,0.0147,1.1,1.0,0.02,0.0,mean of 2 images
+59273.2357,2021-02-28,ZTF images,r,0.9902,0.0109,1.0,1.0,0.02,0.0,mean of 2 images
+59274.1453,2021-03-01,ZTF images,g,1.0059,0.0216,1.1,1.0,0.02,0.0,mean of 1 image
+59275.2653,2021-03-02,ZTF images,r,0.9859,0.0095,1.0,1.0,0.02,0.0,mean of 2 images
+59276.2455,2021-03-03,ATLAS,o,1.0001,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59278.1451,2021-03-05,ZTF images,r,1.0018,0.0095,1.0,1.0,0.02,0.0,mean of 2 images
+59278.2213,2021-03-05,ZTF images,g,0.9911,0.0108,1.1,1.0,0.02,0.0,mean of 2 images
+59278.2528,2021-03-05,ATLAS,c,1.0124,0.0085,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59280.1434,2021-03-07,ZTF images,r,1.0054,0.0212,1.0,1.0,0.02,0.0,mean of 1 image
+59280.1741,2021-03-07,ZTF images,g,1.0104,0.0128,1.1,1.0,0.02,0.0,mean of 1 image
+59284.2533,2021-03-11,ATLAS,c,0.9964,0.0059,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59286.2422,2021-03-13,ATLAS,o,1.0076,0.006,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59288.2362,2021-03-15,ATLAS,c,1.0043,0.0083,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59290.1843,2021-03-17,ZTF images,g,1.0057,0.0104,1.1,1.0,0.02,0.0,mean of 1 image
+59290.2423,2021-03-17,ZTF images,r,1.0039,0.0099,1.0,1.0,0.02,0.0,mean of 1 image
+59292.1615,2021-03-19,ZTF images,g,1.0017,0.0123,1.1,1.0,0.02,0.0,mean of 1 image
+59292.2024,2021-03-19,ZTF images,r,0.9984,0.0098,1.0,1.0,0.02,0.0,mean of 1 image
+59292.2337,2021-03-19,ATLAS,o,0.9831,0.0072,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59294.1837,2021-03-21,ZTF images,g,1.0096,0.0151,1.1,1.0,0.02,0.0,mean of 1 image
+59294.1973,2021-03-21,ZTF images,r,1.0011,0.0097,1.0,1.0,0.02,0.0,mean of 1 image
+59298.2356,2021-03-25,ATLAS,o,1.0038,0.0062,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59306.175,2021-04-02,ZTF images,g,0.9992,0.014,1.1,1.0,0.02,0.0,mean of 1 image
+59306.2004,2021-04-02,ZTF images,r,0.9941,0.0123,1.0,1.0,0.02,0.0,mean of 1 image
+59400.4665,2021-07-05,ZTF images,r,1.0134,0.011,1.0,1.0,0.02,0.0,mean of 4 images
+59401.4673,2021-07-06,ZTF images,r,1.004,0.0077,1.0,1.0,0.02,0.0,mean of 5 images
+59402.4708,2021-07-07,ZTF images,r,0.9859,0.0079,1.0,1.0,0.02,0.0,mean of 5 images
+59403.4693,2021-07-08,ZTF images,r,0.9999,0.0071,1.0,1.0,0.02,0.0,mean of 5 images
+59404.4698,2021-07-09,ZTF images,r,1.0014,0.0073,1.0,1.0,0.02,0.0,mean of 5 images
+59405.4686,2021-07-10,ZTF images,r,1.0015,0.008,1.0,1.0,0.02,0.0,mean of 4 images
+59406.4707,2021-07-11,ZTF images,r,1.0023,0.008,1.0,1.0,0.02,0.0,mean of 5 images
+59430.6154,2021-08-04,ATLAS,o,0.9994,0.0054,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59434.6108,2021-08-08,ATLAS,c,0.9935,0.007,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59436.4504,2021-08-10,ZTF images,g,0.9922,0.0139,1.1,1.0,0.02,0.0,mean of 1 image
+59436.4718,2021-08-10,ZTF images,r,0.9888,0.0107,1.0,1.0,0.02,0.0,mean of 1 image
+59439.4469,2021-08-13,ZTF images,g,0.9918,0.0147,1.1,1.0,0.02,0.0,mean of 1 image
+59439.476,2021-08-13,ZTF images,r,1.0056,0.0089,1.0,1.0,0.02,0.0,mean of 1 image
+59442.4515,2021-08-16,ZTF images,r,0.9864,0.0114,1.0,1.0,0.02,0.0,mean of 1 image
+59442.4833,2021-08-16,ZTF images,g,1.0054,0.0118,1.1,1.0,0.02,0.0,mean of 1 image
+59446.4096,2021-08-20,ZTF images,r,0.9934,0.0191,1.0,1.0,0.02,0.0,mean of 1 image
+59446.4814,2021-08-20,ZTF images,g,0.9935,0.0152,1.1,1.0,0.02,0.0,mean of 1 image
+59450.3887,2021-08-24,ZTF images,r,0.9976,0.0112,1.0,1.0,0.02,0.0,mean of 1 image
+59450.4449,2021-08-24,ZTF images,g,0.9989,0.0211,1.1,1.0,0.02,0.0,mean of 1 image
+59452.6224,2021-08-26,ATLAS,o,1.0051,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59453.4303,2021-08-27,ZTF images,g,0.9957,0.0138,1.1,1.0,0.02,0.0,mean of 1 image
+59453.4893,2021-08-27,ZTF images,r,0.996,0.0106,1.0,1.0,0.02,0.0,mean of 1 image
+59456.5818,2021-08-30,ATLAS,o,1.005,0.0061,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59459.4488,2021-09-02,ZTF images,g,1.0054,0.0126,1.1,1.0,0.02,0.0,mean of 1 image
+59459.4673,2021-09-02,ZTF images,r,0.9925,0.0136,1.0,1.0,0.02,0.0,mean of 1 image
+59460.452,2021-09-03,ZTF images,g,0.9944,0.0132,1.1,1.0,0.02,0.0,mean of 1 image
+59460.4708,2021-09-03,ZTF images,r,0.9743,0.0167,1.0,1.0,0.02,0.0,mean of 1 image
+59461.4578,2021-09-04,ZTF images,g,1.0092,0.0112,1.1,1.0,0.02,0.0,mean of 1 image
+59462.4286,2021-09-05,ZTF images,r,1.0016,0.0128,1.0,1.0,0.02,0.0,mean of 1 image
+59462.479,2021-09-05,ZTF images,g,0.9965,0.0133,1.1,1.0,0.02,0.0,mean of 1 image
+59462.5675,2021-09-05,ATLAS,o,1.0023,0.0056,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59463.4102,2021-09-06,ZTF images,r,1.005,0.0171,1.0,1.0,0.02,0.0,mean of 1 image
+59463.4504,2021-09-06,ZTF images,g,1.0033,0.0144,1.1,1.0,0.02,0.0,mean of 1 image
+59463.794,2021-09-06,NEOWISE,W2,1.0175,0.0131,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+59463.794,2021-09-06,NEOWISE,W1,1.0066,0.0076,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+59464.4017,2021-09-07,ZTF images,r,1.0111,0.0133,1.0,1.0,0.02,0.0,mean of 1 image
+59464.453,2021-09-07,ZTF images,g,0.9938,0.0135,1.1,1.0,0.02,0.0,mean of 1 image
+59465.4289,2021-09-08,ZTF images,g,1.0033,0.0125,1.1,1.0,0.02,0.0,mean of 1 image
+59465.4861,2021-09-08,ZTF images,r,1.005,0.01,1.0,1.0,0.02,0.0,mean of 1 image
+59466.3866,2021-09-09,ZTF images,r,1.0047,0.0107,1.0,1.0,0.02,0.0,mean of 1 image
+59466.4244,2021-09-09,ZTF images,g,1.0004,0.0117,1.1,1.0,0.02,0.0,mean of 1 image
+59466.6103,2021-09-09,ATLAS,o,0.9914,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59467.4149,2021-09-10,ZTF images,r,0.9912,0.0125,1.0,1.0,0.02,0.0,mean of 1 image
+59467.4485,2021-09-10,ZTF images,g,0.9993,0.0121,1.1,1.0,0.02,0.0,mean of 1 image
+59468.3871,2021-09-11,ZTF images,r,1.012,0.0138,1.0,1.0,0.02,0.0,mean of 1 image
+59468.4467,2021-09-11,ZTF images,g,1.0036,0.0116,1.1,1.0,0.02,0.0,mean of 1 image
+59468.6062,2021-09-11,ATLAS,c,1.0004,0.0069,1.08,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59469.4149,2021-09-12,ZTF images,r,0.9825,0.0147,1.0,1.0,0.02,0.0,mean of 1 image
+59469.4239,2021-09-12,ZTF images,g,1.0079,0.0135,1.1,1.0,0.02,0.0,mean of 1 image
+59470.5376,2021-09-13,ATLAS,o,0.9994,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59471.367,2021-09-14,ZTF images,g,0.9862,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+59471.4557,2021-09-14,ZTF images,r,1.0041,0.0086,1.0,1.0,0.02,0.0,mean of 1 image
+59472.3859,2021-09-15,ZTF images,r,1.0056,0.0104,1.0,1.0,0.02,0.0,mean of 1 image
+59472.4259,2021-09-15,ZTF images,g,0.996,0.0144,1.1,1.0,0.02,0.0,mean of 1 image
+59472.5958,2021-09-15,ATLAS,c,1.0016,0.0071,1.08,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+59473.469,2021-09-16,ZTF images,r,1.007,0.0102,1.0,1.0,0.02,0.0,mean of 1 image
+59473.4904,2021-09-16,ZTF images,g,1.0012,0.0126,1.1,1.0,0.02,0.0,mean of 1 image
+59474.3245,2021-09-17,ZTF images,r,0.998,0.0092,1.0,1.0,0.02,0.0,mean of 1 image
+59476.4461,2021-09-19,ZTF images,r,0.9982,0.0135,1.0,1.0,0.02,0.0,mean of 1 image
+59476.4919,2021-09-19,ZTF images,g,1.0066,0.0127,1.1,1.0,0.02,0.0,mean of 1 image
+59478.4018,2021-09-21,ZTF images,g,0.9985,0.0133,1.1,1.0,0.02,0.0,mean of 1 image
+59480.4018,2021-09-23,ZTF images,g,1.0067,0.0129,1.1,1.0,0.02,0.0,mean of 1 image
+59480.4446,2021-09-23,ZTF images,r,1.0027,0.0137,1.0,1.0,0.02,0.0,mean of 1 image
+59484.5511,2021-09-27,ATLAS,o,0.9979,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59486.5395,2021-09-29,ATLAS,o,0.9954,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59488.3829,2021-10-01,ZTF images,g,1.0058,0.0133,1.1,1.0,0.02,0.0,mean of 1 image
+59488.4256,2021-10-01,ZTF images,r,1.0091,0.0167,1.0,1.0,0.02,0.0,mean of 1 image
+59490.5587,2021-10-03,ATLAS,o,1.0022,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59492.5324,2021-10-05,ATLAS,o,1.0045,0.0067,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+59494.5288,2021-10-07,ATLAS,o,1.0017,0.005,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59497.3936,2021-10-10,ZTF images,g,1.0098,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+59498.5044,2021-10-11,ATLAS,o,0.9972,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59500.5143,2021-10-13,ATLAS,o,0.997,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59501.3793,2021-10-14,ZTF images,r,1.0138,0.0146,1.0,1.0,0.02,0.0,mean of 1 image
+59501.4313,2021-10-14,ZTF images,g,0.9922,0.0138,1.1,1.0,0.02,0.0,mean of 1 image
+59502.4898,2021-10-15,ATLAS,o,0.9997,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59503.4055,2021-10-16,ZTF images,r,0.9952,0.0097,1.0,1.0,0.02,0.0,mean of 1 image
+59503.451,2021-10-16,ZTF images,g,1.0195,0.0178,1.1,1.0,0.02,0.0,mean of 1 image
+59504.3695,2021-10-17,ZTF images,i,0.9922,0.0162,1.0,1.0,0.02,0.0,mean of 1 image
+59504.4909,2021-10-17,ATLAS,o,1.0219,0.0081,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59505.3517,2021-10-18,ZTF images,i,1.0071,0.011,1.0,1.0,0.02,0.0,mean of 1 image
+59506.5892,2021-10-19,ATLAS,o,1.0044,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59508.5577,2021-10-21,ATLAS,o,0.9982,0.0076,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59509.2645,2021-10-22,ZTF images,r,0.982,0.012,1.0,1.0,0.02,0.0,mean of 1 image
+59509.3332,2021-10-22,ZTF images,i,1.0125,0.0116,1.0,1.0,0.02,0.0,mean of 2 images
+59509.3797,2021-10-22,ZTF images,g,0.991,0.0126,1.1,1.0,0.02,0.0,mean of 1 image
+59510.4359,2021-10-23,ATLAS,o,0.9987,0.006,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59511.3469,2021-10-24,ZTF images,g,0.9966,0.0175,1.1,1.0,0.02,0.0,mean of 1 image
+59514.4701,2021-10-27,ATLAS,o,0.9978,0.0049,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59517.2609,2021-10-30,ZTF images,g,0.9982,0.0134,1.1,1.0,0.02,0.0,mean of 1 image
+59517.3452,2021-10-30,ZTF images,r,0.9905,0.0185,1.0,1.0,0.02,0.0,mean of 1 image
+59518.4594,2021-10-31,ATLAS,o,0.9935,0.0048,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59521.2903,2021-11-03,ZTF images,r,0.9991,0.0112,1.0,1.0,0.02,0.0,mean of 1 image
+59521.3328,2021-11-03,ZTF images,g,1.0035,0.0151,1.1,1.0,0.02,0.0,mean of 1 image
+59522.5426,2021-11-04,ATLAS,o,0.9958,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59523.2633,2021-11-05,ZTF images,r,0.9807,0.0202,1.0,1.0,0.02,0.0,mean of 1 image
+59523.344,2021-11-05,ZTF images,g,0.9951,0.0166,1.1,1.0,0.02,0.0,mean of 1 image
+59524.5333,2021-11-06,ATLAS,c,0.9984,0.0063,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59525.3127,2021-11-07,ZTF images,r,1.0023,0.0121,1.0,1.0,0.02,0.0,mean of 1 image
+59525.3293,2021-11-07,ZTF images,g,1.0035,0.0121,1.1,1.0,0.02,0.0,mean of 1 image
+59526.4308,2021-11-08,ATLAS,o,0.9966,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59527.3502,2021-11-09,ZTF images,r,1.0038,0.0144,1.0,1.0,0.02,0.0,mean of 1 image
+59530.332,2021-11-12,ZTF images,g,1.0096,0.01,1.1,1.0,0.02,0.0,mean of 1 image
+59530.3522,2021-11-12,ZTF images,r,0.9967,0.0094,1.0,1.0,0.02,0.0,mean of 1 image
+59530.4764,2021-11-12,ATLAS,o,0.9974,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59532.2625,2021-11-14,ZTF images,g,1.0041,0.0127,1.1,1.0,0.02,0.0,mean of 1 image
+59532.388,2021-11-14,ZTF images,r,0.9958,0.0123,1.0,1.0,0.02,0.0,mean of 1 image
+59534.4193,2021-11-16,ATLAS,o,1.0098,0.0062,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59536.3944,2021-11-18,ATLAS,o,1.0013,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59537.361,2021-11-19,ZTF images,r,0.9993,0.0138,1.0,1.0,0.02,0.0,mean of 1 image
+59537.4131,2021-11-19,ZTF images,g,1.0055,0.0127,1.1,1.0,0.02,0.0,mean of 1 image
+59538.3813,2021-11-20,ATLAS,o,1.0097,0.0072,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59540.3467,2021-11-22,ZTF images,r,0.9923,0.0119,1.0,1.0,0.02,0.0,mean of 1 image
+59540.403,2021-11-22,ZTF images,g,1.018,0.0141,1.1,1.0,0.02,0.0,mean of 1 image
+59540.5177,2021-11-22,ATLAS,o,1.0016,0.0105,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59542.409,2021-11-24,ATLAS,o,0.9945,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59544.3938,2021-11-26,ATLAS,o,1.0077,0.0071,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59546.4526,2021-11-28,ATLAS,o,0.9977,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59550.4434,2021-12-02,ATLAS,o,0.9965,0.0051,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59558.4274,2021-12-10,ATLAS,o,0.9978,0.005,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59562.427,2021-12-14,ATLAS,o,1.0007,0.0053,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59564.4183,2021-12-16,ATLAS,o,1.0011,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59566.4023,2021-12-18,ATLAS,o,1.0022,0.0065,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59574.3598,2021-12-26,ATLAS,o,0.9969,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59588.3972,2022-01-09,ATLAS,o,0.9926,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59590.3337,2022-01-11,ATLAS,o,0.9962,0.006,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59592.3291,2022-01-13,ATLAS,o,1.0082,0.0066,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59594.3909,2022-01-15,ATLAS,o,0.999,0.0086,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59598.3258,2022-01-19,ATLAS,o,0.9997,0.0061,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59600.3099,2022-01-21,ZTF images,r,1.0012,0.0136,1.0,1.0,0.02,0.0,mean of 1 image
+59602.3671,2022-01-23,ATLAS,o,1.0033,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59604.3546,2022-01-25,ATLAS,o,0.9922,0.0067,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+59605.3533,2022-01-26,ATLAS,o,0.9971,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59608.281,2022-01-29,ATLAS,o,0.9995,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59609.3512,2022-01-30,ATLAS,o,0.9988,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59613.2833,2022-02-03,ATLAS,o,0.9949,0.0048,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59615.2781,2022-02-05,ATLAS,c,0.9977,0.0063,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59617.3675,2022-02-07,ATLAS,o,1.0023,0.0062,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59619.3254,2022-02-09,ATLAS,o,1.001,0.0059,1.0,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+59620.073,2022-02-10,NEOWISE,W1,0.9956,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+59620.073,2022-02-10,NEOWISE,W2,1.0161,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+59621.2684,2022-02-11,ATLAS,o,1.0031,0.0055,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59623.1429,2022-02-13,ZTF images,r,0.9999,0.0122,1.0,1.0,0.02,0.0,mean of 1 image
+59623.2199,2022-02-13,ZTF images,g,1.0034,0.0154,1.1,1.0,0.02,0.0,mean of 1 image
+59623.2617,2022-02-13,ATLAS,o,0.9888,0.0058,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59625.1437,2022-02-15,ZTF images,r,1.0131,0.0154,1.0,1.0,0.02,0.0,mean of 1 image
+59625.1837,2022-02-15,ZTF images,g,1.0053,0.0142,1.1,1.0,0.02,0.0,mean of 1 image
+59625.3896,2022-02-15,ATLAS,o,1.0024,0.0068,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59627.3278,2022-02-17,ATLAS,o,1.0107,0.0105,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59628.1397,2022-02-18,ZTF images,r,1.0191,0.013,1.0,1.0,0.02,0.0,mean of 1 image
+59628.1837,2022-02-18,ZTF images,g,1.0033,0.0149,1.1,1.0,0.02,0.0,mean of 1 image
+59629.2698,2022-02-19,ATLAS,o,0.9946,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59630.1431,2022-02-20,ZTF images,g,1.0054,0.0163,1.1,1.0,0.02,0.0,mean of 1 image
+59631.2658,2022-02-21,ATLAS,o,0.9961,0.0078,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59633.3015,2022-02-23,ATLAS,o,0.9996,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59635.3085,2022-02-25,ATLAS,c,1.0007,0.0077,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59636.1465,2022-02-26,ZTF images,r,0.9895,0.0153,1.0,1.0,0.02,0.0,mean of 1 image
+59636.1795,2022-02-26,ZTF images,g,1.0032,0.0149,1.1,1.0,0.02,0.0,mean of 1 image
+59637.2424,2022-02-27,ATLAS,o,0.9966,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59639.141,2022-03-01,ZTF images,r,1.0074,0.0093,1.0,1.0,0.02,0.0,mean of 1 image
+59639.1806,2022-03-01,ZTF images,g,0.9942,0.0138,1.1,1.0,0.02,0.0,mean of 1 image
+59639.2445,2022-03-01,ATLAS,c,0.9956,0.0072,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59640.1626,2022-03-02,ZTF images,g,1.0038,0.0148,1.1,1.0,0.02,0.0,mean of 1 image
+59640.224,2022-03-02,ZTF images,r,0.9974,0.0117,1.0,1.0,0.02,0.0,mean of 1 image
+59641.2982,2022-03-03,ATLAS,o,1.0027,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59643.2996,2022-03-05,ATLAS,c,1.0011,0.008,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59645.2354,2022-03-07,ATLAS,o,0.9997,0.0052,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59647.2428,2022-03-09,ATLAS,o,0.9978,0.009,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59649.3065,2022-03-11,ATLAS,o,0.9991,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59655.2294,2022-03-17,ATLAS,o,1.0236,0.0186,1.0,1.0,0.01,0.0,"1 exposures, aperture photometry"
+59657.2691,2022-03-19,ATLAS,o,1.0051,0.007,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59659.2752,2022-03-21,ATLAS,o,0.9994,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59665.2531,2022-03-27,ATLAS,o,0.9943,0.0068,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59681.2377,2022-04-12,ATLAS,o,1.001,0.006,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59683.2524,2022-04-14,ATLAS,o,1.0031,0.0064,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59765.4683,2022-07-05,ZTF images,r,0.9985,0.0069,1.0,1.0,0.02,0.0,mean of 5 images
+59766.4689,2022-07-06,ZTF images,r,1.0019,0.0076,1.0,1.0,0.02,0.0,mean of 5 images
+59768.4695,2022-07-08,ZTF images,g,1.0033,0.0077,1.1,1.0,0.02,0.0,mean of 5 images
+59769.4685,2022-07-09,ZTF images,g,0.9924,0.0091,1.1,1.0,0.02,0.0,mean of 5 images
+59770.4702,2022-07-10,ZTF images,g,1.0003,0.0077,1.1,1.0,0.02,0.0,mean of 5 images
+59771.469,2022-07-11,ZTF images,g,1.0001,0.0074,1.1,1.0,0.02,0.0,mean of 5 images
+59772.4706,2022-07-12,ZTF images,r,1.0023,0.007,1.0,1.0,0.02,0.0,mean of 5 images
+59773.4705,2022-07-13,ZTF images,r,1.0008,0.0072,1.0,1.0,0.02,0.0,mean of 5 images
+59789.6079,2022-07-29,ATLAS,o,0.9969,0.0076,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59791.6077,2022-07-31,ATLAS,c,1.0023,0.0081,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59799.5758,2022-08-08,ATLAS,c,0.9979,0.0064,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59801.6032,2022-08-10,ATLAS,o,0.9951,0.0055,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59802.4327,2022-08-11,ZTF images,g,1.0049,0.0218,1.1,1.0,0.02,0.0,mean of 1 image
+59802.4672,2022-08-11,ZTF images,r,1.0094,0.015,1.0,1.0,0.02,0.0,mean of 1 image
+59806.4268,2022-08-15,ZTF images,r,0.9982,0.0148,1.0,1.0,0.02,0.0,mean of 1 image
+59806.4831,2022-08-15,ZTF images,g,0.9957,0.0133,1.1,1.0,0.02,0.0,mean of 1 image
+59807.5452,2022-08-16,ATLAS,o,0.9982,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59809.3982,2022-08-18,ZTF images,g,0.9999,0.013,1.1,1.0,0.02,0.0,mean of 1 image
+59809.4845,2022-08-18,ZTF images,r,1.0048,0.0116,1.0,1.0,0.02,0.0,mean of 1 image
+59812.4029,2022-08-21,ZTF images,r,0.9946,0.0108,1.0,1.0,0.02,0.0,mean of 1 image
+59812.433,2022-08-21,ZTF images,g,1.0106,0.0118,1.1,1.0,0.02,0.0,mean of 1 image
+59814.4469,2022-08-23,ZTF images,g,1.009,0.0141,1.1,1.0,0.02,0.0,mean of 1 image
+59814.4703,2022-08-23,ZTF images,r,0.9808,0.0124,1.0,1.0,0.02,0.0,mean of 1 image
+59816.4431,2022-08-25,ZTF images,g,0.9968,0.0127,1.1,1.0,0.02,0.0,mean of 1 image
+59816.473,2022-08-25,ZTF images,r,1.0122,0.0115,1.0,1.0,0.02,0.0,mean of 1 image
+59818.4502,2022-08-27,ZTF images,r,0.999,0.0145,1.0,1.0,0.02,0.0,mean of 1 image
+59818.4702,2022-08-27,ZTF images,g,0.9951,0.0111,1.1,1.0,0.02,0.0,mean of 1 image
+59819.6136,2022-08-28,ATLAS,c,1.003,0.0064,1.08,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59821.4339,2022-08-30,ZTF images,i,0.9821,0.0188,1.0,1.0,0.02,0.0,mean of 1 image
+59821.446,2022-08-30,ZTF images,g,0.9974,0.0139,1.1,1.0,0.02,0.0,mean of 1 image
+59821.4651,2022-08-30,ZTF images,r,0.998,0.0148,1.0,1.0,0.02,0.0,mean of 1 image
+59822.4618,2022-08-31,ZTF images,i,0.9969,0.0079,1.0,1.0,0.02,0.0,mean of 2 images
+59823.5307,2022-09-01,ATLAS,c,1.0015,0.006,1.08,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59824.4279,2022-09-02,ZTF images,g,1.0023,0.0114,1.1,1.0,0.02,0.0,mean of 1 image
+59824.4887,2022-09-02,ZTF images,r,1.0015,0.0098,1.0,1.0,0.02,0.0,mean of 1 image
+59825.5704,2022-09-03,ATLAS,o,1.0023,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59827.4319,2022-09-05,ZTF images,g,0.9994,0.0153,1.1,1.0,0.02,0.0,mean of 1 image
+59827.4715,2022-09-05,ZTF images,r,1.007,0.0125,1.0,1.0,0.02,0.0,mean of 1 image
+59827.936,2022-09-05,NEOWISE,W1,1.0002,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+59827.936,2022-09-05,NEOWISE,W2,1.0332,0.0131,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+59829.581,2022-09-07,ATLAS,o,0.9985,0.0055,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59833.6003,2022-09-11,ATLAS,o,1.0043,0.0051,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59837.5505,2022-09-15,ATLAS,o,1.0015,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59839.3558,2022-09-17,ZTF images,g,1.003,0.0099,1.1,1.0,0.02,0.0,mean of 2 images
+59839.5313,2022-09-17,ATLAS,o,1.0018,0.0115,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+59841.4522,2022-09-19,ZTF images,g,0.9957,0.0151,1.1,1.0,0.02,0.0,mean of 1 image
+59841.5686,2022-09-19,ATLAS,o,0.9995,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59843.3843,2022-09-21,ZTF images,g,1.0037,0.0132,1.1,1.0,0.02,0.0,mean of 1 image
+59843.4079,2022-09-21,ZTF images,r,1.0113,0.0108,1.0,1.0,0.02,0.0,mean of 1 image
+59843.6077,2022-09-21,ATLAS,o,1.0046,0.0064,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+59844.4355,2022-09-22,ZTF images,i,1.0074,0.0096,1.0,1.0,0.02,0.0,mean of 2 images
+59845.6109,2022-09-23,ATLAS,c,0.9974,0.0081,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59846.3836,2022-09-24,ZTF images,g,1.0012,0.012,1.1,1.0,0.02,0.0,mean of 1 image
+59846.452,2022-09-24,ZTF images,r,1.0125,0.0125,1.0,1.0,0.02,0.0,mean of 1 image
+59847.3725,2022-09-25,ZTF images,i,1.0008,0.0153,1.0,1.0,0.02,0.0,mean of 2 images
+59848.4115,2022-09-26,ZTF images,i,1.0193,0.0177,1.0,1.0,0.02,0.0,mean of 1 image
+59848.4222,2022-09-26,ZTF images,g,0.9986,0.0126,1.1,1.0,0.02,0.0,mean of 1 image
+59848.4738,2022-09-26,ZTF images,r,1.0128,0.0171,1.0,1.0,0.02,0.0,mean of 1 image
+59849.3992,2022-09-27,ZTF images,i,0.9972,0.0127,1.0,1.0,0.02,0.0,mean of 2 images
+59849.5644,2022-09-27,ATLAS,c,0.9985,0.0056,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59850.3384,2022-09-28,ZTF images,i,0.9953,0.0143,1.0,1.0,0.02,0.0,mean of 2 images
+59850.3635,2022-09-28,ZTF images,r,1.004,0.0144,1.0,1.0,0.02,0.0,mean of 1 image
+59850.4436,2022-09-28,ZTF images,g,0.9941,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+59851.3647,2022-09-29,ZTF images,i,0.9746,0.0238,1.0,1.0,0.02,0.0,mean of 1 image
+59851.5241,2022-09-29,ATLAS,o,1.0056,0.0059,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59852.385,2022-09-30,ZTF images,i,0.9902,0.0118,1.0,1.0,0.02,0.0,mean of 2 images
+59852.4043,2022-09-30,ZTF images,g,1.0,0.0093,1.1,1.0,0.02,0.0,mean of 1 image
+59852.4921,2022-09-30,ZTF images,r,1.0046,0.014,1.0,1.0,0.02,0.0,mean of 1 image
+59853.352,2022-10-01,ATLAS,c,0.9987,0.0074,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59853.3744,2022-10-01,ZTF images,i,1.0223,0.0118,1.0,1.0,0.02,0.0,mean of 2 images
+59854.3916,2022-10-02,ZTF images,g,0.9962,0.0117,1.1,1.0,0.02,0.0,mean of 1 image
+59856.4095,2022-10-04,ZTF images,r,0.9954,0.0162,1.0,1.0,0.02,0.0,mean of 1 image
+59856.4286,2022-10-04,ZTF images,g,1.0051,0.0141,1.1,1.0,0.02,0.0,mean of 1 image
+59857.3495,2022-10-05,ZTF images,i,1.0051,0.0246,1.0,1.0,0.02,0.0,mean of 1 image
+59858.3024,2022-10-06,ZTF images,i,0.9836,0.0185,1.0,1.0,0.02,0.0,mean of 1 image
+59859.306,2022-10-07,ZTF images,i,1.0011,0.0276,1.0,1.0,0.02,0.0,mean of 1 image
+59861.3219,2022-10-09,ZTF images,r,1.0065,0.0157,1.0,1.0,0.02,0.0,mean of 1 image
+59863.3489,2022-10-11,ZTF images,g,1.0018,0.0154,1.1,1.0,0.02,0.0,mean of 1 image
+59863.4707,2022-10-11,ZTF images,r,1.0037,0.0146,1.0,1.0,0.02,0.0,mean of 1 image
+59863.5189,2022-10-11,ATLAS,o,0.9934,0.0086,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+59864.4327,2022-10-12,ZTF images,g,1.0052,0.0155,1.1,1.0,0.02,0.0,mean of 1 image
+59865.3918,2022-10-13,ZTF images,r,0.9955,0.0111,1.0,1.0,0.02,0.0,mean of 1 image
+59865.432,2022-10-13,ZTF images,g,1.0012,0.0102,1.1,1.0,0.02,0.0,mean of 2 images
+59865.63,2022-10-13,ATLAS,o,1.0029,0.0081,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59867.4228,2022-10-15,ZTF images,g,1.0029,0.0148,1.1,1.0,0.02,0.0,mean of 1 image
+59867.5372,2022-10-15,ATLAS,o,0.9935,0.0064,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59869.4656,2022-10-17,ATLAS,o,1.0007,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+59870.3655,2022-10-18,ZTF images,g,0.9994,0.012,1.1,1.0,0.02,0.0,mean of 1 image
+59870.4418,2022-10-18,ZTF images,r,1.0031,0.0088,1.0,1.0,0.02,0.0,mean of 2 images
+59871.5021,2022-10-19,ATLAS,o,0.9935,0.0058,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+59872.3952,2022-10-20,ZTF images,r,1.0105,0.0109,1.0,1.0,0.02,0.0,mean of 1 image
+59873.5053,2022-10-21,ATLAS,o,0.9899,0.005,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59874.363,2022-10-22,ZTF images,r,1.0083,0.0119,1.0,1.0,0.02,0.0,mean of 1 image
+59874.4018,2022-10-22,ZTF images,g,1.0026,0.0128,1.1,1.0,0.02,0.0,mean of 1 image
+59875.5464,2022-10-23,ATLAS,c,1.0008,0.0072,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59877.4776,2022-10-25,ATLAS,o,0.9998,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59878.3216,2022-10-26,ZTF images,r,0.9978,0.009,1.0,1.0,0.02,0.0,mean of 1 image
+59878.3864,2022-10-26,ZTF images,g,1.0053,0.0113,1.1,1.0,0.02,0.0,mean of 1 image
+59880.2253,2022-10-28,ZTF images,r,1.006,0.0101,1.0,1.0,0.02,0.0,mean of 1 image
+59880.363,2022-10-28,ZTF images,g,1.0137,0.0183,1.1,1.0,0.02,0.0,mean of 1 image
+59881.5442,2022-10-29,ATLAS,o,0.9923,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59883.5473,2022-10-31,ATLAS,c,1.0009,0.0065,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59885.4344,2022-11-02,ATLAS,o,1.0091,0.005,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59887.2902,2022-11-04,ZTF images,g,0.9994,0.0131,1.1,1.0,0.02,0.0,mean of 1 image
+59889.2387,2022-11-06,ZTF images,g,0.9939,0.0155,1.1,1.0,0.02,0.0,mean of 1 image
+59889.3128,2022-11-06,ZTF images,r,0.9981,0.0113,1.0,1.0,0.02,0.0,mean of 1 image
+59889.5481,2022-11-06,ATLAS,o,1.0004,0.0059,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59893.4377,2022-11-10,ATLAS,o,1.002,0.0063,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59894.3698,2022-11-11,ZTF images,g,0.9824,0.0223,1.1,1.0,0.02,0.0,mean of 1 image
+59895.524,2022-11-12,ATLAS,o,1.0033,0.0083,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59896.2461,2022-11-13,ZTF images,g,1.0033,0.0194,1.1,1.0,0.02,0.0,mean of 1 image
+59896.2991,2022-11-13,ZTF images,r,1.0061,0.0115,1.0,1.0,0.02,0.0,mean of 1 image
+59897.4697,2022-11-14,ATLAS,o,0.9966,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59898.3025,2022-11-15,ZTF images,g,0.9972,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+59898.3212,2022-11-15,ZTF images,r,0.9996,0.0117,1.0,1.0,0.02,0.0,mean of 1 image
+59899.5357,2022-11-16,ATLAS,o,1.0023,0.0061,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+59900.261,2022-11-17,ZTF images,r,0.9909,0.0134,1.0,1.0,0.02,0.0,mean of 1 image
+59901.4783,2022-11-18,ATLAS,c,1.0006,0.0056,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59902.3675,2022-11-19,ZTF images,r,1.0031,0.0114,1.0,1.0,0.02,0.0,mean of 1 image
+59902.407,2022-11-19,ZTF images,g,1.0053,0.0182,1.1,1.0,0.02,0.0,mean of 1 image
+59904.3203,2022-11-21,ZTF images,r,0.9924,0.0078,1.0,1.0,0.02,0.0,mean of 1 image
+59904.4083,2022-11-21,ZTF images,g,0.9956,0.0116,1.1,1.0,0.02,0.0,mean of 1 image
+59905.4616,2022-11-22,ATLAS,c,0.9945,0.0054,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59906.2805,2022-11-23,ZTF images,g,0.9917,0.0111,1.1,1.0,0.02,0.0,mean of 1 image
+59906.3061,2022-11-23,ZTF images,r,0.9924,0.0109,1.0,1.0,0.02,0.0,mean of 2 images
+59907.2407,2022-11-24,ZTF images,i,1.0138,0.0195,1.0,1.0,0.02,0.0,mean of 1 image
+59907.4668,2022-11-24,ATLAS,o,0.9986,0.0063,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59909.2684,2022-11-26,ZTF images,r,1.0172,0.0109,1.0,1.0,0.02,0.0,mean of 1 image
+59909.2896,2022-11-26,ZTF images,g,1.0011,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+59909.3593,2022-11-26,ATLAS,c,1.0017,0.0058,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59913.2613,2022-11-30,ZTF images,r,0.9809,0.0107,1.0,1.0,0.02,0.0,mean of 1 image
+59915.4551,2022-12-02,ATLAS,o,0.9944,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59922.98,2022-12-09,TESS,TESS,1.019,0.03,0.98,1.0,0.02,13.200000000000728,"sector 59, level of 23 clean days"
+59923.2351,2022-12-10,ZTF images,g,1.005,0.0161,1.1,1.0,0.02,0.0,mean of 1 image
+59927.3495,2022-12-14,ATLAS,c,1.0092,0.0061,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59932.2683,2022-12-19,ZTF images,g,1.0031,0.0126,1.1,1.0,0.02,0.0,mean of 1 image
+59934.217,2022-12-21,ZTF images,g,1.0005,0.015,1.1,1.0,0.02,0.0,mean of 1 image
+59934.2909,2022-12-21,ZTF images,r,1.0068,0.0115,1.0,1.0,0.02,0.0,mean of 1 image
+59936.2421,2022-12-23,ZTF images,r,0.9626,0.0324,1.0,1.0,0.02,0.0,mean of 1 image
+59936.2665,2022-12-23,ZTF images,g,1.0155,0.0119,1.1,1.0,0.02,0.0,mean of 1 image
+59940.3221,2022-12-27,ZTF images,r,0.9994,0.0093,1.0,1.0,0.02,0.0,mean of 1 image
+59956.267,2023-01-12,ZTF images,g,0.9937,0.0109,1.1,1.0,0.02,0.0,mean of 1 image
+59959.3106,2023-01-15,ATLAS,o,1.0032,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59963.3873,2023-01-19,ATLAS,o,0.9959,0.0058,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+59967.2959,2023-01-23,ATLAS,o,0.9988,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+59970.2185,2023-01-26,ZTF images,r,1.0006,0.0157,1.0,1.0,0.02,0.0,mean of 1 image
+59986.091,2023-02-11,NEOWISE,W1,0.9972,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+59986.091,2023-02-11,NEOWISE,W2,0.9935,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+60013.2375,2023-03-10,ZTF images,r,1.0026,0.014,1.0,1.0,0.02,0.0,mean of 1 image
+60019.288,2023-03-16,ATLAS,o,0.9952,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60020.1524,2023-03-17,ZTF images,g,1.0027,0.0112,1.1,1.0,0.02,0.0,mean of 1 image
+60020.2375,2023-03-17,ZTF images,r,1.0058,0.0106,1.0,1.0,0.02,0.0,mean of 1 image
+60030.1819,2023-03-27,ZTF images,r,1.0014,0.014,1.0,1.0,0.02,0.0,mean of 1 image
+60036.1561,2023-04-02,ZTF images,g,0.9943,0.0131,1.1,1.0,0.02,0.0,mean of 1 image
+60036.1774,2023-04-02,ZTF images,r,0.9927,0.0125,1.0,1.0,0.02,0.0,mean of 1 image
+60044.2333,2023-04-10,ATLAS,o,0.9963,0.0155,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+60133.4709,2023-07-08,ZTF images,r,0.9955,0.007,1.0,1.0,0.02,0.0,mean of 5 images
+60134.4688,2023-07-09,ZTF images,r,0.9978,0.0067,1.0,1.0,0.02,0.0,mean of 5 images
+60135.4696,2023-07-10,ZTF images,r,1.0045,0.0073,1.0,1.0,0.02,0.0,mean of 5 images
+60136.4709,2023-07-11,ZTF images,r,1.0022,0.0073,1.0,1.0,0.02,0.0,mean of 5 images
+60137.4718,2023-07-12,ZTF images,r,0.9927,0.0074,1.0,1.0,0.02,0.0,mean of 5 images
+60138.4746,2023-07-13,ZTF images,r,1.0066,0.0092,1.0,1.0,0.02,0.0,mean of 2 images
+60152.581,2023-07-27,ATLAS,c,1.0022,0.0063,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60159.4536,2023-08-03,ZTF images,g,0.9991,0.0147,1.1,1.0,0.02,0.0,mean of 1 image
+60159.4674,2023-08-03,ZTF images,r,1.0079,0.012,1.0,1.0,0.02,0.0,mean of 1 image
+60160.6149,2023-08-04,ATLAS,o,0.9981,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60162.454,2023-08-06,ZTF images,r,0.9932,0.0105,1.0,1.0,0.02,0.0,mean of 1 image
+60162.4773,2023-08-06,ZTF images,g,1.0032,0.0123,1.1,1.0,0.02,0.0,mean of 1 image
+60169.4683,2023-08-13,ZTF images,g,1.0151,0.0115,1.1,1.0,0.02,0.0,mean of 1 image
+60171.3874,2023-08-15,ZTF images,g,0.9987,0.0132,1.1,1.0,0.02,0.0,mean of 1 image
+60171.4512,2023-08-15,ZTF images,r,1.0094,0.0104,1.0,1.0,0.02,0.0,mean of 1 image
+60174.412,2023-08-18,ZTF images,r,1.0073,0.015,1.0,1.0,0.02,0.0,mean of 1 image
+60174.4258,2023-08-18,ZTF images,g,1.019,0.0152,1.1,1.0,0.02,0.0,mean of 1 image
+60174.6062,2023-08-18,ATLAS,c,1.0051,0.0063,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60176.5549,2023-08-20,ATLAS,c,1.0077,0.0068,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60178.5972,2023-08-22,ATLAS,c,0.9973,0.0106,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60179.4071,2023-08-23,ZTF images,r,0.9947,0.009,1.0,1.0,0.02,0.0,mean of 1 image
+60179.4706,2023-08-23,ZTF images,g,1.0021,0.0141,1.1,1.0,0.02,0.0,mean of 1 image
+60181.3833,2023-08-25,ZTF images,g,0.9947,0.0116,1.1,1.0,0.02,0.0,mean of 1 image
+60181.4764,2023-08-25,ZTF images,r,1.0014,0.0095,1.0,1.0,0.02,0.0,mean of 1 image
+60183.4536,2023-08-27,ZTF images,g,0.9984,0.0108,1.1,1.0,0.02,0.0,mean of 1 image
+60183.474,2023-08-27,ZTF images,r,1.0183,0.0139,1.0,1.0,0.02,0.0,mean of 1 image
+60185.4668,2023-08-29,ZTF images,g,0.9974,0.0125,1.1,1.0,0.02,0.0,mean of 1 image
+60185.491,2023-08-29,ZTF images,r,1.0001,0.0093,1.0,1.0,0.02,0.0,mean of 1 image
+60186.3723,2023-08-30,ZTF images,r,0.9983,0.0137,1.0,1.0,0.02,0.0,mean of 1 image
+60187.3441,2023-08-31,ZTF images,r,1.0048,0.0128,1.0,1.0,0.02,0.0,mean of 1 image
+60191.4331,2023-09-04,ZTF images,g,1.0079,0.0143,1.1,1.0,0.02,0.0,mean of 1 image
+60191.4656,2023-09-04,ZTF images,r,1.0022,0.0114,1.0,1.0,0.02,0.0,mean of 1 image
+60193.706,2023-09-06,NEOWISE,W2,1.0107,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+60193.706,2023-09-06,NEOWISE,W1,1.0065,0.0076,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+60194.4238,2023-09-07,ZTF images,g,0.9999,0.0109,1.1,1.0,0.02,0.0,mean of 1 image
+60194.4663,2023-09-07,ZTF images,r,0.9978,0.0095,1.0,1.0,0.02,0.0,mean of 1 image
+60194.567,2023-09-07,ATLAS,o,1.0054,0.0073,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60196.4524,2023-09-09,ZTF images,r,0.9831,0.0128,1.0,1.0,0.02,0.0,mean of 1 image
+60196.4892,2023-09-09,ZTF images,g,0.9976,0.0139,1.1,1.0,0.02,0.0,mean of 1 image
+60196.6276,2023-09-09,ATLAS,o,1.004,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60198.4945,2023-09-11,ZTF images,r,1.0,0.0212,1.0,1.0,0.02,0.0,mean of 1 image
+60198.589,2023-09-11,ATLAS,c,0.9969,0.0059,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60199.4324,2023-09-12,ZTF images,r,0.9988,0.0124,1.0,1.0,0.02,0.0,mean of 1 image
+60200.5229,2023-09-13,ATLAS,c,0.9976,0.0073,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60201.4296,2023-09-14,ZTF images,r,1.0056,0.0108,1.0,1.0,0.02,0.0,mean of 1 image
+60201.4895,2023-09-14,ZTF images,g,1.0022,0.0115,1.1,1.0,0.02,0.0,mean of 1 image
+60202.5992,2023-09-15,ATLAS,c,1.0014,0.0059,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60203.4092,2023-09-16,ZTF images,g,0.9937,0.0141,1.1,1.0,0.02,0.0,mean of 1 image
+60203.4897,2023-09-16,ZTF images,r,1.0062,0.0108,1.0,1.0,0.02,0.0,mean of 1 image
+60204.563,2023-09-17,ATLAS,c,1.0029,0.0062,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60205.3501,2023-09-18,ZTF images,g,1.004,0.0121,1.1,1.0,0.02,0.0,mean of 1 image
+60205.4279,2023-09-18,ZTF images,r,1.0079,0.0108,1.0,1.0,0.02,0.0,mean of 1 image
+60206.5368,2023-09-19,ATLAS,c,0.9998,0.0109,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60207.4279,2023-09-20,ZTF images,g,0.9991,0.0117,1.1,1.0,0.02,0.0,mean of 1 image
+60211.4086,2023-09-24,ZTF images,g,1.0058,0.012,1.1,1.0,0.02,0.0,mean of 1 image
+60212.3731,2023-09-25,ZTF images,r,0.9992,0.02,1.0,1.0,0.02,0.0,mean of 1 image
+60212.5866,2023-09-25,ATLAS,c,0.9978,0.0065,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60213.3839,2023-09-26,ZTF images,g,1.0005,0.0119,1.1,1.0,0.02,0.0,mean of 1 image
+60213.4665,2023-09-26,ZTF images,r,0.9931,0.0128,1.0,1.0,0.02,0.0,mean of 1 image
+60214.5553,2023-09-27,ATLAS,o,1.0015,0.0059,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+60215.3369,2023-09-28,ZTF images,r,1.0018,0.0095,1.0,1.0,0.02,0.0,mean of 2 images
+60215.4731,2023-09-28,ZTF images,g,0.9981,0.0118,1.1,1.0,0.02,0.0,mean of 1 image
+60216.3638,2023-09-29,ZTF images,g,1.0011,0.0162,1.1,1.0,0.02,0.0,mean of 1 image
+60217.2904,2023-09-30,ZTF images,r,0.997,0.0122,1.0,1.0,0.02,0.0,mean of 1 image
+60218.5468,2023-10-01,ATLAS,o,0.9967,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60220.5641,2023-10-03,ATLAS,o,0.9981,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60221.3236,2023-10-04,ZTF images,r,0.9962,0.0122,1.0,1.0,0.02,0.0,mean of 1 image
+60221.3678,2023-10-04,ZTF images,g,1.0109,0.015,1.1,1.0,0.02,0.0,mean of 1 image
+60223.3069,2023-10-06,ZTF images,g,0.9875,0.0182,1.1,1.0,0.02,0.0,mean of 1 image
+60223.4532,2023-10-06,ZTF images,r,1.0135,0.0144,1.0,1.0,0.02,0.0,mean of 1 image
+60224.528,2023-10-07,ATLAS,o,1.0019,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60225.4158,2023-10-08,ZTF images,r,1.0127,0.0115,1.0,1.0,0.02,0.0,mean of 1 image
+60228.3838,2023-10-11,ZTF images,g,0.994,0.0099,1.1,1.0,0.02,0.0,mean of 1 image
+60228.4604,2023-10-11,Las Cumbres,ip,1.01,0.0221,1.0,1.0,0.02,0.0,
+60228.4604,2023-10-11,Las Cumbres,rp,0.995,0.0218,1.0,1.0,0.02,0.0,
+60228.4604,2023-10-11,Las Cumbres,gp,1.02,0.0286,1.1,1.0,0.02,0.0,
+60228.5207,2023-10-11,ATLAS,c,1.0149,0.0135,1.08,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+60228.5424,2023-10-11,Las Cumbres,ip,1.005,0.0234,1.0,1.0,0.02,0.0,
+60228.5424,2023-10-11,Las Cumbres,gp,1.011,0.0337,1.1,1.0,0.02,0.0,
+60230.4569,2023-10-13,ZTF images,g,0.9982,0.0148,1.1,1.0,0.02,0.0,mean of 1 image
+60230.4604,2023-10-13,Las Cumbres,rp,0.995,0.0211,1.0,1.0,0.02,0.0,
+60230.4604,2023-10-13,Las Cumbres,ip,0.992,0.0227,1.0,1.0,0.02,0.0,
+60230.4604,2023-10-13,Las Cumbres,gp,1.034,0.0268,1.1,1.0,0.02,0.0,
+60230.523,2023-10-13,ATLAS,c,1.0058,0.0063,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60231.4119,2023-10-14,ZTF images,r,0.9624,0.0212,1.0,1.0,0.02,0.0,mean of 1 image
+60231.441,2023-10-14,ZTF images,g,0.989,0.0117,1.1,1.0,0.02,0.0,mean of 2 images
+60232.5297,2023-10-15,ATLAS,c,0.9943,0.0063,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60234.301,2023-10-17,ZTF images,r,0.9936,0.016,1.0,1.0,0.02,0.0,mean of 1 image
+60234.3467,2023-10-17,ZTF images,g,1.0075,0.0117,1.1,1.0,0.02,0.0,mean of 1 image
+60234.5127,2023-10-17,ATLAS,c,1.0041,0.0066,1.08,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+60236.3647,2023-10-19,ZTF images,r,0.9974,0.0091,1.0,1.0,0.02,0.0,mean of 1 image
+60236.4033,2023-10-19,ZTF images,g,0.9936,0.0085,1.1,1.0,0.02,0.0,mean of 1 image
+60236.5155,2023-10-19,ATLAS,c,0.9969,0.0064,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60238.3643,2023-10-21,ZTF images,r,1.0035,0.0154,1.0,1.0,0.02,0.0,mean of 1 image
+60238.4027,2023-10-21,ZTF images,g,0.9958,0.0118,1.1,1.0,0.02,0.0,mean of 1 image
+60240.4864,2023-10-23,ATLAS,c,1.0037,0.0059,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60241.3668,2023-10-24,ZTF images,g,1.0052,0.0176,1.1,1.0,0.02,0.0,mean of 1 image
+60241.407,2023-10-24,ZTF images,r,0.9879,0.0092,1.0,1.0,0.02,0.0,mean of 1 image
+60242.4808,2023-10-25,ATLAS,o,1.0042,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60244.3033,2023-10-27,ZTF images,r,0.9956,0.0117,1.0,1.0,0.02,0.0,mean of 1 image
+60244.4075,2023-10-27,ZTF images,g,0.9962,0.0144,1.1,1.0,0.02,0.0,mean of 1 image
+60244.5488,2023-10-27,ATLAS,o,0.9967,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60245.3284,2023-10-28,ZTF images,i,1.0,0.013,1.0,1.0,0.02,0.0,mean of 1 image
+60245.342,2023-10-28,ZTF images,g,0.9964,0.0177,1.1,1.0,0.02,0.0,mean of 1 image
+60246.3239,2023-10-29,ZTF images,r,0.9884,0.0147,1.0,1.0,0.02,0.0,mean of 1 image
+60246.4204,2023-10-29,ZTF images,g,0.9886,0.0269,1.1,1.0,0.02,0.0,mean of 1 image
+60246.4499,2023-10-29,ATLAS,o,1.0015,0.006,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+60248.531,2023-10-31,ATLAS,o,0.9989,0.013,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+60250.1975,2023-11-02,ZTF images,g,1.0072,0.0147,1.1,1.0,0.02,0.0,mean of 1 image
+60250.2978,2023-11-02,ZTF images,r,1.0021,0.0103,1.0,1.0,0.02,0.0,mean of 1 image
+60251.3282,2023-11-03,ZTF images,g,0.9997,0.0132,1.1,1.0,0.02,0.0,mean of 1 image
+60252.3381,2023-11-04,ZTF images,g,0.9952,0.0183,1.1,1.0,0.02,0.0,mean of 1 image
+60252.4048,2023-11-04,ZTF images,r,0.99,0.0125,1.0,1.0,0.02,0.0,mean of 1 image
+60252.464,2023-11-04,ATLAS,o,1.0017,0.0062,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60253.3455,2023-11-05,ZTF images,g,0.9967,0.0139,1.1,1.0,0.02,0.0,mean of 1 image
+60254.298,2023-11-06,ZTF images,r,0.9954,0.0093,1.0,1.0,0.02,0.0,mean of 1 image
+60254.3362,2023-11-06,ZTF images,g,1.0014,0.0093,1.1,1.0,0.02,0.0,mean of 2 images
+60254.564,2023-11-06,ATLAS,o,1.0,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60257.3652,2023-11-09,ZTF images,g,1.0167,0.0136,1.1,1.0,0.02,0.0,mean of 1 image
+60258.3537,2023-11-10,ZTF images,g,0.9922,0.0114,1.1,1.0,0.02,0.0,mean of 1 image
+60258.4576,2023-11-10,ATLAS,c,0.9975,0.0064,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60259.3518,2023-11-11,ZTF images,r,1.0004,0.0111,1.0,1.0,0.02,0.0,mean of 1 image
+60259.3943,2023-11-11,ZTF images,g,1.0031,0.0109,1.1,1.0,0.02,0.0,mean of 2 images
+60260.4435,2023-11-12,ATLAS,c,1.0033,0.0066,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60261.2674,2023-11-13,ZTF images,r,0.9964,0.0085,1.0,1.0,0.02,0.0,mean of 1 image
+60261.4318,2023-11-13,ZTF images,g,0.9976,0.0117,1.1,1.0,0.02,0.0,mean of 1 image
+60263.4364,2023-11-15,ZTF images,r,1.0042,0.0103,1.0,1.0,0.02,0.0,mean of 1 image
+60264.428,2023-11-16,ATLAS,c,1.0006,0.0059,1.08,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+60266.4352,2023-11-18,ATLAS,c,0.9993,0.0085,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60268.5027,2023-11-20,ATLAS,c,0.9909,0.0076,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60270.5027,2023-11-22,ATLAS,o,1.0053,0.0059,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+60271.4075,2023-11-23,ATLAS,o,0.9932,0.0075,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+60272.4333,2023-11-24,ATLAS,o,1.0016,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60274.4632,2023-11-26,ATLAS,o,1.0061,0.006,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60282.4825,2023-12-04,ATLAS,o,1.0133,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60283.4429,2023-12-05,ATLAS,o,1.0021,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60284.4217,2023-12-06,ATLAS,c,1.0054,0.0063,1.08,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+60285.2223,2023-12-07,ZTF images,g,1.0065,0.0121,1.1,1.0,0.02,0.0,mean of 1 image
+60285.3658,2023-12-07,ATLAS,o,0.9922,0.0048,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60286.4323,2023-12-08,ATLAS,c,0.9963,0.0061,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60288.2374,2023-12-10,ZTF images,r,1.0115,0.0084,1.0,1.0,0.02,0.0,mean of 1 image
+60289.4606,2023-12-11,ATLAS,o,1.0042,0.005,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60290.1954,2023-12-12,ZTF images,r,0.9889,0.0147,1.0,1.0,0.02,0.0,mean of 1 image
+60290.3658,2023-12-12,ZTF images,g,1.0074,0.0123,1.1,1.0,0.02,0.0,mean of 1 image
+60291.409,2023-12-13,ATLAS,c,1.0031,0.0065,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60293.4745,2023-12-15,ATLAS,o,0.9977,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60295.1789,2023-12-17,ZTF images,g,0.9987,0.01,1.1,1.0,0.02,0.0,mean of 1 image
+60295.2598,2023-12-17,ZTF images,r,1.0142,0.0127,1.0,1.0,0.02,0.0,mean of 1 image
+60295.405,2023-12-17,ATLAS,c,1.0,0.0072,1.08,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+60298.72,2023-12-20,TESS,TESS,0.983,0.03,0.98,1.0,0.02,13.409999999999854,"sector 73, level of 17 clean days"
+60303.3967,2023-12-25,ATLAS,o,0.9971,0.0066,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60305.3643,2023-12-27,ATLAS,o,0.9951,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60307.1883,2023-12-29,ZTF images,r,0.9927,0.0091,1.0,1.0,0.02,0.0,mean of 1 image
+60307.3284,2023-12-29,ZTF images,i,0.9982,0.0107,1.0,1.0,0.02,0.0,mean of 2 images
+60307.4139,2023-12-29,ATLAS,o,0.9954,0.0121,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60309.2901,2023-12-31,ATLAS,o,0.9975,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60311.3853,2024-01-02,ATLAS,o,0.9998,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60313.3767,2024-01-04,ATLAS,o,1.0043,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60314.1789,2024-01-05,ZTF images,r,1.001,0.0095,1.0,1.0,0.02,0.0,mean of 1 image
+60314.2314,2024-01-05,ZTF images,g,0.9961,0.0145,1.1,1.0,0.02,0.0,mean of 1 image
+60315.3493,2024-01-06,ATLAS,o,1.0016,0.0092,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+60317.4383,2024-01-08,ATLAS,o,1.0028,0.0056,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60321.2778,2024-01-12,ZTF images,g,0.9998,0.0153,1.1,1.0,0.02,0.0,mean of 1 image
+60323.2665,2024-01-14,ZTF images,r,0.9945,0.0115,1.0,1.0,0.02,0.0,mean of 1 image
+60325.186,2024-01-16,ZTF images,r,0.9986,0.0105,1.0,1.0,0.02,0.0,mean of 1 image
+60325.2905,2024-01-16,ZTF images,g,0.9977,0.0117,1.1,1.0,0.02,0.0,mean of 1 image
+60325.3608,2024-01-16,ATLAS,o,0.9994,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60327.1742,2024-01-18,ZTF images,r,1.0029,0.0099,1.0,1.0,0.02,0.0,mean of 1 image
+60327.2311,2024-01-18,ZTF images,g,1.0059,0.0093,1.1,1.0,0.02,0.0,mean of 2 images
+60327.3659,2024-01-18,ATLAS,o,0.9995,0.0059,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+60329.3577,2024-01-20,ATLAS,o,1.0034,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60331.3593,2024-01-22,ATLAS,o,1.0034,0.0077,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60335.3528,2024-01-26,ATLAS,o,1.0057,0.0063,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+60336.2425,2024-01-27,ZTF images,g,0.9882,0.0152,1.1,1.0,0.02,0.0,mean of 1 image
+60340.2873,2024-01-31,ZTF images,g,1.0054,0.0142,1.1,1.0,0.02,0.0,mean of 1 image
+60340.3049,2024-01-31,ZTF images,r,1.0022,0.01,1.0,1.0,0.02,0.0,mean of 1 image
+60341.4115,2024-02-01,ATLAS,o,0.9964,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60343.3419,2024-02-03,ATLAS,c,0.9943,0.0073,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60347.3293,2024-02-07,ATLAS,c,1.002,0.0069,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60350.886,2024-02-10,NEOWISE,W2,0.9857,0.013,0.49,1.0,0.03,0.0,"median of a visit, against neighbours"
+60350.886,2024-02-10,NEOWISE,W1,0.9942,0.0075,0.62,1.0,0.03,0.0,"median of a visit, against neighbours"
+60351.3279,2024-02-11,ATLAS,c,1.0045,0.0069,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60353.2002,2024-02-13,ZTF images,g,1.0043,0.0162,1.1,1.0,0.02,0.0,mean of 1 image
+60353.2839,2024-02-13,ZTF images,r,0.9966,0.0139,1.0,1.0,0.02,0.0,mean of 1 image
+60355.1378,2024-02-15,ZTF images,r,1.0077,0.0142,1.0,1.0,0.02,0.0,mean of 1 image
+60355.2599,2024-02-15,ZTF images,g,0.9937,0.0166,1.1,1.0,0.02,0.0,mean of 1 image
+60355.304,2024-02-15,ATLAS,o,0.9986,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60357.2592,2024-02-17,ZTF images,g,0.9877,0.0134,1.1,1.0,0.02,0.0,mean of 1 image
+60357.2849,2024-02-17,ZTF images,r,1.0046,0.0092,1.0,1.0,0.02,0.0,mean of 1 image
+60359.325,2024-02-19,ATLAS,o,1.0036,0.0064,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60363.3184,2024-02-23,ATLAS,o,0.9966,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60367.2823,2024-02-27,ATLAS,o,1.0021,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60371.297,2024-03-02,ATLAS,o,0.9929,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60374.221,2024-03-05,ZTF images,g,0.9978,0.0128,1.1,1.0,0.02,0.0,mean of 1 image
+60375.2401,2024-03-06,ATLAS,o,0.9996,0.0062,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60385.3109,2024-03-16,ATLAS,o,1.0011,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+60387.2378,2024-03-18,ATLAS,o,0.9998,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60388.1648,2024-03-19,ZTF images,g,0.9798,0.0204,1.1,1.0,0.02,0.0,mean of 1 image
+60388.2046,2024-03-19,ZTF images,r,1.0066,0.0144,1.0,1.0,0.02,0.0,mean of 1 image
+60389.2814,2024-03-20,ATLAS,o,0.997,0.0051,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+60390.162,2024-03-21,ZTF images,r,0.9929,0.0157,1.0,1.0,0.02,0.0,mean of 1 image
+60391.2348,2024-03-22,ATLAS,o,0.9984,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60399.2606,2024-03-30,ATLAS,o,0.9944,0.0055,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60401.2374,2024-04-01,ATLAS,o,1.0038,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60410.2444,2024-04-10,ATLAS,o,1.0009,0.0064,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+60417.2412,2024-04-17,ATLAS,o,1.0025,0.0079,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60491.4723,2024-06-30,ZTF images,r,0.9868,0.0134,1.0,1.0,0.02,0.0,mean of 1 image
+60494.4695,2024-07-03,ZTF images,r,0.9893,0.0089,1.0,1.0,0.02,0.0,mean of 3 images
+60495.4705,2024-07-04,ZTF images,r,1.0078,0.0104,1.0,1.0,0.02,0.0,mean of 3 images
+60527.4023,2024-08-05,ZTF images,r,0.9899,0.0119,1.0,1.0,0.02,0.0,mean of 1 image
+60527.4515,2024-08-05,ZTF images,g,0.9976,0.0125,1.1,1.0,0.02,0.0,mean of 1 image
+60543.368,2024-08-21,ZTF images,g,0.9937,0.0155,1.1,1.0,0.02,0.0,mean of 1 image
+60543.4326,2024-08-21,ZTF images,r,0.9974,0.0098,1.0,1.0,0.02,0.0,mean of 1 image
+60543.5923,2024-08-21,ATLAS,o,1.0012,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60545.4123,2024-08-23,ZTF images,r,0.9911,0.0089,1.0,1.0,0.02,0.0,mean of 1 image
+60545.4299,2024-08-23,ZTF images,g,0.9928,0.011,1.1,1.0,0.02,0.0,mean of 1 image
+60545.5738,2024-08-23,ATLAS,o,0.999,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60546.5115,2024-08-24,ATLAS,o,1.0057,0.006,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+60548.3891,2024-08-26,ZTF images,r,0.9946,0.0119,1.0,1.0,0.02,0.0,mean of 1 image
+60548.4826,2024-08-26,ZTF images,g,1.0025,0.0158,1.1,1.0,0.02,0.0,mean of 1 image
+60549.5885,2024-08-27,ATLAS,o,1.0043,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60549.6115,2024-08-27,ATLAS,o,1.0031,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60550.4288,2024-08-28,ZTF images,r,1.0025,0.0127,1.0,1.0,0.02,0.0,mean of 1 image
+60550.4752,2024-08-28,ZTF images,g,0.998,0.0132,1.1,1.0,0.02,0.0,mean of 1 image
+60552.3869,2024-08-30,ZTF images,r,0.9984,0.0132,1.0,1.0,0.02,0.0,mean of 1 image
+60552.4508,2024-08-30,ZTF images,g,0.9899,0.0118,1.1,1.0,0.02,0.0,mean of 1 image
+60553.4621,2024-08-31,ATLAS,o,1.0027,0.006,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60555.4585,2024-09-02,ZTF images,r,1.0101,0.0116,1.0,1.0,0.02,0.0,mean of 1 image
+60555.4791,2024-09-02,ZTF images,g,0.9973,0.0141,1.1,1.0,0.02,0.0,mean of 1 image
+60555.5779,2024-09-02,ATLAS,o,1.0101,0.0063,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60557.3887,2024-09-04,ZTF images,g,0.9956,0.0109,1.1,1.0,0.02,0.0,mean of 1 image
+60557.5931,2024-09-04,ATLAS,o,0.9997,0.0049,1.0,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+60559.3937,2024-09-06,ZTF images,r,0.9999,0.0121,1.0,1.0,0.02,0.0,mean of 1 image
+60559.5241,2024-09-06,ATLAS,o,0.992,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60561.5812,2024-09-08,ATLAS,o,0.9973,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60562.4255,2024-09-09,ZTF images,r,1.001,0.0119,1.0,1.0,0.02,0.0,mean of 1 image
+60562.4543,2024-09-09,ZTF images,g,0.9916,0.0148,1.1,1.0,0.02,0.0,mean of 1 image
+60563.5845,2024-09-10,ATLAS,o,1.0032,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60565.45,2024-09-12,ZTF images,r,1.0063,0.0102,1.0,1.0,0.02,0.0,mean of 1 image
+60568.4126,2024-09-15,ZTF images,r,0.9937,0.0159,1.0,1.0,0.02,0.0,mean of 1 image
+60568.4687,2024-09-15,ZTF images,g,1.0044,0.0174,1.1,1.0,0.02,0.0,mean of 1 image
+60571.5327,2024-09-18,ATLAS,o,0.9973,0.0064,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60572.4026,2024-09-19,ZTF images,g,0.9996,0.0149,1.1,1.0,0.02,0.0,mean of 1 image
+60572.4763,2024-09-19,ZTF images,r,1.0026,0.0133,1.0,1.0,0.02,0.0,mean of 1 image
+60573.5368,2024-09-20,ATLAS,o,1.0037,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60579.3249,2024-09-26,ZTF images,g,0.9964,0.0154,1.1,1.0,0.02,0.0,mean of 1 image
+60579.4687,2024-09-26,ZTF images,r,0.9961,0.0116,1.0,1.0,0.02,0.0,mean of 1 image
+60579.558,2024-09-26,ATLAS,o,0.9931,0.0102,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60581.4688,2024-09-28,ZTF images,r,0.993,0.0144,1.0,1.0,0.02,0.0,mean of 1 image
+60583.5408,2024-09-30,ATLAS,c,0.9959,0.0058,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60585.5401,2024-10-02,ATLAS,o,0.9957,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+60587.5422,2024-10-04,ATLAS,c,1.0047,0.0072,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60589.5224,2024-10-06,ATLAS,o,0.9964,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+60591.3447,2024-10-08,ZTF images,g,0.9972,0.0121,1.1,1.0,0.02,0.0,mean of 1 image
+60591.512,2024-10-08,ATLAS,c,1.0005,0.0059,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60593.3439,2024-10-10,ZTF images,g,0.9929,0.0121,1.1,1.0,0.02,0.0,mean of 1 image
+60593.4269,2024-10-10,ZTF images,r,0.9941,0.0091,1.0,1.0,0.02,0.0,mean of 1 image
+60595.5113,2024-10-12,ATLAS,c,0.9914,0.0068,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60596.4047,2024-10-13,ZTF images,r,1.013,0.0134,1.0,1.0,0.02,0.0,mean of 1 image
+60596.476,2024-10-13,ZTF images,g,1.0004,0.0158,1.1,1.0,0.02,0.0,mean of 1 image
+60597.3335,2024-10-14,ZTF images,i,0.9965,0.014,1.0,1.0,0.02,0.0,mean of 1 image
+60598.2602,2024-10-15,ZTF images,g,0.9939,0.0132,1.1,1.0,0.02,0.0,mean of 1 image
+60598.4016,2024-10-15,ZTF images,r,1.0057,0.0101,1.0,1.0,0.02,0.0,mean of 1 image
+60599.4929,2024-10-16,ATLAS,o,0.9945,0.0072,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60600.3244,2024-10-17,ZTF images,g,0.9973,0.0158,1.1,1.0,0.02,0.0,mean of 1 image
+60600.4525,2024-10-17,ZTF images,r,0.9982,0.0097,1.0,1.0,0.02,0.0,mean of 1 image
+60603.3451,2024-10-20,ZTF images,g,0.9972,0.0132,1.1,1.0,0.02,0.0,mean of 1 image
+60603.389,2024-10-20,ZTF images,r,0.993,0.01,1.0,1.0,0.02,0.0,mean of 1 image
+60603.5792,2024-10-20,ATLAS,o,1.0111,0.0065,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60607.2966,2024-10-24,ZTF images,r,1.002,0.0107,1.0,1.0,0.02,0.0,mean of 1 image
+60607.3179,2024-10-24,ZTF images,g,1.0037,0.0122,1.1,1.0,0.02,0.0,mean of 1 image
+60607.5088,2024-10-24,ATLAS,o,0.9999,0.0069,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+60609.332,2024-10-26,ZTF images,r,1.0052,0.0137,1.0,1.0,0.02,0.0,mean of 1 image
+60609.3613,2024-10-26,ZTF images,g,0.9941,0.0124,1.1,1.0,0.02,0.0,mean of 1 image
+60613.4589,2024-10-30,ATLAS,c,1.011,0.0061,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60615.4042,2024-11-01,ZTF images,g,1.0041,0.0116,1.1,1.0,0.02,0.0,mean of 1 image
+60618.3013,2024-11-04,ZTF images,r,0.9947,0.0099,1.0,1.0,0.02,0.0,mean of 1 image
+60618.3485,2024-11-04,ZTF images,g,0.9954,0.0126,1.1,1.0,0.02,0.0,mean of 1 image
+60622.4527,2024-11-08,ZTF images,g,1.0094,0.0132,1.1,1.0,0.02,0.0,mean of 1 image
+60623.4237,2024-11-09,ATLAS,o,0.9977,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60624.2819,2024-11-10,ZTF images,r,1.0224,0.0206,1.0,1.0,0.02,0.0,mean of 1 image
+60624.3516,2024-11-10,ZTF images,g,1.0052,0.0128,1.1,1.0,0.02,0.0,mean of 1 image
+60626.2847,2024-11-12,ZTF images,r,0.9938,0.0111,1.0,1.0,0.02,0.0,mean of 1 image
+60627.4179,2024-11-13,ATLAS,o,0.9956,0.0058,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+60628.1669,2024-11-14,ZTF images,r,1.0051,0.0097,1.0,1.0,0.02,0.0,mean of 1 image
+60628.2407,2024-11-14,ZTF images,g,0.9957,0.0132,1.1,1.0,0.02,0.0,mean of 1 image
+60629.4743,2024-11-15,ATLAS,o,1.0047,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60631.3026,2024-11-17,ZTF images,r,0.9938,0.01,1.0,1.0,0.02,0.0,mean of 1 image
+60631.5411,2024-11-17,ATLAS,o,0.9974,0.0117,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+60634.2908,2024-11-20,ZTF images,r,1.0047,0.0113,1.0,1.0,0.02,0.0,mean of 1 image
+60635.4349,2024-11-21,ATLAS,o,1.0018,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60636.2461,2024-11-22,ZTF images,r,1.003,0.01,1.0,1.0,0.02,0.0,mean of 1 image
+60636.2921,2024-11-22,ZTF images,g,1.006,0.0147,1.1,1.0,0.02,0.0,mean of 1 image
+60637.508,2024-11-23,ATLAS,o,1.0047,0.0049,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+60639.4433,2024-11-25,ATLAS,c,1.0016,0.0079,1.08,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+60643.4602,2024-11-29,ATLAS,c,0.9897,0.0058,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60647.48,2024-12-03,ATLAS,c,0.9961,0.0063,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60649.05,2024-12-05,TESS,TESS,1.032,0.03,0.98,1.0,0.02,13.270000000000437,"sector 86, level of 13 clean days"
+60649.3335,2024-12-05,ZTF images,g,0.9999,0.0125,1.1,1.0,0.02,0.0,mean of 1 image
+60649.3704,2024-12-05,ZTF images,r,0.9925,0.0116,1.0,1.0,0.02,0.0,mean of 1 image
+60649.4084,2024-12-05,ATLAS,o,0.9983,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60651.1831,2024-12-07,ZTF images,r,1.0069,0.0096,1.0,1.0,0.02,0.0,mean of 1 image
+60651.2416,2024-12-07,ZTF images,g,1.0034,0.0119,1.1,1.0,0.02,0.0,mean of 1 image
+60651.4639,2024-12-07,ATLAS,c,1.003,0.0071,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60653.2018,2024-12-09,ZTF images,g,0.9941,0.012,1.1,1.0,0.02,0.0,mean of 1 image
+60653.2396,2024-12-09,ZTF images,r,0.9905,0.0106,1.0,1.0,0.02,0.0,mean of 1 image
+60653.4079,2024-12-09,ATLAS,o,1.0066,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60655.4849,2024-12-11,ATLAS,o,0.9978,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60658.2434,2024-12-14,ZTF images,g,0.998,0.0167,1.1,1.0,0.02,0.0,mean of 1 image
+60660.3106,2024-12-16,ZTF images,r,0.9941,0.0097,1.0,1.0,0.02,0.0,mean of 1 image
+60660.3607,2024-12-16,ZTF images,g,0.9999,0.0131,1.1,1.0,0.02,0.0,mean of 1 image
+60663.3255,2024-12-19,ZTF images,r,0.989,0.0108,1.0,1.0,0.02,0.0,mean of 1 image
+60663.395,2024-12-19,ATLAS,o,0.9986,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60663.4247,2024-12-19,ZTF images,g,1.0045,0.0129,1.1,1.0,0.02,0.0,mean of 1 image
+60665.3002,2024-12-21,ZTF images,g,1.0031,0.0135,1.1,1.0,0.02,0.0,mean of 1 image
+60665.3521,2024-12-21,ZTF images,r,0.9963,0.0102,1.0,1.0,0.02,0.0,mean of 1 image
+60665.3742,2024-12-21,ATLAS,o,0.9972,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60667.2191,2024-12-23,ZTF images,r,0.9994,0.0114,1.0,1.0,0.02,0.0,mean of 1 image
+60667.3471,2024-12-23,ZTF images,g,1.0035,0.0161,1.1,1.0,0.02,0.0,mean of 1 image
+60671.3946,2024-12-27,ATLAS,o,0.9926,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60673.2388,2024-12-29,ZTF images,g,1.0035,0.0104,1.1,1.0,0.02,0.0,mean of 1 image
+60673.3022,2024-12-29,ZTF images,r,0.9853,0.0129,1.0,1.0,0.02,0.0,mean of 1 image
+60673.3716,2024-12-29,ATLAS,o,0.9974,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60675.1945,2024-12-31,ZTF images,r,0.9906,0.0115,1.0,1.0,0.02,0.0,mean of 1 image
+60677.2602,2025-01-02,ZTF images,r,1.0001,0.0108,1.0,1.0,0.02,0.0,mean of 1 image
+60677.3335,2025-01-02,ZTF images,g,1.0042,0.0125,1.1,1.0,0.02,0.0,mean of 1 image
+60677.3712,2025-01-02,ATLAS,o,0.999,0.0049,1.0,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+60679.2016,2025-01-04,ZTF images,r,1.0014,0.0113,1.0,1.0,0.02,0.0,mean of 1 image
+60679.224,2025-01-04,ZTF images,g,0.9985,0.0139,1.1,1.0,0.02,0.0,mean of 1 image
+60679.3674,2025-01-04,ATLAS,o,1.008,0.0087,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60681.2627,2025-01-06,ZTF images,r,1.001,0.0102,1.0,1.0,0.02,0.0,mean of 1 image
+60681.4895,2025-01-06,ATLAS,o,1.0017,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60683.3758,2025-01-08,ATLAS,o,0.9996,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60685.3474,2025-01-10,ATLAS,o,1.0005,0.0064,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+60687.3882,2025-01-12,ATLAS,o,1.0012,0.0061,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60691.1825,2025-01-16,ZTF images,g,1.0025,0.015,1.1,1.0,0.02,0.0,mean of 1 image
+60691.259,2025-01-16,ZTF images,r,1.0102,0.0119,1.0,1.0,0.02,0.0,mean of 1 image
+60691.3495,2025-01-16,ATLAS,o,0.9971,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60693.2547,2025-01-18,ATLAS,o,1.0023,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60693.2667,2025-01-18,ZTF images,g,0.995,0.0133,1.1,1.0,0.02,0.0,mean of 1 image
+60693.2865,2025-01-18,ZTF images,r,0.9945,0.0105,1.0,1.0,0.02,0.0,mean of 1 image
+60695.2044,2025-01-20,ZTF images,g,1.0083,0.0103,1.1,1.0,0.02,0.0,mean of 1 image
+60695.3546,2025-01-20,ATLAS,c,0.9917,0.0109,1.08,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+60697.3947,2025-01-22,ATLAS,o,1.0009,0.0055,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60698.1354,2025-01-23,ZTF images,g,1.0166,0.0162,1.1,1.0,0.02,0.0,mean of 1 image
+60699.3388,2025-01-24,ATLAS,c,1.0044,0.0088,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60706.2731,2025-01-31,ZTF images,r,1.0057,0.016,1.0,1.0,0.02,0.0,mean of 1 image
+60706.3028,2025-01-31,ZTF images,g,0.9974,0.0185,1.1,1.0,0.02,0.0,mean of 1 image
+60709.3206,2025-02-03,ATLAS,o,1.0032,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60710.3353,2025-02-04,ATLAS,o,1.0036,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60711.2917,2025-02-05,ATLAS,o,1.0019,0.0132,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+60711.2993,2025-02-05,ATLAS,o,0.9997,0.0064,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+60717.3285,2025-02-11,ATLAS,o,1.0044,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60719.3237,2025-02-13,ATLAS,o,0.9969,0.0078,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60721.4311,2025-02-15,ATLAS,o,1.0061,0.0065,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60722.1845,2025-02-16,ZTF images,g,0.9951,0.0097,1.1,1.0,0.02,0.0,mean of 1 image
+60723.3032,2025-02-17,ATLAS,o,0.9942,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60724.3064,2025-02-18,ZTF images,r,0.9969,0.0117,1.0,1.0,0.02,0.0,mean of 1 image
+60725.2851,2025-02-19,ATLAS,o,0.9972,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60727.1832,2025-02-21,ZTF images,r,1.0024,0.0112,1.0,1.0,0.02,0.0,mean of 1 image
+60727.2498,2025-02-21,ZTF images,g,0.9988,0.0143,1.1,1.0,0.02,0.0,mean of 1 image
+60727.2896,2025-02-21,ATLAS,o,1.004,0.0059,1.0,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+60728.4081,2025-02-22,ATLAS,o,0.9988,0.0064,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+60729.1638,2025-02-23,ZTF images,r,0.9998,0.0131,1.0,1.0,0.02,0.0,mean of 1 image
+60729.223,2025-02-23,ZTF images,g,1.0008,0.0144,1.1,1.0,0.02,0.0,mean of 1 image
+60729.2893,2025-02-23,ATLAS,o,0.9998,0.0056,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60731.2791,2025-02-25,ATLAS,o,0.9922,0.0064,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60733.2601,2025-02-27,ZTF images,r,1.0028,0.0131,1.0,1.0,0.02,0.0,mean of 1 image
+60733.2854,2025-02-27,ZTF images,g,0.9891,0.0168,1.1,1.0,0.02,0.0,mean of 1 image
+60733.3231,2025-02-27,ATLAS,o,1.0021,0.005,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60735.2503,2025-03-01,ATLAS,o,1.0065,0.0059,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+60737.2866,2025-03-03,ATLAS,o,0.9977,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60740.2684,2025-03-06,ATLAS,o,1.0003,0.0064,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+60741.2671,2025-03-07,ATLAS,o,1.0094,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60743.2357,2025-03-09,ZTF images,g,0.9972,0.015,1.1,1.0,0.02,0.0,mean of 1 image
+60743.3394,2025-03-09,ATLAS,o,0.9948,0.0062,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60745.1553,2025-03-11,ZTF images,r,0.9802,0.0141,1.0,1.0,0.02,0.0,mean of 1 image
+60749.2604,2025-03-15,ATLAS,o,0.9964,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60751.2509,2025-03-17,ATLAS,o,0.9969,0.0058,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+60753.1464,2025-03-19,ZTF images,r,0.9989,0.0106,1.0,1.0,0.02,0.0,mean of 1 image
+60753.2206,2025-03-19,ZTF images,g,1.0003,0.0181,1.1,1.0,0.02,0.0,mean of 1 image
+60755.2372,2025-03-21,ATLAS,c,0.9955,0.0072,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60757.1589,2025-03-23,ZTF images,r,1.0187,0.024,1.0,1.0,0.02,0.0,mean of 1 image
+60757.2194,2025-03-23,ZTF images,g,0.9985,0.0123,1.1,1.0,0.02,0.0,mean of 1 image
+60759.1825,2025-03-25,ZTF images,r,0.9972,0.0112,1.0,1.0,0.02,0.0,mean of 1 image
+60759.2452,2025-03-25,ATLAS,c,1.0002,0.0064,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60761.1586,2025-03-27,ZTF images,g,0.9924,0.0134,1.1,1.0,0.02,0.0,mean of 1 image
+60761.1994,2025-03-27,ZTF images,r,0.9999,0.0092,1.0,1.0,0.02,0.0,mean of 1 image
+60761.237,2025-03-27,ATLAS,o,0.9927,0.0056,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60854.4809,2025-06-28,ZTF images,r,0.9891,0.0115,1.0,1.0,0.02,0.0,mean of 1 image
+60858.4839,2025-07-02,ZTF images,r,0.9932,0.0092,1.0,1.0,0.02,0.0,mean of 2 images
+60881.5816,2025-07-25,ATLAS,o,1.0027,0.0064,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60883.5829,2025-07-27,ATLAS,o,1.0018,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60887.5575,2025-07-31,ATLAS,c,0.9987,0.0072,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60893.613,2025-08-06,ATLAS,o,1.0082,0.0055,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60895.5974,2025-08-08,ATLAS,o,1.0055,0.0152,1.0,1.0,0.01,0.0,"4 exposures, aperture photometry"
+60900.3898,2025-08-13,ZTF images,g,0.9863,0.0135,1.1,1.0,0.02,0.0,mean of 1 image
+60900.4291,2025-08-13,ZTF images,r,0.9964,0.0107,1.0,1.0,0.02,0.0,mean of 1 image
+60902.4292,2025-08-15,ZTF images,r,1.0066,0.0099,1.0,1.0,0.02,0.0,mean of 1 image
+60902.489,2025-08-15,ZTF images,g,0.9973,0.0125,1.1,1.0,0.02,0.0,mean of 1 image
+60902.5893,2025-08-15,ATLAS,o,0.9896,0.0104,1.0,1.0,0.01,0.0,"4 exposures, aperture photometry"
+60903.5466,2025-08-16,ATLAS,o,0.995,0.0107,1.0,1.0,0.01,0.0,"1 exposures, aperture photometry"
+60904.4332,2025-08-17,ZTF images,r,0.99,0.0117,1.0,1.0,0.02,0.0,mean of 1 image
+60904.4523,2025-08-17,ZTF images,g,0.9947,0.0123,1.1,1.0,0.02,0.0,mean of 1 image
+60907.5528,2025-08-20,ATLAS,o,0.9904,0.0126,1.0,1.0,0.01,0.0,"4 exposures, aperture photometry"
+60908.4368,2025-08-21,ZTF images,r,1.002,0.0097,1.0,1.0,0.02,0.0,mean of 1 image
+60908.4721,2025-08-21,ZTF images,g,0.9896,0.014,1.1,1.0,0.02,0.0,mean of 1 image
+60911.3483,2025-08-24,ZTF images,r,1.0115,0.0171,1.0,1.0,0.02,0.0,mean of 1 image
+60911.3923,2025-08-24,ZTF images,g,0.9958,0.0129,1.1,1.0,0.02,0.0,mean of 1 image
+60914.4309,2025-08-27,ZTF images,r,0.9892,0.0093,1.0,1.0,0.02,0.0,mean of 1 image
+60914.4762,2025-08-27,ZTF images,g,1.0022,0.014,1.1,1.0,0.02,0.0,mean of 1 image
+60915.4,2025-08-28,SPHEREx,0.75-1.11um,0.9921,0.0113,0.938,1.0,0.05,11.149999999997815,season mean of 30 images
+60915.6,2025-08-28,SPHEREx,2.42-3.82um,1.0031,0.0109,0.647,1.0,0.05,11.149999999997815,season mean of 29 images
+60917.3707,2025-08-30,ZTF images,r,0.9889,0.011,1.0,1.0,0.02,0.0,mean of 1 image
+60917.4074,2025-08-30,ZTF images,g,1.0021,0.0116,1.1,1.0,0.02,0.0,mean of 1 image
+60917.5797,2025-08-30,ATLAS,c,0.9965,0.0053,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60918.5734,2025-08-31,ATLAS,c,0.9918,0.02,1.08,1.0,0.01,0.0,"1 exposures, aperture photometry"
+60919.3627,2025-09-01,ZTF images,r,0.9942,0.0099,1.0,1.0,0.02,0.0,mean of 1 image
+60919.4124,2025-09-01,ZTF images,g,0.9985,0.014,1.1,1.0,0.02,0.0,mean of 1 image
+60920.0,2025-09-02,SPHEREx,1.10-1.64um,0.9988,0.0125,0.84,1.0,0.05,8.099999999998545,season mean of 17 images
+60920.1,2025-09-02,SPHEREx,3.82-4.42um,0.9968,0.0136,0.539,1.0,0.05,8.099999999998545,season mean of 18 images
+60920.5828,2025-09-02,ATLAS,o,0.9923,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60921.5579,2025-09-03,ATLAS,c,1.0019,0.0062,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60923.551,2025-09-05,ATLAS,o,0.9992,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60924.3,2025-09-06,SPHEREx,4.42-5.00um,1.0179,0.0196,0.49,1.0,0.05,1.0,season mean of 17 images
+60924.3,2025-09-06,SPHEREx,1.63-2.42um,0.9947,0.0131,0.748,1.0,0.05,1.0,season mean of 16 images
+60924.457,2025-09-06,ZTF images,r,0.989,0.0121,1.0,1.0,0.02,0.0,mean of 1 image
+60924.4752,2025-09-06,ZTF images,g,1.0062,0.0158,1.1,1.0,0.02,0.0,mean of 1 image
+60924.5927,2025-09-06,ATLAS,o,1.0065,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+60926.4705,2025-09-08,ZTF images,r,1.0009,0.0144,1.0,1.0,0.02,0.0,mean of 1 image
+60928.496,2025-09-10,ZTF images,r,0.9973,0.0103,1.0,1.0,0.02,0.0,mean of 1 image
+60930.365,2025-09-12,ZTF images,g,0.986,0.0122,1.1,1.0,0.02,0.0,mean of 1 image
+60930.4018,2025-09-12,ZTF images,r,0.9911,0.014,1.0,1.0,0.02,0.0,mean of 1 image
+60933.3502,2025-09-15,ZTF images,g,1.005,0.0143,1.1,1.0,0.02,0.0,mean of 1 image
+60933.4069,2025-09-15,ZTF images,r,0.999,0.0148,1.0,1.0,0.02,0.0,mean of 1 image
+60935.372,2025-09-17,ZTF images,g,0.994,0.0115,1.1,1.0,0.02,0.0,mean of 1 image
+60935.4274,2025-09-17,ZTF images,r,0.9888,0.0102,1.0,1.0,0.02,0.0,mean of 1 image
+60939.3733,2025-09-21,ZTF images,g,1.0001,0.011,1.1,1.0,0.02,0.0,mean of 1 image
+60939.3913,2025-09-21,ZTF images,r,0.9997,0.0093,1.0,1.0,0.02,0.0,mean of 1 image
+60942.3418,2025-09-24,ZTF images,r,1.0063,0.013,1.0,1.0,0.02,0.0,mean of 1 image
+60942.3986,2025-09-24,ZTF images,g,0.9964,0.0123,1.1,1.0,0.02,0.0,mean of 1 image
+60948.4286,2025-09-30,ZTF images,g,0.9905,0.0112,1.1,1.0,0.02,0.0,mean of 1 image
+60950.3693,2025-10-02,ZTF images,g,0.992,0.0125,1.1,1.0,0.02,0.0,mean of 1 image
+60950.4033,2025-10-02,ZTF images,r,0.9937,0.0131,1.0,1.0,0.02,0.0,mean of 1 image
+60952.3248,2025-10-04,ZTF images,g,0.991,0.0155,1.1,1.0,0.02,0.0,mean of 1 image
+60952.3579,2025-10-04,ZTF images,r,1.004,0.0095,1.0,1.0,0.02,0.0,mean of 1 image
+60954.2672,2025-10-06,ZTF images,g,0.9963,0.0142,1.1,1.0,0.02,0.0,mean of 1 image
+60954.3653,2025-10-06,ZTF images,r,1.0071,0.015,1.0,1.0,0.02,0.0,mean of 1 image
+60956.3036,2025-10-08,ZTF images,r,0.999,0.0109,1.0,1.0,0.02,0.0,mean of 1 image
+60956.4266,2025-10-08,ZTF images,g,1.002,0.018,1.1,1.0,0.02,0.0,mean of 1 image
+60959.3398,2025-10-11,ZTF images,r,1.0011,0.0119,1.0,1.0,0.02,0.0,mean of 1 image
+60959.4055,2025-10-11,ZTF images,g,1.0094,0.0154,1.1,1.0,0.02,0.0,mean of 1 image
+60961.3191,2025-10-13,ZTF images,g,0.9949,0.0106,1.1,1.0,0.02,0.0,mean of 1 image
+60961.3907,2025-10-13,ZTF images,r,0.994,0.0082,1.0,1.0,0.02,0.0,mean of 1 image
+60966.347,2025-10-18,ZTF images,g,1.0047,0.0176,1.1,1.0,0.02,0.0,mean of 1 image
+60966.4026,2025-10-18,ZTF images,r,0.9984,0.012,1.0,1.0,0.02,0.0,mean of 1 image
+60968.2542,2025-10-20,ZTF images,g,0.999,0.0131,1.1,1.0,0.02,0.0,mean of 1 image
+60968.3233,2025-10-20,ZTF images,r,0.9959,0.0163,1.0,1.0,0.02,0.0,mean of 1 image
+60973.346,2025-10-25,ZTF images,g,0.9931,0.0147,1.1,1.0,0.02,0.0,mean of 1 image
+60973.4056,2025-10-25,ZTF images,r,0.9976,0.0128,1.0,1.0,0.02,0.0,mean of 1 image
+60975.3293,2025-10-27,ZTF images,g,1.0034,0.0113,1.1,1.0,0.02,0.0,mean of 1 image
+60975.3924,2025-10-27,ZTF images,r,1.0014,0.009,1.0,1.0,0.02,0.0,mean of 1 image
+60977.3434,2025-10-29,ZTF images,r,1.008,0.0133,1.0,1.0,0.02,0.0,mean of 1 image
+60977.3902,2025-10-29,ZTF images,g,1.0001,0.0138,1.1,1.0,0.02,0.0,mean of 1 image
+60979.3689,2025-10-31,ZTF images,g,0.9923,0.0142,1.1,1.0,0.02,0.0,mean of 1 image
+60979.4017,2025-10-31,ZTF images,r,1.0059,0.0206,1.0,1.0,0.02,0.0,mean of 1 image
+60981.2639,2025-11-02,ZTF images,g,0.9885,0.0158,1.1,1.0,0.02,0.0,mean of 1 image
+60981.3096,2025-11-02,ZTF images,r,0.9964,0.0104,1.0,1.0,0.02,0.0,mean of 1 image
+60983.2986,2025-11-04,ZTF images,r,0.9904,0.0145,1.0,1.0,0.02,0.0,mean of 1 image
+60983.3826,2025-11-04,ZTF images,g,1.0088,0.0208,1.1,1.0,0.02,0.0,mean of 1 image
+60985.3687,2025-11-06,ZTF images,g,0.9948,0.01,1.1,1.0,0.02,0.0,mean of 2 images
+60987.1504,2025-11-08,ZTF images,g,0.9996,0.0171,1.1,1.0,0.02,0.0,mean of 1 image
+60987.2867,2025-11-08,ZTF images,r,0.9799,0.0148,1.0,1.0,0.02,0.0,mean of 1 image
+60987.4563,2025-11-08,ATLAS,o,0.9996,0.0072,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+60989.1798,2025-11-10,ZTF images,r,0.9944,0.0105,1.0,1.0,0.02,0.0,mean of 1 image
+60989.2554,2025-11-10,ZTF images,g,0.9966,0.0134,1.1,1.0,0.02,0.0,mean of 1 image
+60989.4515,2025-11-10,ATLAS,o,0.9994,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+60990.4219,2025-11-11,ATLAS,o,1.0043,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61004.4762,2025-11-25,ATLAS,c,0.9987,0.0063,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61007.4546,2025-11-28,ATLAS,o,0.9911,0.0048,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+61008.4613,2025-11-29,ATLAS,o,1.0024,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61010.4219,2025-12-01,ATLAS,o,0.9942,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61011.4582,2025-12-02,ATLAS,o,0.9983,0.005,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61016.5162,2025-12-07,ATLAS,o,1.0035,0.0084,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+61019.4106,2025-12-10,ATLAS,o,0.9899,0.0048,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61020.1977,2025-12-11,ZTF images,g,0.9937,0.0148,1.1,1.0,0.02,0.0,mean of 1 image
+61020.2183,2025-12-11,ZTF images,r,1.0019,0.0115,1.0,1.0,0.02,0.0,mean of 1 image
+61020.4032,2025-12-11,ATLAS,c,1.0006,0.0054,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61022.3943,2025-12-13,ATLAS,o,0.9991,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61023.3865,2025-12-14,ATLAS,c,1.0012,0.0055,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61024.161,2025-12-15,ZTF images,r,1.0042,0.0096,1.0,1.0,0.02,0.0,mean of 1 image
+61024.2156,2025-12-15,ZTF images,g,1.0074,0.017,1.1,1.0,0.02,0.0,mean of 1 image
+61026.1957,2025-12-17,ZTF images,g,0.997,0.0147,1.1,1.0,0.02,0.0,mean of 1 image
+61026.2407,2025-12-17,ZTF images,r,0.9926,0.013,1.0,1.0,0.02,0.0,mean of 1 image
+61028.2233,2025-12-19,ZTF images,g,1.0038,0.0142,1.1,1.0,0.02,0.0,mean of 1 image
+61028.239,2025-12-19,ZTF images,r,0.9958,0.0179,1.0,1.0,0.02,0.0,mean of 1 image
+61029.3979,2025-12-20,ATLAS,c,0.9943,0.0057,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61030.1761,2025-12-21,ZTF images,r,1.0072,0.0115,1.0,1.0,0.02,0.0,mean of 1 image
+61030.2131,2025-12-21,ZTF images,g,0.9968,0.0131,1.1,1.0,0.02,0.0,mean of 1 image
+61031.3945,2025-12-22,ATLAS,c,1.0026,0.0062,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61034.3711,2025-12-25,ATLAS,o,0.9993,0.0059,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+61035.3549,2025-12-26,ATLAS,o,0.9987,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61035.3899,2025-12-26,ATLAS,c,1.0059,0.0057,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61037.2843,2025-12-28,ZTF images,r,1.0122,0.0144,1.0,1.0,0.02,0.0,mean of 1 image
+61037.3664,2025-12-28,ZTF images,g,0.9979,0.0153,1.1,1.0,0.02,0.0,mean of 1 image
+61037.3765,2025-12-28,ATLAS,o,0.9973,0.005,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61041.3876,2026-01-01,ATLAS,o,1.0008,0.006,1.0,1.0,0.01,0.0,"2 exposures, point-spread-function fit"
+61049.1838,2026-01-09,ZTF images,g,0.9946,0.0149,1.1,1.0,0.02,0.0,mean of 1 image
+61049.2488,2026-01-09,ZTF images,r,0.99,0.0094,1.0,1.0,0.02,0.0,mean of 1 image
+61049.4357,2026-01-09,ATLAS,o,0.9979,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61051.2822,2026-01-11,ZTF images,r,0.9875,0.0109,1.0,1.0,0.02,0.0,mean of 1 image
+61052.3906,2026-01-12,ATLAS,c,0.9969,0.0146,1.08,1.0,0.01,0.0,"1 exposures, aperture photometry"
+61053.2862,2026-01-13,ZTF images,g,0.993,0.0178,1.1,1.0,0.02,0.0,mean of 1 image
+61053.3488,2026-01-13,ZTF images,r,1.0038,0.0147,1.0,1.0,0.02,0.0,mean of 1 image
+61055.1599,2026-01-15,ZTF images,g,0.9958,0.011,1.1,1.0,0.02,0.0,mean of 1 image
+61055.2785,2026-01-15,ZTF images,r,1.0061,0.0098,1.0,1.0,0.02,0.0,mean of 1 image
+61055.3461,2026-01-15,ATLAS,o,0.9997,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61057.1373,2026-01-17,ZTF images,r,1.0131,0.0155,1.0,1.0,0.02,0.0,mean of 1 image
+61057.2208,2026-01-17,ZTF images,g,0.9922,0.0169,1.1,1.0,0.02,0.0,mean of 1 image
+61058.3614,2026-01-18,ATLAS,c,1.0044,0.0076,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61059.1635,2026-01-19,ZTF images,r,0.9878,0.0197,1.0,1.0,0.02,0.0,mean of 1 image
+61059.2237,2026-01-19,ZTF images,g,0.9969,0.0107,1.1,1.0,0.02,0.0,mean of 1 image
+61059.355,2026-01-19,ATLAS,o,1.0018,0.0055,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+61061.2271,2026-01-21,ZTF images,g,1.0012,0.0133,1.1,1.0,0.02,0.0,mean of 1 image
+61061.3432,2026-01-21,ATLAS,o,0.9917,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61062.3913,2026-01-22,ATLAS,o,1.0185,0.013,1.0,1.0,0.01,0.0,"1 exposures, aperture photometry"
+61064.3439,2026-01-24,ATLAS,o,1.0038,0.006,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61068.4451,2026-01-28,ATLAS,o,1.0032,0.006,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61070.3526,2026-01-30,ATLAS,o,0.9926,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61071.1239,2026-01-31,ZTF images,g,0.9961,0.0185,1.1,1.0,0.02,0.0,mean of 1 image
+61071.1813,2026-01-31,ZTF images,r,0.9895,0.013,1.0,1.0,0.02,0.0,mean of 1 image
+61071.3547,2026-01-31,ATLAS,o,0.996,0.0058,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61073.136,2026-02-02,ZTF images,g,1.0022,0.0163,1.1,1.0,0.02,0.0,mean of 1 image
+61073.1967,2026-02-02,ZTF images,r,0.972,0.0155,1.0,1.0,0.02,0.0,mean of 1 image
+61073.3693,2026-02-02,ATLAS,o,1.0027,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61074.326,2026-02-03,ATLAS,o,0.9972,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61075.1642,2026-02-04,ZTF images,g,0.9946,0.0157,1.1,1.0,0.02,0.0,mean of 1 image
+61075.2145,2026-02-04,ZTF images,r,0.9981,0.0122,1.0,1.0,0.02,0.0,mean of 1 image
+61076.3172,2026-02-05,ATLAS,o,0.9913,0.0058,1.0,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+61077.3167,2026-02-06,ATLAS,o,0.9932,0.0048,1.0,1.0,0.01,0.0,"7 exposures, point-spread-function fit"
+61078.2,2026-02-07,SPHEREx,1.63-2.42um,0.9992,0.0119,0.748,1.0,0.05,7.299999999999272,season mean of 26 images
+61078.6,2026-02-07,SPHEREx,4.42-5.00um,0.9938,0.0159,0.49,1.0,0.05,7.450000000000728,season mean of 26 images
+61084.7,2026-02-13,SPHEREx,1.10-1.64um,1.0002,0.0135,0.84,1.0,0.05,4.950000000000728,season mean of 14 images
+61085.2,2026-02-14,SPHEREx,3.82-4.42um,1.0054,0.014,0.539,1.0,0.05,6.05000000000291,season mean of 16 images
+61089.2861,2026-02-18,ATLAS,c,1.0015,0.0051,1.08,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+61091.2,2026-02-20,SPHEREx,0.75-1.11um,0.9979,0.0137,0.938,1.0,0.05,3.950000000000728,season mean of 13 images
+61091.2737,2026-02-20,ATLAS,c,1.0026,0.0269,1.08,1.0,0.01,0.0,"1 exposures, aperture photometry"
+61091.7,2026-02-20,SPHEREx,2.42-3.82um,0.9937,0.0112,0.647,1.0,0.05,3.950000000000728,season mean of 19 images
+61098.2936,2026-02-27,ATLAS,o,0.9995,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61104.276,2026-03-05,ATLAS,o,1.0027,0.0056,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61106.2586,2026-03-07,ATLAS,o,1.0073,0.0093,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+61127.2435,2026-03-28,ATLAS,o,0.9996,0.0049,1.0,1.0,0.01,0.0,"8 exposures, point-spread-function fit"
+61241.6015,2026-07-20,ATLAS,o,1.0047,0.0058,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+61242.6016,2026-07-21,ATLAS,o,1.0008,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61245.6092,2026-07-24,ATLAS,o,1.0012,0.0071,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61253.605,2026-08-01,ATLAS,o,0.9998,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61254.6147,2026-08-02,ATLAS,o,0.9929,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61259.6061,2026-08-07,ATLAS,o,1.0025,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61263.6102,2026-08-11,ATLAS,c,0.9987,0.0077,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61265.6101,2026-08-13,ATLAS,c,1.0058,0.0067,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61266.6123,2026-08-14,ATLAS,c,0.9973,0.0055,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61277.4,2026-08-25,SPHEREx,0.75-1.11um,1.0048,0.0118,0.938,1.0,0.05,1.3499999999985448,season mean of 12 images
+61277.8,2026-08-25,SPHEREx,2.42-3.82um,1.0055,0.0119,0.647,1.0,0.05,1.3499999999985448,season mean of 12 images
+61281.5849,2026-08-29,ATLAS,o,1.0068,0.0053,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61283.5735,2026-08-31,ATLAS,o,1.0051,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61284.5672,2026-09-01,ATLAS,o,0.9989,0.0049,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+61285.5,2026-09-02,SPHEREx,1.10-1.64um,1.0062,0.013,0.84,1.0,0.05,15.75,season mean of 18 images
+61285.5,2026-09-02,SPHEREx,3.82-4.42um,0.9982,0.0136,0.539,1.0,0.05,15.75,season mean of 18 images
+61286.5695,2026-09-03,ATLAS,o,1.0035,0.0066,1.0,1.0,0.01,0.0,"3 exposures, point-spread-function fit"
+61287.5756,2026-09-04,ATLAS,o,1.0014,0.0049,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61288.6,2026-09-05,SPHEREx,1.63-2.42um,1.0019,0.0122,0.748,1.0,0.05,2.5,season mean of 22 images
+61288.6,2026-09-05,SPHEREx,4.42-5.00um,0.9933,0.0169,0.49,1.0,0.05,2.5,season mean of 22 images
+61289.5574,2026-09-06,ATLAS,o,1.0013,0.0052,1.0,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+61296.5513,2026-09-13,ATLAS,o,1.0002,0.0054,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61304.5132,2026-09-21,ATLAS,c,0.9959,0.0069,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61305.5275,2026-09-22,ATLAS,o,0.9968,0.0052,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61313.5058,2026-09-30,ATLAS,o,1.0052,0.0057,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61316.5204,2026-10-03,ATLAS,o,1.0029,0.0059,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61317.512,2026-10-04,ATLAS,o,1.0011,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61319.5385,2026-10-06,ATLAS,o,0.9974,0.0051,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61320.5094,2026-10-07,ATLAS,c,1.0023,0.006,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61324.5064,2026-10-11,ATLAS,c,1.0079,0.0093,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61327.5637,2026-10-14,ATLAS,c,0.9978,0.0059,1.08,1.0,0.01,0.0,"6 exposures, point-spread-function fit"
+61333.5065,2026-10-20,ATLAS,c,0.9949,0.0059,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61336.5024,2026-10-23,ATLAS,o,1.0042,0.0064,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61339.4778,2026-10-26,ATLAS,o,1.0014,0.0066,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+61344.5153,2026-10-31,ATLAS,o,1.0001,0.0054,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+61345.5525,2026-11-01,ATLAS,o,1.007,0.0068,1.0,1.0,0.01,0.0,"5 exposures, point-spread-function fit"
+61347.4555,2026-11-03,ATLAS,o,1.0006,0.0056,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61353.4527,2026-11-09,ATLAS,o,0.9987,0.006,1.0,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61354.4466,2026-11-10,ATLAS,c,1.0013,0.0068,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61355.3942,2026-11-11,ATLAS,c,0.9994,0.0069,1.08,1.0,0.01,0.0,"4 exposures, point-spread-function fit"
+61356.4243,2026-11-12,ATLAS,o,1.0007,0.0049,1.0,1.0,0.01,0.0,"7 exposures, point-spread-function fit"

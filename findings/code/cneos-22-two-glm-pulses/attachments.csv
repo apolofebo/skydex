@@ -1,0 +1,3 @@
+satellite,url,sha256,n_rows,identical_time_and_position_ms,start_ms,end_ms
+G16,https://neo-bolide.ndc.nasa.gov/csv/62f036eef0bb2870769b0b4a_OR_GLM-L2-LCFA_G16_s20222090136000_e20222090136200_c20222090136225.nc.csv,ab996f4fa6ca931ca4f2e212fb2cf69a0c211f1744f9645b8b81f40e46a84da9,569,569,657,1881
+G17,https://neo-bolide.ndc.nasa.gov/csv/62f0370af0bb2870769b2440_OR_GLM-L2-LCFA_G17_s20222090136000_e20222090136200_c20222090136222.nc.csv,f7181b228af0c34c06369e1a246c70cd0ac6c996af5d9e596c2ea9040387836d,635,635,528,1929

@@ -8,7 +8,7 @@
   ],
   "queries": [
     {"service": "TNS (pre-certified SCREEN.md / tns_retry.json)", "radius_arcsec": 60, "result": "SN 2021yky / AT 2021yky (ZTF21abzciqh), z=0.076, early SN II -> ANT in Pandey+2026"},
-    {"service": "NASA ADS + arXiv full text (arXiv:2608.06462)", "radius_arcsec": null, "result": "3 hits (2026arXiv260806462P, 2021TNSTR3107....1M, 2021TNSCR3438....1C); zero GHz radio detections in paper; only 30d JCMT 353 GHz <5 mJy upper limit"},
+    {"service": "NASA ADS + arXiv full text (arXiv:2608.06462)", "radius_arcsec": null, "result": "3 hits (2026arXiv260806462P, 2021TNSTR3107....1M, 2021TNSCR3438....1C); version 1 (2026-08-06): zero GHz radio detections, only 30d JCMT 353 GHz <5 mJy upper limit; version 2 (2026-12-22): also VLASS 3 GHz 4.02 +- 0.12 mJy at +1034 d, no ASKAP data"},
     {"service": "NED TAP", "radius_arcsec": 60, "result": "SN 2021yky (0.09 arcsec), WISEA J010750.23+271853.2 (0.25 arcsec); zero GHz radio detections"},
     {"service": "SIMBAD (offline <=2 arcsec + CfA/CDS live)", "radius_arcsec": 60, "result": "Offline <=2 arcsec records 2021TNS / SN 2021yky; live CfA timed out and CDS returned 404 on 2026-12-17"},
     {"service": "VizieR IDIA (NVSS VIII/65, FIRST, VLASS_QL1, RACS_DR1, Milliquas, eRASS1, RASS)", "radius_arcsec": 60, "result": "0 radio or X-ray catalog matches within 60 arcsec (NVSS 0 within 120 arcsec; FIRST outside footprint)"},

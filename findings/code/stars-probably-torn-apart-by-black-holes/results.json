@@ -1,0 +1,18 @@
+{
+ "note": "Numbers used in the text that verify.py does not recompute, because they need the images or spectra themselves",
+ "AT 2022czy": {
+  "place_of_the_second_flare": "difference of ATLAS images: a point source 0.2 arcsec from the centre of the galaxy",
+  "other_X_ray_sources_in_the_Swift_field": "at least six stay on after May 2024",
+  "X_ray_colour_before": "median photon energy 0.56 keV",
+  "active_nucleus": "CatWISE W1-W2 = 0.06; no change in NEOWISE 2014 to 2024; Gaia DR4 class GALAXY",
+  "Swift_visit_25_January_2024": "about half the usual X-ray rate; taken during the months of unsteady pointing"
+ },
+ "AT 2022jai": {
+  "spectrum_before_the_flare": "SDSS-V, BOSS, taken MJD 59292 to 59316 (March and April 2021): z = 0.18683, class GALAXY; narrow lines only (sigma about 85 km/s); broad H-alpha -4.9 +- 3.9 (1e-17 erg/cm2/s, width 2500 km/s), so none; [N II]/H-alpha about 0.26",
+  "place": "mean of four ZTF alerts 0.1 +- 0.1 arcsec from the centre; X-ray position 0.6 arcsec from the galaxy after aligning the other X-ray sources of the field with CatWISE",
+  "X_rays_above_2_keV": "none in either XMM-Newton camera",
+  "active_nucleus": "eFEDS J092612.1+044947 (November 2019, 14 +- 5 counts) is in the eFEDS catalogue of active nuclei"
+ },
+ "2MASX J13042654-2027357": {"X_ray_position": "4.6 arcsec from the centre, error 5.3 arcsec", "supernova_nearby": "SN 2019dzn, type Ia, 13.8 arcsec away, April 2019: unrelated"},
+ "WISEA J061745.68-581822.6": {"X_ray_position": "0.3 arcsec from the centre, error 3.0 arcsec", "active_nucleus": "W1-W2 = 0.07 before the flare; Gaia DR4 class GALAXY"}
+}

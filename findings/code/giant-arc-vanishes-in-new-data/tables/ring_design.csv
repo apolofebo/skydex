@@ -1,0 +1,5 @@
+region,clouds,clouds_expected,share_seen_by_desi,clouds_there,expected_there,new_clouds_expected
+predicted ring,94,67.1,0.41,46,27.5,4.9
+ring seen by eye,95,62.9,0.469,44,29.5,5.3
+best-fitting ring,112,71.9,0.491,59,35.3,5.9
+predicted ring without the arc,71,55.1,0.304,24,16.7,2.7

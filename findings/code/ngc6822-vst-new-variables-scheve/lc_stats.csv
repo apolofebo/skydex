@@ -1,0 +1,9 @@
+id,band,epoch_set,n,mean_mag,rms_mag,chi2,dof
+VST6822-e7-7222,r,nightly mean,38,19.3964,0.1465,3797.5,37
+VST6822-e7-7222,i,nightly mean,23,18.1404,0.1234,2019.1,22
+VST6822-e8-5397,r,nightly mean,30,22.0052,0.5015,1436.4,29
+VST6822-e8-5397,i,nightly mean,23,20.2108,0.4653,2767.6,22
+VST6822-e6-3023,r,nightly mean,36,21.6741,0.3848,1988.4,35
+VST6822-e6-3023,i,nightly mean,23,19.7415,0.2187,1372.2,22
+VST6822-e6-4699,r,nightly mean,37,21.7819,0.2317,705.5,36
+VST6822-e6-4699,i,nightly mean,23,20.0371,0.1896,814.6,22

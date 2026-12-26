@@ -1,0 +1,5 @@
+file,filter,url,x,y,control_pixels,score
+c4d_240823_014744-50,r,https://ps1images.stsci.edu/rings.v3.skycell/0951/036/rings.v3.skycell.0951.036.stk.r.unconv.fits,100.4557489434701,99.50176586913585,352,2.898242665270458
+c4d_240824_002722-25,r,https://ps1images.stsci.edu/rings.v3.skycell/0951/036/rings.v3.skycell.0951.036.stk.r.unconv.fits,100.00848128344478,100.06654198007527,352,-0.40146639062161216
+c4d_210717_021246-16,i,https://ps1images.stsci.edu/rings.v3.skycell/0950/065/rings.v3.skycell.0950.065.stk.i.unconv.fits,99.68342258843995,99.60605906412547,352,-1.4902597545668357
+c4d_210727_060530-55,z,https://ps1images.stsci.edu/rings.v3.skycell/0950/065/rings.v3.skycell.0950.065.stk.z.unconv.fits,100.17207378984222,99.92370753495561,352,0.4861943966666415

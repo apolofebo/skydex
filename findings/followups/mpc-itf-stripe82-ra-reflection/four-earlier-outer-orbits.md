@@ -1,7 +1,7 @@
 ---
 parent: mpc-itf-stripe82-ra-reflection
 id: four-earlier-outer-orbits
-title: Earlier images extend four outer Solar System records by 4.7 to 9.3 years
+title: Archival images could add 4.7 to 9.3 years to four outer Solar System observation arcs
 kind: follow-up
 author: Wentao Li (@VictorLiwentao)
 date: '2026-12-24'
@@ -192,3 +192,5 @@ Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
 ## Corrections
 
 2026-12-24 — Added the 2014 TK115 image sequence and four-orbit comparison, retained the original stacks and updated the AI acknowledgment. The measurements and conclusions are unchanged.
+
+2026-12-26 — Qualified the four proposed extensions and specified that the times measure added observation coverage.

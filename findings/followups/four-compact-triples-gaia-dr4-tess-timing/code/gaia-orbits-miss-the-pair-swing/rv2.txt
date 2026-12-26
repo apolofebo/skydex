@@ -1,0 +1,28 @@
+
+## 192089589 rms 3.56 (Gaia: K 10.0 e 0.457 w 349.6 T 890.1)
+   K pair 20.67 +1.00 -1.06
+   K outer 15.47 +1.14 -1.09
+   P 197.66 +0.43 -0.43
+   T 1093.61 +3.53 -3.32
+   e 0.50 +0.04 -0.05
+   w 3.49 +8.56 -8.33
+   jitter 2.73 +0.57 -0.53
+   masses: second star 0.20 +0.02 -0.02  third 0.63 +0.06 -0.05 half ranges light time 1.67 +0.12 -0.11 dynamical 8.68 +1.95 -1.72
+   eclipse times (not used in the fit): steady 490, entry curve 126, median prediction 108, draws [ 88.  98. 134. 215. 367.] n 50 share better than steady 0.992, better than entry 0.429
+   best draw chi2 83 pars [4.737800e+01 2.051600e+01 1.678900e+01 1.977200e+02 1.098656e+03
+ 6.550000e-01 1.280000e-01 2.498000e+00]
+   moved phases: chi2 min 90 median 993 max 1990
+
+## 219406758 rms 10.80 (Gaia: K 22.5 e 0.062 w 279.5 T 897.4)
+   K pair 42.50 +2.04 -1.99
+   K outer 15.42 +2.34 -2.26
+   P 83.86 +0.30 -0.25
+   T 893.99 +23.20 -23.30
+   e 0.12 +0.14 -0.09
+   w -50.78 +172.07 -75.53
+   jitter 6.74 +1.64 -1.39
+   masses: second star 0.41 +0.03 -0.03  third 0.49 +0.09 -0.08 half ranges light time 0.98 +0.14 -0.14 dynamical 4.94 +5.75 -3.38
+   eclipse times (not used in the fit): steady 221, entry curve 229, median prediction 159, draws [ 142.  211.  651. 2303. 7906.] n 116 share better than steady 0.176, better than entry 0.191
+   best draw chi2 117 pars [ 1.24750e+01  4.41330e+01  1.36420e+01  8.36930e+01  9.01545e+02
+  8.50000e-02 -2.39000e-01  5.90400e+00]
+   moved phases: chi2 min 214 median 512 max 861

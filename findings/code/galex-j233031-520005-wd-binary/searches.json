@@ -1,7 +1,7 @@
 {
   "id": "galex-j233031-520005-wd-binary",
   "decision": "CATALOGUE-BATCH",
-  "novelty_status": "KEEP-NEW-MEASUREMENT (resolves Chen+2020 +1 d^-1 alias 0.24681 d -> 0.327831744 d; WD+M already in Wang+2026)",
+  "novelty_status": "Confirmation (period listed in Gaia DR4 vari_classifier_feature; resolves Chen+2020 +1 d^-1 alias 0.24681 d -> 0.327831744 d; WD+M already in Wang+2026)",
   "date": "2026-12-18",
   "identifiers": [
     "GALEX J233031.2+520005",
@@ -29,7 +29,12 @@
       "detail": "tab:wd+M_candidates, obsid 689016105^Y: WD+M candidate, Teff,1=36,367 K, log g,1=7.91, Mass=0.616 Msun, Age=0.0049 Gyr, D=270.38 pc, VOSA Teff,2=32,000 K, log g,2=7.25, M companion log(L/Lsun)=-2.629, Teff,comp=3,800 K, chi2_red=3.4 (no period)."
     },
     {
-      "source": "Gaia DR4 TAP (vari_*/NSS)",
+      "source": "Gaia DR4 TAP (vari_classifier_feature)",
+      "result": "HIT",
+      "detail": "ls_frequency=3.050367 per day (0.3278294 d), log10 FAP=-39.7; unvetted input of the automatic classifier, without comment."
+    },
+    {
+      "source": "Gaia DR4 TAP (other vari_* tables and NSS)",
       "result": "NO_PERIOD",
       "detail": "VARIABLE, best_class=ECL (prob=0.8681, prob_wd=0.4612, score=0.99936); absent from vari_short_timescale, vari_eclipsing_binary, vari_compact_companion, and nss_two_body_orbit."
     },

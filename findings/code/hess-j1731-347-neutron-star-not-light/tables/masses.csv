@@ -1,0 +1,42 @@
+samples_file,case,what,samples_in_full_chain,mass_median,mass_16,mass_84,mass_2.5,mass_97.5,radius_median,radius_16,radius_84,radius_2.5,radius_97.5,p_below_1.0,p_below_1.17
+four_steps,as_2022,"50 arcsec, one dust sheet at 0.88, all light",70400,0.709,0.561,0.886,0.452,1.071,10.351,9.788,10.927,9.172,11.455,0.94,0.996
+four_steps,dust_put_right,"dust layout that fits the images, all light",70400,1.066,0.881,1.25,0.726,1.392,10.803,10.001,11.519,9.139,12.209,0.36,0.716
+four_steps,pn_from_1.2_keV,"2022 dust, pn camera only above 1.2 keV",70400,1.253,1.077,1.365,0.895,1.454,8.969,8.067,9.92,7.34,10.749,0.083,0.3
+four_steps,both,image dust and pn above 1.2 keV,70400,1.395,1.255,1.508,1.104,1.591,9.714,8.801,10.561,7.704,11.365,0.003,0.063
+four_steps,both_camera_errors,"both, with calibration errors",70400,1.318,1.104,1.473,0.84,1.6,9.985,8.682,11.05,7.358,12.058,0.083,0.243
+second_analysis,main,"20 arcsec, 1-5 keV, three sheets, 2.5 kpc (the headline)",25600,1.417,1.139,1.597,0.838,1.736,10.206,8.577,11.767,7.309,13.04,0.077,0.187
+second_analysis,nsx,"as main, nsx carbon atmosphere",122400,1.344,0.986,1.49,0.721,1.612,9.351,8.149,10.966,7.15,12.121,0.169,0.291
+second_analysis,1.8_kpc,"as main, 1.8 kpc",122400,1.073,0.874,1.211,0.693,1.316,7.899,6.889,8.953,6.251,9.804,0.346,0.745
+second_analysis,2.0_kpc,"as main, 2.0 kpc",122400,1.187,0.96,1.331,0.722,1.434,8.474,7.214,9.682,6.371,10.789,0.2,0.464
+second_analysis,3.2_kpc,"as main, 3.2 kpc",122400,1.741,1.452,1.938,1.091,2.096,12.467,10.677,14.118,9.147,15.646,0.012,0.04
+second_analysis,only_2014,"2014 pn small window alone, 20 arcsec",122400,0.887,0.717,1.164,0.623,1.557,13.668,12.536,14.933,11.276,16.391,0.682,0.843
+second_analysis,with_2014,main plus 2014,122400,1.15,0.811,1.544,0.649,1.745,11.96,10.151,13.094,8.583,14.201,0.351,0.518
+second_analysis,with_2014_chandra,main plus 2014 plus Chandra 11234,122400,1.121,0.805,1.501,0.655,1.733,12.108,10.516,13.223,9.181,14.193,0.375,0.544
+distances_carbatm,1.5_kpc,"carbatm, 1.5 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,0.934,0.81,1.016,0.653,1.089,6.757,6.101,7.502,5.471,8.217,0.783,0.999
+distances_carbatm,1.81_kpc,"carbatm, 1.81 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.098,0.949,1.197,0.76,1.28,7.83,7.009,8.637,6.197,9.322,0.237,0.759
+distances_carbatm,2.0_kpc,"carbatm, 2.0 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.189,1.028,1.294,0.829,1.381,8.511,7.611,9.407,6.826,10.268,0.125,0.445
+distances_carbatm,2.25_kpc,"carbatm, 2.25 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.309,1.157,1.421,0.969,1.511,9.27,8.089,10.247,7.086,11.165,0.035,0.176
+distances_carbatm,2.5_kpc,"carbatm, 2.5 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.419,1.24,1.54,1.072,1.64,10.174,9.161,11.167,8.331,12.05,0.009,0.085
+distances_carbatm,2.8_kpc,"carbatm, 2.8 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.545,1.346,1.682,1.126,1.786,11.189,10.048,12.282,9.13,13.079,0.004,0.04
+distances_carbatm,3.2_kpc,"carbatm, 3.2 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.72,1.513,1.863,1.279,1.984,12.308,10.968,13.525,9.632,14.678,0.001,0.011
+distances_carbatm,4.0_kpc,"carbatm, 4.0 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,2.055,1.768,2.233,1.443,2.364,14.693,13.063,16.34,11.821,17.961,0.0,0.001
+distances_nsx,1.5_kpc,"nsx, 1.5 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,0.921,0.696,0.989,0.51,1.045,6.014,5.383,6.948,4.934,7.503,0.883,1.0
+distances_nsx,1.81_kpc,"nsx, 1.81 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.07,0.846,1.147,0.623,1.211,6.93,6.203,8.077,5.641,8.749,0.307,0.908
+distances_nsx,2.0_kpc,"nsx, 2.0 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.154,0.95,1.24,0.721,1.315,7.474,6.635,8.532,5.986,9.399,0.203,0.567
+distances_nsx,2.25_kpc,"nsx, 2.25 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.262,1.037,1.36,0.798,1.439,8.268,7.384,9.44,6.804,10.197,0.133,0.293
+distances_nsx,2.5_kpc,"nsx, 2.5 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.359,1.095,1.463,0.785,1.547,9.055,8.061,10.333,7.375,11.243,0.1,0.212
+distances_nsx,2.8_kpc,"nsx, 2.8 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.475,1.195,1.594,0.908,1.68,9.959,8.812,11.389,7.999,12.356,0.047,0.14
+distances_nsx,3.2_kpc,"nsx, 3.2 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.607,1.251,1.754,0.953,1.859,11.271,9.906,12.748,8.665,13.693,0.038,0.115
+distances_nsx,4.0_kpc,"nsx, 4.0 kpc +-2%, 20 arcsec, image dust, pn above 1.2 keV, calibration errors",12800,1.873,1.479,2.069,1.117,2.189,13.597,11.881,15.329,10.755,16.399,0.011,0.033
+set_C,carbatm_pn_from_0.4,"plan set C, 20 arcsec, image dust, calibration errors",9600,0.407,0.132,0.586,0.104,0.784,10.414,6.446,11.955,5.767,13.148,0.998,1.0
+set_C,carbatm_pn_from_1.2,"plan set C, 20 arcsec, image dust, calibration errors",9600,1.449,0.97,1.746,0.674,1.977,12.185,9.793,13.958,7.633,15.638,0.178,0.279
+set_C,nsx_pn_from_0.4,"plan set C, 20 arcsec, image dust, calibration errors",9600,0.172,0.119,0.27,0.102,0.418,11.28,10.08,12.64,9.091,14.334,1.0,1.0
+set_C,nsx_pn_from_1.2,"plan set C, 20 arcsec, image dust, calibration errors",9600,1.506,0.953,1.694,0.216,1.855,10.126,8.472,12.142,7.388,14.668,0.17,0.217
+set_D,carbatm_pn_from_0.4,"plan set D, 20 arcsec, image dust, calibration errors",9600,0.746,0.603,0.963,0.516,1.201,12.223,11.546,12.933,10.903,13.559,0.876,0.966
+set_D,carbatm_pn_from_1.2,"plan set D, 20 arcsec, image dust, calibration errors",9600,1.479,1.273,1.605,1.001,1.721,10.443,9.378,11.588,8.494,12.813,0.024,0.081
+set_D,nsx_pn_from_0.4,"plan set D, 20 arcsec, image dust, calibration errors",9600,0.342,0.172,0.589,0.112,0.859,11.331,10.639,12.256,10.059,13.394,0.993,0.999
+set_D,nsx_pn_from_1.2,"plan set D, 20 arcsec, image dust, calibration errors",9600,1.452,1.349,1.541,1.145,1.631,8.752,8.133,9.631,7.539,10.781,0.008,0.032
+plan_as_written,set_A,"reproduction, exactly as planned, parallax 0.410+-0.040 mas",28800,0.693,0.554,0.869,0.459,1.064,9.705,8.979,10.425,8.356,10.992,0.958,0.998
+plan_as_written,set_B,as A with parallax 0.399+-0.020 mas,4800,0.68,0.549,0.895,0.456,1.012,10.116,9.578,10.579,9.197,10.935,0.972,1.0
+plan_as_written,set_C,"2014 alone, 2022 dust, all light",8000,0.373,0.34,0.412,0.313,0.461,10.03,9.551,10.54,9.224,11.074,1.0,1.0
+plan_as_written,set_D,"everything, 2022 dust, all light",4800,0.4,0.368,0.438,0.328,0.488,10.226,9.862,10.692,9.512,10.944,1.0,1.0

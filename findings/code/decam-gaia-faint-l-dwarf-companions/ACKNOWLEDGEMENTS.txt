@@ -13,3 +13,9 @@ This research uses services or data provided by the Astro Data Lab, which is par
 3. Gaia (Gaia DR3 documentation, Credit and citation instructions)
 
 This work has made use of data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC, https://www.cosmos.esa.int/web/gaia/dpac/consortium). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the Gaia Multilateral Agreement.
+
+4. IRTF and the SpeX Prism Spectral Libraries (spectrum of J1421+0143)
+
+The Infrared Telescope Facility is operated by the University of Hawaii under contract with the National Aeronautics and Space Administration. The frames (programme 2025A040, PI Zenghua Zhang) come from the IRTF archive at the NASA/IPAC Infrared Science Archive.
+
+This research has benefitted from the SpeX Prism Spectral Libraries, maintained by Adam Burgasser. The paper behind each spectrum is given in irtf/known_dwarfs.csv. The template of the star comes from the IRTF Spectral Library (Rayner et al. 2009, ApJS 185, 289).

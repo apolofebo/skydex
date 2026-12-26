@@ -10,14 +10,14 @@
         "VLASS2.2.T05t21.J135208-213000.quicklook (2022-02-12)",
         "VLASS3.2.T05t21.J135208-213000.quicklook (2024-09-29)"
       ],
-      "epoch4_status": "Not yet observed / unavailable in CADC"
+      "epoch4_status": "CADC holds no VLASS image of this position after 2024-09-29 (2026-12-25)"
     },
     {
-      "survey": "CSIRO ASKAP RACS",
+      "survey": "CSIRO ASKAP (RACS, FLASH, WALLABY, sub-arcsecond source pilot)",
       "archive": "CASDA Cutout Service & AS110 Source Catalogs",
       "primary_tile": "RACS_1342-23",
-      "included_sbs": ["SB23101", "SB23171", "SB23172", "SB36282", "SB36487", "SB38959", "SB39015", "SB40926", "SB40927", "SB56869", "SB56870", "SB57531", "SB57777", "SB60361", "SB68302", "SB68604"],
-      "excluded_rows": "14 mosaic/DR1-linmos coadds and 4 off-edge NaN cutouts (included=no in radio_photometry.csv)"
+      "included_sbs": ["SB23101", "SB23171", "SB23172", "SB36282", "SB36487", "SB38959", "SB39015", "SB40926", "SB40927", "SB56869", "SB56870", "SB57531", "SB57777", "SB60361", "SB68302", "SB68604", "SB76353", "SB80496", "SB83640", "SB83860", "SB83926", "SB90184", "SB90186"],
+      "excluded_rows": "14 mosaic/DR1-linmos coadds and 4 off-edge NaN cutouts (included=no in radio_photometry.csv); the position is outside the image of SB75966 (2025-08-17)"
     },
     {
       "survey": "DESI Legacy Surveys DR10 & Pan-STARRS DR1",

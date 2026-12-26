@@ -2,7 +2,7 @@
 id: ucac4-550-000280-irradiated-wd
 name: UCAC4 550-000280 (TIC 301788905, Gaia DR3 2798132572998105984)
 short_description: A nearby white dwarf with known infrared excess brightens and fades smoothly every 107 minutes.
-claim: Gaia DR4 (75 G epochs), TESS Sectors 57 and 84 (4,577 binned points), and ZTF zr (plus zi, which peaks at the +1 d⁻¹ alias) photometry establish the first orbital period, P = 0.074574836 ± 0.0000000998 d (1.789796 h, 107.3878 min), with red-rising single-wave modulation (ZTF zg non-detection to zi 0.0114 ± 0.0018 mag error-scaled; TESS 0.0102 ± 0.0006 flux) for the 87.5 ± 0.3 pc DA white-dwarf binary candidate UCAC4 550-000280 (Gaia DR3 2798132572998105984, TIC 301788905), whose infrared-excess companion was previously reported by Rebassa-Mansergas et al. (2019), Xu et al. (2020), Lai et al. (2021), Wang et al. (2023), and Wang et al. (2026).
+claim: TESS Sectors 57 and 84 (4,577 binned points) and ZTF zr (plus zi, which peaks at the +1 d⁻¹ alias) photometry confirm the period that Gaia DR4's classifier table lists without comment (0.0745747 d); with 75 Gaia DR4 G epochs they refine it to P = 0.074574836 ± 0.0000000998 d (1.789796 h, 107.3878 min), with red-rising single-wave modulation (ZTF zg non-detection to zi 0.0114 ± 0.0018 mag error-scaled; TESS 0.0102 ± 0.0006 flux) for the 87.5 ± 0.3 pc DA white-dwarf binary candidate UCAC4 550-000280 (Gaia DR3 2798132572998105984, TIC 301788905), whose infrared-excess companion was reported before in five papers (arXiv:1908.11176, arXiv:2107.01221, arXiv:2301.00705 and arXiv:2603.10481 among them).
 claim_type: refinement
 status: candidate
 kind: irradiated-wd-binary-candidate
@@ -47,7 +47,7 @@ identifiers:
 summary_rows:
 - label: Orbital period
   value: 0.074574836 ± 0.0000000998 d (1.789796 h)
-  dim: 107.3878 min; 15.25 yr baseline (first published period)
+  dim: 107.3878 min; 15.25 yr baseline (Gaia DR4 lists 0.0745747 d)
 - label: Minimum epoch (T0)
   value: BJD_TDB 2457620.118279
   dim: 'First 2027 min: 2461406.506428 (±7.30 min)'
@@ -291,17 +291,17 @@ known_check:
   - Jiménez-Esteban et al. (2023, MNRAS 518, 5106)
   - Wang et al. (2026, ApJ 1001, 81)
   - Gaia DR4 vari_*/NSS TAP, VSX, Chen+2020, Kosakowski+2023, Skydex
-  result: 'First published period; IR-excess companion already reported in five papers (RM2019: comp.; Xu+2020: WISE excess; Lai+2021 GaiaJ0007+1951: Gemini/Spitzer, χ_J=8.04 & PS1 y >3σ favoring low-mass star over BD; Wang+2023: L0–L0.9; Wang+2026 obsid 364410149: BD 2250 K, χ²_red=5.4) plus JE+2023 DA (10,919 K, 0.480 Msun). Zero period in DR4 vari_*/NSS, VSX, Chen+2020, or Skydex. Full search log in findings/code/ucac4-550-000280-irradiated-wd/searches.json.'
+  result: 'Gaia DR4''s vari_classifier_feature table already lists this period (13.409378 per day, 0.0745747 d; log FAP -9.2), as an unvetted classifier input. IR-excess companion already reported in five papers (RM2019: comp.; Xu+2020: WISE excess; Lai+2021 GaiaJ0007+1951: Gemini/Spitzer, χ_J=8.04 & PS1 y >3σ favoring low-mass star over BD; Wang+2023: L0–L0.9; Wang+2026 obsid 364410149: BD 2250 K, χ²_red=5.4) plus JE+2023 DA (10,919 K, 0.480 Msun). No period in the other DR4 variability and NSS tables we checked, VSX, Chen+2020, or Skydex. Full search log in findings/code/ucac4-550-000280-irradiated-wd/searches.json.'
 reported_to: not yet
 ---
 
 ## Plain-language summary
 
-A DA white dwarf 87.5 ± 0.3 pc away, already known for its infrared-excess companion, brightens and fades smoothly every 107.4 minutes across Gaia, TESS, and ZTF. The steeper red-band swing supplies the first orbital period and points to a heated very-low-mass companion on a tight orbit.
+A DA white dwarf 87.5 ± 0.3 pc away, already known for its infrared-excess companion, brightens and fades smoothly every 107.4 minutes across Gaia, TESS, and ZTF. The steeper red-band swing points to a heated very-low-mass companion on a tight orbit.
 
 ## Introduction
 
-Nearby white-dwarf binaries with cool companions anchor substellar irradiation and post-common-envelope physics. `UCAC4 550-000280` (`WDJ000747.61+195124.94`, `GaiaJ0007+1951`, `Gaia DR3 2798132572998105984`, `TIC 301788905`) has an established infrared-excess companion across five studies — Rebassa-Mansergas et al. (2019, `comp.`), Xu, Lai & Dennihy (2020), Lai et al. (2021, Gemini/Spitzer `χ_J=8.04` and PS1 `y >3σ`, favoring a low-mass star over a brown dwarf), Wang et al. (2023, `L0–L0.9`), and Wang et al. (2026, `ApJ 1001, 81`, `obsid 364410149`: `T_eff,1=14,818 K`, `0.566 M_sun`; VOSA `11,750 K`, BD `2,250 K`, `log L/L_sun=−3.57`, `χ²_red=5.4`) — plus Jiménez-Esteban et al. (2023, `DA 10,919±105 K`, `0.480±0.006 M_sun`), with no prior period.
+Nearby white-dwarf binaries with cool companions anchor substellar irradiation and post-common-envelope physics. `UCAC4 550-000280` (`WDJ000747.61+195124.94`, `GaiaJ0007+1951`, `Gaia DR3 2798132572998105984`, `TIC 301788905`) has an established infrared-excess companion across five studies — Rebassa-Mansergas et al. (2019, `comp.`), Xu, Lai & Dennihy (2020), Lai et al. (2021, Gemini/Spitzer `χ_J=8.04` and PS1 `y >3σ`, favoring a low-mass star over a brown dwarf), Wang et al. (2023, `L0–L0.9`), and Wang et al. (2026, `ApJ 1001, 81`, `obsid 364410149`: `T_eff,1=14,818 K`, `0.566 M_sun`; VOSA `11,750 K`, BD `2,250 K`, `log L/L_sun=−3.57`, `χ²_red=5.4`) — plus Jiménez-Esteban et al. (2023, `DA 10,919±105 K`, `0.480±0.006 M_sun`). We found no period in them; Gaia DR4's classifier table lists `0.0745747 d` without comment.
 
 ## Methods
 

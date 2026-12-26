@@ -1,0 +1,7 @@
+star,outburst,seen_by,first_date,last_date,band,quiet_mag,brightest_mag,length_days,note
+KMT-2017-BLG-1653,1,OGLE-II,1998-09-21,1998-11-03,I,18.25,16.90,43,dates above a tenth of the top; magnitudes include a reference star; the extra light alone is I 17.3
+KMT-2017-BLG-1653,2,VVV,2012-07-15,2012-08-31,Ks,16.48,15.90,about 50,nights brighter than Ks 16.25; three neighbours stay within 0.2 mag
+KMT-2017-BLG-1653,3,VVV,2014-09-01,2014-10-09,Ks,16.48,15.82,,two dates with three images each
+KMT-2017-BLG-1653,4,KMTNet and Gaia,2017-07-24,2017-09-12,I,19.5,16.6,about 50,dates above a tenth of the top; Gaia G 20.0 to 18.3
+KMT-2017-BLG-1653,5,KMTNet,2021-10,,I,19.7,17.5,,rise only; the season ended on 24 October 2021
+CX154,1,OGLE and KMTNet,2019-07-25,,I,20.07,16.32,,first OGLE night brighter than I 19.5; two steps; still fading on 21 October 2019

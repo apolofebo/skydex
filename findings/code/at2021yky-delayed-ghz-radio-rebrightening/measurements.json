@@ -24,7 +24,8 @@
     "extrapolated_5GHz_upper_mJy": 0.3,
     "extrapolated_L5GHz_erg_s_Hz": 4.0e28,
     "swift_xrt_upper_erg_s": 3.9e41,
-    "ghz_detections_in_paper": 0
+    "ghz_detections_in_paper_v1_2026_08_06": 0,
+    "vlass_3ghz_mJy_in_paper_v2_2026_12_22": 4.02
   },
   "host_dr10": {
     "brick": "0169p272",

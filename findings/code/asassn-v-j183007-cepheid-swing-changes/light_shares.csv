@@ -1,0 +1,5 @@
+band,star_mag,neighbour_mag,both_mag,source
+g,13.88,13.48,,ASAS-SN Sky Patrol V3 star list
+V,,13.09,12.24,"neighbour: from its Gaia colours; both: median of asas3.csv and of the V rows of asassn.csv"
+TESS,10.32,12.37,,from Gaia DR4 magnitudes and colours
+G,11.42,12.89,,Gaia DR4

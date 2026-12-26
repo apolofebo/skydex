@@ -1,0 +1,10 @@
+partition,valid_files,valid_hours,raw_triggers,certified_kbo_or_fp
+full_archive_dedup_ecliptic_lt12,18427,3106.029,2,0
+ecliptic_beta_lt10,16483,2714.551,2,0
+ecliptic_core_beta_lt5,6448,1042.512,0,0
+ecliptic_bright_le14p5,16123,2618.907,2,0
+ecliptic_faint_14p5_15p0,2304,487.121,0,0
+null_highlat_gt45_production,772,361.22,0,0
+null_highlat_gt45_calibration_holdout,,117.88,0,0
+null_sign_inverted_production,19199,3467.249,0,0
+null_sign_inverted_calibration_holdout,,133.78,0,0

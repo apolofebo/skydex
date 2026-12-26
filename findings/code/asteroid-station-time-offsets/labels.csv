@@ -1,0 +1,29 @@
+station,programme,from,until,applies_to
+379,,,,Weak sign that the offset depends on the star catalogue used
+381,,,,"Nearly all data are from 2019 on, from one camera; earlier cameras are hardly tested"
+673,,2024-12-05,2025-03-25,"Programme 0A only, for 16 weeks"
+807,,,2022-12-11,"Programme 0W, which has its own telescopes on the site; not the observatory itself"
+807,,2022-12-18,2023-03-29,"Programme 0W, which has its own telescopes on the site; not the observatory itself. Only its 0.61 m telescope"
+807,,2023-03-30,,"Programme 0W, which has its own telescopes on the site; not the observatory itself"
+926,,2015-03-06,2018-09-13,"Only positions measured with the USNO-B1.0 catalogue. A second telescope was about 0.2 s late at the same time, so the changes of 2016 to 2018 reflect the mix of the two"
+B67,,2017-12-25,,Only reports in the ADES format of 2017
+C95,,,,Reports with five decimals of a day are earlier than reports with six
+D90,,,,Programme 0U sent 91% of the nights
+G02,,,,Only objects brighter than about magnitude 19
+G37,,,2018-06-12,Before the observers began to correct their times; programme 05 now adds 2.06 s itself
+H06,,,,"Rented telescopes of iTelescope, since about 2009"
+I89,,,,Rented telescopes of iTelescope
+Q62,,,,Rented telescopes of iTelescope
+U69,,,,Rented telescope of iTelescope
+J69,01,,,Programme 01 only; the rest of the station is on time since 2019
+K63,,,,Same observatory as D63
+K74,,2022-10-19,,Reports in whole seconds are about 0.4 s earlier than reports with fractions
+K92,,,2016-04-19,Las Cumbres 1 m telescopes with the camera type used until 2016
+K93,,,2016-08-10,Las Cumbres 1 m telescopes with the camera type used until 2016
+V37,,,2015-12-19,Las Cumbres 1 m telescopes with the camera type used until 2016
+W85,,,2016-02-05,Las Cumbres 1 m telescopes with the camera type used until 2016
+L81,,,,Rented telescopes of Skygems
+M49,,,,Guest telescopes; reports in whole seconds are about 0.5 s earlier than the others
+T12,01,,,Programme 01 only; the main programme of the telescope is on time
+V16,,,,One customer's telescope at a hosting site
+W88,,,,Member telescopes of Slooh

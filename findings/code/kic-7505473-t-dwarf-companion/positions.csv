@@ -1,0 +1,10 @@
+# offsets in arcsec from RA 283.415779 Dec +43.169813 (ICRS), after tying each image to Gaia DR4 stars moved to that date; remeasured 2026-12-25 from the images
+epoch,east,north,error_east,error_north,source
+2012.436,0.536,1.169,0.036,0.036,"Pan-STARRS1 y (stack, mean date)"
+2012.612,0.511,1.066,0.075,0.075,"Pan-STARRS1 z (stack, mean date)"
+2013.429,0.477,1.056,0.020,0.019,"UKIRT J (6 June 2013)"
+2016.360,0.394,0.870,0.016,0.016,"Mayall z-band Legacy Survey"
+2017.353,0.319,0.801,0.021,0.024,"UKIRT J, second image"
+2018.475,0.266,0.658,0.041,0.040,"UKIRT K"
+2022.480,0.184,0.349,0.033,0.034,"UKIRT H"
+2026.771,-0.006,0.004,0.007,0.010,"Roman F146"

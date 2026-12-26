@@ -1,0 +1,8 @@
+observation,telescope,counts,background,predicted_if_MOS_model_is_right
+Chandra 11234,Chandra,186.4931590065463,19.64,178.29
+Chandra 9139,Chandra,56.79452159933042,3.48,72.15
+Chandra 22423,Chandra,28.397259804201784,2.25,33.31
+Chandra 22968,Chandra,33.808221124265664,6.73,27.52
+Chandra 23146,Chandra,9.698630897564321,2.7,6.9
+Suzaku XIS0+1+3,Suzaku,317.0,106.39,207.42
+Swift XRT,Swift,4.0,0.58,5.29

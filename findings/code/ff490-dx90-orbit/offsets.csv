@@ -1,0 +1,4 @@
+name,radius,exposures,tested_nights,detections,hits,controls,control_max,control_mean,controls_as_high
+2015FF490,0.35,24,17,5,5,4095,1,0.0085470085470085,0
+2015FF490,0.6,24,17,5,5,4095,1,0.0253968253968253,0
+2015FF490,1.0,24,17,5,5,4095,2,0.0673992673992674,0

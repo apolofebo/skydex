@@ -1,8 +1,8 @@
 ---
 id: ztf21aaoeqai-unreported-optical-radio-transient
-name: Optically unreported ZTF21aaoeqai flare with a +9.5σ GHz radio turn-on in a faint galaxy
-short_description: An uncatalogued month-long optical flare in a faint galaxy triggered a bright, years-long radio afterglow.
-claim: ASKAP RACS (−0.17 to 2.61 mJy/beam at 1.37 GHz, +9.49σ) and VLASS (< 0.43 to 3.26 mJy/beam at 3 GHz, 23.8σ) reveal a >3.5-year, flat-spectrum (α = +0.29 ± 0.10) radio transient following the unreported 32-day optical flare ZTF21aaoeqai (r_peak = 18.97 ± 0.10, Δr = +3.70 mag, no TNS report). Localized 0.15″ from a compact r = 22.67, W1-undetected galaxy 2.17″ from the nearest Gaia star, it is a strong candidate dwarf/faint-host relativistic TDE, orphan afterglow, or luminous radio supernova.
+name: Optically unreported flare ZTF21aaoeqai, a candidate radio-luminous supernova with a +9.5σ GHz turn-on in a faint galaxy
+short_description: A month-long optical flare in a faint galaxy, a supernova candidate, was followed by years of bright radio emission.
+claim: ASKAP RACS (−0.17 to 2.61 mJy/beam at 1.37 GHz, +9.49σ) and VLASS (< 0.43 to 3.26 mJy/beam at 3 GHz, 23.8σ) reveal a >3.5-year, flat-spectrum (α = +0.29 ± 0.10) radio transient following the unreported 32-day optical flare ZTF21aaoeqai (r_peak = 18.97 ± 0.10, Δr = +3.70 mag, no TNS report). It lies 0.15″ from a compact r = 22.67, W1-undetected galaxy and 2.17″ from the nearest Gaia star; the flare's rapid reddening favours a radio-luminous supernova over a tidal disruption, but an active nucleus or off-axis jet remains possible.
 claim_type: new discovery
 status: candidate
 kind: radio-transient
@@ -10,7 +10,7 @@ uat:
   - Radio transient sources
   - Extragalactic radio sources
   - Optical bursts
-  - Tidal disruption
+  - Supernovae
 moving: false
 discoverer: Josh Ludan (@JMRLudan), with AI agents (Claude, Gemini)
 discovered_date: "2026-12-18"
@@ -103,7 +103,7 @@ reported_to: not yet
 
 ## Plain-language summary
 
-An uncatalogued month-long optical explosion inside a faint distant galaxy was followed by a bright, long-lived centimeter radio source that remained bright with a flat-to-inverted spectrum for more than three years. The optical transient slipped past supernova reporting pipelines because it was misassociated with a nearby foreground Milky Way star.
+An uncatalogued month-long optical explosion inside a faint distant galaxy was followed by a bright, long-lived centimeter radio source that remained bright with a flat-to-inverted spectrum for more than three years. A supernova with unusually strong radio emission is the favoured explanation. The optical transient slipped past supernova reporting pipelines because it was misassociated with a nearby foreground Milky Way star.
 
 ## Introduction
 
@@ -127,4 +127,8 @@ ASKAP native photometry at `1367.5 MHz` confirms a `+9.49σ` same-tile rise (`+8
 
 ## Discussion
 
-Erupting by `~3.7–3.8 mag` in a `W1`-silent `r = 22.7` galaxy and sustaining flat-to-inverted (`α = +0.29 ± 0.10`) GHz emission past `+1300 d` favors a dwarf-host or cosmological relativistic TDE, orphan/off-axis GRB afterglow, or luminous radio supernova over an unrelated star or bright dust-rich AGN, though a faint/high-redshift flaring AGN remains possible given shallow unWISE depth near the `2.17″` star. Caveats include unknown redshift, star blending in unsubtracted IRSA ZTF DR/NEOWISE frames, queued ATLAS photometry, and `11` dropped mosaic/edge ASKAP rows. Optical spectroscopy of the `r = 22.67` galaxy (`objid 4180`; VLT/FORS2, Magellan/IMACS, or Keck/LRIS) plus simultaneous `1–18 GHz` VLA imaging will measure the redshift and test whether the flat-to-inverted radio spectrum is turning optically thin.
+Erupting by `~3.7–3.8 mag` in a `W1`-silent `r = 22.7` galaxy and sustaining flat-to-inverted (`α = +0.29 ± 0.10`) GHz emission past `+1300 d` disfavors an unrelated star or bright dust-rich AGN. The rapid reddening favors a radio-luminous supernova over a tidal disruption, which usually stays blue. `g − r` rose from `0.40` to `1.44` in `19 d`, and an SN 1998bw template at `z = 0.1` gives `χ² = 114` for `104` ATLAS and ZTF points (Wolk, [Skydex follow-up, 19 December 2026](https://skydex.org/ztf21aaoeqai-unreported-optical-radio-transient#followup-radio-brightening-2026)). In MOSFiT fits a tidal disruption (`χ² = 172` for `121` points, `155` with wider limits) does worse than four supernova models (`125–136`; Guillochon, [Skydex follow-up, 24 December 2026](https://skydex.org/ztf21aaoeqai-unreported-optical-radio-transient#followup-mosfit-model-comparison)). An off-axis jet or a faint/high-redshift flaring AGN remains possible, the latter given shallow unWISE depth near the `2.17″` star. Caveats include unknown redshift, star blending in unsubtracted IRSA ZTF DR/NEOWISE frames, and `11` dropped mosaic/edge ASKAP rows. Optical spectroscopy of the `r = 22.67` galaxy (`objid 4180`; VLT/FORS2, Magellan/IMACS, or Keck/LRIS) plus simultaneous `1–18 GHz` VLA imaging will measure the redshift and test whether the flat-to-inverted radio spectrum is turning optically thin.
+
+## Corrections
+
+- **2026-12-26:** the flare's reddening favours a supernova over a tidal disruption; name, claim and Discussion now say so.

@@ -1,0 +1,31 @@
+node free: tilt, chi2, delay, angle, node
+  0 chi2 420 delay 279.7 angle 112.1 node 138 T 1046.1
+  10 chi2 414 delay 278.7 angle 110.5 node 92 T 1044.6
+  20 chi2 397 delay 276.3 angle 105.7 node 91 T 1040.4
+  30 chi2 373 delay 273.4 angle 98.5 node 90 T 1033.9
+  40 chi2 348 delay 271.2 angle 89.8 node 88 T 1025.8
+  50 chi2 327 delay 270.0 angle 80.8 node 88 T 1017.2
+  60 chi2 313 delay 269.9 angle 72.7 node 88 T 1009.3
+  70 chi2 307 delay 270.4 angle 66.6 node 88 T 1003.3
+  80 chi2 305 delay 271.0 angle 62.9 node 88 T 999.5
+  90 chi2 305 delay 271.2 angle 61.7 node 88 T 998.3
+  100 chi2 305 delay 271.0 angle 62.9 node 88 T 999.5
+  110 chi2 307 delay 270.4 angle 66.6 node 88 T 1003.3
+  130 chi2 327 delay 270.0 angle 80.8 node 88 T 1017.2
+  150 chi2 373 delay 273.4 angle 98.5 node 90 T 1033.9
+  180 chi2 420 delay 279.7 angle 112.1 node 138 T 1046.1
+node from geometry: nodes difference on the sky, tilt, chi2, delay
+  outer i 76.0 chi2 range 308..457
+   dO 290 tilt 69 chi2 308 delay 270.1 angle 67 node 86
+   dO 280 tilt 78 chi2 312 delay 270.5 angle 63 node 84
+   dO 300 tilt 59 chi2 314 delay 269.9 angle 74 node 88
+   dO 60 tilt 59 chi2 318 delay 270.1 angle 74 node 92
+   dO 70 tilt 69 chi2 321 delay 270.9 angle 68 node 94
+   near one plane:  [(0, 5, 422), (10, 11, 417), (20, 20, 400), (30, 30, 376), (160, 150, 446), (170, 155, 452), (180, 157, 456), (190, 155, 457), (200, 150, 449), (330, 30, 376), (340, 20, 399), (350, 11, 416)]
+  outer i 104.0 chi2 range 308..457
+   dO 250 tilt 111 chi2 308 delay 270.1 angle 67 node 86
+   dO 260 tilt 102 chi2 312 delay 270.5 angle 63 node 84
+   dO 240 tilt 121 chi2 314 delay 269.9 angle 74 node 88
+   dO 120 tilt 121 chi2 318 delay 270.1 angle 74 node 92
+   dO 110 tilt 111 chi2 321 delay 270.9 angle 68 node 94
+   near one plane:  [(0, 23, 456), (10, 25, 452), (20, 30, 446), (150, 150, 376), (160, 160, 400), (170, 169, 417), (180, 175, 422), (190, 169, 416), (200, 160, 399), (210, 150, 376), (340, 30, 449), (350, 25, 457)]

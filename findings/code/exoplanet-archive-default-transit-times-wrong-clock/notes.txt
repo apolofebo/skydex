@@ -1,0 +1,64 @@
+NOTES
+
+Words
+- "Default row": the parameter set the NASA Exoplanet Archive marks as default (table ps, default_flag = 1), read on 2026-12-25. 4,398 of them have a transit time, 4,222 belong to planets the archive flags as transiting.
+- "On UTC": the listed barycentric time was formed with UTC. It is then early against the TDB standard by 65.2 s (2006 to 2008), 66.2 s (2009 to June 2012), 67.2 s (July 2012 to June 2015), 68.2 s (July 2015 to 2016) or 69.2 s (from 2017).
+- The archive copies the numbers its source papers print and says that it does not convert them. Its label for the 811 rows is "BJD" (803), "HJD" (3), empty (1) or "BJD-TDB" (4, copied from the papers). The 65 transiting default rows labelled as UTC are not counted, and 611 transiting default rows have no time at all.
+
+What the evidence column in corrections.csv means
+- measured on this planet (10): its own Kepler light curve (or the eclipses of its two host stars) puts the transit later than listed by at least 3 sigma, printed uncertainty included (except for Kepler-38 b and PH1 b, where the printed eclipse times were compared), within 3 sigma of the clock difference, with an error below half of it.
+- measured for its paper as a set (687): too noisy one by one, but the planets of that paper are late on average by the clock difference (Rowe et al. 2014, Marcy et al. 2014, and the printed transit times of Kepler-30). An average cannot vouch for each planet: some of the Rowe planets could be unaffected. Two-group fits made by a checker with separate code give a best value of 0 to 9% and a 95% limit of 11 to 23%, depending on the method. Marcy et al. 2014 leans on Kepler-94 b; without it the average is 54 +- 16 s.
+- copied from a table measured as a set (5): Kepler-445 b, c, 446 b, d and 130 c carry the time and period of the archive's Q1-Q8 candidate table. Their own light curves are too noisy to test this.
+- stated in the paper: the paper says that its times are based on UTC. Quotes in papers_stating_utc.csv; for Kepler-18 in the note of the row.
+- inferred from the date of the paper (51): made from Kepler files older than the 2013 repair, transits too noisy or too variable to test one by one. Those that can be averaged give 38 +- 27 s, which does not decide between 0 and 66 s. The class rests on the date of the files.
+- inferred from its light curve (2): Kepler-39 b and 44 b, 2 to 3 sigma each. Their paper (Bonomo et al. 2015) says BJD_TDB. Of the same paper, Kepler-41 b is shown to be on UTC, while Kepler-74 b and 75 b are on TDB.
+- The papers on Kepler-38 b and PH1 b also say TDB; the eclipses of their host stars show UTC.
+- Kepler-11 b to g (Lissauer et al. 2013) are left out: that paper shows signs that its authors corrected the clock. Kepler-43 b and 76 b (Esteves et al. 2015) look early but are not clock errors: the period was held at a value slightly too long.
+
+Kepler light curves (kepler_light_curve_offsets.csv, kepler_timing.py)
+- Data Release 25, long cadence. The files say TDB. That was checked from the numbers too: over about 1,500 stars, time stamp minus spacecraft UTC leaves 66.17 s before and 67.17 s after the leap second of 1 July 2012, once the light travel time is fitted.
+- The program was written and run by a helper that had not seen the plan or the expected size of the error. Planets with transit timing variations, planets whose transits visibly move and listed times more than 15 minutes and 5 sigma away are left out of the averages.
+- analyze.py gives weighted means after 4-sigma clipping. A second estimate that is robust against outliers gives +67.6 +- 5.9 s (Rowe et al. 2014), +70.5 +- 10.9 s (Marcy et al. 2014) and +0.7 +- 0.6 s (Morton et al. 2016).
+- Artificial transits put into the light curves of the Rowe et al. 2014 planets at known times came back with a bias of +0.7 +- 1.4 s. The uncorrected flux gives +68.7 +- 5.2 s. On the stars that host planets from both papers, the 34 Rowe planets are about 70 +- 19 s late and the Morton planets are not (-16 +- 27 s).
+- The average for Rowe et al. 2014 is carried by the brighter stars; the plain median of the 573 offsets is 53 +- 11 s.
+- A checker measured 200 random planets again with separate code: Rowe et al. 2014 70 +- 12 s, Morton et al. 2016 -1 +- 2 s. Against the times of Holczer et al. 2016 the Rowe times are 71 +- 6 s early, against DR25 62 +- 6 s. No trend with period, transit duration or epoch.
+- Rowe et al. 2014 print their times as "BJD-2454900" and name no time standard and no data release. They used the first ten quarters. Repaired files existed from May 2013 (Data Release Notes 20 and 21), so only the measurement shows that the paper rests on the older ones.
+- kepler_tables_step.csv: candidates with a combined error below 30 s in the archive's Q1-Q8 and Q1-Q12 tables, same transit. The archive's Q1-Q6 and Q1-Q8 tables still hold the old times; later tables are fine. The Kepler team wrote in 2013 (Data Release Notes 19) that the error affects published papers and the archives.
+
+Papers that say UTC (utc_papers_timing.csv, papers_stating_utc.csv)
+- At least 27 papers of the HATNet and HATSouth teams state UTC while the archive label says only "BJD"; 20 of them supply the 51 default rows. The same archive labels other papers of these teams "BJD-UTC".
+- Independent test, added after the plan: a straight line through our TESS transit times, single ground-based transits from ExoClock and published times marked BJD_TDB, without the discovery paper. 47 default planets: -51 +- 15 s (listed minus line). TESS alone, tried first, was undecided: -26 +- 17 s for 50 planets of these papers, default or not. The planets' own scatter is larger than the errors, so we lean on the papers' words, not on this test. Such words can be wrong: Southworth et al. 2022 (arXiv:2207.05873) found the HATS-18 b data to be on TDB although the paper says UTC (not a default row).
+- KELT-14 b (light curves labelled HJD_UTC, offset -72 +- 24 s) and HAT-P-12 b (no standard named, -81 +- 21 s) are counted as inferred.
+
+The 37 rows wrong for other reasons
+- The column corrected_scale says "BJD_TDB" where the value is on that clock, "as listed" where it keeps the clock of the source. Where one is our own reading of a slip (a lost digit, swapped digits, a wrong zero point) the note says so, and light_curve_checks.csv shows that the star dims at the corrected time.
+- K2-239 c and d: no dip at the listed times. That the two epochs were interchanged is our reading.
+- K2-60 b: the listed time lies 48 days before the K2 data start; swapping two digits (6928 to 6982) fits the K2 transits to about 30 s.
+- XO-3 b: the journal version prints 7.98786 after 2457417, the arXiv version 0.98762.
+- HAT-P-16 b, WASP-20 b, WASP-108 b, WASP-123 b, WASP-140 b (Alexoudi 2022): the fit held the old period fixed, so the drift that TESS saw in 2018 to 2021 ended up in the reference time of years earlier. With the old period the listed times fit the TESS transits; they are wrong for the date they carry, and the archive row lists no period.
+- WASP-161 b was explained before: Maciejewski et al. 2023 (arXiv:2312.03319) write that the first transit came about 130 minutes later than reported, confirmed by K. Barkaoui. CoRoT-8 b was corrected by Southworth 2011 (arXiv:1107.1235); its listed time lies at the edge of the transit, so it is not counted among the planets that show no dip.
+- Kepler-16 b, 34 b, 35 b: the papers give these as reference epochs of the orbits, near eclipses of the two host stars; the archive lists them as transit times. No corrected time is given in the table.
+- Kepler-56 b, c and Kepler-30 c have strong timing variations, and the Kepler-56 paper warns that its time cannot be used with its period. A straight-line prediction from any epoch is poor for them.
+- MASCARA-4 b, HAT-P-69 b, WASP-18 b, TOI-163 b and K2-156 b: the offset is measured, the cause is likely or unknown.
+- XO-3 b: the 7 days are certain, the corrected value is good to about 4 minutes.
+- A checker folded the light curves of all 17 planets without a dip at the listed time with separate code and found the same: no dip above 3 sigma at the listed time, a clear one at the corrected time.
+- Looked at and not counted: TOI-1355 b, TOI-4616 b, HAT-P-2 b, Kepler-1514 b, TOI-791 c, TOI-2535 b, WASP-185 b, CoRoT-32 b and others where a different definition, a period error or a wrong comparison value explains the difference. Open: PH2 b (350 s early against five other analyses), TOI-3976 A b, and Kepler-445 d and 446 c (Muirhead et al. 2015).
+
+other_rows_not_default.csv
+- Published times that are not the default row and were found wrong along the way. This list is not complete.
+- The first four rows on UTC from Christiansen et al. 2011: the paper says only "BJD"; the archived light curve headers of the EPOXI mission show UTC.
+- Half-day slips come from mixing up JD-2400000 and MJD (JD-2400000.5).
+
+How the search was done, and what changed after the plan (plan.md, written before any timing)
+- TESS: 2-minute SPOC light curves of 1,730 planets, one mid-time per sector. Transits were timed again on the uncorrected flux, and each named case was refitted with one sector left out at a time.
+- The per-planet rules of the plan (22 s or better) can be applied to few Kepler planets, so the Kepler result rests on group means. The plan had foreseen the comparison with the final Kepler table (DR25); the check on the light curves themselves was added.
+- Added after the plan: the search for whole-day and half-day slips, the test whether the star dims at the listed time (1,975 default rows with periods below 60 days; 1,771 do, 148 could not be decided, and the rest were followed up one by one), and the ExoClock test above.
+- A search for missing or doubled light travel time by size alone has no power: 61 matches against 64 +- 5 expected by chance. Such cases are claimed only where a paper or its light curve shows them.
+- HAT-P-37 b was left out because a neighbouring variable star contaminates the TESS data.
+- About 300 papers were opened as arXiv sources. Journal versions were checked for a few cases only; the slips in the papers for which only arXiv was read could be arXiv slips.
+- Numbers in this file that analyze.py does not print (artificial transits, robust estimates, clock check of the files, counts of the search, checkers' numbers) come from the runs themselves and are not recomputed from the tables.
+- After a review by five independent checkers seven planets were added to the first list of 841 (Kepler-445 b, c, 446 b, d, 130 c, 66 b, 67 b) and about fifteen rows were corrected.
+- 3,374 default rows of transiting planets show no such error, but many are listed too roughly, or lack a second measurement, for a one-minute error to show. The true number can be higher.
+
+DR25
+- For 663 of the 665 Rowe et al. 2014 planets the final Kepler table gives a transit time on the right clock. It is listed beside our corrected value. Adding the clock difference fixes the clock only, not the scatter of the older fit.

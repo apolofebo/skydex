@@ -1,11 +1,11 @@
 ---
 parent: mpc-itf-stripe82-ra-reflection
 id: 2013-re124-sdss-precovery
-title: Earlier sightings of 2013 RE124 in SDSS and CFHT images from 2005 to 2010
+title: Possible 2005 and 2006 precoveries of 2013 RE124 in Sloan data
 kind: follow-up
 author: Wentao Li (@VictorLiwentao)
 date: '2026-12-22'
-summary: Seven 2010 MegaCam measurements and SDSS stacks from 43 other nights support two corrected Stripe 82 tracklets. If confirmed, the earliest positions would extend the observed arc from 8.03 to 15.95 years.
+summary: Seven CFHT positions from 2010 and stacked Sloan images from 43 nights support two corrected Stripe 82 tracklets. If confirmed, the earlier positions would extend the observation arc from 8.03 to 15.95 years.
 images:
   figure: findings/followups/mpc-itf-stripe82-ra-reflection/assets/2013-re124-sdss-precovery/re124-track.webp
   figure_caption: "Seven MegaCam exposures of the 2013 RE124 candidate. Open circles mark predictions and gold dots show measurements."
@@ -147,3 +147,5 @@ Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
 ## Corrections
 
 2026-12-24 — Added the seven-exposure CFHT sequence and kept the Sloan stacks in Findings. Updated the AI acknowledgment. The science results are unchanged.
+
+2026-12-26 — Distinguished the proposed early tracklets from the later CFHT measurements.

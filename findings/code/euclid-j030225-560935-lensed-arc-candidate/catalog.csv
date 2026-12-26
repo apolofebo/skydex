@@ -1,0 +1,4 @@
+object,ra_deg,dec_deg,sep_arcsec,z_phot,flux_g_uJy,flux_r_uJy,flux_i_uJy,flux_z_uJy,flux_VIS_uJy,flux_Y_uJy,flux_J_uJy,flux_H_uJy
+central_galaxy,45.60565,-56.15966,0,0.47,,,,,,,,
+main_streak,45.61017,-56.15935,9.1,1.24,0.903,1.012,1.335,1.743,1.322,2.501,3.072,3.436
+second_streak,45.61061,-56.16026,10.2,,0.742,0.965,1.291,1.622,1.128,2.372,2.817,3.992

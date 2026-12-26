@@ -1,0 +1,132 @@
+{
+ "default_rows": 4398,
+ "transiting": 4222,
+ "on_utc": 811,
+ "on_utc_percent": 19.2,
+ "correction_range_s": [
+  65.2,
+  69.2
+ ],
+ "Kepler files from before the 2013 repair": {
+  "planets": 758,
+  "evidence": {
+   "measured on this planet": 10,
+   "measured for its paper as a set": 687,
+   "inferred from its light curve (2 to 3 sigma)": 2,
+   "inferred from the date of the paper": 51,
+   "stated in the paper": 3,
+   "copied from a table measured as a set": 5
+  }
+ },
+ "paper says UTC, archive label does not": {
+  "planets": 51,
+  "evidence": {
+   "stated in the paper": 51
+  }
+ },
+ "UTC likely, paper silent": {
+  "planets": 2,
+  "evidence": {
+   "inferred": 2
+  }
+ },
+ "inferred_only": 55,
+ "rowe_2014_rows_on_utc": 665,
+ "rowe_2014_default_rows": 667,
+ "clock_error_exceeds_printed_uncertainty": 79,
+ "rowe_median_printed_uncertainty_s": 253,
+ "kepler_check_s": {
+  "Rowe et al. 2014": [
+   66.2,
+   5.3,
+   573
+  ],
+  "Marcy et al. 2014": [
+   68.2,
+   8.4,
+   20
+  ],
+  "Morton et al. 2016": [
+   0.7,
+   1.2,
+   1181
+  ],
+  "inferred from the date": [
+   38.4,
+   26.7,
+   20
+  ],
+  "Kepler-41 b": [
+   66.4,
+   5.0
+  ],
+  "Kepler-77 b": [
+   67.6,
+   3.8
+  ],
+  "Kepler-15 b": [
+   67.3,
+   8.1
+  ]
+ },
+ "kepler_tables_step_s": [
+  65.5,
+  0.6,
+  283
+ ],
+ "rowe_with_dr25_time": 663,
+ "utc_papers_check_s": [
+  -51.0,
+  15.0,
+  47
+ ],
+ "utc_papers": 20,
+ "slips_made_at_the_archive": 5,
+ "wrong_otherwise": {
+  "planets": 37,
+  "kinds": {
+   "whole-day slip": 13,
+   "half-day slip": 2,
+   "far off": 10,
+   "epochs of two planets swapped": 2,
+   "shift added at the wrong date": 5,
+   "light travel time missing": 1,
+   "clock added twice": 1,
+   "not a transit time": 3
+  }
+ },
+ "no_dip_at_listed_time": {
+  "default": [
+   "TOI-4562 b",
+   "HD 109833 b",
+   "HD 109833 c",
+   "HD 15906 c",
+   "XO-3 b",
+   "TOI-1823 b",
+   "TOI-5788 b",
+   "TOI-5788 c",
+   "Kepler-75 b",
+   "Kepler-30 c",
+   "Kepler-298 c",
+   "Kepler-405 c",
+   "K2-239 c",
+   "K2-239 d",
+   "K2-318 b",
+   "EPIC 206032309 b",
+   "EPIC 206024342 b"
+  ],
+  "not_default": [
+   "GJ 3090 b",
+   "GJ 357 b",
+   "TOI-260 b",
+   "TOI-270 b",
+   "WASP-21 b",
+   "TOI-1685 b",
+   "HD 97658 b",
+   "K2-264 b",
+   "K2-264 c"
+  ]
+ },
+ "all_corrected": 848,
+ "corrected_times_given": 845
+}

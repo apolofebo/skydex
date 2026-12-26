@@ -1,0 +1,17 @@
+134813099 n 78 in eclipse 6 depths [0.03 0.03 0.03 0.04 0.06 0.07] extra noise 0.023 orbit 0.53 
+   shift 4.69+-1.19 shuffled sd 0.90 expect third side 3.28, entry -1.28 leave one out 3.65..5.35 timing sign -1 lines: outer 18.7+-1.5 inner 14.3 rms 6.5 n 41
+158631654 n 77 in eclipse 14 depths [0.02 0.03 0.04 0.04 0.05 0.06 0.06 0.07 0.07 0.07 0.07 0.07 0.08 0.11] extra noise 0.010 orbit 0.78 
+   shift 0.10+-0.24 shuffled sd 0.25 expect third side 2.05, entry -0.05 leave one out -0.17..0.17 timing sign 1 lines: outer 14.2+-0.2 inner 93.6 rms 0.8 n 27
+2232963 n 49 in eclipse 4 depths [0.02 0.02 0.02 0.06] extra noise 0.023 orbit 0.52 
+   shift 2.89+-0.66 shuffled sd 2.05 expect third side 2.06, entry -0.06 leave one out 0.57..3.01 timing sign 1 lines: outer -14.9+-3.6 inner 16.7 rms 9.0 n 16
+268944177 n 92 in eclipse 7 depths [0.02 0.03 0.03 0.03 0.04 0.04 0.05] extra noise 0.032 orbit 0.42 
+   shift 4.40+-1.64 shuffled sd 1.39 expect third side 4.55, entry -2.56 leave one out 2.98..7.48 timing sign 1 lines: outer 18.4+-29.8 inner 29.6 rms 92.7 n 39
+326639768 n 88 in eclipse 7 depths [0.02 0.03 0.03 0.03 0.04 0.05 0.07] extra noise 0.036 orbit 0.72 
+   shift 2.66+-0.47 shuffled sd 0.82 expect third side 2.54, entry -0.53 leave one out 2.21..2.79 timing sign 1 lines: outer -2.4+-8.1 inner 32.3 rms 25.9 n 40
+355797947 n 72 in eclipse 0 depths [] extra noise 0.018 orbit 0.72 
+   shift 0.00+-0.00 shuffled sd 0.00 expect third side 2.37, entry -0.37 leave one out 0.00..0.00 timing sign 1 lines: outer 8.0+-1.2 inner 71.0 rms 3.5 n 41
+366972961 n 72 in eclipse 7 depths [0.02 0.02 0.02 0.03 0.03 0.03 0.04] extra noise 0.010 orbit 1.17 
+   shift 0.21+-0.32 shuffled sd 0.34 expect third side 2.03, entry -0.03 leave one out -0.00..0.36 timing sign -1 
+88459227 n 83 in eclipse 16 depths [0.04 0.04 0.05 0.06 0.06 0.07 0.07 0.08 0.09 0.09 0.2  0.22 0.34 0.39
+ 0.51 0.51] extra noise 0.015 orbit 0.18 
+   shift -0.01+-0.26 shuffled sd 0.23 expect third side 1.62, entry 0.38 leave one out -0.36..0.31 timing sign 1 lines: outer 15.4+-3.2 inner 27.0 rms 11.5 n 47

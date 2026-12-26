@@ -14,7 +14,8 @@
     {"service": "NASA ADS + arXiv full text + ATel/GCN web scan", "radius_arcsec": null, "result": "0 hits for ZTF21aaoeqai or target coords; split-coord J1114-2452 papers resolved to unrelated J1114-0816 (16.6 deg north)"},
     {"service": "Gordon+2025 VLASS variables / VAST DR1 / Prior samples / RFC 2026d / AT20G / 4LAC-DR3 / NVSS / eRASS1 / HEASARC", "radius_arcsec": 60, "result": "0 matches across all radio-variability, X-ray, gamma-ray, and PS1 catalogs"},
     {"service": "CASDA TAP (AS110 RACS catalogs)", "radius_arcsec": 2, "result": "RACS-mid non-detection; 2022 single-epoch continuum entries RACS_1125-23_4660 and RACS_1119-25_8004 cataloged statically without prior variability report"},
-    {"service": "ATLAS forced photometry server", "radius_arcsec": 2, "result": "ATLAS forced-photometry server queue congested/pending; deferred to respect external rate limits"},
-    {"service": "Skydex internal corpus", "radius_arcsec": 3600, "result": "0 matches across published Skydex findings"}
+    {"service": "ATLAS forced photometry server", "radius_arcsec": 2, "result": "not obtained here; the flare is recovered from 6 March 2021 in the Skydex follow-up radio-brightening-2026 (19 December 2026)"},
+    {"service": "Skydex internal corpus", "radius_arcsec": 3600, "result": "0 matches across published Skydex findings"},
+    {"service": "Skydex follow-ups to this entry (2026-12-25)", "radius_arcsec": null, "result": "radio-brightening-2026 (Joshua Wolk) and mosfit-model-comparison (James Guillochon): both favour a supernova over a tidal disruption; no redshift or spectrum"}
   ]
 }

@@ -1,0 +1,350 @@
+{
+ "loss_9_feb_2017_percent": {
+  "Gaia BP": [
+   21.37,
+   0.63
+  ],
+  "Gaia G": [
+   13.49,
+   0.33
+  ],
+  "Gaia RP": [
+   7.41,
+   0.26
+  ]
+ },
+ "loss_5_feb_2025_orange_percent": [
+  13.74,
+  0.38
+ ],
+ "loss_30_may_2025_cyan_percent": [
+  20.47,
+  0.4
+ ],
+ "loss_17_jun_2025_ztf_g_percent": [
+  25.93,
+  0.62
+ ],
+ "two_lowest_atlas_nights": [
+  "cyan 2025-05-30: 20.47 %",
+  "cyan 2025-05-31: 19.58 %",
+  "orange 2025-02-05: 13.74 %",
+  "orange 2025-02-01: 11.4 %"
+ ],
+ "atlas_nights_and_images": [
+  962,
+  4328
+ ],
+ "control_star_scatter_percent": {
+  "cyan": 0.53,
+  "orange": 0.46
+ },
+ "green_loss_5_feb_2025_percent": [
+  23.84,
+  0.62
+ ],
+ "normal_times": {
+  "2015-08-07 to 2016-09-12": {
+   "nights": 34,
+   "mean_green_loss_percent": [
+    0.1,
+    0.11
+   ],
+   "scatter_of_single_values_percent": 0.67,
+   "highest_ten_day_mean_percent": 2.53,
+   "ten_day_blocks": 17,
+   "blocks_above_1p5_percent": 1
+  },
+  "2022-01-22 to 2022-07-15": {
+   "nights": 76,
+   "mean_green_loss_percent": [
+    -0.31,
+    0.1
+   ],
+   "scatter_of_single_values_percent": 0.71,
+   "highest_ten_day_mean_percent": 0.95,
+   "ten_day_blocks": 18,
+   "blocks_above_1p5_percent": 0
+  },
+  "2022-10-02 to 2023-10-21": {
+   "nights": 133,
+   "mean_green_loss_percent": [
+    0.16,
+    0.07
+   ],
+   "scatter_of_single_values_percent": 0.86,
+   "highest_ten_day_mean_percent": 1.33,
+   "ten_day_blocks": 30,
+   "blocks_above_1p5_percent": 0
+  }
+ },
+ "fadings_of_8_percent": [
+  {
+   "first": "2017-01-25",
+   "last": "2017-10-07",
+   "nights_8_percent": 44
+  },
+  {
+   "first": "2018-08-06",
+   "last": "2018-09-03",
+   "nights_8_percent": 2
+  },
+  {
+   "first": "2021-08-25",
+   "last": "2021-08-29",
+   "nights_8_percent": 3
+  },
+  {
+   "first": "2024-06-09",
+   "last": "2024-06-25",
+   "nights_8_percent": 6
+  },
+  {
+   "first": "2024-10-11",
+   "last": "2025-02-13",
+   "nights_8_percent": 12
+  },
+  {
+   "first": "2025-03-15",
+   "last": "2025-03-16",
+   "nights_8_percent": 2
+  },
+  {
+   "first": "2025-04-30",
+   "last": "2025-09-07",
+   "nights_8_percent": 69
+  }
+ ],
+ "number_of_fadings": 7,
+ "number_if_a_fading_ends_below": {
+  "2.0 %": 6,
+  "2.5 %": 7,
+  "3.0 %": 7,
+  "3.5 %": 7,
+  "4.0 %": 7,
+  "4.5 %": 7,
+  "5.0 %": 8
+ },
+ "fadings_in_list": [
+  18,
+  9
+ ],
+ "time_low": {
+  "steps": 485,
+  "share_at_least_3_percent_low": 39.59,
+  "share_at_least_5_percent_low": 20.21,
+  "share_at_least_10_percent_low": 5.77,
+  "share_5_percent_if_normal_level_is_off_by_half_a_percent": [
+   17.32,
+   24.95
+  ]
+ },
+ "colour_2017_gaia_BP_to_RP": {
+  "ratio": [
+   3.15,
+   0.11
+  ],
+  "pairs": 9,
+  "power": [
+   3.16,
+   0.09
+  ]
+ },
+ "colour_2025_cyan_to_orange": {
+  "ratio": [
+   1.77,
+   0.15
+  ],
+  "pairs": 13,
+  "power": [
+   2.61,
+   0.4
+  ]
+ },
+ "colour_2025_g_to_r": {
+  "ratio": [
+   2.11,
+   0.1
+  ],
+  "pairs": 35,
+  "power": [
+   2.68,
+   0.16
+  ]
+ },
+ "power_2025_both": [
+  2.67,
+  0.15
+ ],
+ "spectrum_2017": {
+  "power": [
+   3.06,
+   0.06
+  ],
+  "chi2": 23.1,
+  "degrees_of_freedom": 19,
+  "power_from_single_visits": {
+   "mean": [
+    3.05,
+    0.06
+   ],
+   "visits": 10,
+   "chi2": 6.9
+  },
+  "loss_9_feb_2017_percent_measured": {
+   "403.5 nm": [
+    41.11,
+    1.366
+   ],
+   "564.0 nm": [
+    17.26,
+    0.5839
+   ],
+   "898.5 nm": [
+    5.41,
+    0.7107
+   ]
+  },
+  "loss_9_feb_2017_percent_from_fit": {
+   "400 nm": 42.58,
+   "550 nm": 18.9,
+   "900 nm": 4.54
+  }
+ },
+ "infrared_7_march_2017": {
+  "3.4 micron": {
+   "dates": [
+    "2017-03-06",
+    "2017-03-07"
+   ],
+   "exposures": 7,
+   "other_visits": 20,
+   "loss_percent": [
+    -1.25,
+    1.36
+   ]
+  },
+  "4.6 micron": {
+   "dates": [
+    "2017-03-06",
+    "2017-03-07"
+   ],
+   "exposures": 7,
+   "other_visits": 20,
+   "loss_percent": [
+    -3.73,
+    3.21
+   ]
+  }
+ },
+ "neighbours_9_feb_2017_percent": {
+  "BP": {
+   "stars": 79,
+   "median_loss": -0.08,
+   "scatter": 0.65
+  },
+  "G": {
+   "stars": 82,
+   "median_loss": -0.01,
+   "scatter": 0.16
+  },
+  "RP": {
+   "stars": 78,
+   "median_loss": -0.08,
+   "scatter": 0.48
+  }
+ },
+ "pan_starrs": {
+  "first": "2009-06-15",
+  "last": "2014-04-23",
+  "scatter_percent": {
+   "g": 0.65,
+   "r": 0.23,
+   "i": 1.76,
+   "z": 1.41,
+   "y": 0.53
+  },
+  "lowest_value_percent_low": {
+   "g": 1.39,
+   "r": 0.85,
+   "i": 4.48,
+   "z": 1.65,
+   "y": 0.36
+  }
+ },
+ "october_2026_orange": {
+  "nights": {
+   "2026-10-05": [
+    0.77,
+    0.76
+   ],
+   "2026-10-08": [
+    2.09,
+    0.86
+   ],
+   "2026-10-12": [
+    2.43,
+    0.48
+   ],
+   "2026-10-18": [
+    3.35,
+    0.54
+   ],
+   "2026-10-20": [
+    1.58,
+    0.56
+   ]
+  },
+  "mean_percent": [
+   2.22,
+   0.27
+  ]
+ },
+ "repeat_test": {
+  "periods_days": [
+   100,
+   3800
+  ],
+  "periods_tested": 1480,
+  "periods_with_ten_low_steps_to_compare": 1362,
+  "longest_of_these_days": 3507.5,
+  "of_these_without_contradiction": [],
+  "fewer_low_steps_and_no_contradiction": {
+   "3665.0": 2,
+   "3667.5": 2
+  },
+  "near_8p3_years": {
+   "best_period_days": 3045.0,
+   "years": 8.34,
+   "low_steps_compared": 15,
+   "contradictions": 1,
+   "chi2_per_step": 7.0,
+   "fewest_contradictions": 1,
+   "contradicting_dates": [
+    "2017-09-26 against 2026-01-27"
+   ]
+  },
+  "days_from_9_feb_2017_to_5_feb_2025": 2918,
+  "contradictions_at_that_shift": 7,
+  "days_from_9_feb_2017_to_30_may_2025": 3032,
+  "contradictions_at_this_shift": 4,
+  "june_july_2016_when_october_2024_should_repeat": {
+   "2016-06-28 orange": [
+    -1.08,
+    0.41
+   ],
+   "2016-07-06 cyan": [
+    -0.39,
+    0.5
+   ],
+   "2016-07-07 cyan": [
+    0.32,
+    0.88
+   ],
+   "2016-07-08 cyan": [
+    -0.85,
+    0.61
+   ]
+  }
+ }
+}

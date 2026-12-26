@@ -1,0 +1,16 @@
+image,service,url
+c4d_240318_051028,skybot.txt,https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ra=153.69052210134265&-dec=12.67169310348232&-rd=0.06&-ep=2460387.71792117&-loc=W84&-output=all&-mime=text
+c4d_240318_051028,ps1.csv,https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/stack.csv?ra=153.69052210134265&dec=12.67169310348232&radius=0.001
+c4d_240318_051028,horizons.txt,https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27DES%3D2021+DR15%3B%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27W84%27&TLIST=%272460387.71792117%27&QUANTITIES=%271%2C9%2C19%2C20%27&ANG_FORMAT=%27DEG%27&EXTRA_PREC=%27YES%27&CSV_FORMAT=%27YES%27
+c4d_240318_051028,gaia.tsv,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=153.690522+%2B12.671693&-c.rs=10&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag
+c4d_240318_051028,legacy.fits,https://www.legacysurvey.org/viewer/fits-cutout?ra=153.69052210134265&dec=12.67169310348232&pixscale=0.263&size=100&layer=ls-dr10&bands=grz
+c4d_240319_051347,skybot.txt,https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ra=153.6814869673058&-dec=12.674406746289575&-rd=0.06&-ep=2460388.7205727394&-loc=W84&-output=all&-mime=text
+c4d_240319_051347,ps1.csv,https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/stack.csv?ra=153.6814869673058&dec=12.674406746289575&radius=0.001
+c4d_240319_051347,horizons.txt,https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27DES%3D2021+DR15%3B%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27W84%27&TLIST=%272460388.72057274%27&QUANTITIES=%271%2C9%2C19%2C20%27&ANG_FORMAT=%27DEG%27&EXTRA_PREC=%27YES%27&CSV_FORMAT=%27YES%27
+c4d_240319_051347,gaia.tsv,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=153.681487+%2B12.674407&-c.rs=10&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag
+c4d_240319_051347,legacy.fits,https://www.legacysurvey.org/viewer/fits-cutout?ra=153.6814869673058&dec=12.674406746289575&pixscale=0.263&size=100&layer=ls-dr10&bands=grz
+c4d_240401_025044,skybot.txt,https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ra=153.57388245252648&-dec=12.705636776068316&-rd=0.06&-ep=2460401.619090578&-loc=W84&-output=all&-mime=text
+c4d_240401_025044,ps1.csv,https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/stack.csv?ra=153.57388245252648&dec=12.705636776068316&radius=0.001
+c4d_240401_025044,horizons.txt,https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27DES%3D2021+DR15%3B%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27W84%27&TLIST=%272460401.61909058%27&QUANTITIES=%271%2C9%2C19%2C20%27&ANG_FORMAT=%27DEG%27&EXTRA_PREC=%27YES%27&CSV_FORMAT=%27YES%27
+c4d_240401_025044,gaia.tsv,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=153.573882+%2B12.705637&-c.rs=10&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag
+c4d_240401_025044,legacy.fits,https://www.legacysurvey.org/viewer/fits-cutout?ra=153.57388245252648&dec=12.705636776068316&pixscale=0.263&size=100&layer=ls-dr10&bands=grz

@@ -1,0 +1,23 @@
+layout,what,place_0_us_1_star,strength_1_is_NH_2.1e22,chi_square_of_xray_images,degrees_of_freedom
+2022 paper,"one sheet, strength tied to the absorption column",0.88,1.0,4963,1818
+even,spread evenly,0 to 1,0.99,1940,1818
+three sheets,"three sheets, free places and strengths",0.92,0.16,1870,1818
+three sheets,"three sheets, free places and strengths",0.78,0.23,1870,1818
+three sheets,"three sheets, free places and strengths",0.3,0.52,1870,1818
+two sheets,"two sheets, free places and strengths",0.89,0.27,1897,1818
+two sheets,"two sheets, free places and strengths",0.46,0.53,1897,1818
+eight places,free strengths at fixed places,0.1,0.18,1882,1818
+eight places,free strengths at fixed places,0.3,0.18,1882,1818
+eight places,free strengths at fixed places,0.5,0.11,1882,1818
+eight places,free strengths at fixed places,0.65,0.1,1882,1818
+eight places,free strengths at fixed places,0.77,0.11,1882,1818
+eight places,free strengths at fixed places,0.87,0.14,1882,1818
+eight places,free strengths at fixed places,0.94,0.09,1882,1818
+eight places,free strengths at fixed places,0.98,0.0,1882,1818
+four steps,star reddening plus a sheet close to the star; used for the four mass steps,0.2,0.0676,1884,1818
+four steps,star reddening plus a sheet close to the star; used for the four mass steps,0.45,0.052,1884,1818
+four steps,star reddening plus a sheet close to the star; used for the four mass steps,0.52,0.13,1884,1818
+four steps,star reddening plus a sheet close to the star; used for the four mass steps,0.58,0.1872,1884,1818
+four steps,star reddening plus a sheet close to the star; used for the four mass steps,0.65,0.0468,1884,1818
+four steps,star reddening plus a sheet close to the star; used for the four mass steps,0.8,0.0364,1884,1818
+four steps,star reddening plus a sheet close to the star; used for the four mass steps,0.906,0.22,1884,1818

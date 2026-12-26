@@ -1,0 +1,38 @@
+909 plates, 572 reference stars, 57 comparison stars like HD 7977
+
+HD 7977 on the plates, measured minus the Gaia DR3 straight line (68% errors)
+  east  +253 +- 47 mas at mean epoch 1925.8; motion from then to 2016 -2.66 +- 0.52 mas/yr (Gaia itself +0.14)
+  north  +13 +- 56 mas at mean epoch 1925.5; motion from then to 2016 -0.13 +- 0.62 mas/yr (Gaia itself +0.01)
+
+splits              year         east          north   plates  as far off (east, north)
+all plates        1925.6   +253 +-  47    +13 +-  56    612     0, 45 of 57
+telescope i       1918.1   +298 +- 118     +6 +- 127    367     0, 53 of 53
+telescope ir      1941.1   +100 +- 146   -177 +- 133     76    26,  6 of 57
+telescope mc      1927.3   +257 +-  83    -33 +-  75     81     0, 41 of 57
+telescope md      1925.1   +285 +- 109    +34 +-  88     72     1, 35 of 54
+telescope other   1922.2   +265 +- 111   +107 +-  94     16     0, 12 of 52
+1890.7 to 1902.1  1894.9   +300 +-  96    +28 +- 148    121     1, 47 of 56
+1902.1 to 1929.6  1921.9   +253 +-  68    -29 +-  68    121     0, 39 of 56
+1929.6 to 1930.8  1930.3   +207 +- 190    +72 +- 166    117     9, 29 of 49
+1930.8 to 1935.6  1933.5   +214 +- 131     -6 +- 142    109     2, 44 of 48
+1935.6 to 1951.9  1940.3   +175 +-  80    +58 +-  84    122     1, 27 of 57
+
+fake shifts put into the raw pixels of 16 comparison stars (mas; each time east, north)
+      given    change found   total found
+  +150     +0   +158     +8    +66     +9
+  -240    +99   -235   +100   -222   +116
+  +106   -106   +105   -104   +100   -130
+   -99   +240    -94   +234   -148   +222
+    -0   -150     +1   -140    +18   -120
+   +99   +240    +98   +237    +55   +292
+  -106   -106   -114    -91   -138   -167
+  +240    +99   +245    +99   +274   +104
+  -150     +0   -155    +10   -100     -5
+  +240    -99   +246   -103   +269    -88
+  -106   +106   -104   +108   -150    +37
+   +99   -240   +101   -240    +53   -236
+    -0   +150     +1   +148    -45   +180
+   -99   -240   -100   -240    -25   -452
+  +106   +106   +107   +116   +121     -6
+  -240    -99   -224   -102   -244    -36
+share of the shifts that is found: 0.994

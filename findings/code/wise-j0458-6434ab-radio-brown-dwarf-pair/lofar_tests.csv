@@ -1,0 +1,17 @@
+quantity,value
+V_stack_beam_mJy,-0.3683
+V_stack_beam_error,0.0608
+V_stack_pixel_mJy,-0.3343
+V_stack_pixel_error,0.0674
+pixels_elsewhere,70604
+lowest_elsewhere_sigma,-4.0857
+highest_elsewhere_sigma,3.9961
+V_peak_minus_dwarf_east_arcsec,-1.5
+V_peak_minus_dwarf_north_arcsec,0.0
+I_stack_pixel_mJy,0.6253
+I_stack_pixel_error,0.0829
+I_stack_beam_mJy,0.6659
+I_stack_beam_error,0.0916
+leakage_sources,10
+leakage_median_absV_over_I,0.0043
+leakage_90_percent_below,0.0068

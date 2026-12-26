@@ -2,6 +2,18 @@
  "target": "269.36542495 -30.46432785 (ICRS)",
  "records": [
   {
+   "service": "VizieR, RACS source catalogues",
+   "utc": "2026-12-25",
+   "query": "J/other/PASA/42.38 (RACS-high), J/other/PASA/43.89 (RACS-low3), 41.3 (RACS-mid), 38.58 (RACS-low DR1), J/ApJS/255/30 (VLASS epoch 1), 30 arcsec",
+   "result": "RACS-high RACS_1800-32_2082, 1655.5 MHz, 1.36 +- 0.24 mJy/beam, 0.8 arcsec; RACS-low3 RACS_1800-32_5432, 943.5 MHz, 1.46 +- 0.21 mJy/beam, 2.4 arcsec. Not in RACS-mid, RACS-low DR1 or VLASS epoch 1. No catalogue reports the rise"
+  },
+  {
+   "service": "Gaia DR4 and DECaPS2 (Astro Data Lab, decaps_dr2.object)",
+   "utc": "2026-12-25",
+   "query": "stars within 1.5 arcsec of the corrected radio position",
+   "result": "Gaia DR4 4056199382577584000 (G 20.78) at 0.84 arcsec, in DECaPS2 at 0.72 arcsec (i 20.0); DECaPS2 5116652126678124197 (i 21.4, z 20.5, blended, 8 detections) at 0.42 arcsec, 2.0 sigma"
+  },
+  {
    "service": "Skydex findings (local clone of main at commit f8aa46edbe1d23d7bea559e4b29c0680bd36042f plus local unpublished drafts)",
    "utc": "2026-12-17 10:30",
    "query": "all 15,842 text files under findings/ (including code directories) for J175727, J1757-30, J1757.4-30, 17:57:27, 17 57 27, 17h57m27, 302751.6, J175727.70, G359.99, J175731.3, Gaia DR3 4056199382432656384 and VIRAC2 13677561009931, and every consecutive decimal RA/Dec pair within 60 arcsec",

@@ -1,7 +1,7 @@
 {
   "id": "galex-j233155-471754-wd-binary",
   "decision": "CATALOGUE-BATCH",
-  "novelty_status": "KEEP-NEW-MEASUREMENT (first published period; TESS variability & spectroscopy already in Kosakowski+2023 Appendix Table A2)",
+  "novelty_status": "Confirmation (period listed in Gaia DR4 vari_classifier_feature and on Skydex since 18 December 2026; TESS variability & spectroscopy already in Kosakowski+2023 Appendix Table A2)",
   "date": "2026-12-18",
   "identifiers": [
     "GALEX J233155.4-471754",
@@ -23,7 +23,17 @@
       "detail": "Appendix Table A2 (table:fig1_table, NOT Table 1): Flag=a (TESS high-cadence periodic variability), pure-H Teff=24,410±2,320 K, log g=7.40±0.33, G=16.89, BP-RP=0.00±0.01, plx=3.20±0.06 mas, spectrum at Zenodo doi:10.5281/zenodo.7849976; NOT in orbit_table (no period published)."
     },
     {
-      "source": "Gaia DR4 TAP (vari_*/NSS)",
+      "source": "Gaia DR4 TAP (vari_classifier_feature)",
+      "result": "HIT",
+      "detail": "ls_frequency=3.946305 per day (0.2534016 d), log10 FAP=-64.9; unvetted input of the automatic classifier, without comment."
+    },
+    {
+      "source": "Skydex white-dwarf-periodic-candidates-gaia-dr4-ztf-tess",
+      "result": "HIT",
+      "detail": "0.253402 d from Gaia DR4 and TESS, 18 December 2026, listed before this entry."
+    },
+    {
+      "source": "Gaia DR4 TAP (other vari_* tables and NSS)",
       "result": "NO_PERIOD",
       "detail": "VARIABLE, best_class=ECL (prob=0.8560, prob_ell=0.0105, prob_wd=0.0024, score=0.99994); absent from vari_short_timescale, vari_eclipsing_binary, vari_compact_companion, and nss_two_body_orbit."
     },

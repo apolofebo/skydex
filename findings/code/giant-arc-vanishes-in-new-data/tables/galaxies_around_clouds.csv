@@ -1,0 +1,15 @@
+around,positions,radius_mpc,galaxy_excess,error
+clouds,6607,10,2.0266,0.0632
+clouds,6607,20,0.7397,0.0255
+clouds,6607,31,0.3604,0.0155
+clouds,6607,45,0.1893,0.0121
+clouds,6607,60,0.1054,0.0098
+clouds,6607,80,0.0565,0.0079
+clouds,6607,100,0.0314,0.0066
+control: redshifts shuffled among the clouds,6602,10,0.1659,0.0363
+control: redshifts shuffled among the clouds,6602,20,0.093,0.0186
+control: redshifts shuffled among the clouds,6602,31,0.0676,0.0121
+control: redshifts shuffled among the clouds,6602,45,0.048,0.01
+control: redshifts shuffled among the clouds,6602,60,0.0313,0.0086
+control: redshifts shuffled among the clouds,6602,80,0.0212,0.0074
+control: redshifts shuffled among the clouds,6602,100,0.0171,0.0067

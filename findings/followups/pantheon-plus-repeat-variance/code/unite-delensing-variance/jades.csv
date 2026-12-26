@@ -1,0 +1,4 @@
+band,url,pixel_sha256
+444,https://archive.stsci.edu/hlsps/jades/dr2/goods-s/images/hlsp_jades_jwst_nircam_goods-s-deep_f444w_v2.0_drz.fits,7ac8b1ff95e8059c2ca216ca1a44071e73bb4abf204093ea495769112aef4800
+200,https://archive.stsci.edu/hlsps/jades/dr2/goods-s/images/hlsp_jades_jwst_nircam_goods-s-deep_f200w_v2.0_drz.fits,d1570e300f05172860f65292eb88d525c062f18511bce5ddfd04051eccf7452f
+115,https://archive.stsci.edu/hlsps/jades/dr2/goods-s/images/hlsp_jades_jwst_nircam_goods-s-deep_f115w_v2.0_drz.fits,e7de7a448dcef7faf6865be7a941c3dc45d52f42f146f92be9fde0818db7b496

@@ -1,0 +1,17 @@
+eclipse delay: size 274.2 s, angle 57 deg (Gaia light orbit 63 or 243)
+inner only chi2(2 km/s added) 386.7 x [-26.41  87.35  14.  ] +- [0.46 0.57] rms 9.01
+outer chi2(2 km/s added) 6.1 x [-26.54  93.7   14.59] +- [0.46 0.65 0.75] rms 1.10
+residuals [-0.1, 0.4, -0.7, 0.7, 1.7, -0.6, -0.8, 1.1, -1.4, -0.7, -0.4, -0.3, 0.8, -0.1, 2.3, -0.7, -2.4, -0.7, -0.8, 0.0, 0.4, 1.0, 2.2, 1.0, 0.6, -1.7, -0.4]
+expected outer speed from delay: 14.38 km/s
+moved phases of the outer motion, chi2: [np.float64(6.0), np.float64(106.0), np.float64(280.0), np.float64(387.0), np.float64(214.0), np.float64(30.0), np.float64(98.0), np.float64(252.0), np.float64(386.0), np.float64(219.0)]
+mass function pair 0.1523
+pair orbit a sin i 0.5495 au
+M1 1.40 M2 0.95 pair 2.35 third 1.20
+M1 1.50 M2 0.99 pair 2.49 third 1.24
+M1 1.60 M2 1.02 pair 2.62 third 1.28
+M1 1.70 M2 1.06 pair 2.76 third 1.31
+M1 1.80 M2 1.09 pair 2.89 third 1.35
+third star against total pair mass: [(2.4, np.float64(1.21)), (2.6, np.float64(1.27)), (2.8, np.float64(1.33)), (3.0, np.float64(1.38)), (3.1, np.float64(1.41)), (3.2, np.float64(1.43))]
+with the delay of the tilted model (270.5 s): M1 1.4 M2 0.96 third 1.18
+with the delay of the tilted model (270.5 s): M1 1.6 M2 1.03 third 1.26
+with the delay of the tilted model (270.5 s): M1 1.8 M2 1.10 third 1.33

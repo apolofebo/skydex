@@ -1,0 +1,6 @@
+101816646 n 12055 423-4363 sig 0.020 Gaia size 6.7; ASAS-SN size 5.8 +- 0.2 min; drop 767.3; P 1.3260204 (TESS 1.3260181) | moved phases as good: 1/24 best 771.7
+265237996 n 4105 -757-4398 sig 0.016 Gaia size 10.2; ASAS-SN size -9.4 +- 0.9 min; drop 102.0; P 0.6624351 (TESS 0.6624336) | moved phases as good: 2/24 best 109.0
+273241608 n 3136 -263-4322 sig 0.017 Gaia size 5.2; ASAS-SN size 4.6 +- 0.4 min; drop 152.7; P 0.7019033 (TESS 0.7019053) | moved phases as good: 0/24 best 152.5
+101816646 n 12067 chi2 drops from steady: Gaia curve 747, bend 672, both 1621 | size 6.4+-0.2 (Gaia 6.7) bend 3.83+-0.13 min/(1000 d)^2 | with bend: moved phases as good 1/19 (best 952 vs 950)
+265237996 n 4105 chi2 drops from steady: Gaia curve 98, bend 0, both 101 | size -9.4+-0.9 (Gaia -10.2) bend -0.65+-0.40 min/(1000 d)^2 | with bend: moved phases as good 2/19 (best 107 vs 100)
+273241608 n 3138 chi2 drops from steady: Gaia curve 143, bend 116, both 349 | size 5.7+-0.4 (Gaia 5.2) bend -2.22+-0.15 min/(1000 d)^2 | with bend: moved phases as good 0/19 (best 221 vs 233)

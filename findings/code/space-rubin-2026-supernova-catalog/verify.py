@@ -69,13 +69,19 @@ def main():
         check("rows per group", Counter(r["group"] for r in rows) == GROUPS),
         check("labels", Counter(r["label"] for r in rows) == LABELS),
         check("no two rows within 5 arcsec", closest[0] > 5, f"closest pair {closest[0]:.0f} arcsec"),
-        check("no TNS entry within 10 arcsec", tns[0] > 10, f"nearest {tns[0]:.1f} arcsec ({tns[1]})"),
+        check("no earlier TNS entry within 10 arcsec", tns[0] > 10, f"nearest {tns[0]:.1f} arcsec ({tns[1]})"),
         check("names agree with positions", len(named) == 60 and max(named)[0] < 2, f"{len(named)} names, worst {max(named)[0]:.2f} arcsec"),
         check("UTC agrees with MJD", max(times) < 2e-5),
         check("JWST: 5 without and 3 with programme overlap", flags == {False: 5, True: 3}),
         check("photometric redshifts not listed as spectroscopic", all(not by_name[n]["host_z_spec"] for n in PHOTO_Z_ONLY)),
         check("Euclid single-visit set: at least 2 detections each", all(int(r["n_det"]) >= 2 for r in wide), f"{three} have 3 or more"),
         check("comparison limit given for every row except JWST", all(bool(r["comparison_limit_ab"]) != r["group"].startswith("JWST") for r in rows)),
+    ]
+    named_tns = [r for r in rows if r["tns_name"]]
+    results += [
+        check("15 rows have unique AT names", len(named_tns) == len({r["tns_name"] for r in named_tns}) == 15),
+        check("AT names: 2 Roman and 13 Euclid deep-field", Counter(r["group"] for r in named_tns) == {"Roman commissioning 2026": 2, "Euclid DR1 Deep": 13}),
+        check("AT names carry the discovery year", all(r["tns_name"][3:7] == r["discovery_utc"][:4] for r in named_tns)),
     ]
     print(f"{sum(results)}/{len(results)} checks passed")
     return 0 if all(results) else 1

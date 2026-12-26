@@ -1,0 +1,122 @@
+{
+ "object": "Nine carbon giants; positions and names in stars.csv",
+ "date": "2026-12-23",
+ "question": "Has anyone called these stars R CrB or DY Per stars, or reported their fades?",
+ "answer": "Gaia DR4's automatic sorter tags all nine R CrB, Gaia DR3's one of them (J0823). We found no earlier report that a second telescope saw the fades.",
+ "searches": [
+  {
+   "service": "Gaia DR4, vari_classifier_result",
+   "query": "class RCB, by source number",
+   "result": "all nine; best class probability 0.51 (J0054), 0.57 (J1816), 0.94 to 1.00 (the others)"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "I/358/vclassre (Gaia DR3 classes), 5 arcsec",
+   "result": "J0823: RCB, score 0.58; J0112, J0553, J1741, CGCS 4435, J0054, J1816: LPV; the other two not listed. Controls W Men and DY Per: RCB"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "B/vsx (VizieR copy), 5 arcsec",
+   "result": "types SR|M, L, SR, SR, M, SR|M, SR|YSO, VAR, M in the order of stars.csv. Controls: R CrB and W Men RCB, DY Per DYPer"
+  },
+  {
+   "service": "VizieR table, read whole",
+   "query": "J/A+A/635/A14 (Tisserand et al. 2020, 2,356 candidates), by position",
+   "result": "none; nearest entry 1,184 arcsec from any of the nine. Source list of the spectra of Karambelkar et al. 2021 (arXiv:2012.11629) and 2024 (arXiv:2407.08653)"
+  },
+  {
+   "service": "VizieR table, read whole",
+   "query": "J/A+A/667/A83 (Tisserand et al. 2022), by position",
+   "result": "none"
+  },
+  {
+   "service": "Zenodo 24200207",
+   "query": "HdC catalogue 1.0.0, November 2026: 235 stars, 199 of them R CrB; includes those of Karambelkar et al. 2021 and 2024; no DY Per stars; by position",
+   "result": "none; nearest 1,735 arcsec"
+  },
+  {
+   "service": "arXiv sources",
+   "query": "positions and names printed in arXiv:0905.3224, astro-ph/0102262, 1406.6676, 1612.05546, 1802.06846, 1809.01743, 1809.04075, 2012.11629, 2407.08653, 2610.37404 and others",
+   "result": "none. Control W Men found"
+  },
+  {
+   "service": "Zenodo 25565850",
+   "query": "audit of 153 Gaia DR3 RCB tags",
+   "result": "J0823 only: ZTF r range 2.2 mag, NEOWISE W1 range 0.65 mag, period 203.8 d in ZTF; put aside as young star because of the VSX type SR|YSO"
+  },
+  {
+   "service": "Zenodo 25082061",
+   "query": "files of a list of deep fades in Gaia DR4 and ZTF, by number and name",
+   "result": "none"
+  },
+  {
+   "service": "OGLE-III remarks, Large and Small Cloud",
+   "query": "J0553 = LMC-LPV-87824, J0112 = SMC-LPV-18182",
+   "result": "remark LSP (long secondary period) for both; DY Per remarks: 608 stars in the Large, 2 in the Small Cloud, none of ours"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/ApJS/249/18 (ZTF periodic variables), tables 2 and 3",
+   "result": "CGCS 4435: Mira, 580 d, 2.05 mag in r; J0633: Mira, 260.5 d; J0823: suspected, no useful period"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "II/366 (ASAS-SN variable stars)",
+   "result": "C* 2479: M:, range 2.38 mag; J1816: L, 1.31; J0633: L, 1.00; J1741: SR, 216 d, 0.31"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/156/241 (ATLAS variable stars)",
+   "result": "J0823: MIRA"
+  },
+  {
+   "service": "SIMBAD, South African mirror",
+   "query": "by position; control R CrB = RC*",
+   "result": "none called R CrB or DY Per. J0553, J0054, C* 2479: carbon stars; CGCS 4435, J0823, J0633: Mira variables; J1816, J0112, J1741: long-period variables or candidates. arXiv:2112.03306 (odd stars in the ZTF catalogue) is linked to CGCS 4435 and J0633; its text names no R CrB stars"
+  },
+  {
+   "service": "Gaia science alerts linked to DR4, 10,856 rows",
+   "query": "by source number",
+   "result": "none"
+  },
+  {
+   "service": "Rochester lists of transients, 2000 to 2024 (162,823 rows), 2025 and 2026 (46,585)",
+   "query": "30 arcsec",
+   "result": "none. Controls SN 2011fe, SN 2023ixf and AT 2019ejn found"
+  },
+  {
+   "service": "NASA ADS full text",
+   "query": "all catalogue names of the nine; positions of J0112 and J1741; topic R CrB or DY Per with Gaia, new, candidates or Magellanic, 2023 to 2027",
+   "result": "J0823 (as ATO J125.7932-01.8905) in 2023Ap.....66..470G, list of confirmed late-type stars of the First Byurakan Survey; 0 for the others. Topic: 46, none on these stars among the 25 newest. J174121 in astro-ph/0609230 is another star, at declination -28"
+  },
+  {
+   "service": "Zenodo",
+   "query": "all Gaia numbers and names",
+   "result": "0"
+  },
+  {
+   "service": "Web search",
+   "query": "all names; new R CrB or DY Per candidates from Gaia DR4",
+   "result": "nothing on these stars"
+  },
+  {
+   "service": "Skydex",
+   "query": "all nine positions, 4,218,439 positions in 14,975 text files",
+   "result": "none. Control TYC 7662-1647-1 found"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "V/162 (LAMOST DR11), J/ApJS/234/31 (carbon stars in LAMOST), 3 arcsec, for the three stars LAMOST can reach",
+   "result": "J0823: spectra, type C-N; J0633: spectra, type C-J(N); CGCS 4435: none"
+  },
+  {
+   "service": "ESO catalogue facility, VMC DR7",
+   "query": "night by night Ks and J of J0112, J0553, J0054",
+   "result": "J0112 steady 2010 to 2012 and in mid-2017; J0553 0.6 mag down in December 2020; J0054 steady but for its pulsation, no point during its fade. VMC's list of variable sources contains J0112 and J0553"
+  }
+ ],
+ "not_reached": [
+  "live VSX site",
+  "unpublished lists of other groups"
+ ]
+}

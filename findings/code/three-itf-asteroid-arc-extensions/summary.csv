@@ -1,0 +1,4 @@
+object,reference_rows,added_rows,reference_days,combined_days,combined_julian_years,axis_rms_as,added_axis_rms_as,max_radial_as,max_left_out_as,reference_first,reference_last,added_first,added_last,added_dates,status_2026_12_24
+2001 RX17,62,4,118.958690,4880.336070,13.361632,0.643710,0.205499,3.409822,0.550733,2001-09-11,2002-01-08,2015-01-20,2015-01-21,2,unassigned
+2021 JH9,36,6,39.613250,1894.632580,5.187221,0.219108,0.202708,0.845620,0.462733,2021-05-03,2021-06-11,2016-04-04,2016-04-08,2,published match
+2025 OF743,17,18,40.135399,5263.982593,14.411999,0.122040,0.146397,0.412669,0.601066,2025-07-18,2025-08-27,2011-03-30,2023-01-20,5,unassigned

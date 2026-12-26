@@ -1,0 +1,12 @@
+object,telescope,survey_epoch,date,frequency_MHz,flux_mJy,error_mJy,kind,source
+SN 2004et,VLASS,1.2 single epoch,2019-04-28,3000,1.10,0.13,detection,vlass_photometry.py
+SN 2004et,VLASS,2.2 single epoch,2021-10-05,3000,1.56,0.15,detection,vlass_photometry.py
+SN 2004et,VLASS,3.2 single epoch,2024-07-09,3000,2.80,0.14,detection,vlass_photometry.py
+SN 2004et,LOFAR,LoTSS (images of 2019-08 to 2023-02),2021-05-15,144,0.04,0.23,limit,value at the supernova and noise of the map; date is the middle of the range
+PTF10xfl,VLASS,1.1 quick look,2017-10-05,3000,1.19,0.12,detection,vlass_photometry.py
+PTF10xfl,ASKAP,RACS-low DR1,2019-10-31,888,1.403,0.237,detection,VizieR J/other/PASA/38.58 (peak flux; 2.2 arcsec from the supernova)
+PTF10xfl,VLASS,2.1 single epoch,2020-08-01,3000,1.11,0.16,detection,vlass_photometry.py
+PTF10xfl,ASKAP,RACS-mid DR1,2021-01-02,1367,1.240,0.170,detection,VizieR J/other/PASA/41.3 (peak flux; 2.4 arcsec from the supernova)
+PTF10xfl,VLASS,3.1 quick look,2023-02-03,3000,0.55,0.14,detection,vlass_photometry.py
+PTF10xfl,ASKAP,RACS-low3,2024-01-01,943.5,0.948,0.204,detection,VizieR J/other/PASA/43.89 (peak flux; 1.8 arcsec from the supernova)
+PTF10xfl,VLASS,4.1 quick look,2025-10-15,3000,0.29,0.17,limit,vlass_photometry.py

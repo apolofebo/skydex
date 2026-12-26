@@ -1,0 +1,36 @@
+
+## 219406758 true: velocities 38 timing 116
+   moved 0.1: velocities 38 timing 118 total 156
+   moved 0.2: velocities 39 timing 119 total 158
+   moved 0.3: velocities 39 timing 120 total 159
+   moved 0.4: velocities 39 timing 120 total 159
+   moved 0.5: velocities 39 timing 118 total 158
+   moved 0.6: velocities 39 timing 116 total 155
+   moved 0.7: velocities 39 timing 114 total 153
+   moved 0.8: velocities 38 timing 114 total 152
+   moved 0.9: velocities 38 timing 115 total 152
+   true total 154, best moved 152
+   delay x -1.0: velocities 39 timing 120
+   delay x 0.0: velocities 37 timing 221
+   delay x 0.5: velocities 38 timing 114
+   delay x 2.0: velocities 38 timing 118
+   without the pair swing: velocities 443 timing 102
+
+## 192089589 true: velocities 41 timing 83
+   moved 0.1: velocities 58 timing 95 total 153
+   moved 0.2: velocities 132 timing 117 total 249
+   moved 0.3: velocities 191 timing 101 total 292
+   moved 0.4: velocities 192 timing 106 total 298
+   moved 0.5: velocities 196 timing 125 total 322
+   moved 0.6: velocities 116 timing 153 total 269
+   moved 0.7: velocities 87 timing 127 total 215
+   moved 0.8: velocities 68 timing 109 total 177
+   moved 0.9: velocities 45 timing 92 total 137
+   true total 125, best moved 137
+   delay x -1.0: velocities 181 timing 168
+   delay x 0.0: velocities 39 timing 490
+   delay x 0.5: velocities 49 timing 109
+   delay x 2.0: velocities 58 timing 73
+   without the pair swing: velocities 430 timing 103
+entry curve ASAS-SN gain 44.3 size 1.40+-0.21 half range 14.6
+published model ASAS-SN gain 46.7 size 1.13+-0.17 half range 18.4

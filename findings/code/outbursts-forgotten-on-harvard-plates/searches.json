@@ -1,0 +1,53 @@
+{
+ "objects": "ZTF24aaadpke = DESI J2112+0230, UY Vol = EXO 0748-676, PDS 35 = WRAY 15-488",
+ "date": "2026-12-25",
+ "question": "Has anyone reported the nova of 1901, the activity of UY Vol before 1984, or the date of the rise of PDS 35?",
+ "nasa_ads": {
+  "date": "2026-12-25",
+  "control": "found",
+  "results": {
+   "ZTF24aaadpke, five names": "0 papers",
+   "DASCH with nova": "19 abstracts, none on this star",
+   "UY Vol with plates": "seven full-text hits, none on old outbursts of this star; the closest: 2026MNRAS.553g2056K (arXiv:2610.00495) and 2025ApJ...988...35S (arXiv:2507.13515) read, 2012MNRAS.420...75R (arXiv:1110.3963) read: it cites 1985PASP...97.1092W for a limit of magnitude 23 on a plate of the SRC J sky survey"
+  }
+ },
+ "simbad": {
+  "route": "simbad.harvard.edu TAP",
+  "control": "WZ Sge found",
+  "results": {
+   "ZTF24aaadpke": "no object within 20 arcseconds",
+   "UY Vol": "low-mass X-ray binary, 671 papers",
+   "PDS 35": "WRAY 15-488, T Tauri star, 22 papers; the two on the outburst are 2019MNRAS.486.4590C and 2026ApJ..1005...72C"
+  }
+ },
+ "vizier": {
+  "route": "vizier.cfa.harvard.edu",
+  "control": "WZ Sge found",
+  "results": {
+   "VSX": "ZTF24aaadpke type NL:, 16.74 to 17.33; UY Vol; PDS 35 = NSV 18321 type TTS",
+   "GCVS": "UY Vol",
+   "NSV": "PDS 35 = NSV 18321",
+   "J/ApJS/282/26": "J2112+0230, type MCV, distance 3993 +- 968 pc",
+   "I/259 (Tycho-2)": "PDS 35 = TYC 8611-1847-1, BT 10.404, VT 9.865"
+  }
+ },
+ "papers_read": {
+  "arXiv:1904.04068": "PDS 35 = their V51: 2.5 mag brighter between a sky survey picture of 1980 and one of 1984",
+  "arXiv:2604.19975": "PDS 35 (WRAY 15-488) in the sample as an FU Orionis star; no date of the start",
+  "arXiv:2610.00495": "UY Vol: outbursts from 1985 to 2008 and 2024/25; no plates",
+  "1985PASP...97.1092W": "UY Vol: not seen on a glass copy of the SRC J sky survey plate, limit 23; no Harvard plates",
+  "arXiv:2607.22836": "1000 cataclysmic variables from DESI; ZTF24aaadpke is not named in the text",
+  "arXiv:1211.1051": "DASCH overview; none of the three stars",
+  "arXiv:2507.13515": "period changes of 25 X-ray binaries, with Harvard plates: old eruptions of XTE J1118+480 (1927, 1928, 1934, 1971; found by the DASCH team) and A0620-00 (1917); UY Vol active from about 1982"
+ },
+ "iau_circulars": "4039, 4044, 4051, 4055, 4083 (EXO 0748-676): no older outburst mentioned",
+ "transient_name_server": "stored yearly lists (2000 to 2026) by position, 30 arcseconds: none of the three; controls SN 2011fe, SN 2023ixf and AT 2024oth found",
+ "github": "ShrishPremkrishna/harvard-plate-eruptions (22 December 2026), lists and text: none of the three",
+ "arxiv": "abstract and author search by all names, 25 December 2026: nothing on these outbursts",
+ "skydex": "copy of 25 December 2026, 22:00 UT, by position and by name: none of the three; controls TYC 7662-1647-1 and QZ Vul found. harvard-plates-four-bh-outbursts (merged 25 December 2026, 20:25 UT) has QZ Vul, MAXI J0637-430, GU Mus and MM Vel",
+ "not_checked": [
+  "2025AAS...24522503S, a meeting abstract on Harvard plates, known to us by reference only",
+  "full text of the DESI catalogue paper J/ApJS/282/26"
+ ],
+ "other_plate_work": "2026RNAAS..10..343S (10.3847/2515-5172/aec2de): outbursts of V840 Cen, another star"
+}

@@ -1,0 +1,44 @@
+{
+ "6749397344519292672": {
+  "period_d": 0.13981601973461139,
+  "t0_bmjd_utc": 60126.1748681,
+  "white_dwarf_mass_msun": 0.549,
+  "white_dwarf_radius_rsun": 0.01406,
+  "companion_radius_rsun": 0.0924,
+  "companion_radius_95": [
+   0.0766,
+   0.1182
+  ],
+  "separation_rsun": 0.9586,
+  "cos_inclination": 0.0563,
+  "heating": 0.0035
+ },
+ "6708812072537951232": {
+  "period_d": 0.12110869496445768,
+  "t0_bmjd_utc": 60097.22523521,
+  "white_dwarf_mass_msun": 0.561,
+  "white_dwarf_radius_rsun": 0.01543,
+  "companion_radius_rsun": 0.0995,
+  "companion_radius_95": [
+   0.0863,
+   0.1235
+  ],
+  "separation_rsun": 0.8775,
+  "cos_inclination": 0.0495,
+  "heating": 0.0377
+ },
+ "5621623354466444800": {
+  "period_d": 0.07545439761851644,
+  "t0_bmjd_utc": 60700.02469458,
+  "white_dwarf_mass_msun": 0.412,
+  "white_dwarf_radius_rsun": 0.0195,
+  "companion_radius_rsun": 0.0791,
+  "companion_radius_95": [
+   0.0738,
+   0.0887
+  ],
+  "separation_rsun": 0.5838,
+  "cos_inclination": 0.0244,
+  "heating": 0.0314
+ }
+}

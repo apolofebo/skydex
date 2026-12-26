@@ -1,0 +1,88 @@
+# version=2022
+# observatory
+! mpcCode 695
+# submitter
+! name PLACEHOLDER-NAME
+! institution PLACEHOLDER-INSTITUTION
+# observers
+! name A. Rest
+! name D. Welch
+# measurers
+! name PLACEHOLDER-NAME
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Candidate body beyond Neptune in public archival images.
+! line NOT SENT to the Minor Planet Center (single place of its night).
+! line The file's header holds the time of the next exposure; obsTime is corrected by -172.4 s (+-6 s).
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|notes|remarks
+zls0003|CCD|695|2010-11-08T10:10:31.6Z|86.048690|+4.103983|0.050|0.055|Gaia3|22.6|0.1|VR|I|single 140 s exposure, S/N 17.6, tu447349
+# observatory
+! mpcCode T14
+# submitter
+! name PLACEHOLDER-NAME
+! institution PLACEHOLDER-INSTITUTION
+# observers
+! name P. Forshay
+# measurers
+! name PLACEHOLDER-NAME
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Candidate body beyond Neptune in public archival images.
+! line Both lines SENT on 2026-12-24.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|notes|remarks
+zls0003|CCD|T14|2011-04-03T06:44:22.6Z|84.098621|+4.904330|0.095|0.083|Gaia3|22.6|0.2|Sr||single 150 s exposure, S/N 8.0, 1294721p
+zls0003|CCD|T14|2011-04-03T07:00:30.5Z|84.098769|+4.904491|0.064|0.049|Gaia3|22.6|0.1|Sr||single 150 s exposure, S/N 11.2, 1294725p
+# observatory
+! mpcCode W84
+# submitter
+! name PLACEHOLDER-NAME
+! institution PLACEHOLDER-INSTITUTION
+# observers
+! name C. Smith
+! name A. Diaz
+! name D. James
+! name C. T. Tan
+! name K. Vivas
+# measurers
+! name PLACEHOLDER-NAME
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Candidate body beyond Neptune in public archival images.
+! line The lines of 2015-02-06 and 2023-12-24 were SENT on 2026-12-24.
+! line The line of 2019-12-23 was NOT SENT (single place of its night).
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|notes|remarks
+zls0003|CCD|W84|2015-02-06T01:03:27.5Z|90.839367|+7.558685|0.072|0.071|Gaia3|22.5|0.2|Sr||single 150 s exposure, S/N 7.3, c4d_150206_010532_r
+zls0003|CCD|W84|2015-02-06T01:06:25.0Z|90.839345|+7.558717|0.060|0.055|Gaia3|22.1|0.2|Sr||single 150 s exposure, S/N 8.1, c4d_150206_010830_r
+zls0003|CCD|W84|2019-12-23T05:56:31.8Z|100.551878|+11.287767|0.019|0.026|Gaia3|22.5|0.1|VR||single 150 s exposure, S/N 29.7, c4d_191223_055516_VR
+zls0003|CCD|W84|2023-12-24T04:00:16.9Z|107.739049|+14.312936|0.075|0.074|Gaia3|22.1|0.2|Si||single 90 s exposure, S/N 7.4, c4d_231224_035931_i
+zls0003|CCD|W84|2023-12-24T04:02:20.1Z|107.739036|+14.312855|0.099|0.090|Gaia3|22.4|0.2|Si|E|single 90 s exposure, S/N 6.1, c4d_231224_040135_i
+zls0003|CCD|W84|2023-12-24T04:08:25.8Z|107.738962|+14.312932|0.084|0.084|Gaia3|22.3|0.2|Si||single 90 s exposure, S/N 7.8, c4d_231224_040740_i
+# observatory
+! mpcCode I41
+# submitter
+! name PLACEHOLDER-NAME
+! institution PLACEHOLDER-INSTITUTION
+# observers
+! name M. Graham
+# measurers
+! name PLACEHOLDER-NAME
+# telescope
+! design Reflector
+! aperture 1.2
+! detector CCD
+# comment
+! line Candidate body beyond Neptune in public archival images.
+! line NOT SENT. Two stacks of difference images of one night, along the motion; no exposure is in both.
+! line obsTime is the weighted mean of the mid-exposures.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|notes|remarks
+zls0003|CCD|I41|2020-01-16T06:23:42.3Z|99.951040|+11.396898|0.130|0.139|Gaia1|22.6|0.2|Pr|KZ|stack 1 of 2, 71 x 30 s, S/N 5.5
+zls0003|CCD|I41|2020-01-16T07:08:29.2Z|99.950224|+11.397095|0.130|0.121|Gaia1|22.6|0.2|Pr|KZ|stack 2 of 2, 72 x 30 s, S/N 6.0

@@ -3,15 +3,15 @@ id: vlass-j175727-3027-rising-radio-source
 name: "VLASS J175727.70−302751.6"
 short_description: "A compact radio source toward the Galactic bulge, absent in 2018, has risen steadily in VLASS and ASKAP since 2020."
 claim: >-
-  VLASS J175727.70−302751.6 is a previously unreported compact radio source toward the Galactic bulge
-  (l = 0.00°, b = −2.99°). At 3 GHz, VLASS did not detect it in February 2018 (< 0.42 mJy/beam, 3σ),
+  VLASS J175727.70−302751.6 is a compact radio source toward the Galactic bulge (l = 0.00°, b = −2.99°), listed
+  in the RACS-high and RACS-low3 catalogues, whose rise has not been reported before. At 3 GHz, VLASS did not detect it in February 2018 (< 0.42 mJy/beam, 3σ),
   then measured 0.89 mJy/beam in November 2020, 4.65 in June 2023 and 8.52 in February 2026.
   ASKAP independently shows the rise at the same position. On the same RACS tile at 1367.5 MHz it went from
   −0.02 ± 0.21 mJy/beam (December 2020) to 3.50 ± 0.21 (October 2024), an 11.8σ increase. At 887.5 MHz it rose
   smoothly from about 0.7 to 2.6 mJy/beam between 2022 and 2026, with no flares or period at 1-day to 1-month cadence.
   The spectrum is inverted (α ≈ +1 to +1.6 between 0.9 and 3 GHz) and appears to flatten with time (about 3σ).
-  The source is unresolved (≲ 1″) with |V|/I < 16% (3σ). ATLAS saw no optical outburst. The nearest star,
-  1.42″ away, is excluded as the radio source at ≥ 5σ. No X-ray source is catalogued at the position, and no
+  The source is unresolved (≲ 1″) with |V|/I < 16% (3σ). ATLAS saw no optical outburst. The nearest Gaia DR3 star,
+  1.42″ away, is excluded as the radio source at ≥ 5σ; a fainter DECaPS2 star (i = 21.4), 0.42″ away, is not. No X-ray source is catalogued at the position, and no
   public X-ray pointing or survey data follow the onset.
 claim_type: new discovery
 status: candidate
@@ -30,6 +30,8 @@ coords:
   epoch_mjd: null
 identifiers:
   - "VLASS J175727.70-302751.6"
+  - "RACS_1800-32_2082"
+  - "RACS_1800-32_5432"
 summary_rows:
   - label: "VLASS · 3 GHz"
     value: "−0.06 ± 0.14 to 8.52 ± 0.16 mJy/beam"
@@ -43,9 +45,9 @@ summary_rows:
   - label: "Spectral index, 0.9–3 GHz"
     value: "+1.45 to +0.98"
     dim: "June 2023 to February 2026. Change −0.48 ± 0.13, or ± 0.21 with scintillation."
-  - label: "Nearest star"
+  - label: "Nearest Gaia DR3 star"
     value: "Gaia DR3 4056199382432656384, 1.42″"
-    dim: "Excluded as the radio position at ≥ 5σ (VLASS systematic 0.21″ per axis)"
+    dim: "Excluded as the radio position at ≥ 5σ (VLASS systematic 0.21″ per axis); a DECaPS2 star 0.42″ away (i = 21.4) is not excluded"
 viewer_data:
   export_pill: "A compact radio source toward the Galactic bulge, absent in 2018, rose to 8.5 mJy at 3 GHz by 2026. ASKAP shows the same rise (11.8σ at 1367.5 MHz)."
   plot:
@@ -226,8 +228,9 @@ known_check:
       listed bright field stars (G 17.7–17.8 at 11.6–13.3″) in this crowded bulge field. SIMBAD and VSX returned
       HTTP 404 and NED timed out.
   result: >-
-    The Gaia/VVV star, the OGLE variables at ≥ 22″ and the Chandra source at 49.8″ were known. No previous report
-    of this radio source was found in the searches listed. Indexing is incomplete, so priority is provisional;
+    The Gaia/VVV star, the OGLE variables at ≥ 22″ and the Chandra source at 49.8″ were known. The radio source
+    is listed in RACS-high (RACS_1800-32_2082) and RACS-low3 (RACS_1800-32_5432); no previous report of its rise was
+    found in the searches listed. Indexing is incomplete, so priority is provisional;
     refresh these checks if posting later.
 reported_to: "not yet"
 ---
@@ -242,7 +245,7 @@ reported_to: "not yet"
 
 **Position and size.** Corrected with VLBI calibrator J1758−3029, the 2023 and 2026 positions agree at RA 269.365372°, Dec −30.464311° (± 0.2″). Five RFC calibrators give a VLASS systematic of 0.21″ rms per axis. Its fitted size matches J1758−3029 to ≤ 0.2″: unresolved (≲ 1″). Relative to field sources it moved ≲ 0.1″ per year.
 
-**Nearest star.** Gaia DR3 4056199382432656384 (G 18.97, propagated to 2024.8): the radio position is 1.42″ away (1.41″ east and 0.24″ north of the star), 6.7σ with the measured systematic, so the star is not the source.
+**Nearest stars.** Gaia DR3 4056199382432656384 (G 18.97, propagated to 2024.8): the radio position is 1.42″ away (1.41″ east and 0.24″ north of the star), 6.7σ with the measured systematic, so the star is not the source. Two fainter stars are closer. Gaia DR4 4056199382577584000 (G 20.78) lies 0.7–0.9″ away, 3.4σ. A blended DECaPS2 star (i = 21.4) lies 0.42″ away, only 2.0σ, and may be a counterpart; an unrelated star this bright falls that close in 15–20% of cases.
 
 ## Measured
 
@@ -274,8 +277,8 @@ The thermal model beats p = 3 synchrotron (ΔBIC ≈ 41) but ties synchrotron wi
 - **Flux estimators.** VLASS values depend on the estimator by 15–20% (nearest pixel / beam fit / free-Gaussian integrated: 3.51 / 4.65 / 5.77 in 2023; 7.23 / 8.52 / 9.91 in 2026). Errors are map noise otherwise. The ASKAP 6% calibration term is a literature value; the cutouts hold no bright ASKAP control source.
 - **Spectral change.** Δα ranges from −0.38 (nearest pixel) to −0.66 (± 10-day window). Only two epochs have a simultaneous lower band, with at most three bands per spectrum. ASKAP beams (11–22″) far exceed VLASS beams (about 2.5″); smoothing VLASS to 13″ leaves Δα at −0.48 but moves α by about ± 0.2. Scintillation may contribute to the index change.
 - **Scintillation.** NE2001 gives refractive modulation of about 6% at 0.89 GHz and 12% at 3 GHz for a point source at ≥ 8 kpc; it cannot produce the rise. A source of the thermal model's size would not scintillate. NE2001 is uncertain by a factor of a few here.
-- **Astrometry.** Calibrators lie 0.2–1.2° away; one sets the correction. A pessimistic 0.30″ systematic gives 4.7σ for the star offset.
-- **Optical.** ATLAS (2015–2026) has no 30-day bin at |z| ≥ 5, and its PSF blends the star with neighbours. The 2019-07 to 2020-04 o-band excess (2.1σ) is not a detection; an excess above about 15 μJy lasting 30 days is excluded. The solar-conjunction gap (November–January) overlaps the fitted onset, so a fast December 2019 outburst is only partly constrained. The star is a normal reddened K star (giant or dwarf; no Hα or infrared excess; quiet in Ks, 2010–2017).
+- **Astrometry.** Calibrators lie 0.2–1.2° away; one sets the correction. A pessimistic 0.30″ systematic gives 4.7σ for the offset of the Gaia DR3 star.
+- **Optical.** ATLAS (2015–2026) has no 30-day bin at |z| ≥ 5, and its PSF blends the star with neighbours. The 2019-07 to 2020-04 o-band excess (2.1σ) is not a detection; an excess above about 15 μJy lasting 30 days is excluded. The solar-conjunction gap (November–January) overlaps the fitted onset, so a fast December 2019 outburst is only partly constrained. The Gaia DR3 star is a normal reddened K star (giant or dwarf; no Hα or infrared excess; quiet in Ks, 2010–2017).
 - **887.5 MHz timing.** A step between 2023-11 and 2024-04 falls in a run of inaccessible images, so its timing is unresolved. 12-minute snapshots do not test shorter pulses.
 - **Alternatives.** Artefacts and confusion are excluded (no neighbour above 4σ within 30″; smoothed VLASS flux equals integrated flux). A radio star, long-period transient, magnetar and nova are disfavoured; an X-ray binary is not excluded. NVSS (1993–96) gives < 1.3 mJy/beam (3σ).
 
@@ -298,4 +301,4 @@ References: Lacy et al. (2020), McConnell et al. (2020), Murphy et al. (2021), C
 
 ## Corrections
 
-None before first posting.
+- **2026-12-26:** the RACS-high and RACS-low3 catalogues list the source, so only its rise is new. Two fainter stars closer than the nearest Gaia DR3 star are given; one of them is not excluded as the counterpart.

@@ -1,0 +1,24 @@
+closest: 898 mas
+white dwarf's light removed (final value)             1.14 +- 0.26 Suns   73 visits
+Gaia's positions as published                         0.77 +- 0.28 Suns   70 visits
+visits corrected by less than 0.05 mas                1.05 +- 0.30 Suns   53 visits
+  the same visits as published                        0.94 +- 0.30 Suns   53 visits
+telescope 1                                           1.02 +- 0.39 Suns   36 visits
+telescope 2                                           1.33 +- 0.38 Suns   37 visits
+without the visits where Gaia fitted two stars        1.21 +- 0.27 Suns   69 visits
+without 2014.85 to 2015.78                            1.13 +- 0.38 Suns   63 visits
+without 2015.78 to 2016.48                            1.09 +- 0.27 Suns   63 visits
+without 2016.48 to 2017.17                            1.17 +- 0.29 Suns   63 visits
+without 2017.17 to 2017.79                            1.10 +- 0.32 Suns   63 visits
+without 2017.79 to 2018.20                            1.15 +- 0.28 Suns   63 visits
+without 2018.20 to 2019.06                            1.07 +- 0.27 Suns   63 visits
+without 2019.06 to 2019.56                            1.13 +- 0.28 Suns   63 visits
+without 2019.56 to 2020.01                            1.37 +- 0.30 Suns   63 visits
+
+mass and strength of the light pull fitted together: 1.13 +- 0.26 Suns, 0.96 +- 0.11 of the computed pull
+chi2, straight motion only                78.8
+chi2, straight motion and bent light      59.8   (1 more number)
+chi2, curved motion, no bent light        66.1   (2 more numbers)
+chi2, curved motion and bent light        58.6   mass 1.47 +- 0.54
+
+signal 4.4 sigma; strongest of 10,000 shuffled copies 3.8

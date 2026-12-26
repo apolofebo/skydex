@@ -1,0 +1,38 @@
+Key lines printed by the scripts in this folder (separately written, no shared code with the main analysis except the
+member list). "main" and "sub" are the arc's two parts of 44 and 11 clouds, OBS = found, EXP = expected.
+
+galaxies.py, galaxies_scatter.py (DESI red galaxies, 0.70 < z < 0.90)
+  union  raw 2353  weighted 2477.8  expected 2396.3  excess +0.0340
+  1435 random rotations: scatter 0.070, largest +0.22, share above the arc 0.32
+
+gas.py (new sightlines, yield per quasar from a Poisson regression in brightness, depth, quasar redshift and sky region)
+  combined   found 77  expected 81.1  excess -0.051
+  1500 random rotations: scatter 0.124, largest +0.42, share above the arc 0.60
+  same sightlines, nearer slice 0.63-0.74    found 81  expected 63.2  +0.28
+  same sightlines, farther slice 0.86-0.99   found 83  expected 85.1  -0.02
+  same sightlines, farther slice 0.99-1.13   found 64  expected 74.5  -0.14
+
+original_search.py (the sightlines and clouds behind the claim)
+  expected number from quasar brightness   found 57  expected 25.9  +1.20 +- 0.29
+  expected number from spectrum quality    found 57  expected 23.8  +1.39 +- 0.32
+  1500 random rotations: scatter 0.213, largest +0.88, none reaches the arc
+
+ring.py (DESI red galaxies in the Giant Ring, full catalogue files, own distances and ring geometry)
+  predicted ring       1566 galaxies, weighted 1612.7, expected 1669.6, excess -0.034
+  ring seen by eye     1599 galaxies, weighted 1677.4, expected 1573.1, excess +0.066
+  best-fitting ring    2034 galaxies, weighted 2077.1, expected 2103.6, excess -0.013
+
+weighing/ (Planck PR4 lensing map, written from scratch: own volumes, templates, filters and random places; extra density in each
+volume, 480 random places; multipoles 8 to 400, or 15 to 400, or 30 to 400; T = from temperature only, P = from polarisation only)
+               claimed   8 to 400         15 to 400        30 to 400        T, 8 to 400      P, 8 to 400
+  Giant Arc     +1.30    +0.373 +- 0.203  +0.414 +- 0.221  +0.055 +- 0.305  +0.499 +- 0.227  +0.370 +- 0.383
+  Huge-LQG      +1.12    +0.129 +- 0.131  +0.113 +- 0.142  +0.109 +- 0.181  -0.051 +- 0.149  +0.589 +- 0.252
+  U1.28         +0.83    -0.004 +- 0.153  -0.018 +- 0.159  +0.021 +- 0.200  -0.053 +- 0.173  +0.188 +- 0.293
+  U1.11         +0.55    -0.105 +- 0.159  -0.102 +- 0.169  -0.121 +- 0.259  -0.128 +- 0.174  +0.192 +- 0.303
+  Big Ring      +0.75    -0.087 +- 0.268  -0.147 +- 0.279  +0.079 +- 0.312  -0.064 +- 0.299  -0.400 +- 0.529
+  Giant Ring    +0.40    +0.521 +- 0.211  +0.543 +- 0.214  +0.473 +- 0.245  +0.648 +- 0.250  +0.605 +- 0.404
+  joint.py: share of all six claims together 0.115 +- 0.072 (expected error; 0.075 from 210 turned skies); quasar groups only
+  0.05 +- 0.09, arc and rings only 0.30 +- 0.14; masses simply added up 1.7e18 +- 0.8e18 of 8.5e18 Suns, a share of 0.20 +- 0.10
+  joint.py: all six fitted side by side: arc +0.23 +- 0.21, Giant Ring +0.43 +- 0.23, Big Ring -0.03 +- 0.26, Huge-LQG +0.13 +- 0.13,
+  U1.28 +0.11 +- 0.20, U1.11 -0.16 +- 0.20
+  ctrl.py: lensing found around red galaxies at redshift 0.6 to 1, measured over expected: 0.97 +- 0.04

@@ -1,8 +1,8 @@
 ---
 id: at2020arh-off-nuclear-radio-turn-on
-name: Long-delayed off-nuclear GHz radio rise of AT 2020arh
+name: Off-nuclear GHz radio rise of the probable supernova AT 2020arh
 short_description: An off-nuclear 2020 optical transient grew into a bright, inverted-spectrum radio source over five years.
-claim: Coordinated VLASS (6.76 ± 0.12 mJy/beam at 3 GHz, 57.3σ), ASKAP RACS (2.59 ± 0.29 mJy/beam at 1.37 GHz, +6.80σ rise), and ASKAP FLASH (0.76 ± 0.12 mJy/beam at 856 MHz, 6.4σ) detections reveal an unreported, inverted-spectrum (non-simultaneous α = +1.22 ± 0.14 between 1.37 and 3 GHz) radio transient rising 4.4–6.0 yr after the ZTF and ATLAS optical transient AT 2020arh. At the host galaxy's photometric redshift (z_phot = 0.060 ± 0.021), it sits 2.1–2.3″ (2.5–2.7 kpc) off-nuclear and reaches L_3GHz ≈ 5.9 × 10²⁹ erg s⁻¹ Hz⁻¹ (1σ range 2.5–10.7 × 10²⁹), making it a candidate extreme CSM-interacting supernova or off-nuclear tidal disruption event.
+claim: Coordinated VLASS (6.76 ± 0.12 mJy/beam at 3 GHz, 57.3σ), ASKAP RACS (2.59 ± 0.29 mJy/beam at 1.37 GHz, +6.80σ rise), and ASKAP FLASH (0.76 ± 0.12 mJy/beam at 856 MHz, 6.4σ) detections reveal an unreported, inverted-spectrum (non-simultaneous α = +1.22 ± 0.14 between 1.37 and 3 GHz) radio transient detected 1.8–6.0 yr after the ZTF and ATLAS optical transient AT 2020arh. At the host galaxy's photometric redshift (z_phot = 0.060 ± 0.021), it sits 2.1–2.3″ (2.5–2.7 kpc) off-nuclear and reaches L_3GHz ≈ 5.9 × 10²⁹ erg s⁻¹ Hz⁻¹ (1σ range 2.5–10.7 × 10²⁹), making it a candidate extreme supernova running into dense gas; the rapid cooling of the optical flash speaks against a tidal disruption event.
 claim_type: new discovery
 status: candidate
 kind: radio-transient
@@ -10,7 +10,6 @@ uat:
   - Radio transient sources
   - Supernovae
   - Circumstellar matter
-  - Tidal disruption
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude, Gemini)"
 discovered_date: "2026-12-19"
@@ -104,11 +103,11 @@ reported_to: not yet
 
 ## Plain-language summary
 
-A faint optical transient seen in January 2020 on the outskirts of a nearby galaxy brightened steadily in radio waves over more than four years, reaching nearly 7 mJy at 3 GHz. Its off-nuclear location and inverted spectrum point to an energetic shockwave or delayed outflow hitting dense gas rather than a typical active nucleus.
+A faint optical transient seen in January 2020 on the outskirts of a nearby galaxy brightened steadily in radio waves over more than four years, reaching nearly 7 mJy at 3 GHz. Its off-nuclear location and inverted spectrum point to the blast wave of a supernova hitting dense gas rather than a typical active nucleus.
 
 ## Introduction
 
-AT 2020arh (`ZTF20aahirup`) had only a TNS discovery report (`2020TNSTR.243`) and no spectrum or follow-up. Archival centimeter-wave surveys now reveal a bright, years-delayed radio rise at its optical position.
+AT 2020arh (`ZTF20aahirup`) had only a TNS discovery report (`2020TNSTR.243`) and no spectrum or follow-up. Archival centimeter-wave surveys now reveal a bright radio rise at its optical position.
 
 ## Methods
 
@@ -129,4 +128,8 @@ ASKAP `RACS_0011+18` (`1367.5 MHz`, `14.4×8.2″` beam) rises `+6.80σ` (`SB206
 
 ## Discussion
 
-This multi-year rise and inverted non-simultaneous spectrum suggest a self-absorbed dense-CSM supernova or off-nuclear tidal disruption event (consistent with the 1.66 GHz non-detection `SB35526` `62 d` after Epoch 2.2, implying `α ≳ +1.5`), though a wandering or background AGN remains possible. Caveats: the redshift is photometric (SDSS `0.060 ± 0.021`; DR10 `0.058`, 68% `0.048–0.072`), DR10 models a faint `r = 21.50` patch `2.78″` W (`z_phot = 0.18`), no optical spectrum exists, spectral indices span ~280 d gaps (a post-2024 peak and decline could mimic inversion), the FLASH `27.2×12.7″` beam blends the host (peak `4.35″` SE), and mosaic/off-edge ASKAP rows were excluded (live SIMBAD CfA timed out; VLASS Epoch 4 unavailable). A simultaneous multi-band VLA `1–22 GHz` observation—plus a host spectroscopic redshift—will measure the instantaneous self-absorption turnover and optically thin slope, separating an expanding blastwave from a flat-spectrum AGN core.
+This multi-year rise and inverted non-simultaneous spectrum suggest a self-absorbed supernova in dense gas (consistent with the 1.66 GHz non-detection `SB35526` `62 d` after Epoch 2.2, implying `α ≳ +1.5`). Guillochon ([Skydex follow-up, 23 December 2026](https://skydex.org/at2020arh-off-nuclear-radio-turn-on#followup-supernova-with-expanding-radio-shell)) measures inverted slopes within single VLASS dates (`+2.3 ± 0.3` in 2021, `+0.8 ± 0.2` in 2024), an optical flash that cooled from about `8,600 K` to `4,600 K` in 17 days, and one shell launched at the flash that fits all the radio data. A tidal disruption event is therefore less likely; it and a wandering or background AGN are not excluded. Caveats: the redshift is photometric (SDSS `0.060 ± 0.021`; DR10 `0.058`, 68% `0.048–0.072`), DR10 models a faint `r = 21.50` patch `2.78″` W (`z_phot = 0.18`), no optical spectrum exists, our spectral indices span ~280 d gaps, the FLASH `27.2×12.7″` beam blends the host (peak `4.35″` SE), and mosaic/off-edge ASKAP rows were excluded (live SIMBAD CfA timed out; VLASS Epoch 4 unavailable). A simultaneous multi-band VLA `1–22 GHz` observation—plus a host spectroscopic redshift—will measure the instantaneous self-absorption turnover and optically thin slope, separating an expanding blastwave from a flat-spectrum AGN core.
+
+## Corrections
+
+- **2026-12-26:** the radio source is dated from 1.8 years after the flash, and a supernova is now favored over a tidal disruption event.

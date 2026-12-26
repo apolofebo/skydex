@@ -1,0 +1,267 @@
+{
+ "companion minus star in 2022.69, km/s, expected from the orbit (or the reverse)": [
+  -6.6,
+  -6.8,
+  -6.2
+ ],
+ "companion east of the star, 2017.592": [
+  -199.2,
+  -199.61,
+  -198.78
+ ],
+ "companion north of the star": [
+  -121.08,
+  -121.63,
+  -120.54
+ ],
+ "its motion east": [
+  -6.73,
+  -7.0,
+  -6.45
+ ],
+ "its motion north": [
+  0.65,
+  0.3,
+  1.01
+ ],
+ "flux ratio in the images": [
+  0.01459,
+  0.0145,
+  0.01468
+ ],
+ "companion mass": [
+  0.439,
+  0.401,
+  0.477
+ ],
+ "semi-major axis": [
+  13.45,
+  13.18,
+  13.71
+ ],
+ "eccentricity": [
+  0.436,
+  0.386,
+  0.483
+ ],
+ "period": [
+  41.0,
+  39.8,
+  42.2
+ ],
+ "true motion of the pair, east": [
+  -2.63,
+  -2.78,
+  -2.48
+ ],
+ "true motion of the pair, north": [
+  -0.16,
+  -0.26,
+  -0.05
+ ],
+ "parallax": [
+  13.216,
+  13.199,
+  13.233
+ ],
+ "extra noise per transit": [
+  0.069,
+  0.062,
+  0.076
+ ],
+ "inclination": [
+  102.5,
+  101.2,
+  103.8
+ ],
+ "velocity of the pair along the line of sight": [
+  25.32,
+  24.99,
+  25.66
+ ],
+ "chi2 of the positions, 114 transits": [
+  113.0,
+  98.0,
+  129.0
+ ],
+ "closest pass, pc": [
+  3.0,
+  2.83,
+  3.17
+ ],
+ "closest pass, 95% range, pc": [
+  2.66,
+  3.35
+ ],
+ "closest pass, 99.9% above, pc": 2.53,
+ "closest pass, light-years": [
+  9.8,
+  9.2,
+  10.4
+ ],
+ "closest pass, thousand au": [
+  618.0,
+  584.0,
+  655.0
+ ],
+ "time, Myr": [
+  -2.91,
+  -2.95,
+  -2.87
+ ],
+ "share of samples within 1 pc": 0.0,
+ "closest pass, Irrgang et al. 2013": [
+  2.99,
+  2.83,
+  3.17
+ ],
+ "closest pass, Garcia-Sanchez et al. 2001": [
+  2.97,
+  2.8,
+  3.15
+ ],
+ "closest pass, straight lines": [
+  2.81,
+  2.65,
+  2.99
+ ],
+ "closest pass, without the companion's own velocity": [
+  2.98,
+  2.77,
+  3.16
+ ],
+ "closest pass, without the star's velocities": [
+  2.94,
+  2.75,
+  3.12
+ ],
+ "closest pass, with only the velocity of Gaia DR3": [
+  2.77,
+  2.53,
+  3.06,
+  2.35,
+  3.28
+ ],
+ "plates around 1926, offset east expected from the orbit, mas": [
+  215.0,
+  196.0,
+  233.0
+ ],
+ "plates around 1926, offset north expected from the orbit, mas": [
+  2.0,
+  -10.0,
+  12.0
+ ],
+ "tracer check, Gaia DR3 motion, pc and Myr": [
+  0.0099,
+  -2.47
+ ],
+ "tracer check, Gaia DR4 motion, pc and Myr": [
+  0.626,
+  -2.76
+ ],
+ "DR2: expected motion of the light, east": [
+  0.27,
+  0.25,
+  0.29
+ ],
+ "DR2: expected motion of the light, north": [
+  0.36,
+  0.34,
+  0.37
+ ],
+ "DR3: expected motion of the light, east": [
+  0.2,
+  0.19,
+  0.21
+ ],
+ "DR3: expected motion of the light, north": [
+  0.08,
+  0.07,
+  0.09
+ ],
+ "DR4: expected motion of the light, east": [
+  -0.55,
+  -0.55,
+  -0.54
+ ],
+ "DR4: expected motion of the light, north": [
+  -0.26,
+  -0.27,
+  -0.25
+ ],
+ "forced close pass, rise of -2 ln L, with the images": 633.8,
+ "forced close pass, rise of -2 ln L, without the images": 18.9,
+ "closest pass, without the 1991 position": [
+  3.02,
+  2.83,
+  3.22,
+  2.68
+ ],
+ "closest pass, without the mass prior": [
+  2.94,
+  2.74,
+  3.17,
+  2.58
+ ],
+ "companion mass from the orbit alone": [
+  0.42,
+  0.38,
+  0.48
+ ],
+ "closest pass, first half of the images only": [
+  2.76,
+  2.5,
+  3.02,
+  2.27
+ ],
+ "closest pass, second half of the images only": [
+  2.94,
+  2.74,
+  3.17,
+  2.54
+ ],
+ "closest pass, image errors doubled": [
+  2.94,
+  2.72,
+  3.16,
+  2.51
+ ],
+ "closest pass, without the images": [
+  1.7,
+  1.24,
+  3.19,
+  0.96
+ ],
+ "2025: separation, mas": [
+  217.0,
+  215.0,
+  220.0
+ ],
+ "2025: position angle, deg": [
+  246.0,
+  245.2,
+  246.7
+ ],
+ "2027: separation, mas": [
+  191.0,
+  186.0,
+  195.0
+ ],
+ "2027: position angle, deg": [
+  248.6,
+  247.6,
+  249.5
+ ],
+ "2030: separation, mas": [
+  128.0,
+  120.0,
+  137.0
+ ],
+ "2030: position angle, deg": [
+  255.1,
+  253.4,
+  256.7
+ ],
+ "yearly positions against the orbit, chi2 for 16 numbers": 2.8
+}

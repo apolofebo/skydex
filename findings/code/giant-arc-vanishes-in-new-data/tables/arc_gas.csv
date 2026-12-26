@@ -1,0 +1,36 @@
+sample,volume,found,expected
+discovery,hull,57,23.92
+discovery,tube,55,7.15
+discovery,main,46,20.75
+discovery,appendage,11,3.17
+"discovery, lines above 0.6 Angstrom",hull,42,16.99
+"discovery, lines above 0.6 Angstrom",tube,41,5.14
+"discovery, lines above 1.0 Angstrom",hull,20,9.89
+"discovery, lines above 1.0 Angstrom",tube,20,2.98
+new,hull,73,75.44
+new,tube,20,19.19
+new,main,65,65.67
+new,appendage,8,9.77
+new,tube 20 Mpc,8,7.84
+new,tube 40 Mpc,36,30.9
+new,tube 60 Mpc,68,66.01
+new,tube 80 Mpc,95,105.1
+"new, DESI spectra only",hull,33,35.12
+"new, DESI spectra only",tube,13,9.85
+"new, SDSS spectra only",hull,58,60.17
+"new, SDSS spectra only",tube,15,15.25
+"new, lines above 0.6 Angstrom",hull,67,71.26
+"new, lines above 0.6 Angstrom",tube,18,18.14
+"new, lines above 1.0 Angstrom",hull,53,54.89
+"new, lines above 1.0 Angstrom",tube,13,14.08
+"new, 8 quality classes",hull,73,76.32
+"new, 8 quality classes",tube,20,19.53
+"new, 40 quality classes",hull,73,75.09
+"new, 40 quality classes",tube,20,19.06
+"new, no 60 arcsec exclusion",hull,73,75.48
+"all, discovery sightlines included",hull,123,101.29
+"all, discovery sightlines included",tube,62,26.87
+"new, alternative member",hull,75,76.29
+"new, alternative member",tube,21,19.7
+"new, Planck cosmology",hull,73,75.36
+"new, Planck cosmology",tube,20,19.17

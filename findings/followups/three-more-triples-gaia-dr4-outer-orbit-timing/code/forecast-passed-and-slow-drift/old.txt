@@ -1,0 +1,24 @@
+101816646 with bend P 1.3260159
+   Gaia -97 n=13 offset 4 (68%: 1 to 8) min, depth 0.97, scatter 0.008, chi2 better than no eclipse by 70
+   Gaia 290 n=31 offset 9 (68%: 9 to 10) min, depth 0.98, scatter 0.008, chi2 better than no eclipse by 157
+   Gaia 950 n=40 offset 2 (68%: 2 to 3) min, depth 1.01, scatter 0.009, chi2 better than no eclipse by 135
+   Gaia 1620 n=32 offset -3 (68%: -4 to -2) min, depth 1.00, scatter 0.009, chi2 better than no eclipse by 92
+   ASAS-3 -4620 n=199 offset -150 (68%: -150 to -149) min, depth 0.81, scatter 0.100, chi2 better than no eclipse by 79
+   ASAS-3 -3593 n=244 offset -140 (68%: -145 to -135) min, depth 0.90, scatter 0.091, chi2 better than no eclipse by 307
+   ASAS-3 -2465 n=196 offset -94 (68%: -99 to -89) min, depth 0.91, scatter 0.099, chi2 better than no eclipse by 165
+101816646 no bend P 1.3260205
+   Gaia -97 n=13 offset 29 (68%: 26 to 34) min, depth 0.97, scatter 0.010, chi2 better than no eclipse by 62
+   Gaia 290 n=31 offset 28 (68%: 27 to 29) min, depth 0.98, scatter 0.009, chi2 better than no eclipse by 150
+   Gaia 950 n=40 offset 11 (68%: 10 to 12) min, depth 1.01, scatter 0.008, chi2 better than no eclipse by 136
+   Gaia 1620 n=32 offset -2 (68%: -3 to -1) min, depth 1.00, scatter 0.009, chi2 better than no eclipse by 93
+   ASAS-3 -4620 n=199 offset 7 (68%: -4 to 17) min, depth 0.72, scatter 0.090, chi2 better than no eclipse by 58
+   ASAS-3 -3593 n=244 offset 5 (68%: 0 to 10) min, depth 0.91, scatter 0.092, chi2 better than no eclipse by 155
+   ASAS-3 -2465 n=196 offset 3 (68%: -2 to 7) min, depth 0.94, scatter 0.097, chi2 better than no eclipse by 115
+273241608 with bend P 0.7019035
+   Gaia 292 n=29 offset -1 (68%: -1 to 0) min, depth 1.17, scatter 0.006, chi2 better than no eclipse by 395
+   Gaia 942 n=38 offset -1 (68%: -1 to -1) min, depth 1.20, scatter 0.005, chi2 better than no eclipse by 512
+   Gaia 1599 n=28 offset 0 (68%: -1 to 0) min, depth 1.18, scatter 0.004, chi2 better than no eclipse by 384
+273241608 no bend P 0.7019033
+   Gaia 292 n=29 offset -5 (68%: -5 to -5) min, depth 1.16, scatter 0.004, chi2 better than no eclipse by 381
+   Gaia 942 n=38 offset -1 (68%: -1 to -1) min, depth 1.20, scatter 0.006, chi2 better than no eclipse by 508
+   Gaia 1599 n=28 offset 2 (68%: 2 to 2) min, depth 1.18, scatter 0.004, chi2 better than no eclipse by 386

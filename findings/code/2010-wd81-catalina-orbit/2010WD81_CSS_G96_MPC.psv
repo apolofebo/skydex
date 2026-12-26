@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode G96
+# submitter
+! name E. A. Puerto
+# observers
+! name D. Rankin
+! name G. J. Leonard
+! name J. K. Hogan
+! name K. W. Wierzchos
+# measurers
+! name E. Puerto
+! name P. Hodgson
+# telescope
+! aperture 1.52
+! design Reflector
+! detector CCD
+# comment
+! line Archival Catalina Sky Survey images via CATCH (PSI/SBN). Each position is a shift-and-stack
+! line of the 4 x 30 s frames of one night on the predicted motion.
+! line TESS TNO-2 (Han et al. 2026, arXiv:2611.18452) = 2010 WD81.
+provID   |mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|remarks
+2010 WD81| CCD|G96|2020-10-22T09:01:29.091Z|  80.853586| +38.869944| 0.16|  0.21|Gaia2 |stack of 4 x 30 s over 23 min, S/N 11.1; frames g96_20201022_2b_n38030_01_0001..0004
+2010 WD81| CCD|G96|2021-11-04T08:29:35.988Z|  81.700056| +38.874155| 0.18|  0.15|Gaia2 |stack of 4 x 30 s over 29 min, S/N 6.4; frames g96_20211104_2b_n38030_01_0001..0004
+2010 WD81| CCD|G96|2023-03-04T03:48:33.805Z|  80.942984| +38.575323| 0.17|  0.20|Gaia2 |stack of 4 x 30 s over 35 min, S/N 5.9; frames g96_20230304_2b_n38030_01_0001..0004
+2010 WD81| CCD|G96|2023-10-21T07:43:38.281Z|  83.943853| +38.747588| 0.27|  0.32|Gaia2 |stack of 4 x 30 s over 21 min, S/N 11.5; frames g96_20231021_2b_n38031_01_0001..0004
+2010 WD81| CCD|G96|2024-10-26T08:21:33.129Z|  84.935833| +38.708760| 0.18|  0.16|Gaia2 |stack of 4 x 30 s over 23 min, S/N 6.0; frames g96_20241026_2b_n38031_01_0001..0004
+2010 WD81| CCD|G96|2025-01-05T08:17:03.161Z|  83.653922| +38.738211| 0.17|  0.17|Gaia2 |stack of 4 x 30 s over 24 min, S/N 7.5; frames g96_20250105_2b_n38031_01_0001..0004
+2010 WD81| CCD|G96|2025-01-21T05:34:22.517Z|  83.376404| +38.688157| 0.25|  0.27|Gaia2 |stack of 4 x 30 s over 23 min, S/N 5.3; frames g96_20250121_2b_n38031_01_0001..0004
+2010 WD81| CCD|G96|2026-02-07T02:24:50.400Z|  84.211317| +38.568336| 0.20|  0.18|Gaia2 |stack of 4 x 30 s over 25 min, S/N 10.6; frames g96.26feb07.g96_20260207_2b_n38031_01_0001..0004

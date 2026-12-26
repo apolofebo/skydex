@@ -1,0 +1,4 @@
+S14 stars 30: largest error before 632 s, after repair: 30 stars within 2.2 s
+  odd star 15 ['199688472', '253.140304', '57.974005'] before 2.0..82.7 after -77.6..0.8 orbits [(37, -75.0), (38, 0.6)]
+S15 stars 30: largest error before 577 s, after repair: 29 stars within 2.2 s
+S80 stars 29: largest error before 209 s, after repair: 29 stars within 0.4 s

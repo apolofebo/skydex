@@ -1,7 +1,7 @@
 ---
 id: pantheon-plus-repeat-variance
-name: Repeated supernovae and the low chi-square of Pantheon+
-short_description: Repeat observations account for nearly half the unusually low scatter in the Pantheon+ fit
+name: Repeat observations help explain the low chi-square in Pantheon+
+short_description: Measurements of the same supernovae agree unusually closely, accounting for nearly half the shortfall in chi-square.
 claim: In the 1,580-row Pantheon+ fit, 122 same-event contrasts account for 90.78 of 190.90 missing chi-square units. The share remains 45.8% under two proposed row alignments.
 claim_type: catalog audit
 kind: catalog audit
@@ -141,3 +141,5 @@ A common rescaling preserves that ratio. Among 111 repeated non-calibrator event
 2026-12-22 — Updated the AI assistance credit. The analysis and results are unchanged.
 
 2026-12-24 — Added host fields and light curves, moved the fit comparison to Results and updated the AI acknowledgment. The measurements and conclusions are unchanged.
+
+2026-12-26 — Clarified what was measured repeatedly and which statistic shows a shortfall.

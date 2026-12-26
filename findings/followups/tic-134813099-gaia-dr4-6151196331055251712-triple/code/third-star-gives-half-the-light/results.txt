@@ -1,0 +1,50 @@
+[] (np.float64(470.1735360715198), [], np.float64(16.27580469734828))
+[2.929411] (np.float64(382.564730123598), [np.float64(8.8)], np.float64(14.672153502022631))
+[1.4647055] (np.float64(436.4379400096958), [np.float64(7.1)], np.float64(15.81131589238576))
+[1526.5] (np.float64(285.2397975848105), [np.float64(13.9)], np.float64(12.61787121473027))
+[2.929411, 1526.5] (np.float64(73.57861662661999), [np.float64(14.6), np.float64(18.4)], np.float64(6.348680966254964))
+[1.4647055, 1526.5] (np.float64(239.02574203310175), [np.float64(8.1), np.float64(14.4)], np.float64(11.604055707671668))
+[2.929411, 1.4647055, 1526.5] (np.float64(64.58532242157925), [np.float64(14.1), np.float64(4.2), np.float64(18.2)], np.float64(5.924550352089895))
+[(np.float64(2.9297), np.float64(70.0)), (np.float64(2.9304), np.float64(74.1)), (np.float64(2.929), np.float64(83.5)), (np.float64(2.9311), np.float64(107.9)), (np.float64(2.9283), np.float64(111.1)), (np.float64(2.7391), np.float64(146.7)), (np.float64(2.298), np.float64(149.1)), (np.float64(2.2984), np.float64(154.1)), (np.float64(2.2975), np.float64(155.0)), (np.float64(2.9275), np.float64(155.1))]
+[(1590, np.float64(72.4)), (1568, np.float64(72.5)), (1612, np.float64(72.6)), (1547, np.float64(72.9)), (1634, np.float64(73.1)), (1526, np.float64(73.6)), (1656, np.float64(73.9)), (1505, np.float64(74.8))]
+outer speed of the lines 18.7, chi2 47.0, n 41 inner 14.3
+groups 26 bootstrap [14.9 16.9 18.7 20.3 21.8] negative 0.0
+inner period 2.9294 chi2 47.0
+inner period 1.4647 chi2 149.3
+best shift of the outer orbit (d) 30.0 chi2 45.1 range [10. 50.]
+pair speed [ 9.758  9.958 10.165]
+mass ratio pair/third [1.698 1.875 2.043] total [3.525 4.254 4.996] third [1.298 1.477 1.658] pair [2.225 2.772 3.346]
+light of the third star: solution 1 [0.475 0.501 0.534] solution 2 [0.182 0.194 0.208]
+shift coefficient expected 1 [3.198 3.261 3.324] 2 [-1.324 -1.261 -1.198]
+entry predicts lines speed if third star 20.650036900369006
+(78, 9) [-9.60643510e+02  2.97468344e+00 -4.59953700e-02  8.93435953e+00
+  4.54437302e-02  4.40234453e-02  3.00000000e+00  8.52885499e-01
+  2.56603600e-01]
+in eclipse [(np.float64(431.2), np.float64(0.028), np.float64(0.031), np.float64(0.029)), (np.float64(431.3), np.float64(0.07), np.float64(0.072), np.float64(0.061)), (np.float64(820.8), np.float64(0.032), np.float64(0.037), np.float64(0.031)), (np.float64(1097.7), np.float64(0.026), np.float64(0.034), np.float64(0.041)), (np.float64(1149.0), np.float64(0.07), np.float64(0.084), np.float64(0.033)), (np.float64(1472.7), np.float64(0.034), np.float64(0.042), np.float64(0.029))]
+n 78 rms 0.041 mas parallax 1.546 a0 0.8146153846153845
+0.03 coefficient (np.float64(4.589168953868011), np.float64(1.310362054620783), np.float64(12.265506221865898), np.float64(0.04175651078971698))
+0.05 coefficient (np.float64(4.356115859422118), np.float64(1.7124476144268517), np.float64(6.470893537036545), np.float64(0.04146953476607437))
+0.1 coefficient (np.float64(4.099744812560232), np.float64(2.881733560306721), np.float64(2.023978997058075), np.float64(0.041254806655889896))
+shuffled sd 0.90 95% [-1.51  1.89]
+[(np.float64(431.2), np.float64(0.028), np.float64(-0.38), np.float64(0.0)), (np.float64(431.3), np.float64(0.064), np.float64(-0.38), np.float64(-0.043)), (np.float64(820.8), np.float64(0.033), np.float64(0.43), np.float64(0.124)), (np.float64(1097.7), np.float64(0.031), np.float64(0.35), np.float64(0.041)), (np.float64(1149.0), np.float64(0.074), np.float64(-0.2), np.float64(-0.057)), (np.float64(1472.7), np.float64(0.038), np.float64(-0.5), np.float64(-0.084))]
+measured [(np.float64(4.73), np.float64(1.15), np.float64(17.0)), (np.float64(4.59), np.float64(1.31), np.float64(12.3)), (np.float64(4.36), np.float64(1.71), np.float64(6.5))]
+shuffled as high 1 of 5000; sd 0.91
+without 431 4.7
+without 431 5.22
+without 821 3.4
+without 1098 4.43
+without 1149 4.38
+without 1473 3.95
+        n            a            b         s
+src                                          
+0    9086  -207.412047  4396.577348  0.014307
+1     589 -5129.155510 -1834.146370  0.031135
+2     108  -106.041986  1832.028965  0.004000
+steady clock [ 1.57374366e+03  2.92940000e+00 -1.58800000e-03  7.90770000e-02
+  5.22740000e-02  1.70347000e-01  3.30440000e-02] 8672.166163688673
+Gaia outer orbit [ 1.57374346e+03  2.92940000e+00  5.69000000e-04  7.90120000e-02
+  5.21080000e-02  1.70711000e-01  3.38720000e-02 -7.31894380e+02] A -732+-60 s chi2 drop 126.4
+ASAS-SN A -719+-63 drop 123.0
+ASAS-3+Gaia A -467+-233 drop 4.4
+without ASAS-3 A -723+-61 drop 125.5
+free round orbit: period, drop, size [(np.float64(1523.2), np.float64(135.4), np.float64(758.0)), (np.float64(1602.6), np.float64(126.3), np.float64(724.4)), (np.float64(1447.8), np.float64(120.8), np.float64(701.9)), (np.float64(1686.0), np.float64(99.2), np.float64(633.2)), (np.float64(1376.1), np.float64(89.7), np.float64(598.1)), (np.float64(1773.9), np.float64(66.4), np.float64(497.6)), (np.float64(1308.0), np.float64(53.0), np.float64(452.8)), (np.float64(498.5), np.float64(42.6), np.float64(423.5))]

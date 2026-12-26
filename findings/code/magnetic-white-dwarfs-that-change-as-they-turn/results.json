@@ -1,0 +1,29 @@
+{
+ "note": "Numbers of the entry that verify.py does not recompute, with their source",
+ "sdss_j1630": {
+  "same_star_on_all_nights": "BOSS plate 5005 stayed plugged on 7, 8 and 9 July 2011: same fibre, 0.1 arcsec from the star; brightness between 5,300 and 5,700 A equal to 1 percent on the three nights, between 3,800 and 4,600 A to 4 percent. No Gaia source within 12 arcsec. DESI fibre status 0. The SDSS-V exposure of 2023 is a single one of 15 minutes from a field that the survey flags as bad (shallow)",
+  "period_error_hours": 5e-05,
+  "h_beta": "same behaviour: 28 to 35 A on 8 and 9 July 2011, 40 A in SDSS-V, 0 +- 2 A on the dark side, 2.5 +- 1.9 A in DESI",
+  "published_fits": "35.6 MG from the summed BOSS spectrum of 2011 (arXiv:2301.08862), 35 MG and inclination 45 degrees (arXiv:2407.04827, arXiv:2507.06102), 47.3 MG and inclination 17 degrees from the DESI spectrum (arXiv:2609.31565, figures on Zenodo 24112480)"
+ },
+ "cso_572": {
+  "neighbour": "G 19.96 at 3.8 arcsec, a separate ZTF source, constant at this period (0.014 +- 0.006 mag in r)",
+  "published": "0.120901 days, type R (VSX); 134 MG, inclination 75 degrees from the DESI spectrum (arXiv:2602.07246)"
+ },
+ "wd_j1838": {
+  "gaia_dr4_listed_frequency_per_day": 37.336525,
+  "joint_period_seconds": "2314.0885 +- 0.0002",
+  "period_change_seconds_per_second": "(4 +- 4)e-12",
+  "place": "the TESS signal peaks on the pixel of the star in all three sectors; the neighbours (G 18.4 at 7.0 arcsec, G 20.7 at 3.3 and 7.1 arcsec) are too faint to make 5 percent in Gaia",
+  "mass_and_temperature_from_brightness_and_colour": "1.20 +- 0.06 suns, 36,000 K (Gentile Fusillo et al. 2021); 1.30 +- 0.69 suns, 64,000 K (Vincent et al. 2024)",
+  "no_cool_companion": "VHS J 17.53 and Ks 17.79 lie on the slope of the hot star"
+ },
+ "pairs": {
+  "sample": "Gaia DR4 vari_classifier_feature: period 0.04 to 0.4 days, half swing above 0.04 mag, G below 19.8, absolute magnitude above 8.5, BP-RP below 2.8, declination above -30. 2,949 stars with usable ZTF data, 2,211 of them in the test",
+  "one_colour_test": "pulse in g more than 1.84 times that in r, or in r more than 1.49 times that in both neighbours, at 2 sigma. 21 of 2,211 stars pass; 11 of them are known magnetic systems, 7 were candidates (J1520-2245 among them, left out here), 3 are a rotating white dwarf, a catalogued cataclysmic variable and a pair of white dwarfs. No ordinary red dwarf passes. J2038+4756 needs the i filter and was tested by itself",
+  "periods": "found in ZTF alone and in Gaia G alone, without the other, equal to 0.01 percent or better",
+  "j0452_detached": "at 5.875 hours the room around the red dwarf (Roche lobe) has a radius of about 0.48 suns; a star of type M4 to M5 has 0.25 to 0.30",
+  "j0452_spectrum": "SDSS-V, 30 minutes, MJD 60233, programme for compact binaries; pipeline class QSO, redshift 1.748. H-alpha emission 8 +- 2 A, no other line",
+  "distances_pc": "from Gaia parallaxes, see pairs.csv"
+ }
+}

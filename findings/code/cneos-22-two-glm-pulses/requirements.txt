@@ -1,0 +1,5 @@
+numpy==2.3.5
+astropy==8.0.3
+pyerfa==2.0.1.5
+Pillow==13.0.0
+requests==2.34.2

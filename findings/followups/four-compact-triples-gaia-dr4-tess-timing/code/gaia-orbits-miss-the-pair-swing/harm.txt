@@ -1,0 +1,32 @@
+
+ 152625504 n 47 P_out 141.10 steady 1380, entry curve 31 curve+quadratic 31
+   P          chi2 91 sizes (min) [np.float64(17.41)]
+   P/2        chi2 1120 sizes (min) [np.float64(8.11)]
+   P+P/2      chi2 29 sizes (min) [np.float64(16.78), np.float64(4.99)]
+   P+P/2+P/3  chi2 26 sizes (min) [np.float64(16.89), np.float64(4.86), np.float64(0.86)]
+   best free waves (period d, chi2) [(np.float64(142.86), 44), (np.float64(102.56), 52), (np.float64(235.29), 62), (np.float64(307.69), 72), (np.float64(80.0), 101), (np.float64(65.57), 211)]
+   second wave next to P [(np.float64(70.18), 29), (np.float64(87.59), 29), (np.float64(115.38), 30), (np.float64(59.11), 31), (np.float64(169.01), 32)]
+
+ 329854172 n 34 P_out 256.63 steady 531, entry curve 18 curve+quadratic 14
+   P          chi2 40 sizes (min) [np.float64(10.3)]
+   P/2        chi2 277 sizes (min) [np.float64(7.54)]
+   P+P/2      chi2 24 sizes (min) [np.float64(14.37), np.float64(4.13)]
+   P+P/2+P/3  chi2 12 sizes (min) [np.float64(19.67), np.float64(8.94), np.float64(3.07)]
+   best free waves (period d, chi2) [(np.float64(255.32), 41), (np.float64(150.0), 49), (np.float64(126.32), 71), (np.float64(190.48), 71), (np.float64(400.0), 73), (np.float64(93.02), 79)]
+   second wave next to P [(np.float64(200.0), 20), (np.float64(131.87), 20), (np.float64(96.77), 20), (np.float64(76.43), 21), (np.float64(111.11), 22)]
+
+ 192089589 n 50 P_out 197.87 steady 490, entry curve 126 curve+quadratic 120
+   P          chi2 78 sizes (min) [np.float64(8.89)]
+   P/2        chi2 318 sizes (min) [np.float64(5.86)]
+   P+P/2      chi2 71 sizes (min) [np.float64(9.58), np.float64(1.16)]
+   P+P/2+P/3  chi2 70 sizes (min) [np.float64(9.2), np.float64(1.2), np.float64(0.56)]
+   best free waves (period d, chi2) [(np.float64(196.72), 96), (np.float64(153.85), 181), (np.float64(116.5), 184), (np.float64(307.69), 189), (np.float64(87.59), 226), (np.float64(75.47), 278)]
+   second wave next to P [(np.float64(17.7), 62), (np.float64(18.15), 66), (np.float64(16.85), 66), (np.float64(12.67), 66), (np.float64(18.63), 67)]
+
+ 219406758 n 116 P_out 84.06 steady 221, entry curve 229 curve+quadratic 226
+   P          chi2 132 sizes (min) [np.float64(2.04)]
+   P/2        chi2 201 sizes (min) [np.float64(0.94)]
+   P+P/2      chi2 108 sizes (min) [np.float64(2.07), np.float64(1.01)]
+   P+P/2+P/3  chi2 101 sizes (min) [np.float64(2.06), np.float64(0.96), np.float64(0.57)]
+   best free waves (period d, chi2) [(np.float64(83.92), 124), (np.float64(75.95), 176), (np.float64(93.02), 177), (np.float64(41.81), 190), (np.float64(102.56), 190), (np.float64(187.5), 194)]
+   second wave next to P [(np.float64(41.81), 100), (np.float64(44.12), 112), (np.float64(39.87), 114), (np.float64(112.15), 117), (np.float64(85.11), 118)]

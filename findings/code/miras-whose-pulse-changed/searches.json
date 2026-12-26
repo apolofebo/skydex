@@ -1,0 +1,24 @@
+{
+ "objects": "OGLE-BLG-LPV-225280; V0646 CrA; OGLE-LMC-LPV-66916; LMC V1325 = OGLE-LMC-LPV-23431 = SHV 0510259-692107",
+ "date": "2026-12-25",
+ "question": "Has anyone published that the pulsation period of one of these stars changed?",
+ "client": "archive-client/1.0",
+ "searches": [
+  {"service": "NASA ADS, full text", "query": "all names", "result": "no text on a changing period; numbers match noise only"},
+  {"service": "SIMBAD (CfA mirror)", "query": "references of each star", "result": "OGLE-BLG-LPV-225280: 4 catalogue papers. OGLE-LMC-LPV-66916: 9 papers. LMC V1325: 15 papers. V0646 CrA: 4 papers. By title catalogues, period-luminosity relations and period finding; the one on period changes is 2004A&A...425..595G"},
+  {"service": "Groenewegen 2004 (arXiv:astro-ph/0404561, VizieR J/A+A/425/595/table6)", "query": "by name; the table has no coordinates", "result": "LMC V1325 is listed as SHV051025.9-692107 with 381 and 410 days, no remark. The other LMC star is not listed"},
+  {"service": "Templeton et al. 2005 (arXiv:astro-ph/0504527, J/AJ/130/776)", "query": "all 57 stars with changing periods", "result": "none of the four; T UMi and seven others are the strongest"},
+  {"service": "Merchan-Benitez et al. 2023 (arXiv:2302.02206, J/A+A/672/A165)", "query": "all stars of table B.1", "result": "none of the four"},
+  {"service": "OEJV 274 (2026), Period Changes in LPV: Mira and SR Stars", "query": "text", "result": "six bright stars (VX Sgr, S Cep, R Cas, SS Vir, T UMi, T Cep), none of the four; T UMi rises again from about 200 to 212 days"},
+  {"service": "ASAS-3 variable stars (VizieR II/264, J/ApJS/227/6)", "query": "40 arcseconds around V0646 CrA", "result": "not listed. Control: R Hya is found"},
+  {"service": "Uttenthaler et al. 2011 (arXiv:1105.2198)", "query": "text", "result": "none of the four"},
+  {"service": "OGLE papers and remark files (arXiv:0910.1354, 1304.2787, 2203.16552)", "query": "text and remarks", "result": "single periods; no remark on a change"},
+  {"service": "Hoai et al. 2026 (arXiv:2611.40404)", "query": "text", "result": "sets OGLE-LMC-LPV-66916 aside as an outlier in pulse shape; no word on its period changing"},
+  {"service": "Ou & Ngeow 2022 (arXiv:2203.00896)", "query": "text", "result": "807 Magellanic Miras sorted into regular and non-regular by a long-term trend in brightness; period changes are not the subject"},
+  {"service": "Gaia DR4 long-period variables (arXiv:2612.06074) and its table", "query": "by source number", "result": "all four listed with one period each: 206.35, 373.14, 369.12 and 475.71 days"},
+  {"service": "arXiv, titles and abstracts", "query": "14 searches: Mira, period change, thermal pulse, T UMi, OGLE, Gaia DR4, ZTF, plates", "result": "no paper on these stars. Control: the known papers on T UMi and R Hya are found"},
+  {"service": "VizieR (CfA)", "query": "all tables, 2 arcseconds around each star", "result": "catalogues with single periods only; for V0646 CrA 326 days in GCVS and 398 in the ASAS-SN g-band list (J/MNRAS/519/5271)"},
+  {"service": "Skydex", "query": "all positions in entries and tables, copy of 25 December 2026", "result": "none of the four. Control: TYC 7662-1647-1 is found"}
+ ],
+ "not_checked": ["Observations of amateur astronomers of V0646 CrA between 1952 and 2014", "MACHO and EROS-2 light curves; only their published periods are used"]
+}

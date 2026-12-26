@@ -1,0 +1,41 @@
+# Makemake at 3.313 µm across the individual Webb pointings
+
+This follow-up uses the individual exposures underlying the four 2026 visits in [the parent](https://skydex.org/makemake-methane-recurrence). It tests the effect of a common background on the apparent location of the excess. It then repeats the spectral measurement with a different background directly on detector rows and checks an independent solar atlas. The archive observations are the same as the parent's.
+
+## Reproduction
+
+From this directory, run `python3 -B check.py` offline. It reads the included measurements using NumPy and pandas. It checks the pairings of 15 exposures with four sky files recorded in the manifest, recomputes detector contrasts and their controls, and measures map apertures. It uses the supplied solar simulations, DQ samples and map data. To reconstruct from the archives instead, run the following in a scratch copy. The reconstruction writes a work directory of about 1.6 GiB and regenerates the derived CSV files.
+
+```bash
+python3 -B links.py
+python3 -B download.py
+python3 -B reduce.py
+python3 -B spatial.py
+python3 -B check.py
+MPLBACKEND=Agg python3 -B art.py
+```
+
+The last command draws the two WebPs from bundled tables without network access. The tested environment used Python 3.12, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0, Astropy 7.2.4, requests 2.34.2, Matplotlib 3.10.8 and Pillow 13.0.0 with animated WebP support. Run without Python optimization so assertions execute.
+
+## Data
+
+* [MAST](https://mast.stsci.edu/) NIRSpec IFU NRS1 G395H/F290LP, [program 9453](https://www.stsci.edu/jwst-program-info/download/jwst/pdf/9453/), PI Silvia Protopapa. Credit NASA, ESA, CSA and STScI. The exact products in input.csv are single-exposure S3Ds. Replace the suffix `_s3d.fits` by `_rate.fits` (stage 1 count rates) or `_cal.fits` (calibrated spectral image). The file names and ASN metadata identify the data through MAST's JWST product endpoint in download.py. links.py fetches the stage 2 association JSONs and verifies the science and background membership for all 19. The ASN and background status come from the primary headers ASNTABLE and S_BKDSUB. Dates are DATE-BEG UTC. The column named visit gives the observation number, each with visit 001. Dith is PATT_NUM. Status is VISITSTA. The plot uses the parent midpoint dates. Observation 003 started just before midnight on Feb 3. Observation 002 had only three available pointings and status UNSUCCESSFUL. Repeat the comparison excluding 002 with check.py.
+* Keys, sky labels and predicted MK2 east and north offsets in mas (me, mn) come from the parent's visits.csv. The June overlay uses one midpoint prediction for the whole visit. It ignores orbital motion during the visit and errors in the [predicted orbit](https://skydex.org/makemake-mk2-orbit). groups.csv preserves the ten parent wavelengths derived from [HITRAN](https://hitran.org/).
+* checksums.csv gives SHA-256 for the raw image bytes used by download.py. For S3D this covers just the 3.18–3.44 µm SCI planes. RATE SCI, RATE DQ, CAL SCI, CAL DQ and CAL WAVELENGTH hashes cover the respective full arrays where requested. The code uses FITS byte ranges for calibration 3.0.0. If MAST reprocesses an observation, byte offsets, associations and hashes may change. Check EXTNAME and offsets with astropy.io.fits before attempting a new reduction. DQ in the FITS file uses BZERO of 2^31. The low bits are unchanged. Detector tables use the physical unsigned flags, with [JWST flag definitions](https://jwst-pipeline.readthedocs.io/en/latest/jwst/references_general/references_general.html).
+* [ACE-FTS solar spectrum](https://databace.scisat.ca/solarspectrum/), Canadian SCISAT, Hase et al. (2010), JQSRT 111, 521–528. download.py verifies the source SHA-256. Only derived contrasts are included.
+
+## Two independent ways of estimating the background
+
+The stage 2 pipeline used a separate sky pointing per observation. In June all four science exposures used observation 016. In detector.csv, x and y are zero-based coordinates, rate is DN/s, cal is MJy/sr and wave is µm. sky_core.csv keeps all finite June background rates within 2 nm of 3.31283 µm. The selected three adjacent negative values in the background have their SATURATED bit set. This flag does not establish the physical cause of their rates. The detector comparison and map test each diagnose contamination. No exact detector-to-voxel assignment has been made.
+
+spatial.py keeps the original 0.1″ grid of each individual June cube. Starting at the maximum after 0.8-pixel Gaussian smoothing of the median image, it iterates an intensity centroid with 1.2-pixel Gaussian weights and clips negative intensities to zero. The June sky cube is sampled bilinearly about the field centres using the relative PA_APER angle. A registration check compares voxel values 0.5–1.2″ from the target with absolute values below 1.49 MJy/sr in both cubes. The correlations range from −0.69 to −0.64, compared with −0.10 to −0.05 using the opposite rotation. Sampling substitutes zero for missing sky pixels. The diagnostic adds the rotated sky to the pipeline cube after resampling. This approximates removing the common background term and cannot replace a rerun of stage 2.
+
+A median annulus from 0.6 to 1.0″ is removed in each plane. The Q filter below is applied after converting to µJy per pixel, treating missing flux samples as zero. maps.csv contains the central 17×17 window, Q and addback, centre positions and registration checks. Apertures use pixel centres and radii of 0.22″ (Makemake) and 0.14″ (nominal MK2 and the bright patch). The fixed patch location (23.5,18) and dither with the largest moon aperture excess were selected after inspection. The animation uses bilinear display interpolation and identical colour limits. Circles are position guides only.
+
+The second estimate bypasses S3D and dedicated sky subtraction. reduce.py uses columns 700–1199, discarding RATE DO_NOT_USE, SATURATED and JUMP_DET (mask 7). At every pixel it subtracts the median of the other usable pointings of the same observation. The reference can contain light from Makemake. This can reduce the recovered signal. Each exposure's CAL wavelength grid is retained. Rank rows by median difference over 8–35 nm either side of the fixed wavelength with at least 48 usable samples. Retain samples within 65 nm. bright.csv, second.csv and third.csv give the three top rows. inclusive.csv repeats the top row analysis after rejecting only DO_NOT_USE (mask 1). Raw, reference, signal and cont are DN/s. Contrast divides by that row's selection median cont. It measures a fractional excess, with no throughput, aperture or surface reflectance correction.
+
+## Spectral controls
+
+spectrum.py subtracts a straight-line fit to the two sidebands at absolute offsets 2–4 nm from a normalized Gaussian mean within 2 nm (σ 0.7 nm, also tested 0.5 and 1.0). Require three core and three side samples, with both sides represented. The third exposure in each of 003 and 013 lacks coverage under mask 7. The plot shows medians for every 0.665 nm step across ±59.85 nm. Between 7 and 15 rows contribute. The next sample at −0.665 nm has a larger median (38.9%) than the fixed centre. No velocity is inferred. The nine remaining methane groups are averaged over the 4–9 usable groups in each exposure. Adjacent windows overlap. Exposures share calibration and references. The cuts and checks are exploratory and do not yield independent probabilities.
+
+The solar test uses the normalized ACE-FTS spectrum at 2920–3105 cm⁻¹, smoothed in log wavelength to Gaussian resolving powers of 2000, 2700 and 3500. Apply shifts from −60 to +60 km/s in steps of 2. sun_rows.csv samples the atlas at the actual retained wavelengths for all 13 usable rows and applies the same normalization and filter. sun.csv uses a separate 0.665 nm grid with five pixel phases and unit solar continuum. These tests bound the effect of ordinary solar spectral structure for those choices. They do not model surface ice, a full instrument line response, scattering or detailed gas emission. Further work should compare a pipeline rerun with an independently cleaned sky frame and a physical surface-plus-gas model.

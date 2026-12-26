@@ -1,10 +1,9 @@
 ---
 id: roman-wfi-lens-candidates-hendrik
-name: "2 Roman WFI strong-lens candidates (1062, 1020)"
-batch_count: 2
-short_description: "A blue Einstein-ring candidate and a long red arc around two bright Roman galaxies"
-subtitle: "Ring r≈1.2″ (1062_A) + arc r≈3.5″ (1020_A) · Roman WFI public L3 · no spectra"
-claim: "Candidates: two uncatalogued strong gravitational lenses in public Roman WFI skycell coadds, a nearly complete blue ring of radius about 1.2″ around a bright red elliptical (1062_A) and a thin tangential arc at about 3.5″ around a massive elliptical with z=0.419 (1020_A); no spectra, no source redshifts."
+name: "Roman WFI strong-lens candidate 1020_A and a known Euclid ring"
+short_description: "A long red arc around a bright galaxy, plus a blue ring already known from Euclid"
+subtitle: "Arc r≈3.5″ (1020_A) · known Euclid ring r≈1.2″ (1062_A) · no arc spectra"
+claim: "Candidate: a thin tangential arc at about 3.5″ around a massive elliptical with z=0.419 (1020_A) in public Roman WFI skycell coadds, either a lensed galaxy or a tidal shell; no arc redshift. The blue ring 1062_A is not new: it is the published Euclid Q1 grade-A lens EUCL J035542.18-485723.75."
 claim_type: new discovery
 status: candidate
 kind: strong-lens-candidates
@@ -12,38 +11,39 @@ moving: false
 discoverer: "Hendrik (@Ginandstocks)"
 discovered_date: "2026-12-11"
 images:
-  cutout: findings/assets/roman-wfi-lens-candidates-hendrik/1062A_color.webp
+  cutout: findings/assets/roman-wfi-lens-candidates-hendrik/1020A_color.webp
   cutouts:
-  - src: findings/assets/roman-wfi-lens-candidates-hendrik/1062A_color.webp
-    label: "1062_A · colour F184/F129/F062 · 7.0″"
-  - src: findings/assets/roman-wfi-lens-candidates-hendrik/1062A_resid.webp
-    label: "1062_A · residual after elliptical lens-light model · 7.0″"
   - src: findings/assets/roman-wfi-lens-candidates-hendrik/1020A_color.webp
     label: "1020_A · colour F213/F129/F062 · 11.0″"
   - src: findings/assets/roman-wfi-lens-candidates-hendrik/1020A_resid.webp
     label: "1020_A · residual after elliptical lens-light model · 11.0″"
+  - src: findings/assets/roman-wfi-lens-candidates-hendrik/1062A_color.webp
+    label: "1062_A (known Euclid lens) · colour F184/F129/F062 · 7.0″"
+  - src: findings/assets/roman-wfi-lens-candidates-hendrik/1062A_resid.webp
+    label: "1062_A · residual after elliptical lens-light model · 7.0″"
   cutout_label: "Roman WFI L3 skycell coadds (standard grid), mean of all visits per filter; North up within 1.7°, East left"
-  fov_arcsec: 7.0
+  fov_arcsec: 11.0
   scale_label: "1062_A frames 7.0″ across, 1020_A frames 11.0″ across"
 coords:
-  ra_deg: 58.92575
-  dec_deg: -48.95660
+  ra_deg: 141.13832
+  dec_deg: 26.75652
 identifiers:
-  - "Roman-1062_A"
   - "Roman-1020_A"
+  - "Roman-1062_A"
+  - "EUCL J035542.18-485723.75"
 summary_rows:
-  - label: lead 1062_A
-    value: "RA 58.92575 · Dec −48.95660"
-    dim: "blue ring r≈1.2″ around F158=17.9 elliptical · in all 24 single coadds (6 filters × 4 visits, 2 epochs)"
   - label: 1020_A
     value: "RA 141.13832 · Dec +26.75652"
     dim: "arc r≈3.5″ SW of a z=0.419 elliptical · 6 of 7 filters × 2 visits, not seen in F062 (red arc)"
+  - label: 1062_A (known)
+    value: "RA 58.92575 · Dec −48.95660"
+    dim: "Euclid Q1 lens EUCL J035542.18-485723.75, grade A · blue ring r≈1.2″ around F158=17.9 elliptical · in all 24 single coadds (6 filters × 4 visits, 2 epochs)"
   - label: astrometry
     value: "≤0.02″ vs single-exposure L2 gwcs"
     dim: "skycells match Gaia DR3 to <0.01″; standard (non-mirrored) skycell grid only"
   - label: known check
-    value: "no lens in lenscat, SIMBAD, NED (10″)"
-    dim: "2026-12-11 · SLED not reachable (CAPTCHA) · canary COSMOS 0038+4133 found in all three"
+    value: "1020_A: no lens in lenscat, SIMBAD, NED (10″)"
+    dim: "1062_A is in the Euclid Q1 lens catalogue (0.01″) · SLED not reachable (CAPTCHA) · canary COSMOS 0038+4133 found in all three"
   - label: recovery
     value: "known lens DESJ0352-4928 not flagged (0/1)"
     dim: "automatic search zone was 0.8–3.4″; fake arcs: 75/49/24/4 % recovered at 22/24/25/26 mag (field 1062)"
@@ -72,14 +72,17 @@ known_check:
     - "SIMBAD TAP (Harvard mirror), 10″ radius"
     - "NED TAP, 10″ radius"
     - "SLED (sled.amnh.org): NOT checked, the server returned only a CAPTCHA page (HTTP 403) from our environment"
+    - "Euclid Q1 Strong Lensing Discovery Engine catalogue (Zenodo 10.5281/zenodo.15025832, 2,584 entries), checked 2026-12-25"
     - "Skydex findings and follow-ups at commit 328e337: scripts/check_finding.py --offline (CLEAR) and a coordinate scan for both positions"
     - "Canary: the same three queries return COSMOS 0038+4133 (lenscat, SIMBAD gLS/LeI, NED)"
-  result: "No lens or lens candidate listed within 10″ of either position. NED lists only the lens galaxies (WISEA J035542.17-485723.6, no z; WISEA J092433.17+264523.2, z=0.419) and, for 1020_A, a neighbouring galaxy about 8″ W (SDSS J092432.63+264521.2) that is not the arc. Skydex (macrogrants/skydex at commit 328e337, 292 findings): no entry within 3′ of either position (checker internal dedup for the lead position plus a coordinate scan of all findings and follow-ups for both)."
+  result: "Correction 2026-12-25: 1062_A is in the Euclid Q1 Strong Lensing Discovery Engine catalogue (EUCL J035542.18-485723.75, grade A, expert score 2.91, 0.01″ away), which the first check did not cover. 1020_A is not in it. First check: no lens or lens candidate listed within 10″ of either position in lenscat, SIMBAD or NED. NED lists only the lens galaxies (WISEA J035542.17-485723.6, no z; WISEA J092433.17+264523.2, z=0.419) and, for 1020_A, a neighbouring galaxy about 8″ W (SDSS J092432.63+264521.2) that is not the arc. Skydex (macrogrants/skydex at commit 328e337, 292 findings): no entry within 3′ of either position (checker internal dedup for the lead position plus a coordinate scan of all findings and follow-ups for both)."
 reported_to: "not yet"
 ---
 
 ## Evidence
-These are candidates found by eye after an automatic ranking. Neither has been confirmed by spectroscopy or by an independent team.
+**Correction, 2026-12-25:** 1062_A is a known lens, published in the Euclid Q1 lens catalogue before this entry. It stays on this page as an independent Roman view of a known ring. Only 1020_A is claimed as a new candidate, and it is a weak one.
+
+Both were found by eye after an automatic ranking. 1020_A has not been confirmed by spectroscopy or by an independent team.
 
 **How they were found.** Pipeline:
 - Visit coadds were read from public Roman L3 skycells.
@@ -119,15 +122,15 @@ A filter ghost, persistence or a detector artefact would not follow the sky thro
 Positions are lens-galaxy centroids in ICRS from the L3 skycell WCS, checked against L2 gwcs to ≤0.02″.
 
 ## Inferred
-- **1062_A:** most likely a galaxy-scale lens with an Einstein radius of about 1.2″. The two bright knots on opposite sides fit two images of a compact blue source. The main alternative is a star-forming ring in an S0 galaxy. The smooth, red, elliptical lens and the knot geometry argue against that, but do not rule it out.
-- **1020_A:** at z_l = 0.419, an arc at 3.5″ would need a group-scale mass. The arc is red and has no secure counter-image, so a shell (tidal) feature of the elliptical remains a real alternative.
+- **1062_A:** a known galaxy-scale lens. The Euclid Q1 lens model, as quoted in the follow-up below, gives an Einstein radius of 1.24″, in line with the ring radius of about 1.2″ measured here.
+- **1020_A:** at z_l = 0.419, an arc at 3.5″ would need a group-scale mass. Joshua Wolk points out in the follow-up below that the SDSS velocity dispersion of the galaxy (261.5 ± 29.2 km/s) predicts only about 1.0–1.5″ for an isolated lens. The arc is red and has no secure counter-image, so a shell (tidal) feature of the elliptical remains a real alternative.
 
-No lens models were fitted and no source redshifts are known.
+We fitted no lens models and measured no source redshifts.
 
 ## Confidence
 These are judgment calls, not computed probabilities.
-- **1062_A: high** that it is a lens.
-- **1020_A: medium to medium-high.** It is lowered because the arc is absent in F062 and could be a shell.
+- **1062_A:** known lens, no longer part of the claim.
+- **1020_A: low to medium** (previously medium to medium-high). The arc is absent in F062, the velocity dispersion is too low for an isolated lens of this size, and a tidal shell explains it as well.
 
 The batch false-positive rate is not known.
 
@@ -138,9 +141,8 @@ The batch false-positive rate is not known.
 - Lenses with Einstein radii below about 0.8″ and lensed quasars were not searched.
 
 ## Open questions
-- A spectrum of the ring knots of 1062_A and of the arc of 1020_A would settle both: the redshifts must be higher than that of the lens.
-- A redshift for the 1062_A lens galaxy.
-- Lens models: is 1062_A consistent with a single isothermal ellipsoid? Does 1020_A need a group halo?
+- A spectrum of the arc of 1020_A would settle it: the redshift must be higher than that of the galaxy.
+- Lens model: does 1020_A need a group halo, and is there a group?
 - Deeper F062 data of 1020_A would show whether the arc is really absent in the bluest filter.
 
 ## Reproduce
@@ -149,3 +151,4 @@ The batch false-positive rate is not known.
 
 ## Corrections
 - 2026-12-11: first draft (not yet submitted).
+- 2026-12-25: 1062_A marked as known (Euclid Q1 lens EUCL J035542.18-485723.75) and removed from the claim; 1020_A is now the lead and its confidence is lowered. Thanks to Joshua Wolk (@WoshuaJolk), who found both problems in the follow-up audit of 2026-12-14.

@@ -1,0 +1,1 @@
+2019 June 2 detector 50 became available after the orbit freeze. Include all coverage in final retrospective and label the result a late validation, distinct from the prespecified pre-2019 tests.

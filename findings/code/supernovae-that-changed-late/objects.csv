@@ -1,0 +1,4 @@
+name,ra_deg,dec_deg,type,redshift,distance_Mpc,exploded_mjd,exploded,type_and_distance_from
+SN 2004et,308.855667,60.121594,IIP,0.0001,7.7,53270.0,2004-09-22,"IIP: SIMBAD and literature; NGC 6946: 7.72 +- 0.32 Mpc, Anand et al. 2018 (arXiv:1807.05229)"
+PTF10xfl,34.955924,15.294948,IIb,0.05,222,55456,2010-09-17,"Strotjohann et al. 2015 (arXiv:1508.04775; explosion between last non-detection and first detection); GLADE+ gives redshift 0.0416 for the galaxy (184 Mpc)"
+SN 2024pkt,349.66291,15.95920,II,0.025,109,60503,2024-07-13,"ZTF Bright Transient Survey and TNS; date of discovery by ATLAS (ATLAS24lex)"

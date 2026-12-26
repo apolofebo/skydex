@@ -1,0 +1,9 @@
+year,reference,name_there,what_it_says,distance_arcsec
+2004,"Mennickent, Pietrzynski & Gieren, MNRAS 350, 679, table 1",121,"variable star; mean V 18.83 (scatter 0.17), mean B-V 0.01 (scatter 0.07), 127 pairs of images",0.42
+2010,"Khan et al., ApJ 715, 1094",,"Spitzer point source, 3.6 um 17.48, 4.5 um 17.13",0.45
+2015,"Khan et al., ApJS 219, 42",,"Spitzer 3.6 um 17.40, 4.5 um 17.06, 5.8 um 15.05, 8.0 um 13.06, 24 um 7.65 (Vega)",0.35
+2022,Gaia DR3 qso_candidates,5001348098883373568,"quasar, redshift 4.368",0.00
+2024,Rochester list of transients,AT 2024oth = BGEM J005513.20-374144.2 = GOTO24dwa,"found 2024-06-27.331 at magnitude 19.9, type unknown",0.6
+2025,"Tranin et al., A&A 695, A226, table 3",55933,"yellow supergiant candidate from Hubble colours: log T 3.88, log L 4.75, 14.4 Suns",0.02
+2026,"Maravelias et al., A&A 709, A218, table A2",NGC_300-2397,class predicted from colours: Wolf-Rayet star; one of three methods: luminous blue variable,0.35
+2026,Gaia DR4 qso_candidates,5001348098883373568,"quasar, redshift 1.335",0.00

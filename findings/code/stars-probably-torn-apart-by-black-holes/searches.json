@@ -1,0 +1,111 @@
+{
+ "objects": "AT 2022czy; AT 2022jai; 2MASX J13042654-2027357; WISEA J061745.68-581822.6",
+ "date": "2026-12-25",
+ "question": "Has anyone published the second flare of AT 2022czy, or a flare of one of the three candidates?",
+ "nasa_ads": {
+  "date": "2026-12-25",
+  "AT 2022czy": "9 records: six TNS reports of 2022, and three papers: superluminous supernova catalogue 2024 (MNRAS 535, 471), radio limits 2024 (ApJ 974, 241), pre-explosion search 2026 (A&A 707, A338), neutrino paper 2026; no title on a second flare",
+  "AT 2022jai / ZTF22aaillsm": "1: the TNS report",
+  "2MASX J13042654-2027357": "0",
+  "WISEA J061745.68-581822.6": "0"
+ },
+ "arxiv": {
+  "date": "2026-12-25",
+  "abstract_search": {
+   "2022czy": 0,
+   "2022jai": 0
+  },
+  "full_texts_searched_for_all_four_names": [
+   "2103.15442",
+   "2204.04953 (with its public list of 265 variable slew sources: none of the four objects, the nearest source is 0.9 degrees from 2MASX J13042654-2027357)",
+   "2401.01403",
+   "2501.04208",
+   "2504.08424",
+   "2508.08389",
+   "2511.17385",
+   "2601.12691",
+   "2602.21624",
+   "2603.20378",
+   "2606.22919",
+   "2612.03286",
+   "2612.24714",
+   "2612.28271",
+   "2612.28577"
+  ],
+  "names_found": "none",
+  "texts_that_name_AT_2022czy": {
+   "2407.07946": "first called a superluminous supernova, later a tidal disruption event; one flare",
+   "2509.05405": "one row of a table",
+   "2510.11799": "left out as a tidal disruption event",
+   "2606.15388": "one row of a table of X-ray spectra"
+  },
+  "reviews_of_repeating_events_without_AT_2022czy": [
+   "2609.33809",
+   "2506.05476"
+  ]
+ },
+ "catalogues_of_events": {
+  "TDECat (134 events, to January 2025)": {
+   "AT 2022czy": "listed; its Swift tables run to August 2024",
+   "others": "not listed"
+  },
+  "OTTER (copy of 22 December 2026, 27,275 objects)": {
+   "AT 2022czy": "listed with two radio limits only",
+   "others": "none within 1000 arcsec, except SN 2019dzn (type Ia, 2019) 13.8 arcsec from 2MASX J13042654-2027357"
+  }
+ },
+ "vizier_by_position": {
+  "mirrors": "vizier.cfa.harvard.edu, vizier.idia.ac.za",
+  "radius_arcsec": 12,
+  "no_row_for_any_of_the_four": {
+   "J/A+A/693/A62": "eRO-ExTra",
+   "J/A+A/695/A228": "dust-echo flares",
+   "J/ApJS/252/32": "MIRONG",
+   "J/ApJ/942/9": "ZTF tidal disruption events",
+   "J/A+A/480/611": "XMMSL1",
+   "J/A+A/588/A103": "2RXS",
+   "IX/66": "4XMM-DR11 stacks",
+   "VII/294": "Million Quasars"
+  },
+  "rows": {
+   "IX/53 (XMMSL2)": "2MASX J13042654-2027357",
+   "J/A+A/661/A1 and A5 (eFEDS, active nuclei)": "AT 2022jai",
+   "J/A+A/712/A171 (eROSITA DR2)": "2MASX J13042654-2027357 = 3eRASS J130426.5-202737; none of the others",
+   "B/xmm": "AT 2022czy: observation 0991802401 of 5 July 2026, public from 9 January 2027"
+  },
+  "not_reachable": [
+   "J/A+A/697/A159",
+   "J/ApJ/961/211"
+  ],
+  "control": "every table listed under no_row returns rows when asked without a position"
+ },
+ "simbad": {
+  "mirror": "simbad.harvard.edu",
+  "AT 2022czy": "3 references, none on a second flare",
+  "AT 2022jai": "no entry within 20 arcsec",
+  "2MASX J13042654-2027357": "6 references, all redshift surveys and galaxy lists",
+  "WISEA J061745.68-581822.6": "1 reference (Gaia DR3 list of galaxies)",
+  "control": "WZ Sge found"
+ },
+ "gaia_dr4": {
+  "AT 2022czy": "class GALAXY, probability 0.9994",
+  "WISEA J061745.68-581822.6": "class GALAXY, probability 0.99997",
+  "2MASX J13042654-2027357": "no class given",
+  "AT 2022jai": "no source",
+  "vari_agn": "none of the four"
+ },
+ "supernova_lists_2000_to_2026": {
+  "found": "AT 2022jai; SN 2019dzn near 2MASX J13042654-2027357",
+  "note": "these lists leave out confirmed tidal disruption events"
+ },
+ "skydex_by_position": {
+  "AT 2022czy": "at-2022czy-radio-brightening",
+  "others": "none",
+  "control": "TYC 7662-1647-1 found"
+ },
+ "not_checked": [
+  "ATel",
+  "notes on the TNS",
+  "Catalina transient list and light curve of 2MASX J13042654-2027357, 2005 to 2013 (no data came back from the service, also for control positions)"
+ ]
+}

@@ -1,11 +1,11 @@
 ---
 parent: pantheon-plus-repeat-variance
 id: unite-velocity-variance
-title: Repeated supernovae account for the low chi-square in the Unite fit
+title: Repeat observations of 112 supernovae account for the low chi-square in Unite
 kind: follow-up
 author: Wentao Li (@VictorLiwentao)
 date: '2026-12-24'
-summary: Among 2,884 Unite distances, 144 differences within repeated explosions contribute χ² of 36.52. The remaining combinations give 1.003 per degree of freedom. In 32 events the variance of the mean falls below the printed velocity term if shared.
+summary: Among 2,884 distance measurements, 144 differences between observations of the same 112 supernovae contribute χ² of 36.52. The remaining combinations give 1.003 per degree of freedom. In 32 events the variance of the mean falls below the velocity term if that error is shared.
 evidence:
 - label: Repeat differences
   value: 112 explosions have repeated measurements at identical redshifts. Restricting to z above 0.01 leaves χ² of 34.44 on 103 differences.
@@ -83,3 +83,5 @@ Wentao Li (@VictorLiwentao), with AI assistance from GPT-6.3 Astra (OpenAI).
 ## Corrections
 
 2026-12-24 — Updated the AI acknowledgment. The measurements and conclusions are unchanged.
+
+2026-12-26 — Distinguished repeated measurements from repeated explosions and gave the number of distinct supernovae.

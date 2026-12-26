@@ -1,0 +1,75 @@
+Before any pair velocity of the fresh sample was opened (2026-12-24):
+1. APOGEE catalogue errors: 6,078 nearby stars measured in both DR17 and DR19 differ by 2.67 times the quoted errors. The published
+   correction (Brown et al. 2020: sqrt((3.5 e^1.2)^2 + 0.072^2) per visit) brings this to 1.05, so it is used in the likelihood.
+   The sample cut stays on the quoted error (<0.1 km/s). Gaia DR4 errors need no change (pull 0.96 to 1.09).
+2. The sky velocity error gets a floor of 0.03 circular velocities so that the orbit integral converges.
+3. The fresh sample has too few low-acceleration pairs to separate A=0 from A=1 by 3 sigma. It can test Gamma=0.10. Stated in advance.
+4. The simulated-sky test used 42 Newton and 42 MOND skies: A = -0.06 +- 0.14 and 1.07 +- 0.12, scatter of one sky 0.84. Passed.
+5. The false-alarm test of the 36 pairs used 250 clean sets and 120 sets for each companion fraction (5, 10, 20 % of pairs), not 500 sets at 3, 5, 10 %.
+
+After the results were seen (none of these changes the planned verdicts, which are "undecided"):
+6. The test of the starlight shift in 253 APOGEE pairs, and the row of results that uses it, were not planned.
+7. Leaving out only pair 59 is also an after-the-fact choice. The planned rule drops five pairs (39, 50, 58, 59, 60).
+8. Errors quoted for the fresh pairs are the scatter of the simulated skies (0.037 in Gamma), larger than the fit errors (0.021).
+9. The first all-directions numbers of the 36 pairs used 1.2 million random orbits, which was too few: Gamma moved by up to 0.03 between
+   random sets. They were recomputed with 16 million (repeatable to 0.002). First and final values: published data 0.105, 0.096; planned main
+   result 0.068, 0.071; with both corrections 0.040 +- 0.022, 0.039 +- 0.026.
+10. The same check on the fresh pairs moved Gamma from -0.012 (60,000 orbits) to 0.001 (600,000, three sets within 0.004) and A from 0.20 to 0.25.
+    The simulated skies used the smaller number, so their scatter (0.037 and 0.84) includes that noise and is, if anything, too large.
+11. The simple check with mean square speeds drops fresh pairs far outside any bound orbit (10 of 134, 2 of 381).
+12. The direction test on all 75 published pairs is dominated by unclean pairs: line of sight and sky both show an excess there
+    (mean square speeds 0.36 and 0.41 against 0.2 for Newton). It neither supports nor weakens the result for the 36.
+
+Recheck after publication, 2026-12-25 (the planned verdicts stay "undecided"). Values marked (r) come from the recheck and have no script in this folder.
+13. Sign mistake. The perspective part of the velocity along the line of sight was subtracted; it has to be added (make_velocities.py --test).
+    It affects vz in fresh_pairs.csv and dv_kms in shift_pairs.csv, by twice the perspective term: at most 0.27 and 0.10 km/s, below 0.012 km/s for
+    half of the low-acceleration pairs. The 36 pairs use the study's own perspective correction and are not affected. Fresh pairs along the line
+    of sight: 0.78 -> 0.75; all directions 1.00, unchanged; MOND strength 0.25 -> 0.22; starlight shift in APOGEE pairs 0.21 +- 0.15 -> 0.20 +- 0.14.
+14. The line-of-sight fit of the fresh pairs searched Gamma only between -0.2 and 0.3, which cut off its lower end. Now -0.38 to 0.54: 0.75 -> 0.70.
+15. Errors of the fresh pairs. The quoted 0.037 in Gamma and 0.84 in A held noise from too few random orbits (60,000) and from using 120 of the 381
+    control pairs. With an exact integral and all control pairs, 400 simulated skies scatter by 0.024 to 0.027 and 0.60 to 0.62 (simulate_fresh.py).
+    A 60 % boost of the low-acceleration pairs is then disfavoured at 4.5 sigma directly and 3.1 sigma against the control pairs (was 2.7 and about 2);
+    with orbits that thin out with size (point 21) at about 3.6 and 3.0.
+16. The starlight shift of 21 pairs. The study corrected the 15 pairs with APOGEE or HARPS velocities. In the other 21 it left the shift in and added an
+    error of 0.11 km/s (rms); its own formula gives 0.22 km/s (rms), always with the same sign. We had copied those velocities without noticing. The
+    columns star_* hold the corrected velocities, starlight.py the formula. Star temperatures come from the Gaia colour, radii from absolute magnitude and
+    colour. The formula was calibrated on one optical instrument (HARPS); for LCO, MAROON-X and the older velocities its size is an assumption,
+    supported by the fit in analyze.py (1.0 +- 0.2). The result hardly depends on it: half of the shift gives 1.11, 0.8 to 1.2 of it 1.09. For 10 pairs
+    that the study corrected itself starlight.py gives 0.136 km/s on average, the study 0.109, with 0.085 rms between them. This analysis was made
+    after publication, with the results known.
+17. The last row of the old table (1.20) changed two things in the 7 APOGEE pairs and named only one. Besides the smaller starlight shift it used
+    larger velocity errors, because repeated APOGEE visits scatter more than the catalogue says (TYC 259-236-1 and TYC 259-906-1: 0.103 -> 0.147 km/s).
+    Without HD 189739: no change 1.35, smaller shift alone 1.22, larger errors alone 1.24, both 1.19 (analyze.py). The larger errors are justified and stay.
+18. Choices in the selection of the fresh pairs that were not listed (r: effect in an independent rebuild):
+    speed limit when pairing stars, 5 circular speeds of a pair of 2 solar masses plus an allowance for perspective (removes 27 low-acceleration
+    pairs, all faster than 10 circular speeds); brighter star fainter than M_G = 3 (removes 13 low-acceleration and 27 control pairs, moves
+    Gamma by 0.003); APOGEE stars with one component, S/N above 20 and visit scatter below 0.3 km/s (removes 1 control pair).
+19. A test that was run and not reported. The starlight shift was also fitted in other pairs with Gaia DR4's own velocities, which are taken in red light.
+    It is there, at 0.54 +- 0.07 (1,648 pairs, errors below 0.45 km/s) to 0.82 +- 0.11 (569 pairs, below 0.30 km/s) of the assumed size (r).
+    So the shift is real outside the infrared; only APOGEE shows little of it.
+20. "The same shift added by hand is recovered in full" was true by construction, because the same numbers were added and fitted. With independent
+    temperatures and radii the fit recovers 0.83 +- 0.17 of an added shift (r). The sentence and the test are gone.
+21. Orbit sizes. All rows follow the study: equal numbers of pairs per factor of orbit size. Real pairs thin out, roughly as size^-0.5 to size^-0.6 per
+    factor. This variant had been run for the fresh pairs and was not mentioned. In the 36 pairs it raises every value by 7 to 11 %, in the fresh pairs 1.00 becomes
+    1.09 (analyze.py --variants).
+22. Plain sky speeds. Without any orbit fit the fresh low-acceleration pairs move 14 +- 6 % faster across the sky than the control pairs (rms, in circular
+    speeds), and 8 % of them exceed the Newtonian limit against 0.5 %. The fit ascribes this to hidden companions in about a fifth of the pairs (r). In a
+    larger sample without the cut on velocity errors (5,129 low, 8,798 control pairs) the excess is 6.2 +- 0.9 %; a 60 % boost would give 23 to 27 % (r).
+23. The sky-only and line-of-sight-only values of the 36 pairs now use 16 million orbits like the rest, and a finer grid in Gamma: sky 1.14 -> 1.12
+    (published motions) and 1.12 -> 1.11 (Gaia DR4), line of sight 2.45 -> 2.43. An integral without random orbits (exact.py) agrees with every
+    value to 0.003 in Gamma.
+24. The gap between sky and line of sight (2.5 sigma; 0.17 in Gamma) is reached in 0.1 % of 10,000 clean Newtonian sets and in 3.4 % when the starlight
+    shift is left in (simulate_shift.py). With hidden companions in 5, 10 and 20 % of the pairs it is reached in 4.0, 4.8 and 7.6 % of 250 sets
+    (simulate.py); the 3 to 7 % quoted before came from 120 sets. A separate simulation in the recheck gave 0.26 % and 3 to 12 % (r).
+25. The last corrected row (1.09) again changes two things: the 21 pairs get the study's correction, and the 7 APOGEE pairs keep only 0.21 of theirs, with
+    larger errors. Without HD 189739/189760 the first step alone gives 1.21 (1.08 to 1.38), or 1.34 if orbits thin out with size; the second alone 1.19.
+    The 0.21 is the value first measured; after the sign fix it is 0.20, which changes nothing.
+26. The shift is not seen everywhere. In the 22 other uncorrected pairs of the study's table, which failed its quality cuts (7 have companion signs in
+    Gaia DR4), the fainter star recedes faster in only 10. The fainter star recedes faster in 18 of the 21 used pairs.
+27. The gap between line of sight and sky is 2.5 sigma with the scatter of simulated sets and 2.9 sigma with the errors of the fit. Either way it is
+    below the bar of 3.
+28. A planned check not mentioned in the text: with Gaia DR4 for all velocities the 36 pairs give 1.20 (1.05 to 1.38), line of sight 2.12 (1.40 to 3.15).
+29. Earlier work missed: Silva Gasca (Zenodo 20672128, June 2026) showed the one-sided velocities in these 36 pairs and subtracted a predicted shift in 30 of
+    them, warning that single predictions are uncertain by 0.1 to 0.2 km/s. We keep the study's extra error of 0.11 km/s in the 21 pairs. Bayraktar
+    (Zenodo 25572511) had tried the starlight correction on APOGEE pairs. The sentence "the published velocities are not in doubt" is withdrawn.
+30. The animation named HD 189739 as the star with the companion; it is HD 189760. It now also shows the corrected velocities of all pairs.

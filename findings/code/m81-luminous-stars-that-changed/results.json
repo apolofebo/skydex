@@ -1,0 +1,12 @@
+{
+ "note": "numbers of the entry that verify.py takes from here instead of recomputing them",
+ "star1_hubble_0p8um_2002_minus_2004_mag": {"value": -0.10, "error": 0.05, "how": "Hubble ACS F814W, 28 May 2002 against 15 September 2004, relative to stars of the same images; the 2002 image is offset by 1.25 arcsec and was aligned with 128 stars"},
+ "star1_position_offsets_arcsec": {"euclid_vis": 0.02, "euclid_y": 0.03, "euclid_h": 0.17, "ztf_outburst": 0.28, "ztf_outburst_error": 0.09, "how": "against the Hubble position; Euclid H has 0.3 arcsec pixels; ZTF: median of 29 catalogue points after 11 November 2024, 1 arcsec pixels"},
+ "star1_report": {"name": "Nova M81 2024-12a? = PNV J09561933+6902349", "ut": "2024-12-27.225", "mag": 20.5, "source": "rochesterastronomy.org/sn2024/novae.html (Kamil Hornoch et al., ATel 16961)"},
+ "stars_compared": {"hubble_against_euclid": 6418, "limit": "F814W brighter than 22.6, at least two Hubble images and a colour"},
+ "star2_position_shift_arcsec": {"value": 0.03, "how": "Euclid 2024 against Hubble 2006"},
+ "star2_change_like_colours_mag": {"value": 2.36, "error": 0.09, "neighbours": 44, "how": "2006 to 2024 against 44 stars of similar colour, 0.2 arcsec apertures"},
+ "star2_sdss": "plate 1879, MJD 54478 (13 January 2008), fibre 486: narrow lines of ionised gas at M81's velocity on a blue continuum, no broad lines",
+ "star2_1981": {"V": 19.17, "source": "J/AJ/109/1055, object 50565"},
+ "chandra": {"catalogue": "Chandra Source Catalog 2.1 and J/ApJ/735/26", "nearest_source_arcsec": {"star1": 20.8, "star2": 7.0, "star3": 33.5}}
+}

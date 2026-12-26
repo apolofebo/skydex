@@ -2,9 +2,11 @@
 id: wd-photometric-periods-four-wd-binaries
 name: Four Periodic White-Dwarf Binary Candidates (2.63–7.87 h)
 batch_count: 4
-short_description: Four white-dwarf binaries modulate every 2.6 to 7.9 hours in Gaia DR4 and TESS, plus ZTF where available.
-claim: Four candidate short-period irradiated white-dwarf binaries from a Gaia DR4 + TESS + ZTF sweep (2.63–7.87 h; Baluev FAP ≤1.2e-11 in Gaia G and ≤7.7e-32 in TESS) comprise three first published periods (TIC 632386014, GALEX J103039.6-275438, GALEX J233155.4-471754) and one diurnal-alias correction (GALEX J233031.2+520005, Chen+2020 0.24681 d → 0.327831744 d).
+short_description: "WITHDRAWN (2026-12-26): Gaia DR4 already lists the periods of these four white dwarf binary candidates"
+claim: "WITHDRAWN (2026-12-26) as not a new discovery: Gaia DR4's classifier table (vari_classifier_feature) already lists the periods of all four stars, and Skydex white-dwarf-periodic-candidates-gaia-dr4-ztf-tess listed GALEX J233155.4-471754 (18 December) and GALEX J103039.6-275438 (19 December) with these periods first. The measurements stand: TESS independently shows all four periods (2.63–7.87 h; Baluev FAP ≤7.7e-32), and the 0.24681 d that the ZTF catalogue of 2020 (J/ApJS/249/18) gives for GALEX J233031.2+520005 is a daily alias of 0.327831744 d."
 claim_type: new discovery
+status: withdrawn
+withdrawn: true
 kind: irradiated-wd-binary-candidate-catalogue
 uat:
 - White dwarf stars
@@ -49,11 +51,14 @@ identifiers:
 - TIC 25771075
 - ZTFJ233031.33+520005.0
 summary_rows:
+- label: Withdrawn (2026-12-26)
+  value: Periods already in Gaia DR4
+  dim: Table vari_classifier_feature; two of the four also earlier on Skydex (white-dwarf-periodic-candidates-gaia-dr4-ztf-tess)
 - label: Sample funnel
   value: 82 vetted → 12 deep → 4 batched
   dim: 1 standalone (UCAC4 550); 2 dropped (DR4 periods)
 - label: Claim breakdown
-  value: 3 new periods, 1 alias-fix
+  value: 4 periods confirmed by TESS, 1 of them an alias-fix
   dim: All candidates pending phase-resolved RVs
 - label: Period range
   value: 2.63–7.87 h (0.1094–0.3278 d)
@@ -75,7 +80,7 @@ viewer_data:
     x_label: Orbital period (h)
     y_label: Gaia DR4 G a1 (mag, error-scaled)
     series:
-    - label: New period (3)
+    - label: Period in Gaia DR4, confirmed by TESS (3)
       color: '#1d4ed8'
       style: markers
       points:
@@ -88,7 +93,7 @@ viewer_data:
       - - 6.0817
         - 0.035
         - 0.0008
-    - label: Alias correction (1)
+    - label: Same, corrects an alias (1)
       color: '#0f766e'
       style: markers
       points:
@@ -117,7 +122,7 @@ data:
 known_check:
   date: '2026-12-18'
   sources:
-  - Gaia DR4 vari_*/NSS TAP
+  - Gaia DR4 vari_*/NSS TAP, incl. vari_classifier_feature
   - CfA SIMBAD sim-id
   - Chen et al. (2020, J/ApJS/249/18)
   - Kosakowski et al. (2023, Table A2 / J/ApJ/950/141/tablea2)
@@ -125,17 +130,19 @@ known_check:
   - Gentile Fusillo et al. (2019, 2021)
   - Vincent et al. (2024, A&A 682, A5)
   - VSX, Skydex
-  result: 'Per-object claim levels set after primary-source audit: 3 new periods (TIC 632386014, zero var/P hits across reachable catalogs and 3 non-variability SIMBAD bibcodes incl. Vincent+2024 XP DA; GALEX J103039.6-275438 & J233155.4-471754, Kosakowski+2023 Table A2 variables without P) and 1 alias correction (GALEX J233031.2+520005, Chen+2020 +1 d⁻¹ alias 0.24681 d; Wang+2026 WD+M). Two other audited targets were dropped because Gaia DR4 vari_short_timescale already publishes their periods (TIC 1052091518, with ECL class; and one whose DR4 period we confirm within 1.4σ). Search logs in findings/code/<slug>/searches.json for each component.'
+  result: 'Gaia DR4 vari_classifier_feature already lists all four periods as unvetted classifier inputs: 9.13945, 5.98772, 3.94631 and 3.05037 per day (log FAP -8.8 to -64.9) for TIC 632386014, GALEX J103039.6-275438, GALEX J233155.4-471754 and GALEX J233031.2+520005. Skydex white-dwarf-periodic-candidates-gaia-dr4-ztf-tess listed J233155 (18 December 2026, Gaia and TESS) and J103039 (19 December 2026, Gaia and ZTF) with these periods first. No period elsewhere for TIC 632386014 (3 non-variability SIMBAD bibcodes incl. Vincent+2024 XP DA) nor in Kosakowski+2023 Table A2, which lists J103039 and J233155 as variables; Chen+2020 gives 0.24681 d for J233031, a +1 d⁻¹ alias (Wang+2026 WD+M). Two other audited targets were dropped because Gaia DR4 vari_short_timescale already publishes their periods (TIC 1052091518, with ECL class; and one whose DR4 period we confirm within 1.4σ). Search logs in findings/code/<slug>/searches.json for each component.'
 reported_to: not yet
 ---
 
+> **WITHDRAWN (2026-12-26):** Gaia DR4 already lists the periods of all four stars; see Corrections.
+
 ## Plain-language summary
 
-Four white dwarfs (three spectroscopically hot) brighten and fade smoothly every 2.6 to 7.9 hours in Gaia DR4 and TESS, with ZTF where available. Stronger red-band modulation and infrared excess point to heated cool companions, turning unperiodized or aliased variables into spectroscopic targets.
+Four white dwarfs (three spectroscopically hot) brighten and fade smoothly every 2.6 to 7.9 hours in Gaia DR4 and TESS, with ZTF where available. Stronger red-band modulation and infrared excess point to heated cool companions. Gaia DR4's classifier table already lists the four periods; TESS confirms them.
 
 ## Introduction
 
-Short-period detached white-dwarf binaries probe common-envelope evolution and companion irradiation, yet ground-based aliases and missing periods leave many candidates unusable. This catalogue batch groups four white-dwarf-sweep targets alongside the separately released standalone `UCAC4 550-000280`, keeping each object's literature novelty exact.
+Short-period detached white-dwarf binaries probe common-envelope evolution and companion irradiation, and need a trusted period first. Gaia DR4's table `vari_classifier_feature` lists periods for these four stars as unvetted input of its classifier. The Skydex entry `white-dwarf-periodic-candidates-gaia-dr4-ztf-tess` listed `GALEX J233155.4-471754` (18 December) and `GALEX J103039.6-275438` (19 December) with these periods before this one. `UCAC4 550-000280` was released separately.
 
 ## Methods
 
@@ -147,13 +154,17 @@ Full identifiers, coordinates, `T0`, and receipts reside in `table.csv`.
 
 | Target | Claim level | `P` (d) | `G a1` (mag, scaled) | `TESS a1` (flux, scaled) | Prior lit |
 |---|---|---|---:|---:|---|
-| `TIC 632386014` | new | `0.109415885±1.16e-7` | `0.0208±0.0018` | `0.0331±0.0025` | `GF19/21`, `Vincent+24` XP `DA` |
-| `GALEX J103039.6-275438` | new | `0.167008592±1.49e-7` | `0.0757±0.0021` | `0.1121±0.0072` | Kosakowski+23 Table A2 (`a,b`) |
-| `GALEX J233155.4-471754` | new | `0.253402145±1.64e-7` | `0.0350±0.0008` | `0.0490±0.0012` | Kosakowski+23 Table A2 (`a`) |
+| `TIC 632386014` | confirmed | `0.109415885±1.16e-7` | `0.0208±0.0018` | `0.0331±0.0025` | `GF19/21`, `Vincent+24` XP `DA` |
+| `GALEX J103039.6-275438` | confirmed | `0.167008592±1.49e-7` | `0.0757±0.0021` | `0.1121±0.0072` | Kosakowski+23 Table A2 (`a,b`) |
+| `GALEX J233155.4-471754` | confirmed | `0.253402145±1.64e-7` | `0.0350±0.0008` | `0.0490±0.0012` | Kosakowski+23 Table A2 (`a`) |
 | `GALEX J233031.2+520005` | alias-correction | `0.327831744±7.48e-7` | `0.0198±0.0008` | `0.0350±0.0022` | Chen+20 `0.24681 d`; Wang+26 |
 
-`GALEX J233031.2+520005` breaks Chen+2020's `+1 d⁻¹` alias (`zr/zg=3.41×`, `TESS/G_flux=1.90×`); the other three supply first periods (`TESS/G_flux=1.50–1.71×`; `j103039` `zr/zg=2.36×`).
+`GALEX J233031.2+520005` breaks Chen+2020's `+1 d⁻¹` alias (`zr/zg=3.41×`, `TESS/G_flux=1.90×`); for the other three TESS confirms the period of Gaia DR4's table (`TESS/G_flux=1.50–1.71×`; `j103039` `zr/zg=2.36×`).
 
 ## Discussion
 
 Across all four, `1,800–2,700 s` bins smear narrow eclipses, and null `2P` subharmonic power cannot exclude equal-minima ellipsoidal variation; `BP/RP` scatter is high (`χ²/dof=4.8–24.5`), and `GF21` fits are companion-reddened. Flags: `tic-632386014` has marginal/aliased `zr` (`zg` null) and 43 `S97` outliers (`|flux|>0.6`/`>5σ` MAD; 60 at `4σ`); `j103039` has `contratio=48.1–66.1`, `χ²/dof=5.04`, singular `PS1 r`; `j233155` has `S96 Δχ²=−50.11` (`15.36″` neighbor) and scaled `S29` `0.0653±0.0324` (`2.0σ`, `χ²/dof=5.63`); `j233031` lies at `b=−8.9°` (`S17 Δχ²=−9.43`, `zr 2P` `2.5σ`). One stress test settles all four: 4–8 m phase-resolved spectroscopy (`R≥3,000`, `10–12` exposures/orbit, checking Zenodo `doi:10.5281/zenodo.7849976` for `j103039`/`j233155`). Phased Balmer RVs (`K1`) confirm binaries; flat lines indicate spots/blends, half-frequency RVs reveal `2P` ellipsoidal pairs.
+
+## Corrections
+
+- **2026-12-26 (Withdrawn as a discovery):** Gaia DR4's table `vari_classifier_feature` lists all four periods, and `white-dwarf-periodic-candidates-gaia-dr4-ztf-tess` listed two of them on Skydex first. The TESS measurements stand as independent confirmation, and the corrected alias of `GALEX J233031.2+520005` stands.

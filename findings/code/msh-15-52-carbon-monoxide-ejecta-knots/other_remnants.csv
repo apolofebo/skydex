@@ -1,0 +1,21 @@
+remnant,map_noise_MJy_per_sr,deep_enough_for_knot_1_at_8_sigma,carbon_monoxide_pattern,note
+3C58,0.010,yes,no,
+CasA,0.018,yes,yes,
+Crab,0.016,yes,no,
+E0102,0.009,yes,no,
+G1.9+0.3,0.237,no,cannot tell,
+G11.2-0.3,0.140,no,cannot tell,"1 places flagged by the rule, all on bright stars or with a flat spectrum"
+G15.9+0.2,0.141,no,cannot tell,
+G21.5-0.9,0.076,yes,no,
+G292.0+1.8,0.016,yes,no,
+G330.2+1.0,0.066,yes,no,
+G350.1-0.3,0.098,yes,no,
+G54.1+0.3,0.044,yes,no,
+Kepler,0.025,yes,no,
+Kes73,0.172,no,cannot tell,"1 places flagged by the rule, all on bright stars or with a flat spectrum"
+Kes75,0.131,no,cannot tell,"2 places flagged by the rule, all on bright stars or with a flat spectrum"
+N132D,0.013,yes,no,
+PuppisA,0.011,yes,no,
+RCW103,0.170,no,cannot tell,"1 places flagged by the rule, all on bright stars or with a flat spectrum"
+Tycho,0.010,yes,no,"1 places flagged by the rule, all on bright stars or with a flat spectrum"
+W49B,0.081,yes,no,

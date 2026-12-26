@@ -1,0 +1,27 @@
+MAIN PERIOD, BTJD 2189.8 to 2194.5
+  main: 81.629 min
+  one leak pattern: 81.629 min
+  simple aperture: 81.623 min
+  81.629 +- 0.010 min = 0.056687 d
+  change over 4.7 days: -3.5 +- 5.2 s
+PULSE HEIGHT, BTJD 2190.2 to 2191.4
+  main: 0.771 mag; without blur 0.833
+  one leak pattern: 0.785 mag; without blur 0.848
+  simple aperture: 0.786 mag; without blur 0.852
+  noise 0.031; zero level -2, +2 e/s: 0.824, 0.725
+SECOND PERIOD, BTJD 2196.4 to 2199.5
+  main: second period 83.49 min; two periods better than one (best 83.45) by 123 in chi square
+  one leak pattern: second period 83.49 min; two periods better than one (best 83.50) by 130 in chi square
+  simple aperture: second period 83.49 min; two periods better than one (best 83.45) by 97 in chi square
+  300 simulations of one steady period reach at most 18; error of the second period 0.06 min
+  excess 2.28%, 1 - P/P2 = 0.0223
+  half swing of the second wave in windows of 1.4 days, fitted with the main wave:
+    2194.5: 0.43 +- 0.17 e/s
+    2195.2: 0.18 +- 0.18 e/s
+    2195.9: 0.74 +- 0.18 e/s
+    2196.6: 1.61 +- 0.19 e/s
+    2197.3: 2.00 +- 0.19 e/s
+    2198.0: 2.33 +- 0.19 e/s
+    2198.7: 1.39 +- 0.18 e/s
+    2199.4: 0.95 +- 0.19 e/s
+TESS within 1 hour of MASTER: 8.8 e/s = magnitude 18.08 (zero level -2, +2: 18.37, 17.86)

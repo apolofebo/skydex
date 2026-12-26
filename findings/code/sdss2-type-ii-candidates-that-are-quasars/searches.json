@@ -1,0 +1,103 @@
+{
+ "object": "653 SDSS-II supernova candidates of class pSNII with a quasar spectrum in SDSS or DESI",
+ "date": "2026-12-23",
+ "question": "Has anyone counted or listed the quasars among the light-curve candidates for Type II supernovae of SDSS-II?",
+ "answer": "No count and no list found. Six candidates of the class were named as likely quasars in 2019; five are among the 653. The survey team reported stars or quasars at fewer than 5% of the host galaxies that BOSS observed (2014), over all classes.",
+ "searches": [
+  {
+   "service": "Sako et al. 2018, PASP 130, 064002 (published text)",
+   "query": "quasars, active galaxies, meaning of the classes",
+   "result": "Classes offered as a reference and guide to future analyses. 3,225 objects variable in more than one season and 906 with spectra of active galaxies stand in classes of their own. No statement on active galaxies left inside pSNII"
+  },
+  {
+   "service": "Olmstead et al. 2014, AJ 147, 75 (arXiv:1308.6818, full text)",
+   "query": "quasar, QSO, AGN",
+   "result": "22 hosts of likely Type Ia candidates classified as likely active galaxies; no count for Type II"
+  },
+  {
+   "service": "Pruzhinskaya et al. 2019, MNRAS 489, 3591 (arXiv:1905.11516, full text)",
+   "query": "quasar, QSO, AGN",
+   "result": "16 candidates of the light-curve classes named as likely stars (10) or quasars (6: 1706, 4652, 17339, 17509, 17756, 19395), found as outliers among 1,999 light curves; states that the list is not complete"
+  },
+  {
+   "service": "Taylor et al. 2014, ApJ 792, 135 (arXiv:1407.0999, full text)",
+   "query": "quasar, AGN, BOSS",
+   "result": "says that the candidate list holds many variable stars and quasars, and that fewer than 5% of the host galaxies observed by BOSS were stars or quasars; separates them by the shape of the light curve for a supernova rate below redshift 0.09; no count for a class"
+  },
+  {
+   "service": "Gagliano et al. 2021, ApJ 908, 170 (arXiv:2008.09630, full text)",
+   "query": "SDSS-II, quasar, QSO",
+   "result": "host galaxies of supernovae with a spectrum only; no count"
+  },
+  {
+   "service": "Soumagnac et al. 2024, ApJS 275, 22 (arXiv:2405.03857, full text)",
+   "query": "SDSS-II, quasar, AGN",
+   "result": "DESI programme for host galaxies, with 874 SDSS-II objects among its targets; no count of quasars among them"
+  },
+  {
+   "service": "Villarroel et al. 2020, MNRAS 495, 4419 (arXiv:2005.02052, full text)",
+   "query": "Open Supernova Catalog, SDSS-II, quasar",
+   "result": "supernovae in Type 1 active galaxies; no count for SDSS-II candidates"
+  },
+  {
+   "service": "Qin et al. 2022, ApJS 259, 13 (arXiv:2111.08016, full text)",
+   "query": "quasar, QSO, Sako",
+   "result": "uses the SDSS-II list for host galaxies; no statement on quasars among the candidates"
+  },
+  {
+   "service": "NASA ADS full text (23 December 2026)",
+   "query": "papers with SDSS-II and photometric Type II, 2011 to 2027",
+   "result": "14 hits, read by title; none counts quasars in the class"
+  },
+  {
+   "service": "NASA ADS full text (23 December 2026)",
+   "query": "SDSS-II, supernova in the abstract, contamination by quasars or active galaxies, 2011 to 2027",
+   "result": "93 hits, all read by title (asked again in seven spans of years); none on this class. Also asked: papers that cite Sako et al. 2018 with quasars and light-curve classes (41 hits, newest 25 read), Open Supernova Catalog with SDSS-II and quasars (34, newest 25 read), Stripe 82 supernova candidates with quasar variability (6), the six names of Pruzhinskaya et al. 2019 (0): none with such a count, by title"
+  },
+  {
+   "service": "NASA ADS (23 December 2026)",
+   "query": "papers citing the SDSS-II data release that speak of quasars and contamination, anomalies or purity",
+   "result": "12 hits, read by title; Pruzhinskaya et al. 2019 and Olmstead et al. 2014 are the relevant ones"
+  },
+  {
+   "service": "NASA ADS (23 December 2026)",
+   "query": "papers of the same group on anomalies in supernova catalogues, 2018 to 2027",
+   "result": "20 hits; only the paper of 2019 treats SDSS-II"
+  },
+  {
+   "service": "arXiv listing",
+   "query": "SDSS-II, supernova and quasar or AGN in the abstract",
+   "result": "3 papers, none on this subject"
+  },
+  {
+   "service": "Web search",
+   "query": "SDSS-II photometric Type II candidates, quasar contamination, BOSS spectra; variability-selected active galaxies from the SDSS-II supernova search",
+   "result": "no count found"
+  },
+  {
+   "service": "Zenodo",
+   "query": "SDSS-II, supernova, quasar",
+   "result": "no record"
+  },
+  {
+   "service": "Latest Supernovae lists 2000 to 2026 (D. Bishop), positions within 2 arcsec",
+   "query": "the 1,628 positions",
+   "result": "the lists carry the SDSS-II candidates themselves, type unknown, 651 of the 653; one other report at a place of the 653: AT 2023adgw, type unknown, 0.3 arcsec from SDSS-II SN 20357; near other candidates 2005hp (2.0 arcsec) and AT 2023wks"
+  },
+  {
+   "service": "Skydex, all text files up to 400 kB, state of 24 December 2026 01:07 UT",
+   "query": "SDSS-II, Sako, pSNII, II/333, 1401.3317; positions within 4 arcsec",
+   "result": "no entry on the sample; number pairs that fall near a candidate by chance only"
+  },
+  {
+   "service": "VizieR I/358/vagn, Gaia DR3 variable active galaxies",
+   "query": "the 1,628 positions, 1 arcsec",
+   "result": "3 of the 350, 8 others"
+  },
+  {
+   "service": "SIMBAD, NED, Transient Name Server",
+   "query": "",
+   "result": "not asked"
+  }
+ ]
+}

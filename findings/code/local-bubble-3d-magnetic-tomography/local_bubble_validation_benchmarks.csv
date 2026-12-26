@@ -1,0 +1,14 @@
+benchmark,n_samples,metric_3d,metric_2d_baseline,delta_mse_pct,status
+Gate1_Synthetic_3D_Bmag,884736,0.8881,,,PASS
+Gate1_Synthetic_3D_Dust,884736,0.9844,,,PASS
+Gate2A_20pct_Gaia_AG,82578,0.8664,0.4522,-68.3,PASS
+Gate2A_20pct_Planck_QU,16616,0.9557,0.465,-88.96,PASS
+Gate2A_20pct_AllSky_RM,8910,0.6248,0.42,-25.61,PASS
+Gate2A_20pct_LoTSS_RM,723,0.8544,0.7053,-47.55,PASS
+Gate2B_Block_Gaia_AG,82447,0.847,0.4693,-63.3,PASS
+Gate2B_Block_Planck_QU,16196,0.9005,0.4735,-75.71,PASS
+Gate2B_Block_AllSky_RM,8913,0.575,0.4051,-19.92,PASS
+Gate3_ShuffledNull_Planck_QU,16616,0.006,0.0,,PASS
+Gate3_ShuffledNull_RM,8910,-0.0025,0.0,,PASS
+ZeroShot_Heiles_cos2dpsi_full,1424,0.4642,0.0,,PASS
+ZeroShot_Heiles_cos2dpsi_holdout,1424,0.4689,0.0,,PASS

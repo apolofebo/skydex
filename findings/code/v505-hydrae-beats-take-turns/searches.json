@@ -1,0 +1,137 @@
+{
+ "object": "V505 Hydrae = CSS J085004.7-013008 = TIC 62531760 = Gaia DR3/DR4 3073823985403282176 = 2MASS J08500473-0130087 = USNO-B1.0 0884-0186725; 132.519755 -1.502425 deg (J2000)",
+ "date": "2026-12-23",
+ "question": "Has anyone reported several beats of this star, or that its strongest beat changed?",
+ "answer": "No report found. Catalogues list one period each: 0.3613 to 0.3624 days (seven of them) or 0.36789 days (ZTF catalogue of 2025).",
+ "searches": [
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "B/vsx (VizieR copy), within 3 arcsec",
+   "result": "V0505 Hya, RRC, 0.3624 d"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "B/gcvs",
+   "result": "V0505 Hya, RRC:, 0.361262 d"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/127/1158 (QUEST RR Lyrae stars)",
+   "result": "star 80, type c, 0.361262 d, swing 0.39 mag, 21 images, epoch March 2000"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/ApJS/213/9 (Catalina periodic variables, arXiv:1405.4290)",
+   "result": "class 5 (RRc), 0.3624015 d, 0.31 mag"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/153/204 (Pan-STARRS RR Lyrae stars)",
+   "result": "0.2098232 d, low scores (0.01 and 0.02); equals the first beat plus two per day"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "I/358/vrrlyr (Gaia DR3 RR Lyrae table)",
+   "result": "RRc, one period, 0.361398 d"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/ApJS/249/18 (ZTF periodic variables)",
+   "result": "ZTFJ085004.74-013008.6, RRc, 0.3614605 d"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "II/366 (ASAS-SN variable stars)",
+   "result": "ASASSN-V J085004.74-013008.7, RRC, 0.36145 d"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/156/241 (ATLAS variable stars)",
+   "result": "J132.5197-01.5024, class irregular; Lomb-Scargle period 0.722826 d, twice the first beat"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/ApJS/281/38 (RR Lyrae stars in ZTF DR22, arXiv:2510.07705)",
+   "result": "star 34859, 0.3678876 d, 411 images, flag for two-beat stars empty; not in its tables 2 and 3"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "J/AJ/146/101 (LINEAR), J/ApJ/781/22, J/ApJS/259/11, J/AJ/146/21, J/MNRAS/480/1229, V/156, V/164 (LAMOST)",
+   "result": "not listed"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "V/162 (LAMOST DR11)",
+   "result": "planned as RR Lyrae target on 2020-01-21; no stellar parameters listed"
+  },
+  {
+   "service": "VizieR, Harvard mirror",
+   "query": "I/355 (Gaia DR3), all sources within 75 arcsec",
+   "result": "nearest: 18.4 arcsec, G 20.0; next 54 arcsec, G 21.3; none marked as variable"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "vari_rrlyrae, by source number",
+   "result": "no row; the star is not in our copy of the table (265,130 stars) either"
+  },
+  {
+   "service": "Peremennye Zvezdy, lists of two-beat and beat-changing RR Lyrae stars, 2012 to 2026",
+   "query": "468 positions",
+   "result": "nearest entry 1.9 degrees away"
+  },
+  {
+   "service": "arXiv, exact phrases",
+   "query": "V505 Hya; V505 Hydrae; J085004.7-013008",
+   "result": "0 each"
+  },
+  {
+   "service": "arXiv",
+   "query": "first-overtone RR Lyrae stars with close frequencies, Blazhko effect, non-radial modes, peculiar or extreme modulation; NGC 6362",
+   "result": "no paper on this star; similar pairs of close beats in V37 in NGC 6362 and two OGLE stars"
+  },
+  {
+   "service": "arXiv, read",
+   "query": "1702.02172 (section 3.7), 1908.07251 (section 6), 1812.05409; abstracts of 0806.4894, astro-ph/0005361, 2303.12884, 2510.07705",
+   "result": "used in the Discussion; star not named"
+  },
+  {
+   "service": "Zenodo, exact phrases",
+   "query": "V505 Hya; V0505 Hya; V505 Hydrae; J085004.7-013008; 3073823985403282176",
+   "result": "0 each"
+  },
+  {
+   "service": "Web search",
+   "query": "V505 Hya or V505 Hydrae with RR Lyrae and period change",
+   "result": "no page on this star"
+  },
+  {
+   "service": "Skydex, main branch",
+   "query": "all positions in 14,907 text files (copy of 2026-12-24 00:18 UT); control TIC 272824008",
+   "result": "star not found; control found"
+  }
+ ],
+ "not_searched": [
+  "SIMBAD (no answer)",
+  "ATLAS images since 2015 (not measured)"
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no paper names the star",
+  "queries": [
+   {
+    "query": "(full:\"V505 Hya\" OR full:\"V0505 Hya\" OR full:\"V505 Hydrae\" OR full:\"CSS J085004.7-013008\" OR full:\"J085004.7-013008\" OR full:\"3073823985403282176\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J085004\" OR full:\"J085005\") AND database:astronomy",
+    "papers": 4,
+    "note": "other objects"
+   },
+   {
+    "query": "((full:\"J0850-0130\") OR (full:J085004* AND full:0130*) OR (full:J085005* AND full:0130*) OR (full:\"08 50 04\" AND full:\"01 30 08\")) AND database:astronomy",
+    "papers": 1,
+    "note": "another object"
+   }
+  ]
+ }
+}

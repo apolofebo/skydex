@@ -1,0 +1,4 @@
+path,URL,sha256
+s99-5255675137099638400.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=156.083680&dec=-57.878887&x=5&y=5&units=px&sector=99,14821eb9fecc6e78c5872b9244fcf37ebc5f71347ff560acd129b78ab70eda3a
+s99-6070900092095308416.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=182.029535&dec=-59.644697&x=5&y=5&units=px&sector=99,f85ef7add5417ba555f0b10a106544fcdbbaf2e78fc8040e7311b7e8973e6d35
+s101-6070900092095308416.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=182.029535&dec=-59.644697&x=5&y=5&units=px&sector=101,1294397eeb40a98e14bc3f060fcf3d792e4533f4fcb2eb306a07efa1c34c7249

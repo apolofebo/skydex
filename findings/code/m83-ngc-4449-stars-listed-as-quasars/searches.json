@@ -1,0 +1,78 @@
+{
+ "object": "J133654.85-294815.3 (M83), J122809.11+440640.3 = AT 2019ejn (NGC 4449)",
+ "date": "2026-12-23",
+ "question": "Has anyone reported these two as stars with false quasar redshifts, or their changes?",
+ "answer": "No earlier report of the false redshifts, or of the changes of the star in M83 except Gaia DR4's flag as a variable active galaxy. NGC 4449: known transient, already suspected to be a luminous blue variable. Both: known yellow supergiant candidates.",
+ "searches": [
+  {
+   "service": "SIMBAD (mirror simbad.idia.ac.za), 5 arcsec, control R CrB by name",
+   "result": "M83 star: no object. NGC 4449 star: AT 2019ejn (0.41 arcsec, class ev, one paper: 2025A&A...695A.226T) and the star cluster [WCL2020] NGC 4449 484 (3.5 arcsec, unrelated)"
+  },
+  {
+   "service": "NED, 5 arcsec",
+   "result": "NGC 4449: two infrared sources 2.4 and 4.3 arcsec away. M83: H II region NGC 5236:[RK83] 193 (2.2 arcsec away, perhaps the star's own H alpha light) and the X-ray source CXOGSG J133654.8-294811 (4.3 arcsec, see README)."
+  },
+  {
+   "service": "VizieR (vizier.cfa.harvard.edu), all catalogues within 2 arcsec, for the star in M83",
+   "result": "brightness catalogues, Gaia's quasar tables, the Spitzer list J/A+A/578/A100, J/A+A/695/A226 and J/A+A/709/A218"
+  },
+  {
+   "service": "VizieR, single catalogues, both stars",
+   "result": "J/A+A/695/A226 (yellow supergiant candidates): NGC 4449 star is no. 112239, M83 star no. 130182. J/A+A/709/A218: M83-9306 (yellow supergiant). Not in J/A+A/686/A77, J/A+A/714/A90 (Gaia-HELIX), VII/294 (Milliquas), B/vsx, II/366"
+  },
+  {
+   "service": "VizieR, star in NGC 4449, 2 arcsec: public spectra and variables (DESI DR1 V/161, SDSS V/154 and V/147, LAMOST V/164, ZTF periodic variables J/ApJS/249/18)",
+   "result": "nothing; the query over all catalogues broke off for this star"
+  },
+  {
+   "service": "Gaia archive, DR3 and DR4 tables by number",
+   "result": "quasar candidates in both; DR4: marked as variable, class active galaxy (M83 0.998, NGC 4449 0.74); class from the low-resolution spectrum alone: star"
+  },
+  {
+   "service": "NOIRLab Source Catalog DR2 at the Astro Data Lab",
+   "result": "M83 star: object 147490_552, 101 measurements 2013 to 2018, used here"
+  },
+  {
+   "service": "Chandra and XMM-Newton lists: IX/70, IX/69, IX/46, J/ApJS/224/40, J/ApJS/212/21",
+   "result": "no source within 10 arcsec, except CXOGSG J133654.8-294811 4.3 arcsec from the star in M83 (see README)"
+  },
+  {
+   "service": "Latest Supernovae (Rochester), position lists 2000 to 2024 and yearly pages 2024 to 2026, 60 arcsec, controls SN 2011fe, SN 2014J, SN 2023ixf, AT 2024oth found",
+   "result": "NGC 4449 star: AT 2019ejn = kait-19Q, 0.4 arcsec, 2019-04-30, 18.8 mag, type unknown. M83 star: none"
+  },
+  {
+   "service": "arXiv:2409.11347 (Tranin et al. 2025), full text",
+   "result": "Table 6: AT 2019ejn matched to a Hubble source of F814W 20.0 in NGC 4449, type 'LBV?'; text: the transient report 'mentions multiple discoveries of this transient, suggesting it may be an LBV'"
+  },
+  {
+   "service": "Zenodo, exact phrases: the two J names, AT 2019ejn, AT2019ejn, the two Gaia numbers, M83-9306",
+   "result": "nothing"
+  },
+  {
+   "service": "Skydex main, all positions in 14,975 text files (state of 20:07 EST), control TYC 7662-1647-1 found",
+   "result": "neither; the entry m83-ngc-4449-bright-stars-that-changed holds four other stars"
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no paper names the star in M83 by J name, Gaia number, TIC number or M83-9306; AT 2019ejn or kait-19Q stands in two: the discovery report 2019TNSTR.689....1F and Tranin et al. 2025 (2025A&A...695A.226T)",
+  "queries": [
+   {
+    "query": "full:\"J122809.11+440640.3\" OR full:\"1535630033011362048\"",
+    "papers": 0
+   },
+   {
+    "query": "(full:J122809* AND full:4406*) OR (full:\"12 28 09\" AND full:\"44 06 40\")",
+    "papers": 1
+   },
+   {
+    "query": "full:\"J133654.85-294815.3\" OR full:\"J133654.8-294815.3\" OR full:\"M83-9306\" OR full:\"M83 9306\"",
+    "papers": 0
+   },
+   {
+    "query": "(full:J133654* AND full:2948*) OR (full:\"13 36 54\" AND full:\"29 48 15\")",
+    "papers": 3
+   }
+  ]
+ }
+}

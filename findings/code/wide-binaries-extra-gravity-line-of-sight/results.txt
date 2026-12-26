@@ -1,0 +1,189 @@
+What the scripts of this folder printed on 2026-12-25. Gamma = log10 sqrt(G/G_Newton); gravity compared with Newton is 10^(2 Gamma).
+
+
+$ python3 analyze.py --exact --variants
+Pairs per factor of orbit size: even, as in the study
+as published
+   all directions     all 36                                0.098 -0.024 +0.025 = 1.57 (1.41 to 1.76) x Newton   | without random orbits  0.096 -0.024 +0.025 = 1.56 (1.40 to 1.75) x Newton
+   all directions     without 59                            0.064 -0.028 +0.030 = 1.34 (1.18 to 1.54) x Newton   | without random orbits  0.063 -0.027 +0.029 = 1.34 (1.18 to 1.53) x Newton
+   all directions     planned 31 (no DR4 companion sign)    0.071 -0.030 +0.032 = 1.39 (1.21 to 1.61) x Newton   | without random orbits  0.070 -0.030 +0.032 = 1.38 (1.21 to 1.60) x Newton
+   all directions     without 3 and 59                      0.026 -0.024 +0.027 = 1.13 (1.01 to 1.28) x Newton   | without random orbits  0.026 -0.024 +0.027 = 1.13 (1.01 to 1.27) x Newton
+   sky only           all 36                                0.025 -0.028 +0.031 = 1.12 (0.99 to 1.29) x Newton   | without random orbits  0.024 -0.028 +0.031 = 1.12 (0.98 to 1.29) x Newton
+   sky only           without 59                            0.026 -0.028 +0.031 = 1.13 (0.99 to 1.30) x Newton   | without random orbits  0.025 -0.028 +0.031 = 1.12 (0.99 to 1.29) x Newton
+   sky only           planned 31 (no DR4 companion sign)    0.018 -0.030 +0.034 = 1.08 (0.94 to 1.27) x Newton   | without random orbits  0.017 -0.030 +0.034 = 1.08 (0.94 to 1.26) x Newton
+   sky only           without 3 and 59                      0.013 -0.028 +0.031 = 1.06 (0.93 to 1.23) x Newton   | without random orbits  0.011 -0.028 +0.032 = 1.05 (0.93 to 1.22) x Newton
+   line of sight only all 36                                0.193 -0.051 +0.055 = 2.43 (1.92 to 3.14) x Newton   | without random orbits  0.193 -0.051 +0.055 = 2.43 (1.92 to 3.14) x Newton
+   line of sight only without 59                            0.152 -0.060 +0.062 = 2.01 (1.52 to 2.68) x Newton   | without random orbits  0.151 -0.060 +0.062 = 2.01 (1.52 to 2.67) x Newton
+   line of sight only planned 31 (no DR4 companion sign)    0.183 -0.062 +0.064 = 2.33 (1.75 to 3.13) x Newton   | without random orbits  0.183 -0.062 +0.065 = 2.32 (1.74 to 3.13) x Newton
+   line of sight only without 3 and 59                      0.077 -0.060 +0.063 = 1.42 (1.08 to 1.91) x Newton   | without random orbits  0.077 -0.060 +0.063 = 1.42 (1.08 to 1.90) x Newton
+Gaia DR4 sky motions
+   all directions     all 36                                0.100 -0.022 +0.023 = 1.58 (1.43 to 1.76) x Newton   | without random orbits  0.099 -0.023 +0.024 = 1.58 (1.42 to 1.77) x Newton
+   all directions     without 59                            0.065 -0.028 +0.028 = 1.35 (1.18 to 1.53) x Newton   | without random orbits  0.062 -0.027 +0.029 = 1.33 (1.18 to 1.52) x Newton
+   all directions     planned 31 (no DR4 companion sign)    0.071 -0.030 +0.030 = 1.38 (1.21 to 1.59) x Newton   | without random orbits  0.068 -0.029 +0.031 = 1.37 (1.20 to 1.58) x Newton
+   all directions     without 3 and 59                      0.029 -0.024 +0.027 = 1.14 (1.03 to 1.30) x Newton   | without random orbits  0.029 -0.024 +0.027 = 1.14 (1.02 to 1.29) x Newton
+   sky only           all 36                                0.022 -0.028 +0.031 = 1.11 (0.97 to 1.28) x Newton   | without random orbits  0.020 -0.028 +0.031 = 1.10 (0.97 to 1.27) x Newton
+   sky only           without 59                            0.022 -0.028 +0.031 = 1.11 (0.97 to 1.28) x Newton   | without random orbits  0.020 -0.028 +0.031 = 1.10 (0.96 to 1.27) x Newton
+   sky only           planned 31 (no DR4 companion sign)    0.013 -0.029 +0.034 = 1.06 (0.93 to 1.25) x Newton   | without random orbits  0.012 -0.030 +0.034 = 1.06 (0.92 to 1.24) x Newton
+   sky only           without 3 and 59                      0.013 -0.028 +0.031 = 1.06 (0.93 to 1.22) x Newton   | without random orbits  0.010 -0.028 +0.032 = 1.05 (0.92 to 1.21) x Newton
+   line of sight only all 36                                0.193 -0.051 +0.056 = 2.43 (1.92 to 3.14) x Newton   | without random orbits  0.192 -0.051 +0.055 = 2.42 (1.91 to 3.13) x Newton
+   line of sight only without 59                            0.151 -0.060 +0.062 = 2.01 (1.52 to 2.67) x Newton   | without random orbits  0.151 -0.060 +0.062 = 2.00 (1.52 to 2.67) x Newton
+   line of sight only planned 31 (no DR4 companion sign)    0.183 -0.062 +0.065 = 2.32 (1.74 to 3.13) x Newton   | without random orbits  0.182 -0.062 +0.065 = 2.32 (1.74 to 3.12) x Newton
+   line of sight only without 3 and 59                      0.077 -0.060 +0.063 = 1.42 (1.08 to 1.90) x Newton   | without random orbits  0.076 -0.060 +0.063 = 1.42 (1.08 to 1.90) x Newton
+Gaia DR4 for all velocities
+   all directions     all 36                                0.039 -0.029 +0.031 = 1.20 (1.05 to 1.38) x Newton   | without random orbits  0.038 -0.029 +0.031 = 1.19 (1.04 to 1.37) x Newton
+   all directions     without 59                            0.027 -0.027 +0.030 = 1.13 (1.00 to 1.30) x Newton   | without random orbits  0.026 -0.027 +0.030 = 1.12 (0.99 to 1.29) x Newton
+   all directions     planned 31 (no DR4 companion sign)    0.022 -0.030 +0.033 = 1.10 (0.96 to 1.28) x Newton   | without random orbits  0.021 -0.030 +0.033 = 1.10 (0.96 to 1.28) x Newton
+   all directions     without 3 and 59                      0.016 -0.028 +0.030 = 1.08 (0.95 to 1.24) x Newton   | without random orbits  0.015 -0.028 +0.030 = 1.07 (0.94 to 1.23) x Newton
+   sky only           all 36                                0.022 -0.028 +0.031 = 1.11 (0.97 to 1.28) x Newton   | without random orbits  0.020 -0.028 +0.031 = 1.10 (0.97 to 1.27) x Newton
+   sky only           without 59                            0.022 -0.028 +0.031 = 1.11 (0.97 to 1.28) x Newton   | without random orbits  0.020 -0.028 +0.031 = 1.10 (0.96 to 1.27) x Newton
+   sky only           planned 31 (no DR4 companion sign)    0.013 -0.029 +0.034 = 1.06 (0.93 to 1.25) x Newton   | without random orbits  0.012 -0.030 +0.034 = 1.06 (0.92 to 1.24) x Newton
+   sky only           without 3 and 59                      0.013 -0.028 +0.031 = 1.06 (0.93 to 1.22) x Newton   | without random orbits  0.010 -0.028 +0.032 = 1.05 (0.92 to 1.21) x Newton
+   line of sight only all 36                                0.163 -0.091 +0.086 = 2.12 (1.40 to 3.15) x Newton   | without random orbits  0.163 -0.091 +0.086 = 2.12 (1.39 to 3.15) x Newton
+   line of sight only without 59                            0.073 -0.114 +0.102 = 1.40 (0.83 to 2.24) x Newton   | without random orbits  0.073 -0.114 +0.102 = 1.40 (0.83 to 2.24) x Newton
+   line of sight only planned 31 (no DR4 companion sign)    0.118 -0.114 +0.104 = 1.72 (1.02 to 2.78) x Newton   | without random orbits  0.118 -0.114 +0.104 = 1.72 (1.02 to 2.77) x Newton
+   line of sight only without 3 and 59                      0.047 -0.116 +0.102 = 1.24 (0.73 to 1.99) x Newton   | without random orbits  0.047 -0.115 +0.102 = 1.24 (0.73 to 1.99) x Newton
+only the APOGEE pairs changed (last row of the entry before 2026-12-25, superseded)
+   all directions     all 36                                0.084 -0.020 +0.023 = 1.47 (1.34 to 1.64) x Newton   | without random orbits  0.082 -0.022 +0.023 = 1.46 (1.32 to 1.63) x Newton
+   all directions     without 59                            0.038 -0.025 +0.027 = 1.19 (1.06 to 1.35) x Newton   | without random orbits  0.037 -0.024 +0.026 = 1.19 (1.06 to 1.34) x Newton
+   all directions     planned 31 (no DR4 companion sign)    0.039 -0.026 +0.030 = 1.20 (1.06 to 1.37) x Newton   | without random orbits  0.039 -0.026 +0.029 = 1.20 (1.06 to 1.37) x Newton
+   all directions     without 3 and 59                      0.027 -0.023 +0.027 = 1.13 (1.02 to 1.28) x Newton   | without random orbits  0.026 -0.024 +0.026 = 1.13 (1.01 to 1.28) x Newton
+   sky only           all 36                                0.022 -0.028 +0.031 = 1.11 (0.97 to 1.28) x Newton   | without random orbits  0.020 -0.028 +0.031 = 1.10 (0.97 to 1.27) x Newton
+   sky only           without 59                            0.022 -0.028 +0.031 = 1.11 (0.97 to 1.28) x Newton   | without random orbits  0.020 -0.028 +0.031 = 1.10 (0.96 to 1.27) x Newton
+   sky only           planned 31 (no DR4 companion sign)    0.013 -0.029 +0.034 = 1.06 (0.93 to 1.25) x Newton   | without random orbits  0.012 -0.030 +0.034 = 1.06 (0.92 to 1.24) x Newton
+   sky only           without 3 and 59                      0.013 -0.028 +0.031 = 1.06 (0.93 to 1.22) x Newton   | without random orbits  0.010 -0.028 +0.032 = 1.05 (0.92 to 1.21) x Newton
+   line of sight only all 36                                0.151 -0.048 +0.054 = 2.00 (1.60 to 2.57) x Newton   | without random orbits  0.150 -0.048 +0.054 = 2.00 (1.60 to 2.57) x Newton
+   line of sight only without 59                            0.080 -0.062 +0.064 = 1.45 (1.09 to 1.95) x Newton   | without random orbits  0.080 -0.061 +0.064 = 1.45 (1.09 to 1.95) x Newton
+   line of sight only planned 31 (no DR4 companion sign)    0.113 -0.065 +0.068 = 1.68 (1.25 to 2.30) x Newton   | without random orbits  0.113 -0.064 +0.068 = 1.68 (1.25 to 2.30) x Newton
+   line of sight only without 3 and 59                      0.066 -0.061 +0.065 = 1.36 (1.02 to 1.83) x Newton   | without random orbits  0.066 -0.061 +0.064 = 1.36 (1.02 to 1.82) x Newton
+starlight shift removed from all pairs
+   all directions     all 36                                0.073 -0.021 +0.021 = 1.40 (1.27 to 1.54) x Newton   | without random orbits  0.070 -0.021 +0.022 = 1.38 (1.25 to 1.53) x Newton
+   all directions     without 59                            0.020 -0.022 +0.024 = 1.09 (0.99 to 1.22) x Newton   | without random orbits  0.019 -0.023 +0.025 = 1.09 (0.98 to 1.22) x Newton
+   all directions     planned 31 (no DR4 companion sign)    0.016 -0.023 +0.026 = 1.08 (0.97 to 1.21) x Newton   | without random orbits  0.015 -0.024 +0.026 = 1.07 (0.96 to 1.21) x Newton
+   all directions     without 3 and 59                      0.010 -0.021 +0.023 = 1.05 (0.95 to 1.16) x Newton   | without random orbits  0.008 -0.021 +0.024 = 1.04 (0.94 to 1.16) x Newton
+   sky only           all 36                                0.022 -0.028 +0.031 = 1.11 (0.97 to 1.28) x Newton   | without random orbits  0.020 -0.028 +0.031 = 1.10 (0.97 to 1.27) x Newton
+   sky only           without 59                            0.022 -0.028 +0.031 = 1.11 (0.97 to 1.28) x Newton   | without random orbits  0.020 -0.028 +0.031 = 1.10 (0.96 to 1.27) x Newton
+   sky only           planned 31 (no DR4 companion sign)    0.013 -0.029 +0.034 = 1.06 (0.93 to 1.25) x Newton   | without random orbits  0.012 -0.030 +0.034 = 1.06 (0.92 to 1.24) x Newton
+   sky only           without 3 and 59                      0.013 -0.028 +0.031 = 1.06 (0.93 to 1.22) x Newton   | without random orbits  0.010 -0.028 +0.032 = 1.05 (0.92 to 1.21) x Newton
+   line of sight only all 36                                0.108 -0.042 +0.049 = 1.64 (1.35 to 2.06) x Newton   | without random orbits  0.107 -0.042 +0.049 = 1.64 (1.35 to 2.05) x Newton
+   line of sight only without 59                           -0.007 -0.058 +0.062 = 0.97 (0.74 to 1.29) x Newton   | without random orbits -0.007 -0.057 +0.062 = 0.97 (0.74 to 1.29) x Newton
+   line of sight only planned 31 (no DR4 companion sign)    0.008 -0.061 +0.067 = 1.04 (0.78 to 1.41) x Newton   | without random orbits  0.008 -0.061 +0.067 = 1.04 (0.78 to 1.41) x Newton
+   line of sight only without 3 and 59                     -0.020 -0.056 +0.061 = 0.91 (0.70 to 1.21) x Newton   | without random orbits -0.020 -0.056 +0.061 = 0.91 (0.70 to 1.20) x Newton
+
+Pairs per factor of orbit size: thinning out as size^-0.6, as observed
+Gaia DR4 sky motions
+   all directions     all 36                                0.116 -0.023 +0.024 = 1.70 (1.53 to 1.90) x Newton   | without random orbits  0.116 -0.024 +0.026 = 1.70 (1.53 to 1.92) x Newton
+   all directions     without 59                            0.085 -0.027 +0.029 = 1.48 (1.30 to 1.69) x Newton   | without random orbits  0.083 -0.027 +0.029 = 1.47 (1.29 to 1.68) x Newton
+   all directions     planned 31 (no DR4 companion sign)    0.091 -0.030 +0.031 = 1.52 (1.33 to 1.76) x Newton   | without random orbits  0.090 -0.030 +0.032 = 1.51 (1.32 to 1.75) x Newton
+   all directions     without 3 and 59                      0.051 -0.026 +0.028 = 1.26 (1.12 to 1.44) x Newton   | without random orbits  0.050 -0.025 +0.027 = 1.26 (1.12 to 1.43) x Newton
+   sky only           all 36                                0.041 -0.028 +0.031 = 1.21 (1.06 to 1.39) x Newton   | without random orbits  0.039 -0.028 +0.031 = 1.20 (1.05 to 1.38) x Newton
+   sky only           without 59                            0.040 -0.028 +0.031 = 1.20 (1.06 to 1.39) x Newton   | without random orbits  0.039 -0.029 +0.031 = 1.20 (1.05 to 1.38) x Newton
+   sky only           planned 31 (no DR4 companion sign)    0.033 -0.031 +0.034 = 1.16 (1.01 to 1.36) x Newton   | without random orbits  0.031 -0.031 +0.034 = 1.15 (1.00 to 1.35) x Newton
+   sky only           without 3 and 59                      0.030 -0.028 +0.032 = 1.15 (1.01 to 1.33) x Newton   | without random orbits  0.029 -0.029 +0.032 = 1.14 (1.00 to 1.32) x Newton
+   line of sight only all 36                                0.211 -0.052 +0.055 = 2.64 (2.08 to 3.40) x Newton   | without random orbits  0.210 -0.052 +0.056 = 2.63 (2.08 to 3.40) x Newton
+   line of sight only without 59                            0.169 -0.060 +0.062 = 2.18 (1.65 to 2.90) x Newton   | without random orbits  0.169 -0.060 +0.062 = 2.18 (1.65 to 2.89) x Newton
+   line of sight only planned 31 (no DR4 companion sign)    0.201 -0.062 +0.064 = 2.52 (1.90 to 3.39) x Newton   | without random orbits  0.200 -0.062 +0.064 = 2.52 (1.89 to 3.39) x Newton
+   line of sight only without 3 and 59                      0.096 -0.060 +0.063 = 1.56 (1.18 to 2.08) x Newton   | without random orbits  0.096 -0.060 +0.063 = 1.56 (1.18 to 2.08) x Newton
+starlight shift removed from all pairs
+   all directions     all 36                                0.087 -0.021 +0.022 = 1.49 (1.36 to 1.65) x Newton   | without random orbits  0.085 -0.021 +0.023 = 1.48 (1.34 to 1.64) x Newton
+   all directions     without 59                            0.038 -0.024 +0.026 = 1.19 (1.07 to 1.34) x Newton   | without random orbits  0.038 -0.024 +0.026 = 1.19 (1.07 to 1.34) x Newton
+   all directions     planned 31 (no DR4 companion sign)    0.035 -0.025 +0.028 = 1.18 (1.05 to 1.34) x Newton   | without random orbits  0.035 -0.025 +0.027 = 1.18 (1.05 to 1.33) x Newton
+   all directions     without 3 and 59                      0.027 -0.022 +0.026 = 1.13 (1.02 to 1.28) x Newton   | without random orbits  0.027 -0.023 +0.026 = 1.13 (1.02 to 1.28) x Newton
+   sky only           all 36                                0.041 -0.028 +0.031 = 1.21 (1.06 to 1.39) x Newton   | without random orbits  0.039 -0.028 +0.031 = 1.20 (1.05 to 1.38) x Newton
+   sky only           without 59                            0.040 -0.028 +0.031 = 1.20 (1.06 to 1.39) x Newton   | without random orbits  0.039 -0.029 +0.031 = 1.20 (1.05 to 1.38) x Newton
+   sky only           planned 31 (no DR4 companion sign)    0.033 -0.031 +0.034 = 1.16 (1.01 to 1.36) x Newton   | without random orbits  0.031 -0.031 +0.034 = 1.15 (1.00 to 1.35) x Newton
+   sky only           without 3 and 59                      0.030 -0.028 +0.032 = 1.15 (1.01 to 1.33) x Newton   | without random orbits  0.029 -0.029 +0.032 = 1.14 (1.00 to 1.32) x Newton
+   line of sight only all 36                                0.122 -0.044 +0.050 = 1.76 (1.44 to 2.21) x Newton   | without random orbits  0.122 -0.044 +0.050 = 1.76 (1.43 to 2.21) x Newton
+   line of sight only without 59                            0.013 -0.058 +0.062 = 1.06 (0.81 to 1.42) x Newton   | without random orbits  0.013 -0.058 +0.062 = 1.06 (0.81 to 1.41) x Newton
+   line of sight only planned 31 (no DR4 companion sign)    0.028 -0.061 +0.066 = 1.14 (0.86 to 1.54) x Newton   | without random orbits  0.028 -0.061 +0.066 = 1.14 (0.86 to 1.54) x Newton
+   line of sight only without 3 and 59                     -0.000 -0.056 +0.061 = 1.00 (0.77 to 1.32) x Newton   | without random orbits -0.000 -0.056 +0.061 = 1.00 (0.77 to 1.32) x Newton
+
+QUMOND average for the 36, at the accelerations of the published table: 0.036 = 1.18 x Newton
+
+only the 7 APOGEE pairs changed, without 59, all directions
+   nothing changed                                0.065 -0.028 +0.028 = 1.35 (1.18 to 1.53) x Newton
+   shift at 0.21 of its size, published errors    0.043 -0.025 +0.027 = 1.22 (1.09 to 1.38) x Newton
+   published shift, enlarged errors               0.046 -0.026 +0.029 = 1.24 (1.10 to 1.41) x Newton
+   both                                           0.038 -0.025 +0.027 = 1.19 (1.06 to 1.35) x Newton
+only the 21 pairs changed that the study left uncorrected, without 59, all directions
+   even orbit sizes                               0.042 -0.026 +0.028 = 1.21 (1.08 to 1.38) x Newton
+   orbits thinning out as size^-0.6               0.063 -0.027 +0.028 = 1.34 (1.18 to 1.52) x Newton
+
+starlight shift in the 36 pairs: the fainter star recedes faster in 28 of 36, in 18 of the 21 pairs the study left uncorrected, in 11 of them once the shift is removed; mean excess 0.195 +- 0.051 km/s, predicted 0.171
+   error the study added for it: 0.11 km/s (rms); shift by its own formula: 0.22 km/s (rms)
+   size of the shift in the 21 pairs, published velocities: 1.00 +- 0.20 of the predicted one; random signs do this in 0.06 %; leaving out any one pair 0.94 to 1.11
+   size of the shift in the 21 pairs, Gaia DR4's own velocities: 0.88 +- 0.29 of the predicted one; random signs do this in 0.09 %; leaving out any one pair 0.80 to 1.06
+   the other 22 uncorrected pairs of the table, outside the 36: the fainter star recedes faster in 10; 7 of them have companion signs in Gaia DR4
+
+line of sight minus sky, Gaia DR4 sky motions: 0.172 in Gamma, 2.5 sigma with the scatter of simulated sets (0.069), 2.9 with the errors of the fit (0.060)
+
+starlight shift removed, without 59, all directions, if the 21 pairs get another share of the predicted shift (no random orbits)
+   0.0 of it  0.037 -0.024 +0.026 = 1.19 (1.06 to 1.34) x Newton
+   0.5 of it  0.023 -0.023 +0.025 = 1.11 (1.00 to 1.25) x Newton
+   0.8 of it  0.020 -0.023 +0.025 = 1.09 (0.99 to 1.23) x Newton
+   1.0 of it  0.019 -0.023 +0.025 = 1.09 (0.98 to 1.22) x Newton
+   1.2 of it  0.019 -0.023 +0.024 = 1.09 (0.98 to 1.22) x Newton
+   10 pairs corrected by the study: mean correction 0.109 km/s there, 0.136 by starlight.py, rms difference 0.085
+
+TYC 259-236-1 and TYC 259-906-1: correction 0.29 of 0.66 km/s along the line of sight; speed over the Newtonian limit of 0.45 km/s
+   no correction                 1.12
+   as published                  1.64  (3.2 sigma above it, line-of-sight error 0.103 km/s)
+   0.21 of it, realistic errors  1.22  (0.9 sigma above it, line-of-sight error 0.147 km/s)
+
+starlight shift in 253 other pairs with APOGEE (infrared) velocities: 0.20 +- 0.14 of the published size
+
+fresh pairs 134 low, 381 control | all directions: low -0.001 +- 0.024, control -0.024 +- 0.012 | sky only: low -0.009 +- 0.027, control -0.021 +- 0.012 | line of sight only: low -0.078 +- 0.097, control -0.060 +- 0.025
+   MOND strength A = 0.22 +- 0.54 (error of the fit; scatter of simulated skies: simulate_fresh.py)
+   plain sky speeds, no orbit fit: rms per axis below 1.6 circular speeds 0.490 low, 0.431 control, ratio 1.14 +- 0.06; above the Newtonian limit 8.2 % and 0.5 %
+s < 20 kau 117 low, 381 control | all directions: low -0.003 +- 0.029, control -0.024 +- 0.012 | sky only: low -0.011 +- 0.032, control -0.021 +- 0.012 | line of sight only: low -0.033 +- 0.094, control -0.060 +- 0.025
+d < 150 pc 103 low, 337 control | all directions: low 0.006 +- 0.026, control -0.024 +- 0.011 | sky only: low -0.000 +- 0.033, control -0.023 +- 0.012 | line of sight only: low -0.039 +- 0.125, control -0.057 +- 0.026
+RUWE < 1.1 128 low, 359 control | all directions: low 0.005 +- 0.024, control -0.021 +- 0.011 | sky only: low 0.003 +- 0.027, control -0.018 +- 0.011 | line of sight only: low -0.061 +- 0.094, control -0.048 +- 0.025
+near-equal pairs 41 low, 179 control | all directions: low 0.023 +- 0.034, control -0.040 +- 0.020 | sky only: low 0.012 +- 0.033, control -0.014 +- 0.017 | line of sight only: low 0.054 +- 0.118, control -0.087 +- 0.029
+APOGEE 45 low, 66 control | all directions: low 0.015 +- 0.047, control -0.062 +- 0.028 | sky only: low -0.037 +- 0.072, control -0.042 +- 0.037 | line of sight only: low -0.154 +- 0.111, control -0.059 +- 0.050
+Gaia velocities 89 low, 315 control | all directions: low -0.007 +- 0.024, control -0.019 +- 0.011 | sky only: low 0.001 +- 0.029, control -0.019 +- 0.013 | line of sight only: low 0.018 +- 0.113, control -0.062 +- 0.027
+flat eccentricity 134 low, 381 control | all directions: low -0.014 +- 0.022, control -0.104 +- 0.019 | sky only: low -0.012 +- 0.023, control -0.083 +- 0.021 | line of sight only: low -0.125 +- 0.093, control -0.102 +- 0.020
+eccentricity slope 1.3 134 low, 381 control | all directions: low 0.001 +- 0.023, control -0.019 +- 0.011 | sky only: low -0.006 +- 0.028, control -0.018 +- 0.012 | line of sight only: low -0.067 +- 0.098, control -0.048 +- 0.025
+separation slope -0.6 134 low, 381 control | all directions: low 0.018 +- 0.024, control -0.007 +- 0.010 | sky only: low 0.011 +- 0.029, control -0.002 +- 0.013 | line of sight only: low -0.060 +- 0.098, control -0.039 +- 0.025
+
+simple check, mean square speeds
+   published                                  n= 36 line of sight / sky 2.27, Newton 0.98, chance of this or more 0.0065
+   DR4 sky motions                            n= 36 line of sight / sky 2.29, Newton 0.97, chance of this or more 0.0063
+   DR4 sky motions, without 59                n= 35 line of sight / sky 2.09, Newton 0.95, chance of this or more 0.0112
+   starlight shift removed                    n= 36 line of sight / sky 1.05, Newton 0.97, chance of this or more 0.4215
+   starlight shift removed, without 59        n= 35 line of sight / sky 0.80, Newton 0.96, chance of this or more 0.6690
+   fresh pairs, low                           n=124 line of sight / sky 0.53, Newton 0.96, chance of this or more 0.9137
+   fresh pairs, control                       n=379 line of sight / sky 0.87, Newton 1.00, chance of this or more 0.9235
+
+
+$ python3 simulate.py
+pairs with a companion 0%, true Gamma 0: all directions -0.001 (scatter 0.024), line of sight minus sky -0.005 (scatter 0.068), chance of Gamma >= 0.10 0.000, chance of difference >= 0.17 0.000
+pairs with a companion 5%, true Gamma 0: all directions 0.083 (scatter 0.127), line of sight minus sky -0.036 (scatter 0.143), chance of Gamma >= 0.10 0.292, chance of difference >= 0.17 0.040
+pairs with a companion 10%, true Gamma 0: all directions 0.141 (scatter 0.152), line of sight minus sky -0.066 (scatter 0.157), chance of Gamma >= 0.10 0.484, chance of difference >= 0.17 0.048
+pairs with a companion 20%, true Gamma 0: all directions 0.266 (scatter 0.164), line of sight minus sky -0.097 (scatter 0.194), chance of Gamma >= 0.10 0.808, chance of difference >= 0.17 0.076
+pairs with a companion 0%, true Gamma 0.036: all directions 0.033 (scatter 0.025), line of sight minus sky -0.006 (scatter 0.066), chance of Gamma >= 0.10 0.000, chance of difference >= 0.17 0.000
+
+
+$ python3 simulate_shift.py 10000
+true Gamma 0.0, 10000 sets
+   all directions     clean -0.005, shift left in 21 pairs +0.012: up by 0.017 +- 0.000 in Gamma, gravity by 8 %; scatter of one set 0.025
+   line of sight only clean -0.025, shift left in 21 pairs +0.050: up by 0.076 +- 0.000 in Gamma, gravity by 42 %; scatter of one set 0.059
+   line of sight minus sky of 0.17 or more: in 0.1 % of the clean sets, in 3.4 % with the shift left in (mean -0.024 and +0.052, scatter 0.069 and 0.067)
+true Gamma 0.036, 10000 sets
+   all directions     clean +0.032, shift left in 21 pairs +0.048: up by 0.016 +- 0.000 in Gamma, gravity by 8 %; scatter of one set 0.024
+   line of sight only clean +0.013, shift left in 21 pairs +0.082: up by 0.068 +- 0.000 in Gamma, gravity by 37 %; scatter of one set 0.057
+   line of sight minus sky of 0.17 or more: in 0.1 % of the clean sets, in 2.2 % with the shift left in (mean -0.022 and +0.047, scatter 0.067 and 0.066)
+
+
+$ python3 simulate_fresh.py 400
+real pairs, exact integral, all directions     low +0.001 +- 0.024, control -0.023 +- 0.011
+real pairs, exact integral, sky only           low -0.007 +- 0.028, control -0.021 +- 0.012
+real pairs, exact integral, line of sight only low -0.079 +- 0.098, control -0.059 +- 0.025
+real pairs, MOND strength A = 0.22 +- 0.56 (error of the fit)
+400 skies, Newton: low -0.003 scatter 0.024, control -0.003 scatter 0.011, low minus control +0.000 scatter 0.026, A -0.04 scatter 0.60
+400 skies, MOND: low +0.017 scatter 0.027, control -0.001 scatter 0.011, low minus control +0.018 scatter 0.030, A 0.95 scatter 0.62
+400 skies, 60 % boost below 1e-9 m/s2, Newton above: low +0.102 scatter 0.023, control -0.002 scatter 0.011, low minus control +0.104 scatter 0.026. The real pairs lie 4.5 sigma below in the low group (0 skies as low) and 3.1 sigma below in low minus control (1 skies as low)
+
+
+$ python3 make_velocities.py --test
+RV_B - RV_A       [-0.0474 -0.0083 -0.032  -0.0103 -0.0748]
+minus pz (wrong)  [-0.0948 -0.0167 -0.064  -0.0207 -0.1496]
+plus pz (right)   [-0. -0. -0. -0. -0.]

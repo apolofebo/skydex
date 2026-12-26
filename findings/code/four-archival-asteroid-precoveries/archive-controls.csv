@@ -1,0 +1,14 @@
+designation,station,first_utc,last_utc,images,method,track_equal_or_better,track_controls,track_rank_percent,individual_flags,stationary_equal_or_better,stationary_controls,stationary_rank_percent,stationary_review
+2024 LB13,W84,2013-04-03T07:12:23.187Z,2013-04-03T07:33:56.919Z,2,Reciprocal orbit prediction,,,,,,,,
+2024 LB13,T09,2016-02-04T09:40:41.844Z,2016-02-04T13:58:06.435Z,6,Three fitted and three predicted,0,2048,0.048804,,,,,
+2021 EK53,W84,2021-03-02T05:27:03.735Z,2021-03-02T05:42:00.578Z,2,Translated pair search,0,889,0.11236,,,,,
+2026 KB3,I41,2020-07-18T09:45:21.829Z,2020-07-18T11:00:03.380Z,2,Night omitted from orbit fit,0,4096,0.024408,0,0,3492,0.028629,supported
+2026 KB3,I41,2020-07-19T09:19:14.880Z,2020-07-19T11:01:59.814Z,2,Night omitted from orbit fit,0,4096,0.024408,0,0,155,0.641026,coverage
+2026 KB3,I41,2020-07-22T10:04:02.458Z,2020-07-22T11:41:10.637Z,3,Night omitted from orbit fit,0,3024,0.033058,0,0,4067,0.024582,supported
+2026 KB3,T08,2020-07-23T14:00:22.397Z,2020-07-23T14:23:24.771Z,2,Night omitted from orbit fit,0,4096,0.024408,1,0,4096,0.024408,supported
+2026 KB3,T08,2020-08-07T12:43:57.192Z,2020-08-07T12:51:23.587Z,2,Night omitted from orbit fit,0,4096,0.024408,0,0,4096,0.024408,supported
+2026 KB3,T08,2020-08-11T14:30:23.388Z,2020-08-11T15:02:30.341Z,2,Night omitted from orbit fit,0,4096,0.024408,2,0,339,0.294118,coverage
+2026 KB3,T05,2020-08-12T14:14:43.805Z,2020-08-12T14:59:52.558Z,3,Night omitted from orbit fit,0,3738,0.026745,2,6,4096,0.170857,supported
+2026 HT,W68,2022-08-05T08:38:57.183Z,2022-08-05T09:42:05.192Z,2,Night omitted from orbit fit,9,4096,0.244081,2,24,4094,0.610501,supported
+2026 HT,W68,2022-08-29T07:41:34.532Z,2022-08-29T07:49:30.648Z,2,Night omitted from orbit fit,0,4096,0.024408,2,0,4096,0.024408,supported
+2026 HT,M22,2022-08-07T01:11:00.009Z,2022-08-07T01:49:22.647Z,4,Night omitted from orbit fit,1,4096,0.048816,3,0,4096,0.024408,supported

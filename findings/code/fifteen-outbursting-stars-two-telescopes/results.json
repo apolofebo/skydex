@@ -1,0 +1,286 @@
+{
+ "note": "Numbers behind the entry or the README that verify.py does not recompute from the tables, by group of stars",
+ "microlensing_lists": {
+  "note": "Numbers in the entry or the README that verify.py does not recompute, with their source",
+  "entries_of_microlensing_lists_compared": 64504,
+  "lists": "OGLE Early Warning System, KMTNet event pages, OGLE bulge and disc event lists of Mroz et al. 2019 and 2020, Gaia alerts; an event in two lists counts twice",
+  "kmt1653_chance_of_a_second_kmtnet_event_within_0.8_arcsec": 0.0002,
+  "kmt1653_kmtnet_events_within_10_arcmin": 109,
+  "kmt1653_colour_in_outburst_2017_V_minus_I": "1.5 to 1.9 after calibration on other OGLE events; about 0.4 to 0.8 without dust; rough",
+  "kmt1653_vvv_centre_shift_in_outburst_mas": {
+   "east": [
+    56,
+    13
+   ],
+   "north": [
+    31,
+    9
+   ],
+   "note": "toward the Gaia DR4 position, which is 245 mas east and 43 mas north of the quiet VVV star: the quiet star is blended"
+  },
+  "kmt1653_no_luminous_giant": "the quiet Ks of 16.5 is an absolute magnitude of about 1.8 at 8 kpc (0.2 mag of dust); the giants of symbiotic stars are brighter than about -3",
+  "kmt1653_new_light_minus_gaia_dr4_position_mas": {
+   "2012 (24 images)": {
+    "east": [
+     -21,
+     53
+    ],
+    "north": [
+     53,
+     39
+    ]
+   },
+   "2014 (6 images)": {
+    "east": [
+     42,
+     46
+    ],
+    "north": [
+     55,
+     34
+    ]
+   },
+   "note": "from the shift of the VVV centre (VIRAC2, relative to 45 neighbours within 30 arcsec) divided by the share of the new light; second number: error"
+  },
+  "kmt1653_vvv_rise_against_45_neighbours_mag": {
+   "2, 18 and 19 August 2012": [
+    0.55,
+    0.56,
+    0.56
+   ],
+   "1 September 2014": 0.34,
+   "9 October 2014": 0.68,
+   "scatter of quiet nights": 0.09,
+   "largest shift of the neighbours' average": 0.1
+  },
+  "kmt1653_ogle2_offset_after_local_correction_arcsec": {
+   "value": 0.17,
+   "note": "OGLE-II positions near the star lie 0.46 arcsec west and 0.39 arcsec north of those of Gaia (26 bright stars within 1 arcmin); with that taken out, sc4 193 lies 0.17 arcsec from the Gaia DR4 star"
+  },
+  "cx154_two_sources_behind_one_lens": "all telescopes on one flux scale, lensed light at most 1.1 times the quiet light: chi-square per night during the event 90, against 109 for a single source (errors with a floor of 4 percent); a simulated double source with the same nights is recovered with 1.1",
+  "cx154_colour_change_halt_to_top_V_minus_I": {
+   "KMTNet Chile": -0.07,
+   "KMTNet Australia": -0.04,
+   "note": "errors about 0.02 and 0.09; South Africa has a single V image near the top"
+  },
+  "kmt1653_x_ray_source": "4XMM J175451.1-301018 (detection likelihood 10.7, position error 2.6 arcsec) lies 0.90 arcsec from another variable star, Gaia DR4 4056189418159277952, and 1.92 arcsec from this one: no link claimed",
+  "kmt1653_gaia_dr4_class": "marked as variable; the DR4 classifier gives no class",
+  "kmt1653_separation_arcsec_from_gaia_dr4_position": {
+   "OGLE-II sc4 193 (J/AcA/51/175)": 0.66,
+   "VIRAC2 13648881004635": 0.22
+  },
+  "cx154_separation_arcsec_ogle_alert_to": {
+   "2CXO J173838.7-283539 (CSC 2.1)": 0.82,
+   "GBS position": 0.18,
+   "spectroscopic counterpart, arXiv:1310.0224": 0.55,
+   "VIRAC2 13497283019443": 0.14
+  },
+  "cx154_spectrum_2011": "arXiv:1310.0224: H-alpha emission of about 8 angstrom, He I 6678 emission, Ca II 8542 absorption of the donor; r 21.4; the spectrum is partly blended with a star not resolved in the images",
+  "cx154_in_x_ray_binary_catalogues": {
+   "J/A+A/675/A199": "QNS?",
+   "J/A+A/684/A124": "candidate"
+  }
+ },
+ "wz_sagittae_stars": {
+  "units": "BTJD = BJD(TDB) - 2457000. TESS magnitude (Vega) = 20.44 - 2.5 log10(electrons per second); + 0.36 = AB. Starts: first of two points in a row above 3 times the quiet scatter (30-minute points, 20 minutes for AT 2025hop, one hour for J180613.2-680513).",
+  "not_recomputed_here": {
+   "ordinary_stars_in_the_same_images": {
+    "AT 2025hop": {
+     "stars": 92,
+     "power_star": 0.116,
+     "power_best_of_the_others": 0.022
+    },
+    "AT 2019rj": {
+     "stars": 134,
+     "power_star": 0.39,
+     "power_best_of_the_others": 0.075
+    },
+    "AT 2019box": {
+     "stars": 195,
+     "power_star": 0.143,
+     "power_best_of_the_others": 0.047
+    },
+    "J200349.9-713648": {
+     "stars": 72,
+     "gain_in_chi2_star": 174,
+     "gain_best_of_the_others": 24,
+     "stars_on_the_whole_camera": 224
+    },
+    "note": "highest power between 75 and 90 minutes; for J200349.9-713648 highest gain within 5 percent of the period or half of it"
+   },
+   "full_wave_at_the_top_mag": {
+    "J200349.9-713648": 0.06,
+    "AT 2025hop": 0.25,
+    "AT 2019rj": 0.28,
+    "AT 2019box": 0.24
+   },
+   "later_wave_scrambled_sets_as_strong_of_400": {
+    "blocks_hours": [
+     2.4,
+     6,
+     12
+    ],
+    "AT 2025hop": [
+     0,
+     0,
+     3
+    ],
+    "AT 2019box": [
+     1,
+     6,
+     15
+    ]
+   },
+   "later_wave_controls": "54 empty places and stars, none as strong",
+   "J200349.9-713648": {
+    "wave_seen_from": "BTJD 4202.6, 0.45 days before the top, at 41 percent of the top",
+    "earlier_nights_without_outburst_in_atlas": 354,
+    "field_star_position_scatter_arcsec": [
+     1.1,
+     0.8
+    ],
+    "offset_from_quiet_star_arcsec": 0.8
+   },
+   "J180613.2-680513": {
+    "waves_put_in_and_found_again": "43 of 44, 0.07 mag full height, 60 to 100 minutes",
+    "decam_z_16_July_2025": "21.2 +- 0.2"
+   },
+   "AT 2019sbx": {
+    "excluded_half_amplitude_percent": 3,
+    "swift_bat_limit_mcrab": {
+     "one_day": 31,
+     "ten_days": 8
+    },
+    "distance_from_dust_kpc": "1 to 2"
+   },
+   "J054133.0+345246": {
+    "atlas_nights_2015_to_2026": 952,
+    "excluded_half_amplitude_percent": 2
+   }
+  }
+ },
+ "dwarf_novae": {
+  "units": "BTJD = BJD(TDB) - 2457000. TESS magnitude (Vega) = 20.44 - 2.5 log10(electrons per second); + 0.36 = AB. Top: brightest quarter-day mean. Rise: quiet i magnitude (AB) minus top (AB).",
+  "not_recomputed_here": {
+   "J143705.3-415945": {
+    "position_error_arcsec": 0.2,
+    "quiet_limits_mag_ab_3_sigma": {
+     "r_2013": 24.8,
+     "i_2015": 24.1,
+     "g_2017_to_2024": 24.5
+    },
+    "decam_27_April_2019_limits": {
+     "r": 23.9,
+     "z": 23.1
+    },
+    "neighbour": "a red star, i 21.76, 1.03 arcsec away, more than 4 sigma from the place of the outburst: not the source",
+    "late_light": "22 to 28 May 2019: 3.5 sigma from the single images; the highest of 582 other week-long windows and places reaches 2.6 sigma",
+    "waves": "blind search 1 to 8 h against 40 empty places: nothing; half amplitudes of about 12 percent would have been found, smaller ones not reliably",
+    "atlas_would_have_seen_a_repeat": "chance 57 percent between March 2016 and September 2026; none seen in 767 nights"
+   },
+   "J023100.5-791320": {
+    "blind_search_20_min_to_10_h": {
+     "gain_in_chi2_first_orbit": 75,
+     "gain_in_chi2_second_half_of_the_plateau": 113,
+     "highest_of_49_empty_places": 23
+    },
+    "one_or_two_periods": "two periods beat one by 104 in chi-squared; a steadily changing period does nearly as well (12 worse)",
+    "orbit_estimate_h": [
+     2.19,
+     2.25
+    ],
+    "quiet_star_mag_ab": {
+     "g": 23.27,
+     "r": 23.11,
+     "i": 22.49,
+     "z": 21.69
+    },
+    "su_uma_stars_in_vsx_with_a_period_from_2.15_to_3.18_h": "29 of 581 (copy of 18 October 2026)"
+   },
+   "J054712.5-522121": {
+    "first_day_period_h": [
+     1.679,
+     0.012
+    ],
+    "other_readings_of_the_half_hour_images_minutes": [
+     43.2,
+     23.0
+    ],
+    "gaia_test": "two Gaia measurements 107 minutes apart inside the outburst differ by 0.018 +- 0.007 mag; the 98-minute wave predicts 0.00, 43.2 minutes 0.14 +- 0.02, 23.0 minutes 0.12 +- 0.04",
+    "quiet_star_mag_ab": {
+     "g": 21.55,
+     "r": 21.45,
+     "i": 21.34,
+     "z": 21.05
+    }
+   },
+   "J063440.4-481213": {
+    "blind_search": {
+     "power_star": 161,
+     "highest_of_6_empty_places": 10.6
+    },
+    "quiet_star_mag_ab": {
+     "g": 21.65,
+     "r": 21.15,
+     "i": 20.96,
+     "z": 21.3
+    },
+    "eclipses": "none seen in 3.9 hours of DECam images of 24 December 2024; dips of 0.2 mag would be missed in half the cases"
+   },
+   "J045733.6-360218": {
+    "gaia_dr4": {
+     "faint_star": {
+      "pm_ra": [
+       4.954,
+       0.246
+      ],
+      "pm_dec": [
+       -11.617,
+       0.299
+      ],
+      "correlation": 0.733,
+      "parallax": [
+       0.27,
+       0.24
+      ],
+      "unreliable_astrometry_flag": true
+     },
+     "sun_like_star_4824608025695037824": {
+      "pm_ra": [
+       5.028,
+       0.009
+      ],
+      "pm_dec": [
+       -11.095,
+       0.009
+      ],
+      "parallax": [
+       0.566,
+       0.016
+      ],
+      "g_mag": 15.42,
+      "temperature_K": 5870
+     },
+     "separation_arcsec": 3.74
+    },
+    "distance_of_the_sun_like_star_pc": [
+     1587,
+     41
+    ],
+    "chance_of_an_agreeing_neighbour": "2 in 10,000: 3,186 equally faint stars of the field against the brighter stars moved by 30 arcsec give 0.75 agreeing pairs per run",
+    "tess_place": "too coarse to tell the two stars apart (1.6 and 3.4 arcsec, error 2.4)",
+    "period": "none; waves of 7 percent and more would have been seen in the outburst"
+   },
+   "J034712.2-825447": {
+    "empty_places_in_atlas": "8 places, 5,256 nightly measurements, none above 5 sigma",
+    "waves": "half amplitudes of 4 percent were found in 23 of 24 tests (36 minutes to 8 hours); none is there",
+    "quiet_star_mag_ab": {
+     "g": 22.09,
+     "r": 21.84,
+     "i": 21.57,
+     "z": 21.12
+    }
+   }
+  }
+ }
+}

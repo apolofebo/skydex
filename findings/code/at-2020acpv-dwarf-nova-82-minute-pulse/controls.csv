@@ -1,0 +1,12 @@
+place,dx_pixel,dy_pixel,half_swing_e_per_s,error
+AT 2020acpv,0,0,4.38,0.21
+empty place 1,5,0,0.12,0.10
+empty place 2,5,5,0.30,0.18
+empty place 3,0,5,0.14,0.09
+empty place 4,-5,5,0.14,0.08
+empty place 5,-5,-5,0.07,0.10
+empty place 6,0,-6,0.01,0.09
+empty place 7,5,-5,0.10,0.08
+empty place 8,8,3,0.11,0.09
+empty place 9,-3,8,0.03,0.08
+empty place 10,3,-8,0.16,0.09

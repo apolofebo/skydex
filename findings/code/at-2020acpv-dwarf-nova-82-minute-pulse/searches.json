@@ -1,0 +1,152 @@
+{
+ "object": "AT 2020acpv = MASTER OT J052952.42-370243.4",
+ "position_deg": [
+  82.46766,
+  -37.04531
+ ],
+ "date": "2026-12-23",
+ "searches": [
+  {
+   "where": "Rochester Academy of Science supernova list for 2020 (copies the Transient Name Server)",
+   "query": "2020acpv",
+   "result": "MASTER OT J052952.42-370243.4, 2020-12-14.199 UT, magnitude 18.4, type unknown"
+  },
+  {
+   "where": "VSX, VizieR copy of 2026-10-18",
+   "query": "60 arcsec around the position",
+   "result": "nothing",
+   "control": "WZ Sge found, period 0.056687846 d"
+  },
+  {
+   "where": "Ritter-Kolb and Downes catalogues of cataclysmic variables (VizieR B/cb, V/123A)",
+   "query": "30 arcsec",
+   "result": "nothing",
+   "control": "a 6 degree cone returns TV Col and UU Col"
+  },
+  {
+   "where": "ASAS-SN catalogue of variable stars (VizieR II/366)",
+   "query": "30 arcsec",
+   "result": "nothing",
+   "control": "a 1 degree cone returns variables"
+  },
+  {
+   "where": "ZTF catalogue of periodic variables (VizieR J/ApJS/249/18)",
+   "query": "30 arcsec",
+   "result": "nothing; the star lies south of the area ZTF observes"
+  },
+  {
+   "where": "Gaia DR3 (VizieR I/355)",
+   "query": "45 arcsec",
+   "result": "three stars, 24.5, 38.4 and 41.3 arcsec away; none at the position"
+  },
+  {
+   "where": "Gaia DR4",
+   "query": "15 arcsec",
+   "result": "nothing",
+   "control": "known sources elsewhere found"
+  },
+  {
+   "where": "TESS Input Catalog (MAST)",
+   "query": "45 arcsec",
+   "result": "the same three neighbours; the star itself is not listed"
+  },
+  {
+   "where": "NOIRLab Source Catalog DR2; Legacy Surveys DR10 (Astro Data Lab)",
+   "query": "box of 9 to 20 arcsec",
+   "result": "one point source, g 22.45"
+  },
+  {
+   "where": "arXiv, all fields",
+   "query": "\"2020acpv\"; \"J052952\"; \"J0529-3702\"",
+   "result": "0, 0, 0",
+   "control": "\"WZ Sge\" AND TESS returns 6"
+  },
+  {
+   "where": "arXiv:2511.04175 (WZ Sge stars with TESS), arXiv:2511.16774, full text",
+   "query": "2020acpv; J052952",
+   "result": "not named"
+  },
+  {
+   "where": "arXiv:2603.03539 (TESS periods of 2,544 cataclysmic variables and candidates)",
+   "query": "abstract",
+   "result": "rests on 2-minute data; this star is not in the TESS Input Catalog. The full table was not compared"
+  },
+  {
+   "where": "Zenodo, exact phrases",
+   "query": "\"2020acpv\"; \"J052952.42-370243.4\"; \"MASTER OT J052952\"; \"J0529-3702\"",
+   "result": "0 for each",
+   "control": "\"SS Cyg\" returns 2"
+  },
+  {
+   "where": "Zenodo 25292580, tables A, B and C",
+   "query": "by position",
+   "result": "nothing within a degree"
+  },
+  {
+   "where": "Crossref; Europe PMC",
+   "query": "\"2020acpv\"",
+   "result": "0; 0"
+  },
+  {
+   "where": "vsnet-alert, titles of December 2020 and January 2021 (messages 25032 to 25301)",
+   "query": "J05, 0529, MASTER",
+   "result": "other MASTER objects only; message texts not read"
+  },
+  {
+   "where": "Skydex main (commit 38ca3599) and pull requests",
+   "query": "by position, 4 arcsec; by both names",
+   "result": "nothing",
+   "control": "S5-HVS1 found"
+  }
+ ],
+ "not_reached": [
+  "SIMBAD (no answer from the South African and the Harvard mirror; error at the main site)",
+  "OpenAlex (rate limit)"
+ ],
+ "not_checked": [
+  "Transient Name Server itself",
+  "The Astronomer's Telegram",
+  "ASAS-SN light curves"
+ ],
+ "papers_used": {
+  "arXiv:1507.07659": "review of WZ Sge stars: early superhumps, table 2 (34 of 52 below 0.05 mag) and table 5",
+  "arXiv:2208.04251": "PNV J00444033+4113068, 0.7 mag with the eclipse",
+  "arXiv:2201.02945": "mass ratios from superhump periods, table 1 and equation 20",
+  "arXiv:2202.02956": "absolute magnitude when the second pulse appears against the height of early superhumps, equation 3",
+  "arXiv:2512.13132": "review of WZ Sge stars: outbursts of three to four weeks"
+ },
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"AT 2020acpv\" OR full:\"MASTER OT J052952.42-370243.4\" OR full:\"NSC DR2 157557_336\" OR full:\"10995254562923576\" OR full:\"AT2020acpv\" OR full:\"MASTER J052952.42-370243.4\")",
+    "papers": 1
+   },
+   {
+    "query": "(full:\"J052952\" OR full:\"J052952.42\") AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "((full:\"J0529-3702\" OR full:\"J0530-3703\") OR (full:J052952* AND full:3702*) OR (full:\"05 29 52\" AND full:\"37 02 43\")) AND database:astronomy",
+    "papers": 3
+   },
+   {
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"TESS\") AND (abs:\"superhump\" OR abs:\"superhumps\" OR abs:\"superoutburst\" OR abs:\"outburst\" OR abs:\"orbital period\" OR abs:\"orbital periods\") AND year:2025-2027",
+    "papers": 86
+   },
+   {
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"eclipsing\") AND year:2025-2027",
+    "papers": 78
+   },
+   {
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"period gap\" OR abs:\"period minimum\" OR abs:\"warm donor\" OR abs:\"evolved donor\") AND year:2025-2027",
+    "papers": 59
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2603.03539\") OR identifier:\"arXiv:2603.03539\")",
+    "papers": 9
+   }
+  ]
+ }
+}

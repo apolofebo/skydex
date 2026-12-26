@@ -1,0 +1,128 @@
+== python3 tilt_test.py
+80 to 400 au, kept in 2025: 46 | known then, left out: 160 | entered later: 90 | archive objects: 41 | control at 50 to 80 au: 863
+chance = share of mirror-swapped belts that differ as much from a flat belt (or from the published plane); sigma in the paper = square root of 2 dlnL
+
+                                                             N weight  tilt (    i, node) | flat belt  chance | published   chance | towards the published plane (68%), 95% limit
+the published 46, places of May 2025 (the paper's way)      46   46.0  11.4 ( 13.0,  116) |      6.88  0.0850 |      0.33  0.94235 | +11.4 ( +7.3 to +15.4), below +18.1
+the published 46, where they were found                     46   46.0   5.4 (  7.0,  107) |      1.49  0.4829 |      4.55  0.11619 |  +5.1 ( +1.0 to  +9.5), below +12.3
+MAIN TEST
+all others (left out + entered later)                      250  168.2   6.5 (  5.6,  229) |      8.57  0.0083 |     36.89  0.00001 |  -3.3 ( -5.9 to  -0.5), below  +1.2
+SECONDARY
+left out in 2025                                           160  103.1   7.7 (  6.9,  223) |      8.08  0.0143 |     19.40  0.00015 |  -2.9 ( -6.5 to  +0.7), below  +3.2
+entered later                                               90   65.2   5.5 (  4.0,  263) |      2.01  0.3135 |     18.59  0.00010 |  -4.7 ( -8.7 to  -0.7), below  +1.9
+everything                                                 296  213.9   4.2 (  3.7,  206) |      5.54  0.0468 |     37.07  0.00005 |  -1.2 ( -3.4 to  +1.0), below  +2.6
+everything, not sorted, places of May 2025                 296  296.0   2.4 (  1.0,  249) |      2.27  0.5852 |     67.65  0.00005 |  -2.1 ( -3.9 to  -0.3), below  +0.9
+everything, places of May 2025                             296  213.9   1.7 (  2.1,  163) |      1.22  0.7204 |     29.83  0.00005 |  +0.0 ( -2.4 to  +2.5), below  +4.1
+everything, places of 25 December 2026                     296  213.9   1.6 (  2.3,  153) |      1.01  0.8274 |     28.70  0.00010 |  +0.4 ( -1.9 to  +2.8), below  +4.4
+all others, places of May 2025                             250  168.2   4.4 (  3.0,  252) |      3.62  0.3105 |     36.01  0.00005 |  -3.4 ( -6.1 to  -0.7), below  +1.1
+all others, not sorted                                     250  250.0   6.0 (  4.7,  247) |     10.94  0.0046 |     74.46  0.00005 |  -4.1 ( -6.0 to  -2.3), below  -1.1
+all others, 80 to 200 au                                   233  154.6   6.0 (  4.9,  236) |      5.85  0.0417 |     33.44  0.00005 |  -3.6 ( -6.3 to  -0.9), below  +1.0
+all others, 200 to 400 au                                   17   13.6  13.9 ( 13.9,  197) |      8.85  0.0129 |      9.15  0.02425 |  +2.0 ( -4.4 to  +8.3), below +12.6
+everything, 80 to 200 au                                   266  187.4   4.0 (  3.2,  217) |      3.66  0.1360 |     34.56  0.00005 |  -2.0 ( -4.3 to  +0.7), below  +2.3
+everything, 200 to 400 au                                   30   26.5   7.2 (  7.8,  169) |      3.92  0.1596 |      3.90  0.19174 |  +3.8 ( -2.1 to  +9.6), below +13.7
+control: 50 to 80 au, not sorted                           863  863.0   0.9 (  2.4,  118) |      0.91  0.4475 |    152.17  0.00005 |  +0.9 ( +0.0 to  +1.8), below  +2.4
+group D                                                     41   32.3   5.2 (  6.8,  106) |      0.23  0.8473 |      0.89  0.50632 |  +4.9 ( -5.6 to +15.8), below +20.0
+all others and group D                                     291  200.5   4.6 (  3.7,  219) |      4.20  0.0788 |     30.05  0.00005 |  -1.9 ( -4.6 to  +0.7), below  +2.5
+all others, less certain orbits, group D                   388  277.7   3.7 (  3.2,  202) |      4.14  0.1037 |     39.99  0.00005 |  -1.1 ( -3.2 to  +1.3), below  +2.8
+everything, less certain orbits, group D                   434  323.5   2.8 (  2.8,  180) |      3.32  0.1591 |     42.26  0.00005 |  -0.1 ( -2.0 to  +1.8), below  +3.1
+THE PAPER'S RULE TODAY (no resonant clone among 91): 40 of the 46 and 12 others
+places of May 2025                                          52   52.0   7.7 (  9.2,  116) |      4.27  0.3295 |      2.51  0.61857 |  +7.6 ( +4.1 to +11.2), below +13.6
+where they were found                                       52   52.0   1.9 (  3.5,  118) |      0.30  0.8836 |      8.87  0.01340 |  +2.0 ( -2.0 to  +5.9), below  +8.4
+THE PAPER'S WAY, known in May 2025: the 46 and the left-out objects with at most k of 91 clones resonant
+k = 0                                                       54   54.0   9.2 ( 10.7,  116) |      5.59  0.1578 |      1.38  0.79984 |  +9.1 ( +5.4 to +12.9), below +15.4
+k = 3                                                       68   68.0   7.6 (  9.1,  128) |      4.57  0.2446 |      3.41  0.48990 |  +7.4 ( +3.9 to +11.0), below +13.3
+k = 9                                                       87   87.0   8.7 ( 10.2,  125) |      7.62  0.1612 |      2.66  0.58588 |  +8.7 ( +5.6 to +11.7), below +13.7
+k = 18                                                     117  117.0   6.8 (  8.2,  131) |      6.29  0.2064 |      6.55  0.18176 |  +6.6 ( +3.8 to  +9.4), below +11.3
+k = 27                                                     133  133.0   4.5 (  5.9,  135) |      3.52  0.4583 |     12.42  0.03959 |  +4.2 ( +1.6 to  +6.7), below  +8.6
+k = 45                                                     162  162.0   2.1 (  2.8,  155) |      1.69  0.7061 |     24.16  0.00060 |  +0.8 ( -1.6 to  +3.2), below  +4.9
+k = 91                                                     206  206.0   1.5 (  0.7,  175) |      0.70  0.8722 |     39.24  0.00020 |  -1.1 ( -3.3 to  +1.0), below  +2.4
+ALL OTHERS, at most k of 91 clones resonant, no weights
+k = 0                                                       12   12.0   3.3 (  3.9,  165) |      0.87  0.7177 |      4.08  0.14677 |  +1.4 ( -4.2 to  +6.9), below +10.9
+k = 3                                                       34   34.0   7.2 (  7.0,  200) |      6.84  0.0402 |     10.03  0.00720 |  +0.1 ( -4.9 to  +4.8), below  +8.0
+k = 9                                                       65   65.0   7.1 (  6.9,  200) |     10.35  0.0088 |     18.57  0.00040 |  -0.1 ( -3.5 to  +3.2), below  +5.5
+k = 18                                                     105  105.0   5.3 (  5.8,  172) |      8.05  0.0218 |     15.50  0.00120 |  +2.1 ( -0.7 to  +5.0), below  +7.0
+k = 27                                                     138  138.0   4.1 (  3.9,  194) |      5.25  0.0752 |     27.08  0.00020 |  -0.3 ( -2.8 to  +2.1), below  +3.9
+k = 45                                                     198  198.0   6.0 (  4.9,  234) |     10.10  0.0120 |     55.39  0.00020 |  -3.5 ( -5.4 to  -1.3), below  +0.2
+k = 91                                                     250  250.0   6.0 (  4.7,  247) |     10.94  0.0054 |     74.46  0.00020 |  -4.1 ( -6.0 to  -2.3), below  -1.1
+LEFT OUT IN 2025, at most k of 91 clones resonant, no weights
+k = 0                                                        8    8.0  22.4 ( 21.0,  263) |      2.60  0.5657 |      5.40  0.13417 | -18.2 (-20.0 to  -5.9), below  +3.3
+k = 3                                                       22   22.0  10.9 (  9.9,  233) |      7.16  0.0300 |      7.73  0.02639 |  -5.8 (-12.2 to  +2.2), below  +7.1
+k = 9                                                       41   41.0   6.5 (  7.1,  166) |      5.92  0.0654 |      4.79  0.10758 |  +3.9 ( -1.2 to  +8.4), below +11.6
+k = 18                                                      71   71.0   5.9 (  6.3,  176) |      7.43  0.0292 |      8.95  0.01980 |  +1.8 ( -1.6 to  +5.9), below  +8.5
+k = 27                                                      87   87.0   5.7 (  5.5,  195) |      6.65  0.0358 |     14.58  0.00200 |  -0.1 ( -3.3 to  +3.5), below  +5.8
+k = 45                                                     116  116.0   7.5 (  6.6,  228) |     10.13  0.0070 |     29.77  0.00020 |  -3.5 ( -6.2 to  -0.6), below  +1.3
+k = 91                                                     160  160.0   6.9 (  5.7,  241) |      9.46  0.0090 |     45.63  0.00020 |  -4.3 ( -6.9 to  -2.1), below  -0.4
+ALL OTHERS, other limits on the orbits
+pole error below 0.5 deg, 90% of clones inside             247  165.8   5.8 (  5.0,  223) |      7.16  0.0176 |     33.66  0.00020 |  -2.4 ( -5.1 to  +0.2), below  +1.9
+pole error below 0.5 deg, 95% of clones inside             243  163.6   6.0 (  5.1,  226) |      7.29  0.0166 |     34.10  0.00020 |  -2.6 ( -5.3 to  +0.0), below  +1.7
+pole error below 1 deg, 50% of clones inside               310  214.9   5.0 (  4.6,  202) |      7.74  0.0218 |     37.18  0.00020 |  -0.8 ( -3.0 to  +1.5), below  +3.0
+pole error below 1 deg, 95% of clones inside               245  164.9   6.2 (  5.2,  229) |      7.53  0.0138 |     35.10  0.00020 |  -2.9 ( -5.7 to  -0.3), below  +1.4
+pole error below 3 deg, 90% of clones inside               250  168.2   6.5 (  5.6,  229) |      8.57  0.0098 |     36.89  0.00020 |  -3.3 ( -5.9 to  -0.5), below  +1.2
+pole error below 3 deg, 50% of clones inside               312  216.4   5.5 (  4.9,  208) |      8.72  0.0114 |     39.06  0.00020 |  -1.2 ( -3.6 to  +1.1), below  +2.6
+JPL orbits only                                            176  113.2   8.0 (  7.0,  230) |      7.77  0.0130 |     23.46  0.00020 |  -3.7 ( -6.9 to  -0.3), below  +1.9
+JPL orbit code 6 or better (the paper's limit)             198  129.9   6.7 (  6.1,  212) |      8.81  0.0056 |     24.83  0.00020 |  -1.4 ( -4.6 to  +1.6), below  +3.6
+observed for over a year                                   182  117.9   6.5 (  5.6,  224) |      6.32  0.0252 |     22.85  0.00020 |  -2.9 ( -6.0 to  +0.6), below  +2.8
+ALL OTHERS, without the finds of one observatory
+without X05 (69 objects)                                   181  116.0   6.2 (  5.4,  218) |      5.98  0.0332 |     20.29  0.00040 |  -2.2 ( -5.3 to  +1.3), below  +3.5
+without W84 (53 objects)                                   197  133.4   6.2 (  5.0,  244) |      5.06  0.0614 |     31.53  0.00020 |  -4.4 ( -7.3 to  -1.4), below  +0.6
+without 568 (37 objects)                                   213  145.3   5.8 (  4.9,  229) |      5.77  0.0466 |     31.85  0.00020 |  -2.9 ( -5.6 to  -0.2), below  +1.7
+without 807 (20 objects)                                   230  154.7   6.1 (  5.1,  234) |      6.54  0.0270 |     35.26  0.00020 |  -3.5 ( -6.1 to  -0.8), below  +1.0
+without T09 (20 objects)                                   230  154.0   6.6 (  6.0,  212) |     10.35  0.0028 |     31.15  0.00020 |  -1.5 ( -4.4 to  +1.1), below  +2.8
+without F51 (15 objects)                                   235  158.1   6.9 (  5.8,  232) |      8.88  0.0080 |     36.40  0.00020 |  -3.6 ( -6.2 to  -0.8), below  +1.0
+without T14 (8 objects)                                    242  163.4   7.6 (  6.5,  234) |     10.38  0.0036 |     38.97  0.00020 |  -3.8 ( -6.6 to  -1.2), below  +0.5
+
+The place of a later date makes a flat belt look tilted
+the 46 between discovery and May 2025: 11 years (median), 23 degrees on the sky (median), up to 59
+the 46 were found lopsidedly: distance from the plane -2 degrees, plus 12 degrees north towards longitude 267 and as much south on the other side
+the 46, places of May 2025: flat belts look tilted by +4.9 +- 3.6 towards the published plane, -0.7 +- 2.7 across; beyond 2.74 sigma in 0.076; as strong as the real one in 0.085
+the 46, where found: flat belts look tilted by -0.1 +- 4.0 towards the published plane, +0.3 +- 3.3 across; beyond 2.74 sigma in 0.022; as strong as the real one in 0.483
+the paper's rule today, places of May 2025: flat belts look tilted by +4.8 +- 3.0 towards the published plane, -0.5 +- 2.3 across; beyond 2.74 sigma in 0.100; as strong as the real one in 0.330
+the paper's rule today, where found: flat belts look tilted by -0.1 +- 3.7 towards the published plane, +0.2 +- 2.9 across; beyond 2.74 sigma in 0.018; as strong as the real one in 0.884
+everything, places of May 2025: flat belts look tilted by +2.0 +- 2.2 towards the published plane, -1.6 +- 1.5 across; beyond 2.74 sigma in 0.078; as strong as the real one in 0.720
+
+How large can a tilt towards the published plane (13.5 degrees) be?  Best value (68%), 95% limit
+all others, resonant part flat: -3.3 (-5.9 to -0.5), below 1.2
+all others, resonant part with its own plane: +0.0 (-2.5 to +2.5), below 4.0
+all others, at most 9 of 91 clones resonant: -0.1 (-3.5 to +3.2), below 5.5
+all others, at most 18 of 91 clones resonant: +2.1 (-0.7 to +5.0), below 7.0
+everything, resonant part flat: -1.2 (-3.4 to +1.0), below 2.6
+everything, resonant part with its own plane: +1.0 (-1.0 to +3.0), below 4.5
+everything, at most 9 of 91 clones resonant: +2.1 (-0.5 to +4.8), below 6.6
+everything, at most 18 of 91 clones resonant: +3.2 (+0.8 to +5.6), below 7.3
+all others against the plane drawn in the paper's figure 2 (i 13.0, node 117): 2 dlnL 31.14, chance 0.00005
+do the 46 and the others share one plane?  places of May 2025: 2 dlnL for two planes instead of one 9.63, chance 0.017
+do the 46 and the others share one plane?  where found: 2 dlnL for two planes instead of one 4.81, chance 0.084
+
+What the rule of PLAN.md says about drawn belts (real places, real resonant shares)
+belt flat: not confirmed 90%, confirmed 0%, undecided 10%
+belt tilted as published: not confirmed 0%, confirmed 94%, undecided 6%
+
+Is the weak lean the other way real?  Fixed plane (i 5.4, node 233.6) against a flat belt
+group D: 41 objects, 2 ln(likelihood ratio) -0.83, chance 0.413
+less certain orbits: 97 objects, 2 ln(likelihood ratio) -1.50, chance 0.366
+both: 138 objects, 2 ln(likelihood ratio) -2.71, chance 0.337
+
+Older method (motions on the sky)
+the published 46: tilt 8.5 deg, chance if flat 0.391, chance if tilted as published 0.52
+all others: tilt 4.1 deg, chance if flat 0.528, chance if tilted as published 0.02
+everything: tilt 3.7 deg, chance if flat 0.287, chance if tilted as published 0.0027
+
+the published 46: 11 of 19 objects near the published nodes move the way the tilt wants; climbing by longitude from the node: 0: 2/6, 60: 5/8, 120: 3/8, 180: 1/4, 240: 8/16, 300: 4/4
+all others: 50 of 116 objects near the published nodes move the way the tilt wants; climbing by longitude from the node: 0: 9/17, 60: 35/65, 120: 24/47, 180: 20/32, 240: 24/57, 300: 8/32
+random picks of 46, known in May 2025: published pick 2 dlnL 6.93, matched or beaten by a share of 0.030
+random picks of 46, everything: published pick 2 dlnL 1.30, matched or beaten by a share of 0.672
+
+== python3 place_effect.py 1000
+the 46 were found at 37 au (median), 80 percent of them at 33 to 44 au
+flat belt, real distances: tilt towards the published plane -0.2 +- 4.3 deg where found, +4.5 +- 4.3 deg with places of May 2025 (across: -0.7); beyond 2.74 sigma in 0.025 and 0.087; moved 23 deg (median)
+flat belt, distances anywhere inside 100 au: tilt towards the published plane +0.1 +- 4.3 deg where found, +2.1 +- 4.4 deg with places of May 2025 (across: -0.9); beyond 2.74 sigma in 0.016 and 0.032; moved 8 deg (median)
+belt tilted as in the paper's figure 2, real distances: tilt towards the published plane +11.3 +- 4.3 deg where found, +14.3 +- 4.3 deg with places of May 2025 (across: +2.6); beyond 2.74 sigma in 0.552 and 0.753; moved 23 deg (median)
+flat belt, real distances, all found on the plane: tilt towards the published plane -0.2 +- 4.4 deg where found, -0.2 +- 4.4 deg with places of May 2025 (across: +0.1); beyond 2.74 sigma in 0.027 and 0.031; moved 23 deg (median)
+
+== python3 planet_y.py show
+0.1 Earth masses, inclination 10 deg, 500 Myr; means over the last 80 percent of the time
+all objects together        776 orbits: lean towards the planet's plane +0.15 +- 0.13 deg
+the 46 kept objects         276 orbits: lean towards the planet's plane +0.12 +- 0.32 deg
+left out or found later     500 orbits: lean towards the planet's plane +0.17 +- 0.12 deg
+  mostly resonant           104 orbits: lean towards the planet's plane -0.44 +- 0.32 deg
+  mostly not resonant       396 orbits: lean towards the planet's plane +0.33 +- 0.13 deg

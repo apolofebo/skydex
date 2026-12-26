@@ -1,0 +1,122 @@
+{
+ "units": "lines in 1e-17 erg/s/cm2, magnitudes Vega (WISE) and AB (ZTF)",
+ "not_recomputed_here": {
+  "ordinary_DESI_galaxies": {
+   "searched": 90,
+   "with_two_iron_lines_above_4_sigma_within_150_km_s": 0,
+   "how": "seven iron lines from [Fe VII] 3759 to [Fe XI] 7892 in 90 galaxies at redshifts 0.02 to 0.25 near J1532 and J1226 and in one more field"
+  },
+  "J2245_comparison_stars": "three stars 28 to 55 arcseconds away stay within about 0.1 mag at 4.6 micron from 2014 to 2024",
+  "J2245_colours_before": {
+   "W1-W2": 0.71,
+   "W2-W3": 3.14,
+   "from": "AllWISE"
+  },
+  "J1532_MaNGA_2017": {
+   "[Fe X]": "2.9 +- 2.5",
+   "[Fe XI]": "2.0 +- 2.6",
+   "narrow H alpha": "9.4 +- 2.7",
+   "observed_until": "2017-06-01"
+  },
+  "J1532_other_spectra_of_the_same_petal": "none of about 350 other fibres reaches 3.2 sigma at either wavelength",
+  "J1226_before_the_flare": {
+   "W2_CatWISE2020": 16.2,
+   "W1-W2_CatWISE2020": "0.13 +- 0.07"
+  },
+  "VLASS_single_epoch_images_mJy": {
+   "J0139 2023-01-26": "1.14 +- 0.14",
+   "J2245 2024-06-02": "0.84 +- 0.11"
+  },
+  "VLASS_offset_from_nucleus_arcsec": "below 0.35 for J0139 and J2245",
+  "observing_nights": {
+   "J0139 DESI": "2021-12-20",
+   "J1532 DESI": "2021-06-20",
+   "J1532 SDSS": "2002-07-11 (MJD 52466)",
+   "J0216 DESI": "2022-01-28",
+   "J0216 SDSS": "2014-01-05 (MJD 56662)",
+   "AT 2019thh DESI": "2021-11-18",
+   "J1226 DESI": "2022-05-14"
+  },
+  "DESI_targets": {
+   "J0139": "39627833462492114",
+   "J1532": "39633158232080819",
+   "J0216": "39627694727500491",
+   "AT 2019thh": "39628224166103278",
+   "J1226": "39633086224271249"
+  },
+  "published_J0216_broad_H_alpha_August_2022": "980.4 against 572.5 in the older spectrum, a factor of 1.7 (arXiv:2408.16183, table 5); below that paper's limit for a changing-look nucleus"
+ },
+ "fits_by_refit_lines": {
+  "units": "km/s (width = standard deviation of the Gaussian), 1e-17 erg/s/cm2",
+  "[O III] 5007": {
+   "j0139_desi": {
+    "velocity": 6.15356,
+    "width": 142.19
+   }
+  },
+  "H alpha": {
+   "j0139_desi": {
+    "redshift": 0.1196,
+    "velocity_narrow": 12.45061,
+    "width_narrow": 115.2402,
+    "velocity_broad": 79.93915,
+    "width_broad": 1091.039,
+    "broad_flux": 973.4523,
+    "broad_flux_error": 12.66849,
+    "broad_fwhm": 2569.178,
+    "broad_fwhm_error": 31.87428
+   },
+   "j0216_desi": {
+    "redshift": 0.1609,
+    "velocity_narrow": 33.89394,
+    "width_narrow": 117.7566,
+    "velocity_broad": -24.07305,
+    "width_broad": 656.0334,
+    "broad_flux": 920.4329,
+    "broad_flux_error": 19.40491,
+    "broad_fwhm": 1544.827,
+    "broad_fwhm_error": 24.89552
+   },
+   "j0216_sdss": {
+    "redshift": 0.1609,
+    "velocity_narrow": 3.5841,
+    "width_narrow": 134.3798,
+    "velocity_broad": 11.62132,
+    "width_broad": 1077.721,
+    "broad_flux": 334.6382,
+    "broad_flux_error": 15.48808,
+    "broad_fwhm": 2537.818,
+    "broad_fwhm_error": 98.3143
+   }
+  },
+  "J0216 H alpha, DESI and SDSS fitted together": {
+   "redshift": 0.1609,
+   "same narrow lines": {
+    "velocity_narrow": 16.87598,
+    "width_narrow": 123.6517,
+    "velocity_broad": [
+     -36.41493,
+     35.32945
+    ],
+    "width_broad": [
+     605.4253,
+     1077.451
+    ],
+    "ratio": 2.75017
+   },
+   "same narrow lines and same broad width": {
+    "velocity_narrow": 18.82061,
+    "width_narrow": 122.7702,
+    "velocity_broad": [
+     -39.03435,
+     -39.03435
+    ],
+    "width_broad": [
+     628.2847,
+     628.2847
+    ],
+    "ratio": 3.720115
+   }
+  }
+ }
+}

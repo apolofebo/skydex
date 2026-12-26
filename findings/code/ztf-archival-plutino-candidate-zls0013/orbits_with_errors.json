@@ -1,0 +1,889 @@
+{
+ "frame": "osculating elements about the Sun, ecliptic and equinox J2000",
+ "epoch_jd_tdb": 2458484.5,
+ "errors": "1 sd, from the covariance of the fit; forces of Sun, planets and large asteroids (ASSIST, DE440)",
+ "the_entry": {
+  "which": "the eleven single positions of the attached ADES file (eight of them as reported)",
+  "chi2": 14.8,
+  "degrees_of_freedom": 16,
+  "chance": 0.539,
+  "elements": {
+   "a_au": {
+    "value": 39.217841,
+    "sd": 0.0019
+   },
+   "e": {
+    "value": 0.2689,
+    "sd": 0.0001
+   },
+   "i_deg": {
+    "value": 11.022211,
+    "sd": 0.0001
+   },
+   "node_deg": {
+    "value": 203.771232,
+    "sd": 0.001
+   },
+   "peri_deg": {
+    "value": 197.137811,
+    "sd": 0.028
+   },
+   "M_deg": {
+    "value": 30.585447,
+    "sd": 0.011
+   },
+   "distance_from_sun_au": {
+    "value": 31.212578,
+    "sd": 0.00058
+   },
+   "closest_approach_au": {
+    "value": 28.672145,
+    "sd": 0.0027
+   }
+  },
+  "left_over_arcsec_east_north": {
+   "c4d_140328_235157": [
+    0.002,
+    0.021
+   ],
+   "c4d_150206_022725": [
+    -0.001,
+    -0.005
+   ],
+   "1837823p": [
+    -0.032,
+    0.022
+   ],
+   "1837863p": [
+    -0.016,
+    0.013
+   ],
+   "1837893p": [
+    0.032,
+    0.042
+   ],
+   "1838170p": [
+    0.094,
+    0.048
+   ],
+   "1838171p": [
+    -0.056,
+    -0.093
+   ],
+   "1838207p": [
+    -0.025,
+    -0.004
+   ],
+   "1838240p": [
+    -0.009,
+    -0.004
+   ],
+   "1838267p": [
+    0.029,
+    -0.045
+   ],
+   "c4d_160303_004657": [
+    0.001,
+    0.032
+   ]
+  }
+ },
+ "others": [
+  {
+   "which": "the eleven places measured by a second session with its own code",
+   "chi2": 13.64,
+   "degrees_of_freedom": 16,
+   "chance": 0.625,
+   "elements": {
+    "a_au": {
+     "value": 39.217325,
+     "sd": 0.0018
+    },
+    "e": {
+     "value": 0.268872,
+     "sd": 9.7e-05
+    },
+    "i_deg": {
+     "value": 11.02218,
+     "sd": 8.9e-05
+    },
+    "node_deg": {
+     "value": 203.770994,
+     "sd": 0.00086
+    },
+    "peri_deg": {
+     "value": 197.145242,
+     "sd": 0.027
+    },
+    "M_deg": {
+     "value": 30.582693,
+     "sd": 0.011
+    },
+    "distance_from_sun_au": {
+     "value": 31.212433,
+     "sd": 0.00055
+    },
+    "closest_approach_au": {
+     "value": 28.672872,
+     "sd": 0.0026
+    }
+   },
+   "left_over_arcsec_east_north": {
+    "c4d_140328_235157": [
+     0.004,
+     0.041
+    ],
+    "c4d_150206_022725": [
+     -0.002,
+     -0.02
+    ],
+    "1837823p": [
+     -0.022,
+     0.005
+    ],
+    "1837863p": [
+     -0.015,
+     -0.003
+    ],
+    "1837893p": [
+     0.036,
+     0.02
+    ],
+    "1838170p": [
+     0.1,
+     0.074
+    ],
+    "1838171p": [
+     -0.051,
+     -0.086
+    ],
+    "1838207p": [
+     -0.023,
+     0.003
+    ],
+    "1838240p": [
+     -0.007,
+     0.021
+    ],
+    "1838267p": [
+     0.033,
+     -0.03
+    ],
+    "c4d_160303_004657": [
+     0.003,
+     0.022
+    ]
+   }
+  },
+  {
+   "which": "the first, with the errors as they were before 0.023 arcsec was added",
+   "chi2": 28.51,
+   "degrees_of_freedom": 16,
+   "chance": 0.027,
+   "elements": {
+    "a_au": {
+     "value": 39.217685,
+     "sd": 0.0016
+    },
+    "e": {
+     "value": 0.268898,
+     "sd": 8.3e-05
+    },
+    "i_deg": {
+     "value": 11.022213,
+     "sd": 9.2e-05
+    },
+    "node_deg": {
+     "value": 203.77125,
+     "sd": 0.00089
+    },
+    "peri_deg": {
+     "value": 197.137628,
+     "sd": 0.022
+    },
+    "M_deg": {
+     "value": 30.585723,
+     "sd": 0.0089
+    },
+    "distance_from_sun_au": {
+     "value": 31.212554,
+     "sd": 0.00047
+    },
+    "closest_approach_au": {
+     "value": 28.672125,
+     "sd": 0.0022
+    }
+   },
+   "left_over_arcsec_east_north": {
+    "c4d_140328_235157": [
+     0.003,
+     0.023
+    ],
+    "c4d_150206_022725": [
+     -0.001,
+     -0.002
+    ],
+    "1837823p": [
+     -0.04,
+     0.025
+    ],
+    "1837863p": [
+     -0.024,
+     0.016
+    ],
+    "1837893p": [
+     0.024,
+     0.045
+    ],
+    "1838170p": [
+     0.086,
+     0.052
+    ],
+    "1838171p": [
+     -0.064,
+     -0.089
+    ],
+    "1838207p": [
+     -0.033,
+     -0.0
+    ],
+    "1838240p": [
+     -0.017,
+     -0.0
+    ],
+    "1838267p": [
+     0.021,
+     -0.041
+    ],
+    "c4d_160303_004657": [
+     0.001,
+     0.036
+    ]
+   }
+  },
+  {
+   "which": "the first and the two halves of ZTF's night of the find",
+   "chi2": 15.29,
+   "degrees_of_freedom": 20,
+   "chance": 0.759,
+   "elements": {
+    "a_au": {
+     "value": 39.217322,
+     "sd": 0.0011
+    },
+    "e": {
+     "value": 0.268868,
+     "sd": 3.2e-05
+    },
+    "i_deg": {
+     "value": 11.022181,
+     "sd": 8.7e-05
+    },
+    "node_deg": {
+     "value": 203.770951,
+     "sd": 0.00084
+    },
+    "peri_deg": {
+     "value": 197.147249,
+     "sd": 0.0059
+    },
+    "M_deg": {
+     "value": 30.581724,
+     "sd": 0.0024
+    },
+    "distance_from_sun_au": {
+     "value": 31.212392,
+     "sd": 0.00018
+    },
+    "closest_approach_au": {
+     "value": 28.673044,
+     "sd": 0.0006
+    }
+   },
+   "left_over_arcsec_east_north": null
+  },
+  {
+   "which": "the eleven and 31 places in sums of ZTF pictures",
+   "chi2": 81.65,
+   "degrees_of_freedom": 78,
+   "chance": 0.366,
+   "elements": {
+    "a_au": {
+     "value": 39.217319,
+     "sd": 0.001
+    },
+    "e": {
+     "value": 0.268867,
+     "sd": 2.3e-05
+    },
+    "i_deg": {
+     "value": 11.022163,
+     "sd": 6.1e-05
+    },
+    "node_deg": {
+     "value": 203.770775,
+     "sd": 0.00059
+    },
+    "peri_deg": {
+     "value": 197.147723,
+     "sd": 0.0026
+    },
+    "M_deg": {
+     "value": 30.581595,
+     "sd": 0.0016
+    },
+    "distance_from_sun_au": {
+     "value": 31.212395,
+     "sd": 0.00013
+    },
+    "closest_approach_au": {
+     "value": 28.673082,
+     "sd": 0.00028
+    }
+   },
+   "left_over_arcsec_east_north": null
+  }
+ ],
+ "note": "a differs by up to about 0.1 au from epoch to epoch, because Neptune and Jupiter pull; compare orbits at one epoch only",
+ "resonance_3_to_2": {
+  "this_entry": {
+   "years": 10000000.0,
+   "within_the_errors": {
+    "orbits": 100,
+    "locked": 100,
+    "swing_deg": [
+     39.8,
+     42.5,
+     44.6
+    ],
+    "centre_deg": [
+     180.0,
+     180.7,
+     181.5
+    ],
+    "a_start_sd_au": 0.00166,
+    "a_mean_au": 39.401,
+    "e_range": [
+     0.184,
+     0.298
+    ]
+   },
+   "errors_30_times_larger": {
+    "orbits": 100,
+    "locked": 100,
+    "swing_deg": [
+     27.9,
+     42.8,
+     125.7
+    ],
+    "centre_deg": [
+     179.1,
+     180.0,
+     182.2
+    ],
+    "a_start_sd_au": 0.05799,
+    "a_mean_au": 39.401,
+    "e_range": [
+     0.175,
+     0.302
+    ]
+   }
+  },
+  "the_search": {
+   "years": 1000000.0,
+   "orbits": 100,
+   "resonances": {
+    "3:2": {
+     "locked": 100,
+     "swing_deg": [
+      37.5,
+      40.0,
+      40.0
+     ],
+     "swing_best": 40.0
+    },
+    "4:3": {
+     "locked": 0,
+     "swing_deg": [
+      180.0,
+      180.0,
+      180.0
+     ],
+     "swing_best": 180.0
+    },
+    "5:3": {
+     "locked": 0,
+     "swing_deg": [
+      180.0,
+      180.0,
+      180.0
+     ],
+     "swing_best": 180.0
+    },
+    "7:5": {
+     "locked": 0,
+     "swing_deg": [
+      180.0,
+      180.0,
+      180.0
+     ],
+     "swing_best": 180.0
+    },
+    "8:5": {
+     "locked": 0,
+     "swing_deg": [
+      180.0,
+      180.0,
+      180.0
+     ],
+     "swing_best": 180.0
+    },
+    "10:7": {
+     "locked": 0,
+     "swing_deg": [
+      180.0,
+      180.0,
+      180.0
+     ],
+     "swing_best": 180.0
+    },
+    "11:7": {
+     "locked": 0,
+     "swing_deg": [
+      180.0,
+      180.0,
+      180.0
+     ],
+     "swing_best": 180.0
+    },
+    "13:9": {
+     "locked": 0,
+     "swing_deg": [
+      180.0,
+      180.0,
+      180.0
+     ],
+     "swing_best": 180.0
+    }
+   }
+  }
+ },
+ "seen_again": [
+  {
+   "day": "2027-01-01",
+   "ra": 109.91455,
+   "dec": 10.75711,
+   "error_arcsec": [
+    5.7,
+    1.0
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.0,
+    -0.2
+   ],
+   "from_sun_deg": 165,
+   "au": 32.23,
+   "r_mag": 22.3
+  },
+  {
+   "day": "2027-01-15",
+   "ra": 109.55519,
+   "dec": 10.80087,
+   "error_arcsec": [
+    5.6,
+    0.9
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.0,
+    -0.2
+   ],
+   "from_sun_deg": 168,
+   "au": 32.23,
+   "r_mag": 22.3
+  },
+  {
+   "day": "2027-02-01",
+   "ra": 109.13779,
+   "dec": 10.87886,
+   "error_arcsec": [
+    5.6,
+    0.9
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    1.9,
+    -0.2
+   ],
+   "from_sun_deg": 155,
+   "au": 32.31,
+   "r_mag": 22.3
+  },
+  {
+   "day": "2027-02-15",
+   "ra": 108.84135,
+   "dec": 10.95776,
+   "error_arcsec": [
+    5.5,
+    0.9
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    1.9,
+    -0.1
+   ],
+   "from_sun_deg": 142,
+   "au": 32.43,
+   "r_mag": 22.4
+  },
+  {
+   "day": "2027-03-01",
+   "ra": 108.61265,
+   "dec": 11.04359,
+   "error_arcsec": [
+    5.5,
+    0.9
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    1.9,
+    -0.1
+   ],
+   "from_sun_deg": 128,
+   "au": 32.6,
+   "r_mag": 22.5
+  },
+  {
+   "day": "2027-03-15",
+   "ra": 108.4688,
+   "dec": 11.13042,
+   "error_arcsec": [
+    5.4,
+    0.9
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    1.9,
+    -0.1
+   ],
+   "from_sun_deg": 114,
+   "au": 32.81,
+   "r_mag": 22.5
+  },
+  {
+   "day": "2027-04-01",
+   "ra": 108.42365,
+   "dec": 11.22867,
+   "error_arcsec": [
+    5.4,
+    0.8
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    1.9,
+    -0.1
+   ],
+   "from_sun_deg": 98,
+   "au": 33.1,
+   "r_mag": 22.5
+  },
+  {
+   "day": "2027-04-15",
+   "ra": 108.49738,
+   "dec": 11.29759,
+   "error_arcsec": [
+    5.4,
+    0.8
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    1.9,
+    -0.1
+   ],
+   "from_sun_deg": 84,
+   "au": 33.34,
+   "r_mag": 22.6
+  },
+  {
+   "day": "2027-05-01",
+   "ra": 108.70015,
+   "dec": 11.35718,
+   "error_arcsec": [
+    5.4,
+    0.8
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    1.9,
+    -0.1
+   ],
+   "from_sun_deg": 69,
+   "au": 33.61,
+   "r_mag": 22.6
+  },
+  {
+   "day": "2027-05-15",
+   "ra": 108.97193,
+   "dec": 11.38903,
+   "error_arcsec": [
+    5.4,
+    0.8
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    1.9,
+    -0.1
+   ],
+   "from_sun_deg": 56,
+   "au": 33.83,
+   "r_mag": 22.6
+  },
+  {
+   "day": "2027-06-01",
+   "ra": 109.40067,
+   "dec": 11.39929,
+   "error_arcsec": [
+    5.5,
+    0.8
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    1.9,
+    -0.1
+   ],
+   "from_sun_deg": 41,
+   "au": 34.05,
+   "r_mag": 22.5
+  },
+  {
+   "day": "2027-06-15",
+   "ra": 109.81642,
+   "dec": 11.38334,
+   "error_arcsec": [
+    5.6,
+    0.8
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    1.9,
+    -0.1
+   ],
+   "from_sun_deg": 28,
+   "au": 34.19,
+   "r_mag": 22.5
+  },
+  {
+   "day": "2027-07-01",
+   "ra": 110.33567,
+   "dec": 11.33872,
+   "error_arcsec": [
+    5.7,
+    0.8
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.0,
+    -0.1
+   ],
+   "from_sun_deg": 16,
+   "au": 34.29,
+   "r_mag": 22.4
+  },
+  {
+   "day": "2027-07-15",
+   "ra": 110.80722,
+   "dec": 11.2781,
+   "error_arcsec": [
+    5.8,
+    0.9
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.0,
+    -0.1
+   ],
+   "from_sun_deg": 11,
+   "au": 34.32,
+   "r_mag": 22.4
+  },
+  {
+   "day": "2027-08-01",
+   "ra": 111.37129,
+   "dec": 11.18128,
+   "error_arcsec": [
+    5.9,
+    0.9
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.0,
+    -0.1
+   ],
+   "from_sun_deg": 20,
+   "au": 34.29,
+   "r_mag": 22.5
+  },
+  {
+   "day": "2027-08-15",
+   "ra": 111.80568,
+   "dec": 11.08636,
+   "error_arcsec": [
+    6.0,
+    0.9
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.1,
+    -0.2
+   ],
+   "from_sun_deg": 32,
+   "au": 34.2,
+   "r_mag": 22.5
+  },
+  {
+   "day": "2027-09-01",
+   "ra": 112.2679,
+   "dec": 10.95927,
+   "error_arcsec": [
+    6.1,
+    1.0
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.1,
+    -0.2
+   ],
+   "from_sun_deg": 47,
+   "au": 34.04,
+   "r_mag": 22.6
+  },
+  {
+   "day": "2027-09-15",
+   "ra": 112.57463,
+   "dec": 10.85067,
+   "error_arcsec": [
+    6.3,
+    1.0
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.2,
+    -0.2
+   ],
+   "from_sun_deg": 60,
+   "au": 33.86,
+   "r_mag": 22.6
+  },
+  {
+   "day": "2027-10-01",
+   "ra": 112.82432,
+   "dec": 10.72955,
+   "error_arcsec": [
+    6.4,
+    1.0
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.2,
+    -0.2
+   ],
+   "from_sun_deg": 75,
+   "au": 33.63,
+   "r_mag": 22.6
+  },
+  {
+   "day": "2027-10-15",
+   "ra": 112.94263,
+   "dec": 10.63245,
+   "error_arcsec": [
+    6.5,
+    1.1
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.2,
+    -0.2
+   ],
+   "from_sun_deg": 88,
+   "au": 33.41,
+   "r_mag": 22.6
+  },
+  {
+   "day": "2027-11-01",
+   "ra": 112.95312,
+   "dec": 10.53359,
+   "error_arcsec": [
+    6.5,
+    1.1
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.3,
+    -0.2
+   ],
+   "from_sun_deg": 105,
+   "au": 33.13,
+   "r_mag": 22.6
+  },
+  {
+   "day": "2027-11-15",
+   "ra": 112.85283,
+   "dec": 10.47346,
+   "error_arcsec": [
+    6.6,
+    1.1
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.3,
+    -0.2
+   ],
+   "from_sun_deg": 118,
+   "au": 32.93,
+   "r_mag": 22.5
+  },
+  {
+   "day": "2027-12-01",
+   "ra": 112.6288,
+   "dec": 10.43298,
+   "error_arcsec": [
+    6.6,
+    1.1
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.3,
+    -0.2
+   ],
+   "from_sun_deg": 134,
+   "au": 32.72,
+   "r_mag": 22.5
+  },
+  {
+   "day": "2027-12-15",
+   "ra": 112.35362,
+   "dec": 10.42457,
+   "error_arcsec": [
+    6.6,
+    1.1
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.3,
+    -0.2
+   ],
+   "from_sun_deg": 148,
+   "au": 32.59,
+   "r_mag": 22.4
+  },
+  {
+   "day": "2028-01-01",
+   "ra": 111.95223,
+   "dec": 10.44822,
+   "error_arcsec": [
+    6.5,
+    1.1
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.3,
+    -0.2
+   ],
+   "from_sun_deg": 163,
+   "au": 32.5,
+   "r_mag": 22.3
+  },
+  {
+   "day": "2028-01-15",
+   "ra": 111.59707,
+   "dec": 10.49342,
+   "error_arcsec": [
+    6.5,
+    1.1
+   ],
+   "orbit_with_ztf_lies_arcsec_east_north": [
+    2.3,
+    -0.2
+   ],
+   "from_sun_deg": 168,
+   "au": 32.49,
+   "r_mag": 22.3
+  }
+ ]
+}

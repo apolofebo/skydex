@@ -1,0 +1,3 @@
+file,filter,url,x,y,control_pixels,score
+c4d_190602_070012-50,i,https://ps1images.stsci.edu/rings.v3.skycell/0950/089/rings.v3.skycell.0950.089.stk.i.unconv.fits,100.14437066324172,100.19235317062339,352,0.13434619343740642
+c4d_190602_070012-50,r,https://ps1images.stsci.edu/rings.v3.skycell/0950/089/rings.v3.skycell.0950.089.stk.r.unconv.fits,100.14437066324172,100.19235317062339,352,0.16676494142833567

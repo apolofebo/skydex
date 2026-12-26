@@ -1,0 +1,24 @@
+{
+ "object": "WDJ212045.12+143207.11 = Gaia DR2/DR3/DR4 1759416413455564672 = Pan-STARRS objID 125443201879282719; 320.187890 +14.535173 deg (Gaia DR3, epoch 2016.0)",
+ "date": "2026-12-23",
+ "question": "Is the period, the colour of the swing or the kind of the star known?",
+ "answer": "The period stands in Gaia DR4. No report of the colours or of the kind was found.",
+ "searches": [
+  {"service": "Gaia DR4 (ESA)", "query": "vari_classifier_feature", "result": "ls_frequency and model_frequency 18.291306, hybrid_frequency 18.29132 per day = 78.726 minutes"},
+  {"service": "Gaia DR4 (ESA)", "query": "vari_classifier_result, vari_summary, vari_short_timescale, vari_rotation_modulation", "result": "no best class; not in the tables of eclipsing, compact-companion, short-period or rotating stars"},
+  {"service": "SIMBAD (IDIA mirror)", "query": "within 14 arcsec; control AM Her found", "result": "Gaia DR3 1759416413455564672, white dwarf candidate; two papers: 2019MNRAS.482.4570G, 2021MNRAS.508.3877G"},
+  {"service": "VizieR (Harvard mirror)", "query": "B/vsx, B/cb, V/123A within 10 arcsec; control AM Her found in all three", "result": "none"},
+  {"service": "VizieR (Harvard mirror)", "query": "J/ApJS/249/18 (ZTF), J/AJ/156/241 (ATLAS), II/366 (ASAS-SN) within 10 arcsec", "result": "none"},
+  {"service": "VizieR (Harvard mirror)", "query": "V/164 and V/162 (LAMOST DR5, DR11), V/154 (SDSS DR16) within 5 arcsec", "result": "no LAMOST spectrum; SDSS photometry only"},
+  {"service": "SDSS SkyServer DR19", "query": "spectra within 6 arcsec", "result": "none"},
+  {"service": "NOIRLab Data Lab", "query": "desi_dr1.zpix within 3 arcsec; control star found", "result": "no spectrum"},
+  {"service": "arXiv", "query": "2412.15153 (cyclotron-emitting white dwarfs from ZTF): all 22 stars of Table 1 by position", "result": "not listed; same method of selection"},
+  {"service": "arXiv", "query": "2502.16059 (ZTF J0112+5827, abstract)", "result": "a relative: polar of 80.9 minutes, two humps in r and i"},
+  {"service": "arXiv", "query": "text of 2302.02802, 2502.05502, 2505.15580, 2603.11004, 2607.22836, 2608.19493, 2609.04314, 2609.08923 searched for the names and the position", "result": "not found (text only; separate data tables not opened)"},
+  {"service": "Zenodo 10.5281/zenodo.21980866", "query": "table of the 147 stars of arXiv:2608.19493 (blue ZTF stars with periods of 10 to 106 minutes), by position", "result": "not listed"},
+  {"service": "NASA ADS", "query": "full text, all names and variants, 23 December 2026", "result": "no paper"},
+  {"service": "Yearly transient lists 2000 to 2026", "query": "by position; control SN 2023ixf found", "result": "nearest alert 527 arcsec away"},
+  {"service": "Skydex", "query": "every position in a copy of main of 24 December 2026, 01:07 UTC; control TYC 7662-1647-1 found", "result": "none within the search radius"}
+ ],
+ "not_available": ["Gaia DR4 low-resolution spectra (server error)", "UKIRT infrared archive (empty answers)"]
+}

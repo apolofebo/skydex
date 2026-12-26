@@ -1,0 +1,17 @@
+structure,test,objects,found,expected,scatter
+"Huge-LQG, main part and branch",discovery quasars,78,78.0,28.4,0.311
+"Huge-LQG, one volume",discovery quasars,96,96.0,51.9,0.189
+U1.28,discovery quasars,34,34.0,15.7,0.372
+U1.11,discovery quasars,42,42.0,21.1,0.306
+"Huge-LQG, main part and branch",gas clouds,60,60.0,55.8,0.126
+"Huge-LQG, one volume",gas clouds,102,102.0,108.1,0.106
+U1.28,gas clouds,73,73.0,71.3,0.143
+U1.11,gas clouds,121,121.0,94.6,0.133
+"Huge-LQG, main part and branch",new DESI quasars,183,200.8,200.1,0.079
+"Huge-LQG, one volume",new DESI quasars,402,410.0,418.7,0.06
+U1.28,new DESI quasars,346,339.1,345.6,0.098
+U1.11,new DESI quasars,512,503.6,446.3,0.056
+"Huge-LQG, main part and branch",DESI star-forming galaxies,382,400.8,390.6,0.042
+"Huge-LQG, one volume",DESI star-forming galaxies,753,788.7,804.0,0.036
+U1.28,DESI star-forming galaxies,2262,2141.2,2192.0,0.04
+U1.11,DESI star-forming galaxies,5554,4909.6,4448.8,0.041

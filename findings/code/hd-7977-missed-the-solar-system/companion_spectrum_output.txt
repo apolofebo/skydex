@@ -1,0 +1,19 @@
+400 comparison stars (328 with no signal above 5 form the basis), 15 M dwarfs
+
+HD 7977 (S/N of the spectrum 277)
+  velocity, companion minus star   -6.07 +- 0.69 km/s
+    (measured -5.90, star's own shift +0.17)
+  share of the H-band light        6.3 +- 0.6 %   (measured 5.8 %, recovery 0.918)
+  signal-to-noise                  25.0
+
+Comparison stars at the same velocity, signal-to-noise
+  band          HD 7977: velocity  S/N  | stars:   5 %  median   95 %   max  robust sigma
+  all                     -6.07   25.0  |         -2.7     0.4   11.0   32.3      2.6
+  1.51-1.58um             -5.97   13.7  |         -2.7     0.3    6.5   22.7      2.1
+  1.59-1.64um             -6.57   17.6  |         -2.6     0.4    7.9   17.6      2.2
+  1.65-1.70um             -6.32   13.2  |         -3.2     0.5    5.9   15.3      2.4
+  3 of 400 reach 25.0 at this velocity, 10 at any velocity; lowest value -17.8
+
+Planting test: 600 M dwarfs of 5.8 % light, -15 to +15 km/s
+  velocity bias +0.08, scatter 0.64 km/s, 95 % within 1.52
+  recovered/true light 0.918, scatter 0.089

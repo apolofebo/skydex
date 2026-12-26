@@ -1,7 +1,7 @@
 {
   "id": "ucac4-550-000280-irradiated-wd",
   "decision": "STANDALONE",
-  "novelty_status": "KEEP-NEW-MEASUREMENT (first period; IR-excess companion already published in 5 papers)",
+  "novelty_status": "Refinement (period listed in Gaia DR4 vari_classifier_feature; IR-excess companion already published in 5 papers)",
   "date": "2026-12-18",
   "identifiers": [
     "UCAC4 550-000280",
@@ -55,6 +55,11 @@
       "detail": "VARIABLE, best_class=WD (prob=0.9971, score=0.99671); absent from vari_short_timescale, vari_eclipsing_binary, vari_compact_companion, and nss_two_body_orbit."
     },
     {
+      "source": "Gaia DR4 TAP (vari_classifier_feature)",
+      "result": "HIT",
+      "detail": "ls_frequency=13.409378 per day (0.0745747 d), log10 FAP=-9.22, model amplitude 0.0061±0.0006 mag; input of the automatic classifier, without comment."
+    },
+    {
       "source": "Gaia DR3 variability & NSS",
       "result": "CLEAR",
       "detail": "phot_variable_flag=NOT_AVAILABLE."
@@ -97,5 +102,5 @@
       "detail": "Timed out on ESA TAP; vari_short_timescale, vari_eclipsing_binary, vari_compact_companion, vari_rotation_modulation, vari_classifier_result, and nss_two_body_orbit succeeded."
     }
   ],
-  "notes": "SIMBAD local audit recorded 14 bibcodes (live reference list unavailable). First published period is new; IR-excess companion is already published in 5 papers."
+  "notes": "SIMBAD local audit recorded 14 bibcodes (live reference list unavailable). The period is listed in Gaia DR4 vari_classifier_feature; confirmation in TESS and ZTF is new. IR-excess companion is already published in 5 papers."
 }

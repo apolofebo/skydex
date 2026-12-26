@@ -1,0 +1,3 @@
+star,ra_deg,dec_deg,position_from,ogle_or_kmtnet_names,other_names,quiet_i_mag,top_i_mag,rise_mag,kmtnet_page_position_offset_note
+KMT-2017-BLG-1653,268.71270,-30.17221,Gaia DR4,KMT-2017-BLG-1653; KMT-2021-BLG-2678; OGLE-II BUL_SC4 193,Gaia DR4 4056189418262360192; VIRAC2 13648881004635; VIVACE 377644,19.5,16.6,2.9,KMTNet pages give the nearest catalogue star rather than a measured centre
+CX154,264.66131,-28.59428,VIRAC2,OGLE-2019-BLG-1231; KMT-2019-BLG-1896,CXOGBS J173838.7-283539; 2CXO J173838.7-283539; [JBN2011] 154; VIRAC2 13497283019443,20.07,16.32,3.75,

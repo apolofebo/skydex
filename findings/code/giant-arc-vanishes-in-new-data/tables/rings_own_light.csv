@@ -1,0 +1,16 @@
+quasars,region,found,expected
+all quasars,predicted ring,75,52.1
+all quasars,ring seen by eye,66,47.6
+all quasars,best-fitting ring,93,52.3
+all quasars,predicted ring without the arc,52,42.6
+all quasars,Big Ring,36,16.4
+searched for the discovery,predicted ring,45,25.7
+searched for the discovery,ring seen by eye,29,22.6
+searched for the discovery,best-fitting ring,49,24.5
+searched for the discovery,predicted ring without the arc,25,21.4
+searched for the discovery,Big Ring,18,8.2
+not searched for the discovery,predicted ring,30,26.2
+not searched for the discovery,ring seen by eye,37,24.6
+not searched for the discovery,best-fitting ring,44,27.3
+not searched for the discovery,predicted ring without the arc,27,21.2
+not searched for the discovery,Big Ring,18,8.1

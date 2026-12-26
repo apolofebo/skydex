@@ -1,0 +1,9 @@
+target  deep nights, median [13, 0.396] shallow [9, 0.262] scatter 0.024
+4040988287604836480 12.55 deep nights, median [15, -0.0] shallow [10, -0.005] scatter 0.009
+4040991453115274112 12.26 deep nights, median [12, 0.001] shallow [9, 0.003] scatter 0.01
+4040988699918339712 11.86 deep nights, median [14, -0.007] shallow [10, 0.005] scatter 0.014
+4040988528123059840 12.25 deep nights, median [15, -0.015] shallow [10, 0.032] scatter 0.029
+4040980934617470720 12.52 deep nights, median [14, -0.001] shallow [10, 0.0] scatter 0.01
+4040987256809329152 12.13 deep nights, median [15, 0.003] shallow [10, 0.001] scatter 0.008
+4041172215280967424 12.14 deep nights, median [9, 0.007] shallow [6, -0.002] scatter 0.007
+4041172219598976896 12.40 deep nights, median [9, 0.004] shallow [6, -0.003] scatter 0.007

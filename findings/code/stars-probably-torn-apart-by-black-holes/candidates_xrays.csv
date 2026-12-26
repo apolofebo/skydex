@@ -1,0 +1,13 @@
+object,telescope,date,band_keV,counts,background_counts,flux_erg_cm2_s,error,note
+AT 2022jai,eROSITA (eFEDS),2019-11,0.2-0.5,4.2,,3.66e-15,2.03e-15,eFEDS J092612.1+044947
+AT 2022jai,eROSITA (eFEDS),2019-11,0.5-1,1.9,,1.149e-15,1.143e-15,
+AT 2022jai,eROSITA (eFEDS),2019-11,1-2,6.8,,5.573e-15,2.253e-15,
+AT 2022jai,XMM-Newton,2022-12-02,0.2-0.5,,,2.8e-13,1.21e-14,5XMM J092612.4+044950
+AT 2022jai,XMM-Newton,2022-12-02,0.5-1,,,1.8e-13,1.04e-14,
+AT 2022jai,XMM-Newton,2022-12-02,1-2,,,1.97e-14,4.19e-15,
+2MASX J13042654-2027357,XMM-Newton slew,2013-01-20,0.2-2,8.46243,,1.808e-12,6.36e-13,XMMSL3 J130426.7-202732
+2MASX J13042654-2027357,eROSITA (eRASS1),2020-01,0.2-2.3,1,0.75,,,"own count within 30 arcsec, exposure 140 s"
+2MASX J13042654-2027357,"eROSITA (DR2, three surveys)",2019-12 to 2021-06,0.2-2.3,11.8134,,2.62e-14,8.9e-15,"3eRASS J130426.5-202737, 1.5 arcsec from the centre"
+WISEA J061745.68-581822.6,XMM-Newton slew,2023-08-14,0.2-2,9.23214,,2.083e-12,7e-13,XMMSL3 J061745.7-581823
+WISEA J061745.68-581822.6,eROSITA (eRASS1),2020-04,0.2-2.3,3,2.63,,,"own count within 30 arcsec, exposure 512 s"
+WISEA J061745.68-581822.6,"eROSITA (DR2, three surveys)",2019-12 to 2021-06,0.2-2.3,,,7e-15,,not listed; the value is the flux of the faint sources listed within 12 arcmin

@@ -1,0 +1,7 @@
+source,year,n_images,east_arcsec,north_arcsec,err_east,err_north,brightness_over_mean,err_brightness
+WISE 4.6 um,2010.73,2,-4.93,4.63,0.57,0.58,1.21,0.19
+WISE 4.6 um,2014.95,5,-1.75,2.26,0.4,0.41,0.96,0.11
+WISE 4.6 um,2017.45,5,0.13,0.6,0.44,0.43,0.99,0.12
+WISE 4.6 um,2019.65,4,0.9,-1.01,0.5,0.51,1.01,0.14
+WISE 4.6 um,2022.66,8,2.57,-3.48,0.42,0.42,0.9,0.1
+SPHEREx 4.2-5.0 um,2026.0,,5.56,-6.57,0.6,0.7,,

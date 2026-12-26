@@ -1,0 +1,21 @@
+8922460 lines 9 near
+2025MB349 within 10 arcsec 0 closest
+   line     tag site           t         ra       dec     distance  known_site
+5091874 P10HUEz  F51 58285.54652 298.718054 -6.913319 39829.942186        True
+5091873 P10HUEz  F51 58285.52115 298.721017 -6.913839 39833.572036        True
+5091872 P10HUEz  F51 58285.50844 298.722558 -6.914053 39835.645033        True
+2025NY190 within 10 arcsec 0 closest
+   line     tag site            t         ra        dec   distance  known_site
+6733378 P11xiDN  F51 59823.423656 337.864775 -14.770494 108.584343        True
+6733379 P11xiDN  F51 59823.435470 337.862538 -14.771433 112.255255        True
+6733380 P11xiDN  F51 59823.447324 337.860325 -14.772372 116.321396        True
+2026DC93 within 10 arcsec 0 closest
+   line     tag site           t         ra       dec      distance  known_site
+5091874 P10HUEz  F51 58285.54652 298.718054 -6.913319 318828.491463        True
+5091873 P10HUEz  F51 58285.52115 298.721017 -6.913839 318835.044179        True
+5091872 P10HUEz  F51 58285.50844 298.722558 -6.914053 318838.428090        True
+2026HT28 within 10 arcsec 0 closest
+   line     tag site           t         ra       dec   distance  known_site
+5091874 P10HUEz  F51 58285.54652 298.718054 -6.913319 100.197122        True
+5091873 P10HUEz  F51 58285.52115 298.721017 -6.913839 105.218000        True
+5091872 P10HUEz  F51 58285.50844 298.722558 -6.914053 107.901881        True

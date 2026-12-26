@@ -1,0 +1,12 @@
+variant,region,galaxies,weighted,expected,random_points
+random files 2 and 3,predicted ring,1566,1612.7,1627.8,22120
+random files 2 and 3,ring seen by eye,1599,1677.4,1518.7,21942
+random files 2 and 3,best-fitting ring,2034,2077.1,2060.5,27504
+random files 2 and 3,predicted ring without the arc,839,858.3,953.9,13085
+main,predicted ring,1566,1612.7,1646.0,22245
+main,ring seen by eye,1599,1677.4,1527.5,21766
+main,best-fitting ring,2034,2077.1,2050.8,27383
+main,predicted ring without the arc,839,858.3,965.4,13191
+shell 20 Mpc wide,predicted ring,782,792.9,824.0,11135
+shell 80 Mpc wide,predicted ring,3198,3312.3,3306.6,44666
+depth as printed in the paper,predicted ring,1466,1507.8,1553.4,21007

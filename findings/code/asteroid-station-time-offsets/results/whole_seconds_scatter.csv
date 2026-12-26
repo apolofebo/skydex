@@ -1,0 +1,5 @@
+speed_band,kind,nights,stations,scatter_s,sideways_s,excess_s
+1.5 to 3,fraction,1386,105,0.133,0.091,0.097
+1.5 to 3,whole,258,71,0.321,0.12,0.298
+above 3,fraction,513,72,0.065,0.045,0.047
+above 3,whole,42,24,0.324,0.079,0.314

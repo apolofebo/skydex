@@ -1,0 +1,5 @@
+subhalo_mass_msun,mw_completeness_blind,mw_completeness_diff,mw_n95_blind_kpc_m3,mw_n95_diff_kpc_m3,lmc_completeness_blind,lmc_completeness_diff,lmc_sigma95_blind_kpc_m2,lmc_sigma95_diff_kpc_m2
+1e+07,0.48,0.84,0.1201,0.0686,0.28,0.12,0.1112,0.2595
+3e+07,0.88,1.0,0.0655,0.0577,0.68,0.8,0.0458,0.0389
+5e+07,0.92,1.0,0.0627,0.0577,0.6,0.92,0.0519,0.0339
+1e+08,1.0,1.0,0.0577,0.0577,0.88,1.0,0.0354,0.0311

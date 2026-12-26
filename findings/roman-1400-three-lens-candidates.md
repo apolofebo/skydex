@@ -2,8 +2,8 @@
 id: roman-1400-three-lens-candidates
 name: "Three gravitational lens candidates in early Roman survey images (J022010.8-173235 and two more)"
 batch_count: 3
-short_description: "Roman and DECam independently detected arcs of light at three galaxies, all gravitational lens candidates."
-claim: "Roman images of 17 December 2026 show arcs beside the galaxies J022010.8-173235 (redshift 0.5047, from DESI), J022723.0-205813 and J022151.0-223340, and DECam images independently show light from the arcs at all three, at 5.8, 4.7 and 4.5 sigma (at J022151.0-223340 for its two arcs together) in the best band of the weaker of two fits, which use the arc shapes seen by Roman. All three are gravitational lens candidates, not confirmed lenses: no arc has a redshift, the further images predicted at J022723.0-205813 and J022151.0-223340 are seen by Roman alone, and a second, bluer arc at J022010.8-173235 stays unexplained."
+short_description: "Roman found arcs of light at three galaxies and DECam shows light at the same places, all gravitational lens candidates."
+claim: "Roman images of 17 December 2026 show arcs beside the galaxies J022010.8-173235 (redshift 0.5047, from DESI), J022723.0-205813 and J022151.0-223340, and DECam images show light at the arcs of all three, at 5.8, 4.7 and 4.5 sigma (at J022151.0-223340 for its two arcs together) in the best band of the weaker of two fits, which use the arc shapes seen by Roman. All three are gravitational lens candidates, not confirmed lenses: no arc has a redshift, the further images predicted at J022723.0-205813 and J022151.0-223340 are seen by Roman alone, and a second, bluer arc at J022010.8-173235 stays unexplained."
 claim_type: candidate
 kind: strong-gravitational-lens-candidates
 uat:
@@ -114,7 +114,7 @@ We then measured the arcs in DECam images (Legacy Surveys DR10) with two differe
 
 ## Results
 
-**DECam independently shows light at all three arcs,** at 4.5 sigma or more in the best band of both fits. The DR10 catalogue, made without Roman, already lists a separate source on the main arc of J022010.8-173235. For J022151.0-223340 the table combines the arc and the west image; in g, the weaker fit gives them 3.1σ and 4.6σ separately.
+**With Roman's arc shapes, DECam shows light at all three arcs,** at 4.5 sigma or more in the best band of both fits. Without them only J022010.8-173235's main arc is detected, as a separate source in the DR10 catalogue; the others reach 2.4 and 3.2 sigma. For J022151.0-223340 the table combines the arc and the west image; in g, the weaker fit gives them 3.1σ and 4.6σ separately.
 
 | | J022010.8-173235 | J022723.0-205813 | J022151.0-223340 |
 |---|---|---|---|
@@ -141,6 +141,6 @@ We then measured the arcs in DECam images (Legacy Surveys DR10) with two differe
 - **J022723.0-205813:** the second image is 0.3 to 0.5 mag fainter than predicted. A star cluster or small satellite could look the same.
 - **J022151.0-223340:** the third image is about 0.6 mag fainter than predicted and sits at the end of a dust lane, so it could be a knot in the galaxy. The south arc alone doesn't predict it. The blue arcs could also be a ring of young stars in this dusty galaxy.
 - **Chance.** For two of five ordinary galaxies with a chance neighbour, the same model predicted a clear second image where nothing is seen.
-- **Early images.** Roman's science operations formally start only on 1 January 2027. DECam shows that the arcs are real, but can't show the extra images.
+- **Early images.** Roman's science operations formally start only on 1 January 2027. DECam can't show the extra images.
 
 A spectrum of each arc would settle it, because a lensed galaxy must lie well behind the lens.

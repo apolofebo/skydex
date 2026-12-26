@@ -1,0 +1,10 @@
+first_seen,length_days,brightest_ztf,kind,seen_by,note
+2017-07-21,unknown,,unknown,ATLAS,"alert AT 2017fpa (ATLAS17ivx), reported magnitude 18.3, not measured here; before the first ZTF image and the first TESS sector used here"
+2018-11-21,14 to 45,r 17.32,long,ZTF,"two images: MJD 58443.119 (r 17.32) and 58457.103 (g 18.61); not seen on MJD 58436.14 (g > 20.3) and 58481.54 (r > 20.4)"
+2020-04-22,16,g 17.31,long,TESS sector 24 and ZTF,"ZTF on 16 nights; superhumps in TESS"
+2021-03-24,under 4.1,g 19.00,short,ZTF,"one night, g and r; fading; not seen on MJD 59294.4 and 59298.4"
+2021-04-02,11 to 13,g 17.81,long,ZTF,"12 nights; TESS was looking elsewhere"
+2022-02-18,3.5,g 17.45,short,TESS sector 48 and ZTF,"ZTF on two nights"
+2023-03-17,under 33,g 18.77,unknown,ZTF,"one night; previous image 24 days earlier, next 9 days later"
+2024-04-19,15,g 17.42,long,TESS sectors 77 and 78 and ZTF,"TESS saw the first 3.1 and the last 1.5 days, ZTF four nights in between and at the end; superhumps in TESS"
+2025-01-18,under 4,g 18.45,short,ZTF,"one night; not seen two days before and two days after"

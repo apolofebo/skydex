@@ -1,0 +1,31 @@
+law,power,loss_550nm,cyan_to_orange,g_to_r,bp_to_rp
+no colour (grey),0.0,0.03,1.000,1.000,1.000
+no colour (grey),0.0,0.221,1.000,1.000,1.000
+wavelength^-1.00,1.0,0.03,1.244,1.322,1.431
+wavelength^-1.00,1.0,0.221,1.243,1.321,1.429
+wavelength^-2.00,2.0,0.03,1.550,1.748,2.061
+wavelength^-2.00,2.0,0.221,1.545,1.745,2.046
+wavelength^-2.50,2.5,0.03,1.731,2.011,2.481
+wavelength^-2.50,2.5,0.221,1.722,2.005,2.447
+wavelength^-2.95,2.95,0.03,1.914,2.282,2.936
+wavelength^-2.95,2.95,0.221,1.897,2.270,2.874
+wavelength^-3.00,3.0,0.03,1.935,2.314,2.991
+wavelength^-3.00,3.0,0.221,1.918,2.301,2.926
+wavelength^-3.50,3.5,0.03,2.165,2.663,3.615
+wavelength^-3.50,3.5,0.221,2.135,2.639,3.495
+wavelength^-4.00,4.0,0.03,2.424,3.065,4.378
+wavelength^-4.00,4.0,0.221,2.376,3.025,4.169
+interstellar dust (Fitzpatrick 1999) R_V = 2.0,,0.03,1.561,1.795,1.995
+interstellar dust (Fitzpatrick 1999) R_V = 2.0,,0.221,1.555,1.793,1.980
+interstellar dust (Fitzpatrick 1999) R_V = 2.5,,0.03,1.450,1.607,1.821
+interstellar dust (Fitzpatrick 1999) R_V = 2.5,,0.221,1.447,1.606,1.814
+interstellar dust (Fitzpatrick 1999) R_V = 3.1,,0.03,1.375,1.477,1.705
+interstellar dust (Fitzpatrick 1999) R_V = 3.1,,0.221,1.374,1.477,1.702
+interstellar dust (Fitzpatrick 1999) R_V = 5.0,,0.03,1.271,1.297,1.547
+interstellar dust (Fitzpatrick 1999) R_V = 5.0,,0.221,1.272,1.297,1.549
+interstellar dust (Cardelli et al. 1989) R_V = 2.0,,0.03,1.445,1.620,1.893
+interstellar dust (Cardelli et al. 1989) R_V = 2.0,,0.221,1.441,1.618,1.887
+interstellar dust (Cardelli et al. 1989) R_V = 3.1,,0.03,1.314,1.413,1.610
+interstellar dust (Cardelli et al. 1989) R_V = 3.1,,0.221,1.313,1.412,1.608
+interstellar dust (Cardelli et al. 1989) R_V = 5.0,,0.03,1.234,1.283,1.452
+interstellar dust (Cardelli et al. 1989) R_V = 5.0,,0.221,1.234,1.283,1.453

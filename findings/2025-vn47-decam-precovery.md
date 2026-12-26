@@ -1,7 +1,7 @@
 ---
 id: 2025-vn47-decam-precovery
-name: 2025 VN47 in DECam images from 2014 to 2024
-short_description: Eight earlier nights extend the observed path of 2025 VN47 to 12.36 years
+name: Archival DECam positions for trans-Neptunian object 2025 VN47
+short_description: Seventeen candidate positions from 2014 to 2024 could extend the 362-day Rubin arc to 12.36 years.
 claim: Seventeen candidate DECam positions extend the 362-day Rubin arc of 2025 VN47 to 4,515 days. A joint fit gives a barycentric semimajor axis of 58.40 au and perihelion of 34.91 au.
 claim_type: precovery
 status: candidate
@@ -229,3 +229,5 @@ The short arc already placed the object near this orbit. The gain is precision. 
 
 - 2026-12-22: Credited the earlier finders of this object (GCT0335 and DP2-V001), which the first version missed. The measurements and orbit are unchanged. The match comes from [61 archival TNOs matched to MPC designations](https://skydex.org/archival-tnos-matched-to-rubin-designations). Correction prepared with Claude Opus 5.6 (Claude Code).
 - 2026-12-24 — Added a fixed-sky sequence, retained the original orbit and evidence plot, and updated the AI credit for the measurements. The prior discovery credits and astrometry are unchanged.
+
+- 2026-12-26 — Clarified the observation span and the candidate status of the DECam positions.

@@ -1,0 +1,73 @@
+model,circle_arcsec,pn_from_kev,errors,chi_square,dof,p,best_fit
+"carbon carbatm, mass and radius free",20,1.2,photon noise,888.4,846,0.15,NH 2.36 T 2.33 M 1.48 R 9.7
+"carbon nsx, mass and radius free",20,1.2,photon noise,893.2,846,0.13,NH 2.35 T 2.37 M 1.38 R 9.2
+"carbon carbatm, 1.4 Suns 12 km, emitting area free",20,1.2,photon noise,892.1,847,0.14,NH 2.31 T 2.12 liked distance 2.70 kpc; at 2.5 kpc emitting radius 11.1 km (area share 0.86)
+"carbon nsx, 1.4 Suns 12 km, emitting area free",20,1.2,photon noise,898.8,847,0.11,NH 2.30 T 2.21 liked distance 2.99 kpc; at 2.5 kpc emitting radius 10.1 km (area share 0.70)
+"hydrogen nsatmos, 1.4 Suns 12 km, emitting area free",20,1.2,photon noise,895.7,847,0.12,NH 2.19 T 3.27 liked distance 7.93 kpc; at 2.5 kpc emitting radius 3.8 km (area share 0.10)
+one blackbody,20,1.2,photon noise,1276.8,847,5.3e-20,radii 0.8 km (kT 0.492)
+two blackbodies,20,1.2,photon noise,877.7,845,0.21,"radii 0.5 km (kT 0.570), 2.1 km (kT 0.319)"
+"hot spot on 1.4 Suns 12 km, carbatm",20,1.2,photon noise,883.0,846,0.18,"cool 1.99 MK, hot 3.26 MK on 1% of the surface"
+"hot spot on 1.4 Suns 12 km, nsx",20,1.2,photon noise,883.9,846,0.18,"cool 1.98 MK, hot 3.26 MK on 2% of the surface"
+"carbon carbatm, mass and radius free",20,1.2,with calibration errors,858.2,846,0.38,NH 2.36 T 2.35 M 1.47 R 9.7
+"carbon nsx, mass and radius free",20,1.2,with calibration errors,860.4,846,0.36,NH 2.36 T 2.57 M 1.42 R 8.3
+"carbon carbatm, 1.4 Suns 12 km, emitting area free",20,1.2,with calibration errors,859.0,847,0.38,NH 2.32 T 2.15 liked distance 2.76 kpc; at 2.5 kpc emitting radius 10.9 km (area share 0.82)
+"carbon nsx, 1.4 Suns 12 km, emitting area free",20,1.2,with calibration errors,863.7,847,0.34,NH 2.31 T 2.24 liked distance 3.09 kpc; at 2.5 kpc emitting radius 9.7 km (area share 0.66)
+"hydrogen nsatmos, 1.4 Suns 12 km, emitting area free",20,1.2,with calibration errors,860.2,847,0.37,NH 2.21 T 3.27 liked distance 7.85 kpc; at 2.5 kpc emitting radius 3.8 km (area share 0.10)
+one blackbody,20,1.2,with calibration errors,999.8,847,0.00021,radii 0.8 km (kT 0.506)
+two blackbodies,20,1.2,with calibration errors,856.1,845,0.39,"radii 0.4 km (kT 0.587), 2.0 km (kT 0.333)"
+"hot spot on 1.4 Suns 12 km, carbatm",20,1.2,with calibration errors,857.8,846,0.38,"cool 2.01 MK, hot 3.29 MK on 1% of the surface"
+"hot spot on 1.4 Suns 12 km, nsx",20,1.2,with calibration errors,859.4,846,0.37,"cool 2.00 MK, hot 3.26 MK on 2% of the surface"
+"carbon carbatm, mass and radius free",20,0.4,photon noise,954.4,891,0.069,NH 2.27 T 2.21 M 1.36 R 10.3
+"carbon nsx, mass and radius free",20,0.4,photon noise,958.9,891,0.056,NH 2.28 T 2.37 M 1.35 R 9.2
+"carbon carbatm, 1.4 Suns 12 km, emitting area free",20,0.4,photon noise,955.9,892,0.068,NH 2.25 T 2.14 liked distance 2.78 kpc; at 2.5 kpc emitting radius 10.8 km (area share 0.81)
+"carbon nsx, 1.4 Suns 12 km, emitting area free",20,0.4,photon noise,961.4,892,0.053,NH 2.24 T 2.23 liked distance 3.07 kpc; at 2.5 kpc emitting radius 9.8 km (area share 0.66)
+"hydrogen nsatmos, 1.4 Suns 12 km, emitting area free",20,0.4,photon noise,950.7,892,0.084,NH 2.13 T 3.28 liked distance 8.02 kpc; at 2.5 kpc emitting radius 3.7 km (area share 0.10)
+one blackbody,20,0.4,photon noise,1338.7,892,1.6e-20,radii 0.8 km (kT 0.490)
+two blackbodies,20,0.4,photon noise,951.0,890,0.076,"radii 0.4 km (kT 0.589), 1.7 km (kT 0.347)"
+"hot spot on 1.4 Suns 12 km, carbatm",20,0.4,photon noise,948.8,891,0.087,"cool 2.00 MK, hot 3.26 MK on 1% of the surface"
+"hot spot on 1.4 Suns 12 km, nsx",20,0.4,photon noise,950.8,891,0.08,"cool 1.99 MK, hot 3.26 MK on 2% of the surface"
+"carbon carbatm, mass and radius free",20,0.4,with calibration errors,910.6,891,0.32,NH 2.28 T 2.23 M 1.35 R 10.2
+"carbon nsx, mass and radius free",20,0.4,with calibration errors,911.9,891,0.31,NH 2.30 T 2.60 M 1.41 R 8.2
+"carbon carbatm, 1.4 Suns 12 km, emitting area free",20,0.4,with calibration errors,910.6,892,0.33,NH 2.27 T 2.16 liked distance 2.82 kpc; at 2.5 kpc emitting radius 10.7 km (area share 0.79)
+"carbon nsx, 1.4 Suns 12 km, emitting area free",20,0.4,with calibration errors,914.4,892,0.29,NH 2.25 T 2.25 liked distance 3.14 kpc; at 2.5 kpc emitting radius 9.6 km (area share 0.64)
+"hydrogen nsatmos, 1.4 Suns 12 km, emitting area free",20,0.4,with calibration errors,905.1,892,0.37,NH 2.17 T 3.27 liked distance 7.85 kpc; at 2.5 kpc emitting radius 3.8 km (area share 0.10)
+one blackbody,20,0.4,with calibration errors,1048.4,892,0.00021,radii 0.8 km (kT 0.505)
+two blackbodies,20,0.4,with calibration errors,910.2,890,0.31,"radii 0.4 km (kT 0.598), 1.7 km (kT 0.352)"
+"hot spot on 1.4 Suns 12 km, carbatm",20,0.4,with calibration errors,909.1,891,0.33,"cool 2.02 MK, hot 3.26 MK on 1% of the surface"
+"hot spot on 1.4 Suns 12 km, nsx",20,0.4,with calibration errors,911.2,891,0.31,"cool 2.01 MK, hot 3.26 MK on 2% of the surface"
+"carbon carbatm, mass and radius free",50,1.2,photon noise,944.6,941,0.46,NH 2.34 T 2.35 M 1.45 R 9.6
+"carbon nsx, mass and radius free",50,1.2,photon noise,949.1,941,0.42,NH 2.33 T 2.43 M 1.37 R 8.9
+"carbon carbatm, 1.4 Suns 12 km, emitting area free",50,1.2,photon noise,947.9,942,0.44,NH 2.30 T 2.15 liked distance 2.80 kpc; at 2.5 kpc emitting radius 10.8 km (area share 0.80)
+"carbon nsx, 1.4 Suns 12 km, emitting area free",50,1.2,photon noise,955.0,942,0.38,NH 2.28 T 2.24 liked distance 3.09 kpc; at 2.5 kpc emitting radius 9.7 km (area share 0.66)
+"hydrogen nsatmos, 1.4 Suns 12 km, emitting area free",50,1.2,photon noise,946.9,942,0.45,NH 2.15 T 3.31 liked distance 8.13 kpc; at 2.5 kpc emitting radius 3.7 km (area share 0.10)
+one blackbody,50,1.2,photon noise,1297.4,942,9.6e-14,radii 0.8 km (kT 0.491)
+two blackbodies,50,1.2,photon noise,941.5,940,0.48,"radii 0.4 km (kT 0.581), 1.8 km (kT 0.335)"
+"hot spot on 1.4 Suns 12 km, carbatm",50,1.2,photon noise,938.9,941,0.51,"cool 2.00 MK, hot 3.26 MK on 1% of the surface"
+"hot spot on 1.4 Suns 12 km, nsx",50,1.2,photon noise,941.2,941,0.49,"cool 1.99 MK, hot 3.29 MK on 2% of the surface"
+"carbon carbatm, mass and radius free",50,1.2,with calibration errors,914.1,941,0.73,NH 2.32 T 2.30 M 1.38 R 9.8
+"carbon nsx, mass and radius free",50,1.2,with calibration errors,915.8,941,0.72,NH 2.33 T 2.52 M 1.37 R 8.4
+"carbon carbatm, 1.4 Suns 12 km, emitting area free",50,1.2,with calibration errors,914.6,942,0.73,NH 2.30 T 2.17 liked distance 2.85 kpc; at 2.5 kpc emitting radius 10.6 km (area share 0.77)
+"carbon nsx, 1.4 Suns 12 km, emitting area free",50,1.2,with calibration errors,919.3,942,0.7,NH 2.28 T 2.26 liked distance 3.17 kpc; at 2.5 kpc emitting radius 9.5 km (area share 0.62)
+"hydrogen nsatmos, 1.4 Suns 12 km, emitting area free",50,1.2,with calibration errors,911.0,942,0.76,NH 2.18 T 3.30 liked distance 8.00 kpc; at 2.5 kpc emitting radius 3.8 km (area share 0.10)
+one blackbody,50,1.2,with calibration errors,1036.0,942,0.017,radii 0.8 km (kT 0.505)
+two blackbodies,50,1.2,with calibration errors,913.1,940,0.73,"radii 0.3 km (kT 0.615), 1.6 km (kT 0.361)"
+"hot spot on 1.4 Suns 12 km, carbatm",50,1.2,with calibration errors,912.5,941,0.74,"cool 2.02 MK, hot 3.75 MK on 1% of the surface"
+"hot spot on 1.4 Suns 12 km, nsx",50,1.2,with calibration errors,914.9,941,0.72,"cool 2.00 MK, hot 3.26 MK on 2% of the surface"
+"carbon carbatm, mass and radius free",50,0.4,photon noise,1067.3,1010,0.1,NH 2.21 T 2.11 M 1.15 R 10.8
+"carbon nsx, mass and radius free",50,0.4,photon noise,1069.0,1010,0.096,NH 2.16 T 2.05 M 0.81 R 10.5
+"carbon carbatm, 1.4 Suns 12 km, emitting area free",50,0.4,photon noise,1068.7,1011,0.1,NH 2.21 T 2.18 liked distance 2.90 kpc; at 2.5 kpc emitting radius 10.4 km (area share 0.74)
+"carbon nsx, 1.4 Suns 12 km, emitting area free",50,0.4,photon noise,1074.1,1011,0.082,NH 2.19 T 2.26 liked distance 3.20 kpc; at 2.5 kpc emitting radius 9.4 km (area share 0.61)
+"hydrogen nsatmos, 1.4 Suns 12 km, emitting area free",50,0.4,photon noise,1055.1,1011,0.16,NH 2.07 T 3.32 liked distance 8.25 kpc; at 2.5 kpc emitting radius 3.6 km (area share 0.09)
+one blackbody,50,0.4,photon noise,1390.4,1011,1.7e-14,radii 0.8 km (kT 0.490)
+two blackbodies,50,0.4,photon noise,1065.8,1009,0.1,"radii 0.3 km (kT 0.611), 1.4 km (kT 0.369)"
+"hot spot on 1.4 Suns 12 km, carbatm",50,0.4,photon noise,1063.0,1010,0.12,"cool 2.02 MK, hot 3.26 MK on 1% of the surface"
+"hot spot on 1.4 Suns 12 km, nsx",50,0.4,photon noise,1067.2,1010,0.1,"cool 2.01 MK, hot 3.26 MK on 2% of the surface"
+"carbon carbatm, mass and radius free",50,0.4,with calibration errors,1011.9,1010,0.48,NH 2.22 T 2.12 M 1.14 R 10.7
+"carbon nsx, mass and radius free",50,0.4,with calibration errors,1011.4,1010,0.48,NH 2.14 T 2.01 M 0.61 R 10.6
+"carbon carbatm, 1.4 Suns 12 km, emitting area free",50,0.4,with calibration errors,1012.3,1011,0.48,NH 2.22 T 2.19 liked distance 2.94 kpc; at 2.5 kpc emitting radius 10.2 km (area share 0.73)
+"carbon nsx, 1.4 Suns 12 km, emitting area free",50,0.4,with calibration errors,1016.1,1011,0.45,NH 2.21 T 2.28 liked distance 3.26 kpc; at 2.5 kpc emitting radius 9.2 km (area share 0.59)
+"hydrogen nsatmos, 1.4 Suns 12 km, emitting area free",50,0.4,with calibration errors,1000.1,1011,0.59,NH 2.12 T 3.31 liked distance 8.05 kpc; at 2.5 kpc emitting radius 3.7 km (area share 0.10)
+one blackbody,50,0.4,with calibration errors,1124.4,1011,0.0072,radii 0.8 km (kT 0.505)
+two blackbodies,50,0.4,with calibration errors,1012.1,1009,0.47,"radii 0.3 km (kT 0.626), 1.4 km (kT 0.375)"
+"hot spot on 1.4 Suns 12 km, carbatm",50,0.4,with calibration errors,1010.3,1010,0.49,"cool 2.02 MK, hot 3.26 MK on 1% of the surface"
+"hot spot on 1.4 Suns 12 km, nsx",50,0.4,with calibration errors,1013.7,1010,0.46,"cool 2.00 MK, hot 3.26 MK on 2% of the surface"

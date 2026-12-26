@@ -1,0 +1,170 @@
+{
+ "Kepler, no mark, no short period [1e34-1e35]": {
+  "flares": 16,
+  "stars": 10,
+  "star_years": 73197,
+  "rate": 1.52,
+  "low": 0.61,
+  "high": 3.32
+ },
+ "Kepler, published period of 20 d or more [1e34-1e35]": {
+  "flares": 14,
+  "stars": 8,
+  "star_years": 22843,
+  "rate": 4.54,
+  "low": 1.73,
+  "high": 10.1
+ },
+ "Kepler, no published period [1e34-1e35]": {
+  "flares": 2,
+  "stars": 2,
+  "star_years": 50352,
+  "rate": 0.25,
+  "low": 0.06,
+  "high": 0.78
+ },
+ "Kepler, companion mark, no short period [1e34-1e35]": {
+  "flares": 28,
+  "stars": 17,
+  "star_years": 18201,
+  "rate": 10.1,
+  "low": 5.11,
+  "high": 18.95
+ },
+ "Kepler, no mark, fast [1e34-1e35]": {
+  "flares": 55,
+  "stars": 26,
+  "star_years": 10652,
+  "rate": 32.44,
+  "low": 17.45,
+  "high": 58.44
+ },
+ "Kepler, no mark, any rotation [1e34-1e35]": {
+  "flares": 73,
+  "stars": 37,
+  "star_years": 85291,
+  "rate": 5.37,
+  "low": 3.14,
+  "high": 9.09
+ },
+ "Kepler, published sample [1e34-1e35]": {
+  "flares": 27,
+  "stars": 24,
+  "star_years": 91022,
+  "rate": 2.47,
+  "low": 1.33,
+  "high": 4.37
+ },
+ "Kepler, published sample, no mark [1e34-1e35]": {
+  "flares": 10,
+  "stars": 9,
+  "star_years": 79791,
+  "rate": 0.95,
+  "low": 0.38,
+  "high": 2.09
+ },
+ "TESS, no mark, any rotation [1e34-1e35]": {
+  "flares": 18,
+  "stars": 9,
+  "star_years": 4006,
+  "rate": 6.16,
+  "low": 2.55,
+  "high": 13.78
+ },
+ "TESS, companion mark, any rotation [1e34-1e35]": {
+  "flares": 144,
+  "stars": 63,
+  "star_years": 2171,
+  "rate": 90.87,
+  "low": 57.92,
+  "high": 147.44
+ },
+ "main group, pooled over 12 choices of the analysis [1e34-1e35]": {
+  "low": 0.37,
+  "high": 3.1
+ },
+ "Kepler, no mark, no short period [3e34-1e35]": {
+  "flares": 11,
+  "stars": 7,
+  "star_years": 73197,
+  "rate": 0.44,
+  "low": 0.16,
+  "high": 1.14
+ },
+ "Kepler, published period of 20 d or more [3e34-1e35]": {
+  "flares": 9,
+  "stars": 5,
+  "star_years": 22843,
+  "rate": 1.16,
+  "low": 0.35,
+  "high": 3.35
+ },
+ "Kepler, no published period [3e34-1e35]": {
+  "flares": 2,
+  "stars": 2,
+  "star_years": 50352,
+  "rate": 0.11,
+  "low": 0.03,
+  "high": 0.37
+ },
+ "Kepler, companion mark, no short period [3e34-1e35]": {
+  "flares": 20,
+  "stars": 11,
+  "star_years": 18201,
+  "rate": 3.19,
+  "low": 1.52,
+  "high": 6.32
+ },
+ "Kepler, no mark, fast [3e34-1e35]": {
+  "flares": 43,
+  "stars": 22,
+  "star_years": 10652,
+  "rate": 11.89,
+  "low": 6.81,
+  "high": 21.06
+ },
+ "Kepler, no mark, any rotation [3e34-1e35]": {
+  "flares": 56,
+  "stars": 30,
+  "star_years": 85291,
+  "rate": 1.94,
+  "low": 1.17,
+  "high": 3.21
+ },
+ "Kepler, published sample [3e34-1e35]": {
+  "flares": 15,
+  "stars": 14,
+  "star_years": 91022,
+  "rate": 0.48,
+  "low": 0.27,
+  "high": 0.87
+ },
+ "Kepler, published sample, no mark [3e34-1e35]": {
+  "flares": 6,
+  "stars": 6,
+  "star_years": 79791,
+  "rate": 0.22,
+  "low": 0.09,
+  "high": 0.48
+ },
+ "TESS, no mark, any rotation [3e34-1e35]": {
+  "flares": 6,
+  "stars": 4,
+  "star_years": 4006,
+  "rate": 1.88,
+  "low": 0.61,
+  "high": 4.84
+ },
+ "TESS, companion mark, any rotation [3e34-1e35]": {
+  "flares": 33,
+  "stars": 20,
+  "star_years": 2171,
+  "rate": 19.1,
+  "low": 10.78,
+  "high": 33.51
+ },
+ "main group, pooled over 12 choices of the analysis [3e34-1e35]": {
+  "low": 0.12,
+  "high": 1.13
+ }
+}

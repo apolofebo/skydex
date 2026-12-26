@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="610" viewBox="0 0 640 610" role="img" aria-label="Duration of the reference arc and the refitted arc for each asteroid"><rect width="640" height="610" rx="15" fill="#0b1723"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="35" y="45" fill="#efefeb" font-size="29" font-weight="700" text-anchor="start">Time between first and last observation</text>
+<circle cx="43.00" cy="83" r="5" fill="#a4b7c9"/>
+<text x="59" y="89" fill="#a4b7c9" font-size="18" font-weight="400" text-anchor="start">Earlier record</text>
+<circle cx="244.00" cy="83" r="6" fill="#59d6ce"/>
+<text x="258" y="89" fill="#59d6ce" font-size="18" font-weight="400" text-anchor="start">Proposed</text>
+<line x1="92.55" y1="117" x2="92.55" y2="514" stroke="#213845" stroke-width="1" stroke-linecap="round"/>
+<text x="92.55" y="545" fill="#a4b7c9" font-size="16" font-weight="400" text-anchor="middle">10 d</text>
+<line x1="172.93" y1="117" x2="172.93" y2="514" stroke="#213845" stroke-width="1" stroke-linecap="round"/>
+<text x="172.93" y="545" fill="#a4b7c9" font-size="16" font-weight="400" text-anchor="middle">30 d</text>
+<line x1="261.03" y1="117" x2="261.03" y2="514" stroke="#213845" stroke-width="1" stroke-linecap="round"/>
+<text x="261.03" y="545" fill="#a4b7c9" font-size="16" font-weight="400" text-anchor="middle">100 d</text>
+<line x1="355.82" y1="117" x2="355.82" y2="514" stroke="#213845" stroke-width="1" stroke-linecap="round"/>
+<text x="355.82" y="545" fill="#a4b7c9" font-size="16" font-weight="400" text-anchor="middle">1 yr</text>
+<line x1="436.21" y1="117" x2="436.21" y2="514" stroke="#213845" stroke-width="1" stroke-linecap="round"/>
+<text x="436.21" y="545" fill="#a4b7c9" font-size="16" font-weight="400" text-anchor="middle">3 yr</text>
+<line x1="524.30" y1="117" x2="524.30" y2="514" stroke="#213845" stroke-width="1" stroke-linecap="round"/>
+<text x="524.3" y="545" fill="#a4b7c9" font-size="16" font-weight="400" text-anchor="middle">10 yr</text>
+<text x="36" y="149" fill="#efefeb" font-size="24" font-weight="700" text-anchor="start">2024 LB13</text>
+<text x="601" y="149" fill="#59d6ce" font-size="22" font-weight="600" text-anchor="end">81.8 d  →  11.42 yr</text>
+<line x1="40.00" y1="180" x2="599.00" y2="180" stroke="#2b3c48" stroke-width="2" stroke-linecap="round"/>
+<line x1="246.33" y1="180" x2="534.02" y2="180" stroke="#59d6ce" stroke-width="5" stroke-linecap="round"/>
+<circle cx="246.33" cy="180" r="7" fill="#a4b7c9"/>
+<circle cx="534.02" cy="180" r="8" fill="#59d6ce"/>
+<text x="36" y="249" fill="#efefeb" font-size="24" font-weight="700" text-anchor="start">2021 EK53</text>
+<text x="601" y="249" fill="#59d6ce" font-size="22" font-weight="600" text-anchor="end">29.0 d  →  42.0 d</text>
+<line x1="40.00" y1="280" x2="599.00" y2="280" stroke="#2b3c48" stroke-width="2" stroke-linecap="round"/>
+<line x1="170.49" y1="280" x2="197.60" y2="280" stroke="#59d6ce" stroke-width="5" stroke-linecap="round"/>
+<circle cx="170.49" cy="280" r="7" fill="#a4b7c9"/>
+<circle cx="197.60" cy="280" r="8" fill="#59d6ce"/>
+<text x="36" y="348" fill="#efefeb" font-size="24" font-weight="700" text-anchor="start">2026 KB3</text>
+<text x="601" y="348" fill="#59d6ce" font-size="22" font-weight="600" text-anchor="end">40.6 d  →  5.96 yr</text>
+<line x1="40.00" y1="379" x2="599.00" y2="379" stroke="#2b3c48" stroke-width="2" stroke-linecap="round"/>
+<line x1="194.99" y1="379" x2="486.46" y2="379" stroke="#59d6ce" stroke-width="5" stroke-linecap="round"/>
+<circle cx="194.99" cy="379" r="7" fill="#a4b7c9"/>
+<circle cx="486.46" cy="379" r="8" fill="#59d6ce"/>
+<text x="36" y="448" fill="#efefeb" font-size="24" font-weight="700" text-anchor="start">2026 HT</text>
+<text x="601" y="448" fill="#59d6ce" font-size="22" font-weight="600" text-anchor="end">56.9 d  →  3.85 yr</text>
+<line x1="40.00" y1="479" x2="599.00" y2="479" stroke="#2b3c48" stroke-width="2" stroke-linecap="round"/>
+<line x1="219.72" y1="479" x2="454.49" y2="479" stroke="#59d6ce" stroke-width="5" stroke-linecap="round"/>
+<circle cx="219.72" cy="479" r="7" fill="#a4b7c9"/>
+<circle cx="454.49" cy="479" r="8" fill="#59d6ce"/>
+<text x="35" y="585" fill="#a4b7c9" font-size="15" font-weight="400" text-anchor="start">Log scale   /   1 year = 365.25 days</text>
+<text x="601" y="585" fill="#a4b7c9" font-size="15" font-weight="400" text-anchor="end">B. Tossell  ·  Parallax</text>
+</g></svg>

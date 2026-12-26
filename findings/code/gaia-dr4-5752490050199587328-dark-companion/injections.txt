@@ -1,0 +1,8 @@
+real margin 2.163974010894859 floor 1.2199566744228725
+star n 200 good fit 0 pass mass test 0 as strong as real 0 floor above truth 0
+pair n 200 good fit 12 pass mass test 0 as strong as real 0 floor above truth 0
+0.6 n 200 good fit 53 pass mass test 23 as strong as real 0 floor above truth 0
+1.0 n 200 good fit 61 pass mass test 53 as strong as real 0 floor above truth 0
+1.4 n 200 good fit 75 pass mass test 73 as strong as real 3 floor above truth 0
+2.0 n 200 good fit 67 pass mass test 66 as strong as real 27 floor above truth 0
+8.0 n 200 good fit 86 pass mass test 86 as strong as real 86 floor above truth 0

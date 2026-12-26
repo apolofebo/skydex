@@ -1,0 +1,12 @@
+points 676 cost without a step, eclipses always on: 2017
+cost 322 edge time 3995.656 speed 3.07 R/d direction -0.46 light 0.0143 0.0168
+cost 363 edge time 3995.642 speed 4.42 R/d direction 0.76 light 0.0192 0.0108
+cost 738 edge time 3995.776 speed 5.44 R/d direction -0.35 light 0.0067 0.0148
+formal errors [0.005  0.1118 0.022  0.0005 0.0005]
+pair behind giant: expected 3988.7 every 857.4602437859792 | pair in front of giant: [np.float64(3.4), np.float64(860.8), np.float64(1718.3), np.float64(2575.8), np.float64(3433.2), np.float64(4290.7), np.float64(5148.1)]
+distance 2.21 au speed 5.50 R/d, impact 18.9 +- 2.9 R
+  giant radius 18: half length 1.4 d (68% 0.8..2.0), missed 0.62, middle at 3994.3, speed across the edge 2.30
+  giant radius 21: half length 2.0 d (68% 1.2..2.6), missed 0.23, middle at 3993.7, speed across the edge 2.83
+  giant radius 24: half length 2.7 d (68% 2.0..3.3), missed 0.04, middle at 3992.9, speed across the edge 3.44
+  giant radius 27: half length 3.5 d (68% 2.9..4.0), missed 0.00, middle at 3992.1, speed across the edge 3.94
+  giant radius 30: half length 4.2 d (68% 3.8..4.6), missed 0.00, middle at 3991.4, speed across the edge 4.28

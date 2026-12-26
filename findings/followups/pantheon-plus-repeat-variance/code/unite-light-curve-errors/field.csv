@@ -1,0 +1,2 @@
+file,name,provider,ra,dec,scale,url,sha256,asset
+1995ak-core-ls-dr10.jpg,1995ak-core,ls-dr10,41.45346,3.23058,0.18,https://www.legacysurvey.org/viewer/jpeg-cutout?ra=41.45346&dec=3.23058&pixscale=0.18&layer=ls-dr10&size=640&bands=grz,2bcac27790efe0674e3449d517b545ef5026620f228a775f1e292e3177bc122a,sky

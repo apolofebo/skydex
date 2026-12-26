@@ -2,7 +2,7 @@
 id: at2021yky-delayed-ghz-radio-rebrightening
 name: Delayed GHz radio turn-on of the ambiguous nuclear transient AT 2021yky
 short_description: A puzzling nuclear explosion switched on brightly at radio wavelengths three years after its optical light faded.
-claim: Coordinated VLASS Epoch 3.2 (4.02–4.22 mJy/beam at 3 GHz, 32σ) and ASKAP RACS (1.84 mJy/beam at 1.37 GHz, +7.46σ) detections reveal an unreported, optically thick (α = +1.00 ± 0.12) ~1,000-day delayed synchrotron radio rebrightening from the ambiguous nuclear transient AT 2021yky (z = 0.076, L_3GHz = 5.4 × 10²⁹ erg s⁻¹ Hz⁻¹). Existing sub-mm upper limits at day 30 missed this late turn-on, keeping AT 2021yky a strong candidate delayed TDE outflow or obscured nuclear outburst.
+claim: Coordinated VLASS Epoch 3.2 (4.02–4.22 mJy/beam at 3 GHz, 32σ) and ASKAP RACS (1.84 mJy/beam at 1.37 GHz, +7.46σ) detections reveal an optically thick (α = +1.00 ± 0.12) ~1,000-day delayed synchrotron radio rebrightening from the ambiguous nuclear transient AT 2021yky (z = 0.076, L_3GHz = 5.4 × 10²⁹ erg s⁻¹ Hz⁻¹). Existing sub-mm upper limits at day 30 missed this late turn-on, keeping AT 2021yky a strong candidate TDE outflow or obscured nuclear outburst; the VLASS detection is also in version 2 (22 December 2026) of arXiv:2608.06462, the ASKAP rise is not.
 claim_type: new discovery
 status: candidate
 kind: radio-transient
@@ -95,9 +95,9 @@ known_check:
   date: "2026-12-17"
   sources: TNS, NED, SIMBAD, NASA ADS, arXiv:2608.06462, NVSS, FIRST, VLASS QL1, RACS-DR1, HEASARC, Skydex findings
   result: |
-    AT 2021yky (ZTF21abzciqh) is published in Pandey et al. (2026, arXiv:2608.06462), which reports
-    only a day-30 JCMT 353 GHz upper limit (< 5 mJy) and zero GHz radio detections. No prior VLASS,
-    ASKAP, NVSS, or Skydex radio entry exists. See findings/code/at2021yky-delayed-ghz-radio-rebrightening/searches.json
+    AT 2021yky (ZTF21abzciqh) is published in Pandey et al. (2026, arXiv:2608.06462). Version 1 (6 August 2026)
+    has only a day-30 JCMT 353 GHz upper limit (< 5 mJy); version 2 (22 December 2026) also reports the VLASS
+    detection, without ASKAP data. No earlier VLASS, ASKAP, NVSS, or Skydex radio entry exists. See findings/code/at2021yky-delayed-ghz-radio-rebrightening/searches.json
     for full query logs and positive controls.
 reported_to: not yet
 ---
@@ -108,7 +108,7 @@ An enigmatic explosion at the center of a nearby galaxy turned on brightly at ce
 
 ## Introduction
 
-Optical transient AT 2021yky (`ZTF21abzciqh`, `z = 0.076`, `D_L = 346.4 Mpc`) evolved from a cool blackbody flare with broad `Hα` emission into a prototype ambiguous nuclear transient in Pandey et al. (2026; `arXiv:2608.06462`), which reported only a day-30 JCMT 353 GHz upper limit (`< 5 mJy`) and no GHz detections. Whether it concealed a late-emerging synchrotron outflow remained unknown.
+Optical transient AT 2021yky (`ZTF21abzciqh`, `z = 0.076`, `D_L = 346.4 Mpc`) evolved from a cool blackbody flare with broad `Hα` emission into a prototype ambiguous nuclear transient in Pandey et al. (2026; `arXiv:2608.06462`), whose first version (6 August 2026) gave only a day-30 JCMT 353 GHz upper limit (`< 5 mJy`); version 2 (22 December 2026) also reports the VLASS detection.
 
 ## Methods
 
@@ -127,4 +127,8 @@ Independent ASKAP `RACS_0100+28` forced photometry at `1367.5 MHz` establishes a
 
 ## Discussion
 
-This three-year self-absorbed radio rise matches late-time synchrotron rebrightenings seen in roughly 40% of tidal disruption events as a delayed outflow or wide-angle shock sweeps up dense circumnuclear gas, though an obscured AGN outburst cannot yet be ruled out. Key caveats are the `106 d` separation between the VLASS 3.2 and late ASKAP epochs (making `α = +1.00` non-simultaneous), our omission of `12` mosaic coadd or off-edge `NaN` ASKAP cutouts, and an upstream server timeout on new local ATLAS forced photometry (already published through MJD 61209 in Pandey et al. 2026). Simultaneous multi-band VLA imaging across `1–22 GHz` (`L` through `K` bands) will measure the instantaneous synchrotron self-absorption turnover frequency and peak flux, cleanly separating an expanding TDE blastwave from weak AGN variability.
+This three-year self-absorbed radio rise matches late-time synchrotron rebrightenings seen in roughly 40% of tidal disruption events as a delayed outflow or wide-angle shock sweeps up dense circumnuclear gas, though an obscured AGN outburst cannot yet be ruled out. Guillochon ([Skydex follow-up, 23 December 2026](https://skydex.org/at2021yky-delayed-ghz-radio-rebrightening#followup-inband-spectrum-archives)) finds a slope of `+1.6 ± 0.25` inside the VLASS band on `2024-07-24` alone, so the inverted spectrum does not depend on combining dates, and an outflow of about `0.05c` launched at the flare would suffice: the late detection does not prove a late launch. Key caveats are the `106 d` separation between the VLASS 3.2 and late ASKAP epochs (making `α = +1.00` non-simultaneous), our omission of `12` mosaic coadd or off-edge `NaN` ASKAP cutouts, and an upstream server timeout on new local ATLAS forced photometry (already published through MJD 61209 in Pandey et al. 2026). Simultaneous multi-band VLA imaging across `1–22 GHz` (`L` through `K` bands) will measure the instantaneous synchrotron self-absorption turnover frequency and peak flux, cleanly separating an expanding TDE blastwave from weak AGN variability.
+
+## Corrections
+
+- **2026-12-26:** version 2 of arXiv:2608.06462 (22 December 2026) also reports the VLASS detection; only the ASKAP rise and the 1.37–3 GHz slope are new here.

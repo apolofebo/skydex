@@ -1,0 +1,6 @@
+object,ra_deg,dec_deg,ks_change,twomass_1998_99,other_bands,behaviour
+IRAS 16596-4012,255.77486,-40.29004,"0.81 (2012) to 1.55 (2017), 1.18 (2019)",0.92 ± 0.07,H 0.89 (2010) to 1.19 (2015),brightens; the bright patch moves about 9 arcsec west from 2014 to 2019
+AGAL G350.726-00.297,260.69859,-36.88797,"1.66 (2010) to 0.62 (2016), then constant",0.22 ± 0.10,H 2.26 (2010) to 0.80 (2015),"newly lit after 1998/99, then fading"
+IRAS 17195-3811,260.75104,-38.23113,"1.19 (2010), 0.56 (2012), 1.56 (2019)",2.01 ± 0.06 (0.41 in 2012 at the same sharpness),J and H fall and rise too,fades and returns
+IRAS 17527-2439,268.95904,-24.67065,"1.27 (2011), 0.88 (2013), 1.20 (2014), 0.53 (2018)",0.84 ± 0.10,H 1.02 (2015) to 0.15 (2018),"arc fades, more strongly at short wavelengths"
+AGAL G336.288-01.254,249.54984,-48.86866,"1.70 (2010) to 0.94 (2013), then constant",2.26 ± 0.12,H 1.37 (2010) to 0.62 (2015),fades after an outburst that was not observed

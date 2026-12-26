@@ -1,0 +1,6 @@
+star,gaia_dr4,gaia_dr3,other_names,ra_deg,dec_deg,quiet_mag,quiet_band,quiet_source,quiet_g_minus_r,parallax_mas,parallax_error_mas,gaia_dr4_class,automatic_label
+Gaia J0856-7423,5216957931043790336,5216957931043790336,TIC 804953196,134.206734,-74.386688,21.98,g,NOIRLab Source Catalog DR2,-0.08,,,none (highest: Cepheid 0.56),
+ZTF20aavtfxl,,,AT 2017fpa; ATLAS17ivx; ZTF J172958.54+693952.4; DESI J262.4939+69.6646,262.49391,69.66456,23.43,g,Legacy Surveys DR9,0.00,,,not listed in Gaia DR4,"ALeRCE: supernova or CV/Nova, depending on the classifier"
+J114358,5234187759307526912,5234187759307526912,TIC 906852709; 2SXPS J114358.8-690700; 1eRASS J114359.4-690703,175.994745,-69.116955,19.70,G,Gaia DR4 epoch photometry (median),,1.781,0.194,CV (probability 0.9998),Gaia DR4: CV
+AT 2022iwn,5764660132090980480,5764660132090980480,ATLAS22net; SMSS J164932.75-890712.8,252.386131,-89.120271,22.28,g,NOIRLab Source Catalog DR2,-0.25,,,none (highest: Cepheid 0.70),
+ZTF19actnsda,2914491002348601216,2914491002348601216,TIC 706667206; 1eRASS J055323.3-250957 (X-ray source 3.8 arcsec away),88.345938,-25.166116,20.97,g,NOIRLab Source Catalog DR2,-0.02,1.10,0.72,CV (probability 0.99995),Gaia DR4: CV

@@ -1,0 +1,7 @@
+release,entry,value,note
+Gaia DR3,quasar probability,0.9999986,table of quasar candidates
+Gaia DR3,redshift,4.3547,Gaia's own warning flag 16
+Gaia DR4,quasar probability,0.9931,table of quasar candidates
+Gaia DR4,redshift,0.9259,probability 0.64 by Gaia's own estimate; warning flags 13; second choice 2.4448
+Gaia DR4,class from the low-resolution spectrum alone,star,the combined label of two methods is unclassified
+Gaia DR4,class from the light curve,active galaxy,probability 0.999; marked as variable

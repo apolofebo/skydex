@@ -1,0 +1,12 @@
+kind,events,stage,found,found_by_chance,places_tried_for_chance
+dwarf nova outbursts,107,detected,49,3,411
+dwarf nova outbursts,107,on the final list,39,0,411
+dwarf nova outbursts,107,among the pages looked at,9,0,411
+supernovae,16,detected,4,1,64
+supernovae,16,on the final list,1,0,64
+supernovae,16,among the pages looked at,1,0,64
+asteroid crossings,85,detected,0,0,332
+asteroid crossings,85,on the final list,0,0,332
+the same dwarf novae in quiet times,62,detected,10,2,244
+the same dwarf novae in quiet times,62,on the final list,4,1,244
+the same dwarf novae in quiet times,62,among the pages looked at,0,0,244

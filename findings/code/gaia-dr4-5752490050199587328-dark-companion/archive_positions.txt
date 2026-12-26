@@ -1,0 +1,28 @@
+ref 125.74683647788076 -9.286648220739135
+PS1 2010 t=2010.88 dRA=    27.0 dDec=   237.3  sig(controls)=8.2 8.2  N=4 ctl=91
+PS1 2011 t=2011.45 dRA=    11.1 dDec=   219.9  sig(controls)=6.3 5.6  N=10 ctl=114
+PS1 2012 t=2012.56 dRA=    14.8 dDec=   178.4  sig(controls)=3.9 3.6  N=13 ctl=115
+PS1 2013 t=2013.40 dRA=    12.4 dDec=   151.1  sig(controls)=4.6 5.6  N=17 ctl=115
+PS1 2014 t=2014.79 dRA=     2.5 dDec=    93.5  sig(controls)=4.9 5.6  N=6 ctl=112
+PS1 2015 t=2015.05 dRA=     8.0 dDec=    89.2  sig(controls)=3.6 3.7  N=23 ctl=113
+ZTF 2018 t=2018.73 dRA=     9.1 dDec=   -26.1  sig(controls)=10.2 11.7  N=26 ctl=19
+ZTF 2019 t=2019.56 dRA=     1.0 dDec=   -80.6  sig(controls)=9.6 18.5  N=38 ctl=19
+ZTF 2020 t=2020.66 dRA=     6.4 dDec=  -115.4  sig(controls)=8.6 17.1  N=80 ctl=19
+ZTF 2021 t=2021.26 dRA=     4.4 dDec=  -135.9  sig(controls)=7.1 16.1  N=82 ctl=19
+ZTF 2022 t=2022.57 dRA=    -4.0 dDec=  -190.3  sig(controls)=6.8 16.1  N=49 ctl=19
+ZTF 2023 t=2023.59 dRA=    -6.7 dDec=  -223.0  sig(controls)=7.2 17.7  N=35 ctl=19
+ZTF 2024 t=2024.55 dRA=   -13.7 dDec=  -256.1  sig(controls)=7.9 14.3  N=63 ctl=19
+ZTF 2025 t=2025.25 dRA=    -9.8 dDec=  -293.6  sig(controls)=6.5 14.5  N=40 ctl=19
+keys {'t': (56,), 'y': (56,), 's': (56,), 'psi': (56,), 'f': (56,)}
+archive rows 28
+straight Gaia chi2 643.1, archive chi2 of extrapolation 22.4; joint chi2 665.5
+accel Gaia chi2 447.8, archive chi2 of extrapolation 88.2; joint chi2 516.5
+jerk Gaia chi2 160.6, archive chi2 of extrapolation 1993.7; joint chi2 415.1
+Gaia-only best P 6.2 e 0.91 chi2 37.9
+Gaia only best M2 4.84 P 6.2 e 0.91 | floors 1/2/3 sigma 2.17 1.57 1.22 | P(2s) 4.4-19.5 margin 2.14
+Gaia+archive best M2 3.19 P 5.0 e 0.85 | floors 1/2/3 sigma 1.93 1.48 1.17 | P(2s) 4.2-115.7 margin 2.09
+JOINT chi2min 59.1 for 84 data M2 [ 1.61  2.15  3.3   7.07 26.25] P [  4.31   4.68   5.4   18.29 105.43] e [0.59 0.71 0.88 0.97 0.99] Tp [2017.9  2017.94 2018.01 2018.1  2018.2 ] d [ 711.49  774.89  848.59  935.45 1036.71]
+at joint best: Gaia chi2 39.1 (alone 37.9), archive chi2 19.9 for 28
+PREDICTION from Gaia-only orbits: archive chi2 19.5 for 28 (prediction spread included)
+archive-only straight line: chi2 11.5, params [  4.6   -0.79  -1.76 -36.38] +- [1.61 2.6  0.35 0.59]
+Gaia straight-line params [ 4.000e-02 -1.000e-02  1.150e+00 -1.840e+00 -3.557e+01]

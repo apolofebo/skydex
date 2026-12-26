@@ -1,0 +1,23 @@
+{
+  "20160301": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=176.821104+-24.449984&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "20160316": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=176.635167+-24.399001&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "20190113": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=178.724202+-24.993499&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "20190310": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=178.200387+-25.011272&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "20190329": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=177.959454+-24.927817&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "20190503": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=177.567243+-24.694490&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "20190529": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=177.414077+-24.517488&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "20200317": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=178.596706+-25.174222&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_190129": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=178.627205+-25.041104&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_190213": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=178.489873+-25.055141&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_190224": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=178.368638+-25.045620&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_190301": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=178.309604+-25.036007&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_190712": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=177.479571+-24.292887&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_210329": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=178.938599+-25.307400&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_210526": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=178.400550+-24.918596&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_230128": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=180.605200+-25.782915&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_230302": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=180.276090+-25.785475&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_230416": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=179.717649+-25.578270&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_230727": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=179.536120+-25.007593&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "c4d_240515": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=179.930184+-25.549012&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500",
+  "gc4_210426": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=178.617813+-25.131315&-c.rm=6&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CRUWE&Gmag=14..20&-out.max=2500"
+}

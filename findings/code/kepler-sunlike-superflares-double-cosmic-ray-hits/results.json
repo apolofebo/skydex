@@ -1,0 +1,548 @@
+{
+ "every listed flare": {
+  "flares": 2889,
+  "share_pixels": [
+   0.164,
+   0.0162
+  ],
+  "share_pixels_planted_template": [
+   0.136,
+   0.0141
+  ],
+  "share_fading": [
+   0.168,
+   0.0246
+  ]
+ },
+ "stars with one listed flare": {
+  "flares": 2352,
+  "share_pixels": [
+   0.047,
+   0.006
+  ],
+  "share_pixels_planted_template": [
+   0.037,
+   0.005
+  ],
+  "share_fading": [
+   0.026,
+   0.015
+  ]
+ },
+ "stars with two": {
+  "flares": 228,
+  "share_pixels": [
+   0.229,
+   0.0418
+  ],
+  "share_pixels_planted_template": [
+   0.193,
+   0.0366
+  ],
+  "share_fading": [
+   0.3,
+   0.0712
+  ]
+ },
+ "stars with three or more": {
+  "flares": 309,
+  "share_pixels": [
+   1.0,
+   0.0029
+  ],
+  "share_pixels_planted_template": [
+   0.971,
+   0.0199
+  ],
+  "share_fading": [
+   1.159,
+   0.0742
+  ]
+ },
+ "all stars, 1e34 to 1e35 erg": {
+  "flares": 2213,
+  "share_pixels": [
+   0.133,
+   0.0138
+  ],
+  "share_pixels_planted_template": [
+   0.106,
+   0.0118
+  ],
+  "share_fading": [
+   0.161,
+   0.0239
+  ],
+  "published_per_1000_yr": 8.63,
+  "seen_per_1000_yr": [
+   1.43,
+   0.16
+  ],
+  "fraction_found": [
+   0.44,
+   0.27,
+   0.58
+  ],
+  "corrected_per_1000_yr": [
+   3.26,
+   2.24,
+   5.65
+  ],
+  "once_per_years": [
+   307,
+   177,
+   447
+  ]
+ },
+ "all stars, 1e34 to 1e35 erg, no Gaia DR4 companion": {
+  "flares": 1939,
+  "share_pixels": [
+   0.103,
+   0.0148
+  ],
+  "share_pixels_planted_template": [
+   0.081,
+   0.0124
+  ],
+  "share_fading": [
+   0.121,
+   0.0222
+  ],
+  "published_per_1000_yr": 8.63,
+  "seen_per_1000_yr": [
+   1.08,
+   0.16
+  ],
+  "fraction_found": [
+   0.44,
+   0.27,
+   0.58
+  ],
+  "corrected_per_1000_yr": [
+   2.47,
+   1.65,
+   4.27
+  ],
+  "once_per_years": [
+   406,
+   234,
+   605
+  ]
+ },
+ "all stars, 1e34 to 1e35 erg, stars with one or two listed flares": {
+  "flares": 2012,
+  "share_pixels": [
+   0.051,
+   0.0077
+  ],
+  "share_pixels_planted_template": [
+   0.039,
+   0.0063
+  ],
+  "share_fading": [
+   0.048,
+   0.0162
+  ],
+  "published_per_1000_yr": 8.63,
+  "seen_per_1000_yr": [
+   0.5,
+   0.08
+  ],
+  "fraction_found": [
+   0.44,
+   0.27,
+   0.58
+  ],
+  "corrected_per_1000_yr": [
+   1.14,
+   0.75,
+   1.92
+  ],
+  "once_per_years": [
+   879,
+   521,
+   1334
+  ]
+ },
+ "all stars, 3e34 to 1e35 erg": {
+  "flares": 754,
+  "share_pixels": [
+   0.141,
+   0.0232
+  ],
+  "share_pixels_planted_template": [
+   0.111,
+   0.0199
+  ],
+  "share_fading": [
+   0.235,
+   0.0406
+  ],
+  "published_per_1000_yr": 2.94,
+  "seen_per_1000_yr": [
+   0.52,
+   0.09
+  ],
+  "fraction_found": [
+   0.72,
+   0.48,
+   0.84
+  ],
+  "corrected_per_1000_yr": [
+   0.72,
+   0.52,
+   1.42
+  ],
+  "once_per_years": [
+   1383,
+   704,
+   1941
+  ]
+ },
+ "all stars, 3e34 to 1e35 erg, no Gaia DR4 companion": {
+  "flares": 666,
+  "share_pixels": [
+   0.11,
+   0.0256
+  ],
+  "share_pixels_planted_template": [
+   0.088,
+   0.0216
+  ],
+  "share_fading": [
+   0.163,
+   0.0409
+  ],
+  "published_per_1000_yr": 2.94,
+  "seen_per_1000_yr": [
+   0.4,
+   0.1
+  ],
+  "fraction_found": [
+   0.72,
+   0.48,
+   0.84
+  ],
+  "corrected_per_1000_yr": [
+   0.56,
+   0.38,
+   1.03
+  ],
+  "once_per_years": [
+   1801,
+   974,
+   2606
+  ]
+ },
+ "all stars, 3e34 to 1e35 erg, stars with one or two listed flares": {
+  "flares": 672,
+  "share_pixels": [
+   0.043,
+   0.0123
+  ],
+  "share_pixels_planted_template": [
+   0.032,
+   0.0096
+  ],
+  "share_fading": [
+   0.087,
+   0.0292
+  ],
+  "published_per_1000_yr": 2.94,
+  "seen_per_1000_yr": [
+   0.14,
+   0.04
+  ],
+  "fraction_found": [
+   0.72,
+   0.48,
+   0.84
+  ],
+  "corrected_per_1000_yr": [
+   0.2,
+   0.13,
+   0.46
+  ],
+  "once_per_years": [
+   5088,
+   2151,
+   7915
+  ]
+ },
+ "5500 to 6000 K, quiet, 1e34 to 1e35 erg": {
+  "flares": 1342,
+  "share_pixels": [
+   0.091,
+   0.0151
+  ],
+  "share_pixels_planted_template": [
+   0.07,
+   0.0125
+  ],
+  "share_fading": [
+   0.088,
+   0.0229
+  ],
+  "published_per_1000_yr": 9.31,
+  "seen_per_1000_yr": [
+   1.06,
+   0.18
+  ],
+  "fraction_found": [
+   0.39,
+   0.23,
+   0.53
+  ],
+  "corrected_per_1000_yr": [
+   2.74,
+   1.76,
+   4.79
+  ],
+  "once_per_years": [
+   365,
+   209,
+   567
+  ]
+ },
+ "5500 to 6000 K, quiet, 1e34 to 1e35 erg, no Gaia DR4 companion": {
+  "flares": 1194,
+  "share_pixels": [
+   0.063,
+   0.0112
+  ],
+  "share_pixels_planted_template": [
+   0.048,
+   0.0091
+  ],
+  "share_fading": [
+   0.057,
+   0.0235
+  ],
+  "published_per_1000_yr": 9.31,
+  "seen_per_1000_yr": [
+   0.73,
+   0.13
+  ],
+  "fraction_found": [
+   0.39,
+   0.23,
+   0.53
+  ],
+  "corrected_per_1000_yr": [
+   1.88,
+   1.2,
+   3.29
+  ],
+  "once_per_years": [
+   532,
+   304,
+   835
+  ]
+ },
+ "5500 to 6000 K, quiet, 1e34 to 1e35 erg, stars with one or two listed flares": {
+  "flares": 1268,
+  "share_pixels": [
+   0.044,
+   0.0083
+  ],
+  "share_pixels_planted_template": [
+   0.034,
+   0.0066
+  ],
+  "share_fading": [
+   0.037,
+   0.0215
+  ],
+  "published_per_1000_yr": 9.31,
+  "seen_per_1000_yr": [
+   0.48,
+   0.09
+  ],
+  "fraction_found": [
+   0.39,
+   0.23,
+   0.53
+  ],
+  "corrected_per_1000_yr": [
+   1.25,
+   0.8,
+   2.2
+  ],
+  "once_per_years": [
+   798,
+   455,
+   1247
+  ]
+ },
+ "5500 to 6000 K, quiet, 3e34 to 1e35 erg": {
+  "flares": 482,
+  "share_pixels": [
+   0.082,
+   0.0211
+  ],
+  "share_pixels_planted_template": [
+   0.062,
+   0.0174
+  ],
+  "share_fading": [
+   0.162,
+   0.0418
+  ],
+  "published_per_1000_yr": 3.34,
+  "seen_per_1000_yr": [
+   0.34,
+   0.09
+  ],
+  "fraction_found": [
+   0.7,
+   0.47,
+   0.82
+  ],
+  "corrected_per_1000_yr": [
+   0.49,
+   0.32,
+   1.13
+  ],
+  "once_per_years": [
+   2030,
+   881,
+   3096
+  ]
+ },
+ "5500 to 6000 K, quiet, 3e34 to 1e35 erg, no Gaia DR4 companion": {
+  "flares": 425,
+  "share_pixels": [
+   0.045,
+   0.0192
+  ],
+  "share_pixels_planted_template": [
+   0.033,
+   0.0159
+  ],
+  "share_fading": [
+   0.099,
+   0.042
+  ],
+  "published_per_1000_yr": 3.34,
+  "seen_per_1000_yr": [
+   0.18,
+   0.08
+  ],
+  "fraction_found": [
+   0.7,
+   0.47,
+   0.82
+  ],
+  "corrected_per_1000_yr": [
+   0.27,
+   0.15,
+   0.71
+  ],
+  "once_per_years": [
+   3768,
+   1406,
+   6599
+  ]
+ },
+ "5500 to 6000 K, quiet, 3e34 to 1e35 erg, stars with one or two listed flares": {
+  "flares": 453,
+  "share_pixels": [
+   0.026,
+   0.0136
+  ],
+  "share_pixels_planted_template": [
+   0.015,
+   0.01
+  ],
+  "share_fading": [
+   0.097,
+   0.0384
+  ],
+  "published_per_1000_yr": 3.34,
+  "seen_per_1000_yr": [
+   0.1,
+   0.05
+  ],
+  "fraction_found": [
+   0.7,
+   0.47,
+   0.82
+  ],
+  "corrected_per_1000_yr": [
+   0.15,
+   0.07,
+   0.64
+  ],
+  "once_per_years": [
+   6813,
+   1563,
+   14822
+  ]
+ },
+ "rotation 20 to 30 days, 1e34 to 1e35 erg": {
+  "flares": 206,
+  "share_pixels": [
+   0.192,
+   0.0481
+  ],
+  "share_pixels_planted_template": [
+   0.161,
+   0.042
+  ],
+  "share_fading": [
+   0.234,
+   0.0772
+  ],
+  "seen_per_1000_yr": [
+   1.85,
+   0.51
+  ]
+ },
+ "Gaia DR4 binaries, no flare": [
+  53923,
+  9.9,
+  0.1
+ ],
+ "Gaia DR4 binaries, only one-pixel": [
+  1429,
+  10.1,
+  0.8
+ ],
+ "Gaia DR4 binaries, real flare": [
+  191,
+  24.1,
+  3.1
+ ],
+ "Gaia DR4 binaries, unclear": [
+  907,
+  8.4,
+  0.9
+ ],
+ "contamination from the paper's equation S17, p assumed in the paper": 0.19,
+ "contamination from the paper's equation S17, p measured on real pairs of hits": 0.75,
+ "listed flares on kept days with 1.1 to 1.25 times normal hits": {
+  "days": 53,
+  "listed": 110,
+  "expected": 111.8,
+  "mean_square_of_hits": 1.32
+ },
+ "listed flares on kept days with 1.25 to 1.5 times normal hits": {
+  "days": 27,
+  "listed": 84,
+  "expected": 56.1,
+  "mean_square_of_hits": 1.87
+ },
+ "listed flares on kept days with 1.5 to 2.5 times normal hits": {
+  "days": 19,
+  "listed": 93,
+  "expected": 40.3,
+  "mean_square_of_hits": 3.03
+ },
+ "listed flares on kept days with 1.25 to 2.5 times normal hits": {
+  "days": 46,
+  "listed": 177,
+  "expected": 96.4,
+  "mean_square_of_hits": 2.35
+ },
+ "flares on the 11 days the paper dropped": 373
+}

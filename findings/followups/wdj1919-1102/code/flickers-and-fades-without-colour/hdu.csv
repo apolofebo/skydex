@@ -1,0 +1,10 @@
+ra_center,dec_center,url,instrument,file_dateobs,archive_filename
+289.80920000000003,-11.02931,"https://astroarchive.noirlab.edu/api/retrieve/3fb9fb0813bb92e99d8efcd23b955b87/?hdus=0,36",decam,2019-06-03 05:00:29.390161+00,/net/archive/pipe/20190602/ct4m/2019A-0305/c4d_190603_045944_ooi_g_v1.fits.fz
+289.80385,-11.033684999999998,"https://astroarchive.noirlab.edu/api/retrieve/7133abd7dd2c2a7cda8d5b14fc8eb8fe/?hdus=0,36",decam,2019-08-08 03:45:45.7738+00,/net/archive/pipe/20190807/ct4m/2019A-0305/c4d_190808_034500_ooi_i_v1.fits.fz
+289.7921,-11.07029,"https://astroarchive.noirlab.edu/api/retrieve/779dea6eba37336f72e88ce6e5961f76/?hdus=0,8",decam,2022-09-02 23:42:22.697664+00,/net/archive/pipe/20220902/ct4m/2019A-0305/c4d_220902_234137_ooi_i_v1.fits.fz
+289.92314999999996,-11.072385,"https://astroarchive.noirlab.edu/api/retrieve/7d348ddbfd969f501d8a3a59e4ee0033/?hdus=0,1",decam,2019-06-08 07:32:59.65146+00,/net/archive/pipe/20190607/ct4m/2019A-0305/c4d_190608_073214_ooi_g_v1.fits.fz
+289.9219,-11.07152,"https://astroarchive.noirlab.edu/api/retrieve/a608a371318ba90de0560974f8f5f329/?hdus=0,1",decam,2021-07-16 02:52:06.955068+00,/net/archive/pipe/20210715/ct4m/2019A-0305/c4d_210716_025121_ooi_i_v1.fits.fz
+289.9329,-11.11731,"https://astroarchive.noirlab.edu/api/retrieve/c0bc77526578491984ebf84ab833c3d2/?hdus=0,60",decam,2021-08-15 23:23:15.620236+00,/net/archive/pipe/20210815/ct4m/2019A-0305/c4d_210815_232230_ooi_i_v1.fits.fz
+289.804,-11.03497,"https://astroarchive.noirlab.edu/api/retrieve/eb796ed66cb72c88a66828cff126e040/?hdus=0,36",decam,2021-04-23 08:55:05.616376+00,/net/archive/pipe/20210422/ct4m/2019A-0305/c4d_210423_085420_ooi_i_v1.fits.fz
+289.8091,-11.03193,"https://astroarchive.noirlab.edu/api/retrieve/f043054c174b86813d0ec54280d53ff3/?hdus=0,36",decam,2026-06-25 05:55:59.052026+00,/net/archive/pipe/20260624/ct4m/2019A-0305/c4d_260625_055514_ooi_z_v1.fits.fz
+289.9322,-11.11718,"https://astroarchive.noirlab.edu/api/retrieve/fd35b279f41ad3ccc818084102fc0b84/?hdus=0,60",decam,2022-08-06 00:23:41.891049+00,/net/archive/pipe/20220805/ct4m/2019A-0305/c4d_220806_002256_ooi_i_v1.fits.fz

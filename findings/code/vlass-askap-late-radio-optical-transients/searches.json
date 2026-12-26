@@ -7,9 +7,19 @@
     "TNS pre-certified matches (prior runs)",
     "ALeRCE ZTF broker light curves and ATLAS forced photometry (c/o 30-day binned summaries)",
     "SIMBAD (CfA mirror), NED, VizieR (FIRST, NVSS, RACS, VLASS1QL, Milliquas, VSX, AllWISE, Gaia DR3)",
-    "NASA ADS & arXiv prior-record summaries (optical discovery reports only; zero prior radio detections claimed)",
+    "NASA ADS & arXiv prior-record summaries (optical discovery reports only; no report linking them to radio emission)",
     "CSIRO CASDA native scheduling-block forced photometry (read-only local forced.csv files)",
     "Blank-sky false-alarm controls (200 positions each across FLASH SB89221, RACS_0011+18, RACS_2004+37, RACS_1545+04)"
+  ],
+  "radio_catalogue_rows_at_the_positions": [
+    "AT 2019csp: VLASS epoch 1 (J/ApJS/255/30), VLASS1QLCIR J182204.96+272343.9, 2.65 +- 0.13 mJy/beam",
+    "AT 2022ho: RACS-low3 RACS_1556-18_8025 (J/other/PASA/43.89), 1.64 +- 0.20 mJy/beam at 943.5 MHz, 0.9 arcsec",
+    "AT 2020fyx: RACS-low3 RACS_1748+18_4716 (J/other/PASA/43.89), 1.89 +- 0.26 mJy/beam, 1.5 arcsec",
+    "AT 2020mxi: RACS-low2 RACS_1831+12_2707 (CASDA), 2.96 +- 0.32 mJy/beam, 2.3 arcsec; RACS-mid J183452.3+124927 (J/other/PASA/41.3), 1.79 mJy/beam, 2.6 arcsec; RACS-high J183452+12492 (J/other/PASA/42.38), 2.05 mJy/beam, 1.1 arcsec",
+    "AT 2019df: RACS-high J004544+31154 (J/other/PASA/42.38), 1.93 mJy/beam, 0.7 arcsec",
+    "SN 2021aadd: RACS-low2 component RACS_2128+12_8672 (CASDA), 1.43 +- 0.19 mJy/beam, 3.0 arcsec; RACS-low3 RACS_2116+14_4000 (J/other/PASA/43.89), 1.83 +- 0.19 mJy/beam, 2.2 arcsec; may be partly the galaxy Z 426-36",
+    "AT 2021ahvo: LoTSS DR2 ILTJ100313.80+283945.3 (J/A+A/659/A1), 1.78 mJy at 144 MHz, 1.0 arcsec (host)",
+    "AT 2022rx, AT 2019aaam, AT 2021acpc, AT 2025nfh: nothing within 15 arcsec in RACS-mid, RACS-high or RACS-low3"
   ],
   "local_dedup_summary": {
     "n_rows_checked": 11,

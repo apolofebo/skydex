@@ -12,13 +12,23 @@
     "sep_vlass_dr10_center_arcsec": 1.250
   },
   "radio_summary": {
-    "askap_same_tile": "RACS_1342-23 at 1367.5 MHz: SB23101 (0.5301 +- 0.1930 mJy/beam) -> SB68302 (8.0636 +- 0.2058 mJy/beam), +26.70 sigma",
-    "vlass12_peak_mJy_beam": -0.073,
-    "vlass22_peak_mJy_beam": 1.549,
-    "vlass32_peak_mJy_beam": 3.196,
+    "askap_1367MHz_mJy": {"2021-02": [0.29, 0.17], "2022-05": [3.34, 0.51], "2024-11": [9.19, 0.33], "2026-04": [9.62, 0.22]},
+    "askap_1367MHz_2026_04_without_SB83860_mJy": [9.44, 0.22],
+    "askap_below_1GHz_mJy": {"2022-04 (887.5 MHz)": [1.93, 0.18], "2024-01 to 2024-03 (943.5 MHz)": [6.89, 0.29], "2025-08 (855.5 MHz)": [10.14, 0.38], "2025-12 (855.5 MHz)": [8.72, 0.36], "2026-11 (887.5 MHz)": [9.29, 0.65]},
+    "askap_method": "beam fits at RA 208.247003, Dec -21.693155, scaled with seven isolated field sources within 0.36 deg; 3 percent repeatability added to every error; means carry the scatter of their images",
+    "askap_casda_quality_uncertain": ["SB23101", "SB23171", "SB23172", "SB57531", "SB83860", "SB90184", "SB90186"],
+    "vlass12_brightest_pixel_mJy_beam": -0.073,
+    "vlass22_brightest_pixel_mJy_beam": 1.549,
+    "vlass32_brightest_pixel_mJy_beam": 3.196,
+    "vlass12_beam_fit_mJy_beam": -0.060,
+    "vlass22_beam_fit_mJy_beam": 1.851,
+    "vlass32_beam_fit_mJy_beam": 4.101,
     "vlass32_int_mJy": 4.727,
-    "alpha_peak_14_3": -1.18,
-    "alpha_int_14_3": -0.68
+    "alpha_1p37_3GHz_autumn_2024": [-1.03, 0.09],
+    "alpha_vlass_flux_scale_error": 0.05,
+    "inband_alpha_855MHz_2025": [0.47, 0.13],
+    "inband_alpha_1367MHz_2026": [-0.32, 0.19],
+    "spectral_peak_GHz": {"value": 1.13, "range_68": [1.06, 1.21], "range_95": [0.99, 1.32]}
   },
   "host_dr10": {
     "brick": "2083m217",

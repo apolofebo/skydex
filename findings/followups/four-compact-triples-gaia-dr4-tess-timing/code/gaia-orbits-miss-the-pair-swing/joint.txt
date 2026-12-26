@@ -1,0 +1,12 @@
+
+## 219406758 joint: timing chi2 116 (n 116; steady 221, entry 229); velocities chi2 38 (alone 37, n 38)
+   K pair 42.2+-2.0 K outer 15.1+-2.2 P 83.722+-0.098 T 982.5+-3.0 e 0.049+-0.012 w -71+-15 masses 1.06 + 0.41+-0.03 + 0.48+-0.08
+   half ranges: light time 0.97, dynamical 1.73, total 2.25 min
+   half-period wave 1.07+-0.22 min, timing chi2 116 -> 88; tilt sin^2 = 0.121 (20 deg)
+   ASAS-SN gain over steady: joint model 0.8, entry curve -15.2; size 0.58+-0.43 moved phases as good 5 of 19, best 4.9
+
+## 192089589 joint: timing chi2 83 (n 50; steady 490, entry 126); velocities chi2 41 (alone 39, n 51)
+   K pair 20.7+-1.3 K outer 15.6+-1.0 P 197.915+-0.217 T 897.2+-3.6 e 0.452+-0.032 w 6+-9 masses 1.38 + 0.20+-0.02 + 0.65+-0.07
+   half ranges: light time 1.88, dynamical 7.79, total 9.62 min
+   half-period wave 1.37+-0.53 min, timing chi2 83 -> 75; tilt sin^2 = 0.320 (34 deg)
+   ASAS-SN gain over steady: joint model -5.5, entry curve -4.2; size -0.78+-0.67 moved phases as good 15 of 19, best 5.2

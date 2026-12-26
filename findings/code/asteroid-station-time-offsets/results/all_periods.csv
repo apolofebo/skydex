@@ -1,0 +1,1015 @@
+status,offset_s,error_s,second_program_s,second_program_error_s,asteroids
+measured,-0.17,below 0.1,-0.13,below 0.1,100 to 299
+weak,-0.25,above 0.25,-1.23,above 0.25,8 to 29
+measured,-0.64,0.1 to 0.25,-0.4,0.1 to 0.25,8 to 29
+weak,-2.53,above 0.25,-2.08,above 0.25,3 to 7
+weak,-0.38,above 0.25,0.02,above 0.25,8 to 29
+off,-0.86,0.1 to 0.25,-0.83,below 0.1,100 to 299
+measured,-0.06,0.1 to 0.25,-0.11,below 0.1,30 to 99
+weak,-0.32,above 0.25,-0.14,0.1 to 0.25,8 to 29
+weak,-0.11,above 0.25,0.18,above 0.25,3 to 7
+weak,-1.45,above 0.25,-1.48,above 0.25,3 to 7
+weak,-2.26,above 0.25,-1.5,above 0.25,8 to 29
+off,-0.7,0.1 to 0.25,-0.77,below 0.1,100 to 299
+weak,-0.6,above 0.25,-0.63,0.1 to 0.25,3 to 7
+weak,-2.39,above 0.25,-0.71,above 0.25,8 to 29
+weak,-1.67,above 0.25,-1.66,above 0.25,30 to 99
+measured,-0.17,0.1 to 0.25,-0.04,0.1 to 0.25,30 to 99
+measured,-0.41,below 0.1,-0.29,below 0.1,300 or more
+weak,-0.73,above 0.25,-0.28,0.1 to 0.25,8 to 29
+measured,-1.0,0.1 to 0.25,-0.91,0.1 to 0.25,30 to 99
+weak,-0.88,above 0.25,-0.46,0.1 to 0.25,30 to 99
+weak,-0.7,above 0.25,-0.6,above 0.25,8 to 29
+weak,-1.23,above 0.25,-0.99,above 0.25,8 to 29
+weak,-0.63,above 0.25,-0.69,above 0.25,8 to 29
+off,-0.88,0.1 to 0.25,-0.88,below 0.1,30 to 99
+good,0.01,below 0.1,0.01,below 0.1,300 or more
+weak,-0.97,above 0.25,-0.86,above 0.25,8 to 29
+weak,-5.02,above 0.25,-1.21,above 0.25,3 to 7
+weak,-1.31,above 0.25,-1.32,above 0.25,3 to 7
+measured,-0.13,0.1 to 0.25,-0.08,below 0.1,30 to 99
+weak,-0.28,above 0.25,-0.24,0.1 to 0.25,8 to 29
+measured,-0.27,0.1 to 0.25,-0.17,0.1 to 0.25,100 to 299
+weak,-3.11,above 0.25,-3.99,above 0.25,3 to 7
+weak,-0.66,above 0.25,-0.93,above 0.25,8 to 29
+off,-1.68,0.1 to 0.25,-1.59,0.1 to 0.25,30 to 99
+speed-dependent,-3.3,above 0.25,-2.72,above 0.25,8 to 29
+good,-0.03,below 0.1,0.0,below 0.1,300 or more
+off,-0.91,0.1 to 0.25,-0.88,0.1 to 0.25,100 to 299
+weak,-1.64,above 0.25,-1.39,above 0.25,8 to 29
+measured,-0.86,0.1 to 0.25,-0.67,above 0.25,8 to 29
+measured,-0.49,0.1 to 0.25,-0.65,above 0.25,30 to 99
+weak,-0.37,above 0.25,-0.43,above 0.25,3 to 7
+weak,1.35,above 0.25,1.88,above 0.25,30 to 99
+measured,-0.48,0.1 to 0.25,-0.46,below 0.1,30 to 99
+weak,-3.77,above 0.25,-3.68,above 0.25,8 to 29
+weak,-1.46,above 0.25,-1.64,above 0.25,8 to 29
+off,-0.46,below 0.1,-0.38,below 0.1,300 or more
+off,-1.54,0.1 to 0.25,-1.52,below 0.1,30 to 99
+weak,-3.05,above 0.25,0.68,above 0.25,3 to 7
+weak,-1.06,above 0.25,-0.86,above 0.25,30 to 99
+off,-1.4,0.1 to 0.25,-1.34,0.1 to 0.25,30 to 99
+weak,-0.7,above 0.25,-0.79,above 0.25,30 to 99
+weak,-0.54,above 0.25,-0.74,above 0.25,3 to 7
+off,-0.71,below 0.1,-0.72,below 0.1,100 to 299
+measured,0.0,0.1 to 0.25,-0.29,0.1 to 0.25,30 to 99
+measured,-0.53,0.1 to 0.25,-0.49,0.1 to 0.25,30 to 99
+weak,-2.45,above 0.25,-1.74,above 0.25,3 to 7
+weak,-0.67,above 0.25,-0.78,above 0.25,3 to 7
+measured,-1.03,0.1 to 0.25,-0.95,0.1 to 0.25,8 to 29
+weak,-0.75,above 0.25,-0.82,0.1 to 0.25,3 to 7
+measured,-0.01,0.1 to 0.25,-0.03,0.1 to 0.25,8 to 29
+weak,-0.52,above 0.25,-0.66,above 0.25,3 to 7
+off,-0.86,0.1 to 0.25,-0.76,0.1 to 0.25,100 to 299
+off,-0.68,0.1 to 0.25,-0.7,0.1 to 0.25,100 to 299
+weak,-0.15,above 0.25,-0.21,above 0.25,8 to 29
+weak,-0.27,above 0.25,-0.24,above 0.25,3 to 7
+measured,-0.24,below 0.1,-0.27,below 0.1,300 or more
+weak,0.05,above 0.25,-3.5,above 0.25,3 to 7
+measured,-0.52,0.1 to 0.25,-0.61,0.1 to 0.25,8 to 29
+measured,-0.01,below 0.1,0.15,below 0.1,30 to 99
+weak,-1.15,above 0.25,0.05,above 0.25,8 to 29
+good,-0.05,below 0.1,-0.04,below 0.1,100 to 299
+weak,-0.12,above 0.25,-0.43,above 0.25,3 to 7
+measured,-0.15,below 0.1,-0.16,below 0.1,300 or more
+off,-0.61,below 0.1,-0.58,below 0.1,300 or more
+weak,-1.31,above 0.25,-1.25,above 0.25,8 to 29
+weak,-0.33,above 0.25,1.59,above 0.25,3 to 7
+weak,0.31,above 0.25,0.18,above 0.25,3 to 7
+weak,-8.04,above 0.25,-8.17,above 0.25,8 to 29
+weak,-8.39,above 0.25,-14.68,above 0.25,3 to 7
+off,-1.74,0.1 to 0.25,-1.82,0.1 to 0.25,30 to 99
+off,-1.36,0.1 to 0.25,-1.34,0.1 to 0.25,8 to 29
+weak,-0.78,above 0.25,-1.92,above 0.25,30 to 99
+weak,-0.8,above 0.25,-5.35,above 0.25,3 to 7
+off,6.07,above 0.25,6.08,above 0.25,30 to 99
+measured,-0.24,0.1 to 0.25,-0.23,0.1 to 0.25,30 to 99
+weak,-0.52,above 0.25,-0.93,above 0.25,8 to 29
+off,-0.59,below 0.1,-0.59,below 0.1,300 or more
+weak,-0.07,0.1 to 0.25,0.05,0.1 to 0.25,3 to 7
+speed-dependent,-0.42,below 0.1,-0.19,below 0.1,300 or more
+off,-0.99,0.1 to 0.25,-0.98,0.1 to 0.25,8 to 29
+weak,-1.59,above 0.25,-1.37,above 0.25,30 to 99
+weak,-0.02,above 0.25,-0.16,0.1 to 0.25,8 to 29
+off,-1.08,0.1 to 0.25,-1.06,0.1 to 0.25,8 to 29
+weak,-0.23,above 0.25,-0.27,above 0.25,8 to 29
+weak,-0.69,above 0.25,-0.48,above 0.25,3 to 7
+weak,1.47,above 0.25,1.99,above 0.25,3 to 7
+good,-0.02,below 0.1,-0.01,below 0.1,300 or more
+weak,-9.34,above 0.25,-8.75,above 0.25,3 to 7
+off,-1.87,0.1 to 0.25,-1.94,0.1 to 0.25,8 to 29
+weak,3.63,above 0.25,2.53,above 0.25,8 to 29
+good,-0.02,below 0.1,-0.02,below 0.1,300 or more
+off,-0.65,0.1 to 0.25,-0.64,below 0.1,100 to 299
+weak,-3.39,above 0.25,-3.17,above 0.25,3 to 7
+weak,-1.52,above 0.25,-1.12,above 0.25,30 to 99
+off,-1.43,above 0.25,-1.7,0.1 to 0.25,30 to 99
+off,-1.33,0.1 to 0.25,-1.27,0.1 to 0.25,100 to 299
+off,-0.94,0.1 to 0.25,-0.89,0.1 to 0.25,8 to 29
+weak,-0.04,above 0.25,-0.04,above 0.25,8 to 29
+measured,0.06,0.1 to 0.25,0.01,below 0.1,30 to 99
+weak,-0.74,above 0.25,-0.8,0.1 to 0.25,8 to 29
+weak,-2.71,above 0.25,-2.35,above 0.25,8 to 29
+measured,-0.04,0.1 to 0.25,-0.02,0.1 to 0.25,30 to 99
+measured,0.1,below 0.1,0.04,below 0.1,100 to 299
+measured,-0.18,below 0.1,-0.15,below 0.1,300 or more
+good,-0.06,below 0.1,-0.04,below 0.1,300 or more
+weak,-1.23,above 0.25,-0.7,0.1 to 0.25,3 to 7
+weak,-1.29,above 0.25,-0.81,above 0.25,8 to 29
+measured,-0.36,0.1 to 0.25,-0.3,0.1 to 0.25,30 to 99
+weak,-1.62,above 0.25,-1.69,above 0.25,3 to 7
+good,-0.03,below 0.1,-0.02,below 0.1,100 to 299
+measured,-0.22,0.1 to 0.25,-0.41,0.1 to 0.25,300 or more
+off,-1.65,0.1 to 0.25,-1.6,0.1 to 0.25,30 to 99
+weak,-3.48,above 0.25,-3.11,above 0.25,3 to 7
+weak,-0.07,above 0.25,1.35,above 0.25,3 to 7
+measured,-0.3,0.1 to 0.25,-0.52,0.1 to 0.25,300 or more
+weak,-0.34,above 0.25,0.06,above 0.25,3 to 7
+measured,0.04,0.1 to 0.25,0.0,below 0.1,8 to 29
+weak,0.15,above 0.25,0.05,above 0.25,3 to 7
+weak,-0.31,0.1 to 0.25,-0.26,0.1 to 0.25,3 to 7
+weak,-0.24,above 0.25,0.48,above 0.25,3 to 7
+weak,0.05,0.1 to 0.25,0.11,0.1 to 0.25,3 to 7
+speed-dependent,-9.09,above 0.25,-15.74,above 0.25,30 to 99
+measured,0.12,0.1 to 0.25,0.06,0.1 to 0.25,8 to 29
+weak,1.23,above 0.25,1.07,above 0.25,8 to 29
+off,-0.83,0.1 to 0.25,-0.82,0.1 to 0.25,100 to 299
+good,0.02,below 0.1,-0.04,below 0.1,300 or more
+weak,0.16,above 0.25,0.38,above 0.25,3 to 7
+off,-0.87,0.1 to 0.25,-0.85,0.1 to 0.25,30 to 99
+weak,-0.34,above 0.25,-0.34,0.1 to 0.25,30 to 99
+measured,0.18,0.1 to 0.25,0.23,0.1 to 0.25,100 to 299
+weak,-0.58,above 0.25,-0.26,above 0.25,3 to 7
+measured,-0.63,0.1 to 0.25,-0.65,0.1 to 0.25,30 to 99
+measured,-0.26,0.1 to 0.25,-0.12,below 0.1,8 to 29
+weak,-2.32,above 0.25,-11.86,above 0.25,3 to 7
+weak,0.67,above 0.25,-0.18,above 0.25,3 to 7
+weak,-1.48,above 0.25,-2.0,above 0.25,8 to 29
+weak,-1.88,above 0.25,-1.85,above 0.25,3 to 7
+weak,0.3,above 0.25,0.09,0.1 to 0.25,30 to 99
+weak,-0.92,above 0.25,-0.63,0.1 to 0.25,3 to 7
+off,-0.41,below 0.1,-0.44,below 0.1,300 or more
+weak,-1.57,above 0.25,-2.95,above 0.25,3 to 7
+off,-0.47,below 0.1,-0.45,below 0.1,300 or more
+measured,-0.17,below 0.1,-0.16,below 0.1,300 or more
+measured,-0.92,0.1 to 0.25,-0.8,above 0.25,8 to 29
+weak,-0.34,above 0.25,-1.06,above 0.25,3 to 7
+weak,-0.54,above 0.25,-0.59,0.1 to 0.25,30 to 99
+weak,-2.15,above 0.25,-2.18,above 0.25,8 to 29
+weak,-2.68,above 0.25,-3.03,above 0.25,3 to 7
+weak,0.08,above 0.25,-1.19,above 0.25,3 to 7
+good,0.05,below 0.1,0.05,below 0.1,300 or more
+weak,-3.36,above 0.25,-2.97,above 0.25,3 to 7
+measured,-0.49,0.1 to 0.25,-0.35,0.1 to 0.25,30 to 99
+weak,-1.2,above 0.25,-1.37,0.1 to 0.25,3 to 7
+weak,-0.82,above 0.25,-0.25,above 0.25,3 to 7
+weak,-0.7,above 0.25,-0.72,above 0.25,8 to 29
+off,-0.87,0.1 to 0.25,-0.99,0.1 to 0.25,8 to 29
+off,0.46,below 0.1,0.51,below 0.1,100 to 299
+measured,-0.26,0.1 to 0.25,-0.46,0.1 to 0.25,30 to 99
+weak,-1.27,above 0.25,-1.52,above 0.25,30 to 99
+measured,-0.07,below 0.1,-0.05,below 0.1,300 or more
+weak,-0.01,0.1 to 0.25,0.0,0.1 to 0.25,3 to 7
+measured,-0.78,0.1 to 0.25,-0.52,0.1 to 0.25,30 to 99
+weak,-3.64,above 0.25,-3.55,0.1 to 0.25,8 to 29
+off,-0.79,below 0.1,-0.78,below 0.1,300 or more
+weak,-6.91,above 0.25,-7.26,above 0.25,3 to 7
+measured,-0.71,0.1 to 0.25,-0.73,0.1 to 0.25,30 to 99
+off,-1.83,0.1 to 0.25,-1.82,above 0.25,100 to 299
+weak,-0.58,above 0.25,-0.66,above 0.25,8 to 29
+weak,-0.68,above 0.25,0.11,above 0.25,3 to 7
+measured,0.7,0.1 to 0.25,0.69,0.1 to 0.25,30 to 99
+weak,-0.26,above 0.25,-0.38,above 0.25,30 to 99
+weak,-2.08,above 0.25,-2.15,above 0.25,8 to 29
+weak,-0.03,above 0.25,-0.11,above 0.25,8 to 29
+good,-0.03,below 0.1,-0.0,below 0.1,300 or more
+weak,4.84,above 0.25,12.37,above 0.25,3 to 7
+weak,0.33,above 0.25,0.33,above 0.25,8 to 29
+weak,0.13,above 0.25,-0.1,above 0.25,8 to 29
+weak,-0.44,above 0.25,-0.45,above 0.25,30 to 99
+weak,-0.99,above 0.25,-0.87,above 0.25,8 to 29
+weak,-1.72,above 0.25,2.51,above 0.25,3 to 7
+weak,-1.68,above 0.25,-1.43,above 0.25,8 to 29
+off,-0.76,below 0.1,-0.78,below 0.1,100 to 299
+measured,-1.11,0.1 to 0.25,-1.13,above 0.25,30 to 99
+off,-1.09,0.1 to 0.25,-1.03,0.1 to 0.25,100 to 299
+off,-0.97,0.1 to 0.25,-0.91,0.1 to 0.25,30 to 99
+weak,-1.79,above 0.25,0.76,above 0.25,3 to 7
+measured,-0.68,0.1 to 0.25,-0.78,0.1 to 0.25,30 to 99
+measured,-0.36,0.1 to 0.25,-0.45,0.1 to 0.25,8 to 29
+weak,-1.39,above 0.25,-1.3,above 0.25,3 to 7
+weak,-0.12,above 0.25,-0.15,0.1 to 0.25,3 to 7
+measured,-0.37,below 0.1,-0.33,below 0.1,300 or more
+measured,-0.08,0.1 to 0.25,-0.07,0.1 to 0.25,8 to 29
+measured,-0.11,0.1 to 0.25,0.1,0.1 to 0.25,8 to 29
+weak,0.37,above 0.25,0.32,above 0.25,30 to 99
+weak,-0.51,above 0.25,-0.6,above 0.25,3 to 7
+weak,-0.99,above 0.25,-0.66,above 0.25,3 to 7
+weak,-1.97,above 0.25,-0.87,above 0.25,3 to 7
+weak,0.66,above 0.25,0.68,above 0.25,30 to 99
+weak,-1.19,above 0.25,-0.98,above 0.25,3 to 7
+weak,0.97,above 0.25,1.61,above 0.25,8 to 29
+weak,0.62,above 0.25,0.53,above 0.25,3 to 7
+off,-0.96,below 0.1,-0.95,below 0.1,300 or more
+measured,-0.07,below 0.1,-0.04,below 0.1,30 to 99
+off,-2.14,0.1 to 0.25,-2.08,below 0.1,30 to 99
+measured,-0.24,below 0.1,-0.18,below 0.1,300 or more
+weak,0.07,above 0.25,-0.28,0.1 to 0.25,30 to 99
+weak,-1.08,above 0.25,-1.07,above 0.25,8 to 29
+weak,-0.2,above 0.25,-0.92,above 0.25,3 to 7
+measured,-0.24,below 0.1,-0.22,below 0.1,300 or more
+measured,-0.38,below 0.1,-0.31,below 0.1,300 or more
+weak,7.42,above 0.25,5.72,above 0.25,3 to 7
+weak,-0.25,above 0.25,-0.73,above 0.25,8 to 29
+measured,-0.39,0.1 to 0.25,-0.43,0.1 to 0.25,100 to 299
+weak,-1.82,above 0.25,-1.99,above 0.25,8 to 29
+off,-1.03,below 0.1,-1.0,below 0.1,300 or more
+weak,2.93,above 0.25,3.34,above 0.25,8 to 29
+off,-0.85,below 0.1,-0.82,below 0.1,30 to 99
+measured,-0.17,below 0.1,-0.07,below 0.1,300 or more
+measured,0.45,0.1 to 0.25,0.43,0.1 to 0.25,30 to 99
+speed-dependent,-6.39,above 0.25,-6.25,above 0.25,8 to 29
+weak,3.6,above 0.25,1.17,above 0.25,3 to 7
+weak,-0.5,above 0.25,-0.85,above 0.25,8 to 29
+off,-0.5,below 0.1,-0.46,below 0.1,300 or more
+measured,-0.5,below 0.1,-0.44,0.1 to 0.25,100 to 299
+weak,-0.16,above 0.25,-0.44,above 0.25,3 to 7
+measured,-0.1,0.1 to 0.25,-0.02,below 0.1,30 to 99
+off,-0.84,below 0.1,-0.81,below 0.1,100 to 299
+off,-2.31,above 0.25,-2.12,above 0.25,8 to 29
+off,-2.91,0.1 to 0.25,-2.9,0.1 to 0.25,30 to 99
+weak,-0.95,above 0.25,-0.42,above 0.25,3 to 7
+weak,-1.54,above 0.25,0.89,above 0.25,3 to 7
+weak,8.88,above 0.25,8.87,above 0.25,3 to 7
+off,-0.41,below 0.1,-0.37,below 0.1,300 or more
+weak,-1.0,above 0.25,-1.34,above 0.25,3 to 7
+off,-0.8,below 0.1,-0.75,below 0.1,100 to 299
+measured,-0.16,0.1 to 0.25,-0.15,0.1 to 0.25,100 to 299
+good,0.02,below 0.1,0.02,below 0.1,300 or more
+measured,-0.52,0.1 to 0.25,-0.6,above 0.25,8 to 29
+weak,-1.52,above 0.25,-0.99,above 0.25,3 to 7
+measured,0.12,0.1 to 0.25,0.08,below 0.1,8 to 29
+measured,-0.94,0.1 to 0.25,-0.53,0.1 to 0.25,8 to 29
+weak,0.11,above 0.25,-0.02,above 0.25,8 to 29
+weak,-2.25,above 0.25,-2.07,above 0.25,30 to 99
+weak,0.59,above 0.25,-0.1,above 0.25,8 to 29
+weak,0.0,above 0.25,-0.07,above 0.25,3 to 7
+weak,-1.35,above 0.25,-1.54,above 0.25,3 to 7
+weak,2.09,above 0.25,-0.02,above 0.25,8 to 29
+good,-0.04,below 0.1,-0.03,below 0.1,300 or more
+measured,-0.28,0.1 to 0.25,-0.25,below 0.1,100 to 299
+measured,-0.26,below 0.1,-0.23,below 0.1,300 or more
+weak,-0.93,above 0.25,-0.68,0.1 to 0.25,8 to 29
+weak,-1.35,above 0.25,-1.09,above 0.25,3 to 7
+off,0.69,below 0.1,0.78,0.1 to 0.25,100 to 299
+measured,0.22,0.1 to 0.25,0.13,0.1 to 0.25,8 to 29
+weak,-1.19,above 0.25,-0.93,above 0.25,3 to 7
+weak,-1.76,above 0.25,-0.9,above 0.25,3 to 7
+weak,-1.01,above 0.25,-1.22,above 0.25,8 to 29
+measured,0.02,0.1 to 0.25,-0.01,below 0.1,100 to 299
+measured,-0.84,0.1 to 0.25,-0.86,0.1 to 0.25,8 to 29
+weak,0.26,above 0.25,1.47,above 0.25,3 to 7
+measured,-0.69,0.1 to 0.25,-0.67,0.1 to 0.25,100 to 299
+measured,-0.81,0.1 to 0.25,-0.61,0.1 to 0.25,30 to 99
+off,-0.78,below 0.1,-0.73,below 0.1,300 or more
+measured,-0.6,0.1 to 0.25,-0.12,0.1 to 0.25,8 to 29
+weak,-0.23,above 0.25,-0.59,above 0.25,8 to 29
+measured,-0.02,0.1 to 0.25,0.03,0.1 to 0.25,8 to 29
+measured,-0.03,0.1 to 0.25,-0.03,0.1 to 0.25,30 to 99
+weak,0.11,above 0.25,-0.36,above 0.25,8 to 29
+measured,-1.18,0.1 to 0.25,-1.1,above 0.25,8 to 29
+measured,-0.85,0.1 to 0.25,-0.71,0.1 to 0.25,30 to 99
+weak,-0.52,above 0.25,-0.45,above 0.25,3 to 7
+off,-1.12,0.1 to 0.25,-1.08,0.1 to 0.25,30 to 99
+weak,-7.7,above 0.25,-7.62,above 0.25,3 to 7
+weak,-1.27,above 0.25,1.06,above 0.25,3 to 7
+measured,-1.07,0.1 to 0.25,-0.85,0.1 to 0.25,8 to 29
+weak,-7.14,above 0.25,-3.17,above 0.25,3 to 7
+off,-0.71,0.1 to 0.25,-0.83,0.1 to 0.25,100 to 299
+off,-0.57,below 0.1,-0.56,below 0.1,300 or more
+weak,-2.68,above 0.25,-1.95,above 0.25,3 to 7
+measured,-0.76,0.1 to 0.25,-0.54,0.1 to 0.25,30 to 99
+weak,-0.67,above 0.25,-0.69,above 0.25,8 to 29
+weak,0.52,above 0.25,0.63,above 0.25,3 to 7
+weak,-1.13,above 0.25,-0.86,above 0.25,3 to 7
+weak,0.36,above 0.25,0.5,above 0.25,3 to 7
+measured,0.0,0.1 to 0.25,-0.04,below 0.1,30 to 99
+measured,0.07,below 0.1,0.14,below 0.1,300 or more
+off,-0.54,below 0.1,-0.54,below 0.1,100 to 299
+weak,-4.24,above 0.25,-5.32,above 0.25,8 to 29
+measured,-0.58,0.1 to 0.25,-0.58,below 0.1,100 to 299
+weak,-1.31,above 0.25,-1.26,above 0.25,30 to 99
+weak,1.87,above 0.25,1.47,above 0.25,3 to 7
+off,-1.14,0.1 to 0.25,-0.82,0.1 to 0.25,100 to 299
+weak,-3.45,above 0.25,-5.3,above 0.25,8 to 29
+off,-1.45,above 0.25,-1.42,0.1 to 0.25,30 to 99
+weak,1.01,above 0.25,0.91,above 0.25,3 to 7
+weak,-0.19,above 0.25,0.1,above 0.25,3 to 7
+measured,0.02,0.1 to 0.25,0.06,below 0.1,8 to 29
+weak,0.13,above 0.25,-0.11,above 0.25,3 to 7
+good,-0.03,below 0.1,-0.02,below 0.1,300 or more
+weak,-0.47,above 0.25,-0.49,above 0.25,3 to 7
+weak,-0.29,above 0.25,-0.24,0.1 to 0.25,8 to 29
+weak,-1.04,above 0.25,-1.23,above 0.25,3 to 7
+measured,-0.49,0.1 to 0.25,-0.63,0.1 to 0.25,30 to 99
+weak,-1.2,above 0.25,-1.15,above 0.25,8 to 29
+off,-1.06,below 0.1,-1.01,below 0.1,30 to 99
+measured,-0.42,0.1 to 0.25,-0.4,0.1 to 0.25,30 to 99
+weak,-0.49,above 0.25,1.37,above 0.25,3 to 7
+off,-3.22,below 0.1,-3.14,below 0.1,30 to 99
+measured,-0.6,0.1 to 0.25,-0.67,0.1 to 0.25,30 to 99
+measured,-0.49,0.1 to 0.25,-0.43,0.1 to 0.25,30 to 99
+measured,-0.08,0.1 to 0.25,0.0,0.1 to 0.25,30 to 99
+weak,-0.1,above 0.25,-0.17,above 0.25,3 to 7
+good,-0.01,below 0.1,0.03,below 0.1,100 to 299
+good,-0.08,below 0.1,-0.07,below 0.1,300 or more
+good,0.03,below 0.1,0.02,below 0.1,100 to 299
+weak,-1.95,above 0.25,-1.69,above 0.25,8 to 29
+measured,-0.11,0.1 to 0.25,-0.08,below 0.1,30 to 99
+measured,0.07,0.1 to 0.25,0.03,below 0.1,300 or more
+weak,0.01,0.1 to 0.25,0.1,0.1 to 0.25,3 to 7
+weak,-0.63,above 0.25,-0.7,above 0.25,8 to 29
+measured,-0.23,below 0.1,-0.2,below 0.1,300 or more
+weak,-0.11,above 0.25,-0.08,above 0.25,8 to 29
+measured,-0.23,0.1 to 0.25,-0.18,0.1 to 0.25,30 to 99
+weak,-0.57,above 0.25,-0.67,above 0.25,3 to 7
+measured,-0.15,below 0.1,-0.15,below 0.1,300 or more
+speed-dependent,1.55,above 0.25,0.76,0.1 to 0.25,30 to 99
+weak,-0.32,above 0.25,-0.32,above 0.25,8 to 29
+off,-0.44,below 0.1,-0.43,below 0.1,100 to 299
+weak,-0.7,above 0.25,-1.1,above 0.25,3 to 7
+weak,-0.1,0.1 to 0.25,-0.09,below 0.1,3 to 7
+measured,-0.23,below 0.1,-0.22,below 0.1,300 or more
+weak,-0.28,above 0.25,-0.09,above 0.25,3 to 7
+measured,-0.18,0.1 to 0.25,-0.05,below 0.1,100 to 299
+weak,-0.28,above 0.25,-0.08,0.1 to 0.25,100 to 299
+off,-0.48,below 0.1,-0.5,below 0.1,300 or more
+speed-dependent,-10.23,above 0.25,-19.57,above 0.25,8 to 29
+measured,-0.49,0.1 to 0.25,-0.39,below 0.1,100 to 299
+weak,-4.53,above 0.25,-4.8,above 0.25,3 to 7
+weak,0.69,above 0.25,0.59,above 0.25,3 to 7
+weak,-0.79,above 0.25,-0.39,above 0.25,8 to 29
+weak,-1.04,above 0.25,0.4,above 0.25,3 to 7
+measured,0.1,below 0.1,0.0,below 0.1,30 to 99
+measured,-0.31,0.1 to 0.25,-0.25,0.1 to 0.25,30 to 99
+weak,-1.07,above 0.25,-0.9,above 0.25,8 to 29
+off,-2.76,0.1 to 0.25,-3.13,0.1 to 0.25,30 to 99
+off,-1.53,0.1 to 0.25,-1.4,0.1 to 0.25,30 to 99
+weak,-1.27,above 0.25,-0.99,above 0.25,8 to 29
+off,-0.75,below 0.1,-0.69,below 0.1,300 or more
+measured,-0.57,0.1 to 0.25,-0.68,0.1 to 0.25,8 to 29
+weak,-0.38,above 0.25,-0.09,above 0.25,3 to 7
+weak,-0.65,above 0.25,-0.96,above 0.25,3 to 7
+off,-0.74,0.1 to 0.25,-0.75,0.1 to 0.25,30 to 99
+weak,-0.97,above 0.25,-0.58,above 0.25,3 to 7
+measured,-0.11,0.1 to 0.25,-0.25,0.1 to 0.25,100 to 299
+measured,-0.41,0.1 to 0.25,-0.45,0.1 to 0.25,30 to 99
+off,-4.9,above 0.25,-4.74,above 0.25,8 to 29
+off,-1.75,0.1 to 0.25,-1.67,0.1 to 0.25,30 to 99
+off,-2.04,0.1 to 0.25,-1.99,0.1 to 0.25,8 to 29
+weak,0.37,above 0.25,0.41,above 0.25,8 to 29
+weak,17.87,above 0.25,17.91,above 0.25,8 to 29
+weak,-0.0,above 0.25,-0.14,above 0.25,3 to 7
+off,-0.46,below 0.1,-0.51,below 0.1,300 or more
+off,-3.26,0.1 to 0.25,-3.35,0.1 to 0.25,30 to 99
+weak,-1.33,above 0.25,-1.0,0.1 to 0.25,30 to 99
+weak,-0.05,0.1 to 0.25,-0.03,0.1 to 0.25,3 to 7
+weak,-0.66,above 0.25,-0.92,above 0.25,3 to 7
+off,-1.22,0.1 to 0.25,-1.17,0.1 to 0.25,30 to 99
+weak,-2.18,above 0.25,-3.01,above 0.25,8 to 29
+measured,0.13,0.1 to 0.25,-0.16,0.1 to 0.25,100 to 299
+off,-1.39,0.1 to 0.25,-1.42,0.1 to 0.25,30 to 99
+weak,-0.19,above 0.25,-0.16,above 0.25,8 to 29
+weak,-1.08,above 0.25,-0.92,above 0.25,8 to 29
+measured,-0.42,below 0.1,-0.46,below 0.1,30 to 99
+weak,-1.24,above 0.25,-0.76,above 0.25,8 to 29
+measured,-0.7,0.1 to 0.25,-0.63,0.1 to 0.25,100 to 299
+weak,0.1,above 0.25,-0.09,above 0.25,8 to 29
+weak,0.52,above 0.25,0.06,0.1 to 0.25,30 to 99
+weak,-0.31,above 0.25,-0.11,0.1 to 0.25,8 to 29
+weak,-0.93,above 0.25,-0.65,0.1 to 0.25,30 to 99
+off,-1.24,below 0.1,-1.18,below 0.1,30 to 99
+measured,-1.17,0.1 to 0.25,-0.96,0.1 to 0.25,8 to 29
+measured,-0.16,below 0.1,-0.13,below 0.1,100 to 299
+off,-0.78,below 0.1,-0.78,below 0.1,300 or more
+weak,0.15,above 0.25,0.14,above 0.25,8 to 29
+off,-0.5,below 0.1,-0.47,below 0.1,300 or more
+weak,-1.15,above 0.25,-1.38,above 0.25,30 to 99
+weak,-0.89,above 0.25,-0.9,above 0.25,8 to 29
+weak,-2.02,above 0.25,-2.89,above 0.25,3 to 7
+off,-1.12,0.1 to 0.25,-1.22,0.1 to 0.25,100 to 299
+off,-0.53,below 0.1,-0.52,below 0.1,300 or more
+measured,-0.28,below 0.1,-0.33,below 0.1,300 or more
+weak,0.17,above 0.25,0.25,above 0.25,3 to 7
+weak,-0.48,above 0.25,-0.31,above 0.25,30 to 99
+off,-0.38,below 0.1,-0.34,below 0.1,300 or more
+measured,-0.55,0.1 to 0.25,-0.65,0.1 to 0.25,30 to 99
+weak,-1.03,0.1 to 0.25,-0.8,above 0.25,3 to 7
+measured,-0.14,below 0.1,-0.16,below 0.1,30 to 99
+weak,-0.37,above 0.25,-0.28,above 0.25,30 to 99
+measured,-0.39,below 0.1,-0.33,below 0.1,300 or more
+weak,0.2,above 0.25,0.4,above 0.25,8 to 29
+weak,-1.54,above 0.25,-1.28,0.1 to 0.25,100 to 299
+off,-1.11,below 0.1,-1.1,below 0.1,300 or more
+weak,0.57,above 0.25,1.04,above 0.25,8 to 29
+weak,0.03,above 0.25,0.03,0.1 to 0.25,8 to 29
+weak,-0.17,above 0.25,-0.14,0.1 to 0.25,30 to 99
+weak,-0.1,above 0.25,-0.26,0.1 to 0.25,30 to 99
+off,-0.83,0.1 to 0.25,-0.87,0.1 to 0.25,100 to 299
+measured,-0.36,0.1 to 0.25,-0.03,below 0.1,8 to 29
+weak,-0.69,above 0.25,-0.19,above 0.25,8 to 29
+off,-0.79,0.1 to 0.25,-0.87,below 0.1,30 to 99
+measured,0.2,0.1 to 0.25,0.13,below 0.1,100 to 299
+measured,-0.51,0.1 to 0.25,-0.58,0.1 to 0.25,30 to 99
+weak,-1.16,above 0.25,-1.17,above 0.25,8 to 29
+weak,-0.32,above 0.25,-0.42,0.1 to 0.25,8 to 29
+weak,-0.6,above 0.25,-0.01,above 0.25,8 to 29
+weak,-0.12,above 0.25,-0.27,above 0.25,8 to 29
+weak,-0.28,above 0.25,-0.41,0.1 to 0.25,30 to 99
+weak,0.61,above 0.25,-0.2,above 0.25,8 to 29
+weak,-2.19,above 0.25,-2.29,above 0.25,8 to 29
+weak,-1.4,above 0.25,-1.74,above 0.25,8 to 29
+weak,-1.24,above 0.25,-0.82,above 0.25,8 to 29
+measured,-0.24,below 0.1,-0.22,below 0.1,30 to 99
+weak,-3.21,above 0.25,-1.07,above 0.25,3 to 7
+measured,-0.33,below 0.1,-0.31,below 0.1,300 or more
+weak,-1.47,above 0.25,-1.3,above 0.25,3 to 7
+weak,-0.63,above 0.25,-0.56,above 0.25,3 to 7
+weak,1.07,above 0.25,0.88,above 0.25,3 to 7
+weak,-0.47,above 0.25,-0.09,above 0.25,8 to 29
+weak,-0.35,above 0.25,-0.12,above 0.25,300 or more
+weak,-0.36,above 0.25,-0.54,above 0.25,3 to 7
+off,-0.6,below 0.1,-0.59,below 0.1,300 or more
+off,-0.89,0.1 to 0.25,-0.78,0.1 to 0.25,100 to 299
+off,-0.88,below 0.1,-0.95,below 0.1,100 to 299
+weak,-1.98,above 0.25,-1.36,above 0.25,8 to 29
+off,-0.74,below 0.1,-0.7,below 0.1,300 or more
+weak,0.58,above 0.25,0.49,above 0.25,8 to 29
+weak,-16.96,above 0.25,-13.38,above 0.25,3 to 7
+off,3.19,0.1 to 0.25,3.28,0.1 to 0.25,30 to 99
+measured,-0.26,below 0.1,-0.29,below 0.1,100 to 299
+measured,-0.56,0.1 to 0.25,-0.46,0.1 to 0.25,30 to 99
+weak,-0.06,0.1 to 0.25,-0.06,0.1 to 0.25,3 to 7
+weak,-0.33,above 0.25,-0.91,above 0.25,8 to 29
+weak,-5.98,above 0.25,-0.52,above 0.25,3 to 7
+weak,-1.49,above 0.25,-1.36,above 0.25,8 to 29
+off,-1.03,0.1 to 0.25,-0.92,below 0.1,100 to 299
+weak,-0.55,above 0.25,-1.03,0.1 to 0.25,8 to 29
+weak,-0.18,above 0.25,-0.02,above 0.25,8 to 29
+measured,-0.56,0.1 to 0.25,-0.68,0.1 to 0.25,8 to 29
+measured,-0.78,0.1 to 0.25,-0.7,0.1 to 0.25,30 to 99
+measured,-0.3,0.1 to 0.25,-0.26,below 0.1,100 to 299
+off,-0.83,below 0.1,-0.81,below 0.1,100 to 299
+weak,2.34,above 0.25,1.84,above 0.25,8 to 29
+measured,-0.35,0.1 to 0.25,-0.16,0.1 to 0.25,100 to 299
+measured,-0.18,below 0.1,-0.2,below 0.1,300 or more
+measured,-0.73,0.1 to 0.25,-0.48,0.1 to 0.25,30 to 99
+measured,-0.22,0.1 to 0.25,-0.09,below 0.1,30 to 99
+measured,0.23,0.1 to 0.25,0.17,0.1 to 0.25,8 to 29
+off,-1.31,0.1 to 0.25,-1.28,0.1 to 0.25,30 to 99
+weak,-0.9,above 0.25,-0.67,above 0.25,8 to 29
+measured,-0.1,0.1 to 0.25,-0.02,0.1 to 0.25,100 to 299
+off,-0.74,0.1 to 0.25,-0.79,below 0.1,100 to 299
+weak,-0.78,above 0.25,-0.81,above 0.25,3 to 7
+measured,0.42,0.1 to 0.25,0.3,0.1 to 0.25,8 to 29
+measured,0.04,below 0.1,0.04,below 0.1,100 to 299
+weak,-1.43,above 0.25,-1.17,above 0.25,3 to 7
+off,-0.52,below 0.1,-0.48,below 0.1,100 to 299
+measured,-0.09,below 0.1,-0.12,below 0.1,100 to 299
+off,-0.54,below 0.1,-0.51,below 0.1,300 or more
+weak,1.21,above 0.25,0.85,above 0.25,8 to 29
+off,-3.47,above 0.25,-2.96,above 0.25,30 to 99
+weak,-0.34,above 0.25,-0.08,0.1 to 0.25,8 to 29
+weak,7.01,above 0.25,6.49,above 0.25,8 to 29
+weak,-0.73,above 0.25,-0.79,above 0.25,3 to 7
+off,-2.64,above 0.25,-2.69,above 0.25,8 to 29
+good,-0.08,below 0.1,-0.04,below 0.1,300 or more
+weak,0.02,0.1 to 0.25,0.02,0.1 to 0.25,3 to 7
+weak,-0.89,above 0.25,-1.07,above 0.25,8 to 29
+weak,0.75,above 0.25,0.66,above 0.25,8 to 29
+measured,0.01,0.1 to 0.25,0.09,below 0.1,30 to 99
+weak,-11.53,above 0.25,-5.5,above 0.25,3 to 7
+weak,-5.71,above 0.25,-4.36,above 0.25,8 to 29
+measured,-0.1,below 0.1,-0.08,below 0.1,300 or more
+weak,1.34,above 0.25,1.65,above 0.25,3 to 7
+weak,0.05,above 0.25,-0.67,above 0.25,3 to 7
+off,-0.36,below 0.1,-0.34,below 0.1,300 or more
+weak,-0.68,above 0.25,-0.79,above 0.25,8 to 29
+off,-0.73,0.1 to 0.25,-0.73,0.1 to 0.25,100 to 299
+off,-1.33,below 0.1,-1.39,below 0.1,100 to 299
+off,-1.2,0.1 to 0.25,-1.24,below 0.1,8 to 29
+measured,-0.2,0.1 to 0.25,-0.03,below 0.1,100 to 299
+measured,-0.08,0.1 to 0.25,-0.09,0.1 to 0.25,100 to 299
+off,-0.58,below 0.1,-0.54,below 0.1,300 or more
+weak,-0.05,above 0.25,-0.74,0.1 to 0.25,3 to 7
+weak,-0.23,above 0.25,-0.39,above 0.25,30 to 99
+weak,-1.31,above 0.25,-0.96,above 0.25,8 to 29
+weak,-1.19,above 0.25,-0.01,0.1 to 0.25,30 to 99
+good,-0.0,below 0.1,-0.01,below 0.1,300 or more
+weak,-2.07,above 0.25,-0.42,above 0.25,3 to 7
+measured,-0.74,0.1 to 0.25,-0.69,0.1 to 0.25,30 to 99
+off,-0.36,below 0.1,-0.34,below 0.1,300 or more
+off,-0.46,below 0.1,-0.44,below 0.1,100 to 299
+weak,0.33,above 0.25,0.05,above 0.25,3 to 7
+measured,-0.19,below 0.1,-0.16,below 0.1,300 or more
+off,-1.31,0.1 to 0.25,-1.27,0.1 to 0.25,30 to 99
+measured,-0.5,0.1 to 0.25,-0.26,0.1 to 0.25,8 to 29
+weak,-0.57,above 0.25,-0.92,above 0.25,8 to 29
+weak,1.28,above 0.25,0.01,above 0.25,3 to 7
+weak,-0.39,above 0.25,-0.08,above 0.25,8 to 29
+measured,-0.85,0.1 to 0.25,-1.1,0.1 to 0.25,100 to 299
+off,-0.62,below 0.1,-0.62,below 0.1,100 to 299
+weak,-0.41,above 0.25,0.68,above 0.25,3 to 7
+measured,-0.07,0.1 to 0.25,-0.14,below 0.1,100 to 299
+measured,0.33,0.1 to 0.25,0.47,0.1 to 0.25,8 to 29
+weak,-0.14,above 0.25,-0.36,0.1 to 0.25,8 to 29
+off,-2.54,0.1 to 0.25,-2.67,0.1 to 0.25,100 to 299
+measured,-0.38,0.1 to 0.25,-0.41,below 0.1,30 to 99
+off,-0.8,below 0.1,-0.76,below 0.1,30 to 99
+speed-dependent,-3.17,above 0.25,-4.02,above 0.25,8 to 29
+speed-dependent,-5.7,above 0.25,-7.8,above 0.25,30 to 99
+measured,-0.57,0.1 to 0.25,-0.55,0.1 to 0.25,8 to 29
+measured,-0.16,0.1 to 0.25,-0.22,0.1 to 0.25,8 to 29
+weak,-6.34,above 0.25,-4.28,above 0.25,3 to 7
+measured,-0.33,0.1 to 0.25,-0.08,0.1 to 0.25,30 to 99
+weak,-2.1,above 0.25,-3.43,above 0.25,3 to 7
+weak,-0.03,above 0.25,0.05,above 0.25,8 to 29
+measured,0.24,0.1 to 0.25,0.1,below 0.1,30 to 99
+measured,-0.29,0.1 to 0.25,-0.17,0.1 to 0.25,8 to 29
+off,-0.82,below 0.1,-0.75,below 0.1,300 or more
+off,-1.0,0.1 to 0.25,-1.0,below 0.1,100 to 299
+weak,-0.09,above 0.25,-0.03,0.1 to 0.25,8 to 29
+measured,0.3,0.1 to 0.25,0.21,0.1 to 0.25,8 to 29
+measured,-0.78,0.1 to 0.25,-0.97,0.1 to 0.25,100 to 299
+weak,0.77,above 0.25,0.78,above 0.25,8 to 29
+off,-0.49,below 0.1,-0.49,below 0.1,100 to 299
+off,-1.51,below 0.1,-1.49,below 0.1,30 to 99
+measured,-0.12,0.1 to 0.25,-0.07,0.1 to 0.25,30 to 99
+weak,-1.23,above 0.25,-1.92,above 0.25,3 to 7
+off,-0.58,below 0.1,-0.56,below 0.1,300 or more
+weak,-1.67,above 0.25,-1.17,above 0.25,8 to 29
+measured,-0.89,0.1 to 0.25,-0.82,above 0.25,30 to 99
+off,-0.49,below 0.1,-0.43,below 0.1,30 to 99
+weak,-0.68,above 0.25,-0.71,0.1 to 0.25,8 to 29
+off,-2.08,0.1 to 0.25,-2.07,0.1 to 0.25,8 to 29
+weak,-1.22,above 0.25,-1.08,0.1 to 0.25,3 to 7
+weak,-5.61,above 0.25,-12.5,above 0.25,8 to 29
+weak,-1.61,above 0.25,-1.15,above 0.25,8 to 29
+weak,-4.01,above 0.25,-2.87,above 0.25,3 to 7
+good,0.0,below 0.1,-0.01,below 0.1,300 or more
+off,-0.38,below 0.1,-0.39,below 0.1,300 or more
+weak,-0.36,above 0.25,-0.17,0.1 to 0.25,8 to 29
+off,-0.87,0.1 to 0.25,-0.92,0.1 to 0.25,100 to 299
+weak,-0.88,above 0.25,-0.77,above 0.25,3 to 7
+off,-0.54,below 0.1,-0.53,below 0.1,100 to 299
+weak,0.02,above 0.25,0.02,above 0.25,30 to 99
+off,1.38,0.1 to 0.25,1.32,0.1 to 0.25,8 to 29
+off,-0.57,below 0.1,-0.59,below 0.1,100 to 299
+good,-0.03,below 0.1,-0.02,below 0.1,300 or more
+weak,-0.06,above 0.25,-0.26,above 0.25,8 to 29
+off,-0.6,below 0.1,-0.57,below 0.1,100 to 299
+measured,-0.15,0.1 to 0.25,-0.14,0.1 to 0.25,30 to 99
+off,-1.01,0.1 to 0.25,-1.09,below 0.1,300 or more
+weak,0.42,above 0.25,-0.22,above 0.25,8 to 29
+off,-0.55,below 0.1,-0.52,below 0.1,300 or more
+measured,-0.14,below 0.1,-0.1,below 0.1,300 or more
+measured,0.02,0.1 to 0.25,0.13,below 0.1,30 to 99
+off,-1.47,0.1 to 0.25,-1.45,0.1 to 0.25,100 to 299
+off,3.16,0.1 to 0.25,3.34,0.1 to 0.25,100 to 299
+measured,-0.21,0.1 to 0.25,-0.18,0.1 to 0.25,30 to 99
+off,-1.25,0.1 to 0.25,-1.26,0.1 to 0.25,100 to 299
+weak,-1.49,above 0.25,-1.32,above 0.25,30 to 99
+measured,-0.76,0.1 to 0.25,-0.56,below 0.1,100 to 299
+weak,-4.95,above 0.25,-4.58,above 0.25,8 to 29
+weak,-1.12,above 0.25,-0.53,above 0.25,8 to 29
+weak,-0.86,above 0.25,0.16,above 0.25,8 to 29
+weak,-2.92,above 0.25,-2.33,above 0.25,8 to 29
+weak,-0.41,above 0.25,-1.08,above 0.25,8 to 29
+weak,-0.26,above 0.25,-0.28,above 0.25,3 to 7
+off,-2.74,0.1 to 0.25,-2.74,0.1 to 0.25,100 to 299
+weak,0.47,above 0.25,0.46,above 0.25,8 to 29
+weak,-12.03,above 0.25,-12.67,above 0.25,3 to 7
+measured,0.38,0.1 to 0.25,0.51,0.1 to 0.25,8 to 29
+measured,0.21,below 0.1,0.21,0.1 to 0.25,100 to 299
+weak,0.15,above 0.25,0.36,above 0.25,3 to 7
+speed-dependent,2.64,above 0.25,3.31,0.1 to 0.25,30 to 99
+measured,0.21,0.1 to 0.25,0.26,below 0.1,300 or more
+weak,1.66,above 0.25,3.0,above 0.25,3 to 7
+weak,-2.73,above 0.25,-3.06,above 0.25,3 to 7
+off,-0.69,0.1 to 0.25,-0.68,0.1 to 0.25,30 to 99
+weak,3.79,above 0.25,4.48,above 0.25,3 to 7
+weak,-14.59,above 0.25,-23.85,above 0.25,3 to 7
+measured,-0.06,below 0.1,0.01,below 0.1,100 to 299
+good,-0.08,below 0.1,-0.09,below 0.1,300 or more
+measured,-0.05,0.1 to 0.25,-0.07,0.1 to 0.25,8 to 29
+measured,-0.24,below 0.1,-0.21,below 0.1,300 or more
+measured,-0.38,0.1 to 0.25,-0.22,0.1 to 0.25,30 to 99
+measured,0.05,0.1 to 0.25,-0.01,below 0.1,8 to 29
+measured,-0.28,0.1 to 0.25,-0.29,0.1 to 0.25,30 to 99
+off,-0.89,0.1 to 0.25,-0.82,0.1 to 0.25,30 to 99
+weak,-0.23,above 0.25,0.14,below 0.1,8 to 29
+off,-1.74,below 0.1,-1.72,below 0.1,300 or more
+measured,-0.07,below 0.1,-0.13,below 0.1,100 to 299
+measured,-0.05,0.1 to 0.25,-0.08,below 0.1,30 to 99
+weak,-1.34,above 0.25,-1.3,above 0.25,3 to 7
+weak,-0.39,above 0.25,-0.2,0.1 to 0.25,8 to 29
+weak,-2.58,above 0.25,-3.53,above 0.25,8 to 29
+weak,-1.36,above 0.25,-1.64,above 0.25,8 to 29
+off,-1.34,0.1 to 0.25,-1.32,0.1 to 0.25,30 to 99
+weak,-1.02,above 0.25,-0.85,0.1 to 0.25,8 to 29
+weak,-5.56,above 0.25,-9.52,above 0.25,3 to 7
+weak,-0.61,above 0.25,-0.17,above 0.25,8 to 29
+weak,-0.28,above 0.25,-0.43,above 0.25,30 to 99
+off,-0.53,below 0.1,-0.53,below 0.1,100 to 299
+weak,-0.02,above 0.25,0.19,above 0.25,8 to 29
+off,-1.64,below 0.1,-1.55,below 0.1,100 to 299
+measured,0.57,0.1 to 0.25,0.34,0.1 to 0.25,30 to 99
+weak,-0.16,above 0.25,-0.21,above 0.25,8 to 29
+weak,-2.68,above 0.25,-2.79,above 0.25,8 to 29
+weak,-0.97,above 0.25,-0.85,above 0.25,8 to 29
+weak,0.42,above 0.25,0.28,above 0.25,8 to 29
+measured,0.03,0.1 to 0.25,0.1,below 0.1,30 to 99
+weak,-0.42,0.1 to 0.25,0.02,above 0.25,3 to 7
+off,-0.53,below 0.1,-0.54,below 0.1,300 or more
+measured,-0.2,below 0.1,-0.15,below 0.1,100 to 299
+measured,-0.07,below 0.1,-0.04,below 0.1,300 or more
+weak,-5.64,above 0.25,-4.31,above 0.25,8 to 29
+off,-0.64,below 0.1,-0.56,below 0.1,100 to 299
+weak,-0.91,above 0.25,-0.78,above 0.25,8 to 29
+off,-1.49,0.1 to 0.25,-1.49,0.1 to 0.25,100 to 299
+weak,-0.57,above 0.25,-0.45,above 0.25,8 to 29
+weak,-0.58,above 0.25,-0.65,above 0.25,3 to 7
+speed-dependent,-0.37,below 0.1,-0.28,below 0.1,300 or more
+weak,-5.07,above 0.25,-7.56,above 0.25,3 to 7
+weak,-0.84,above 0.25,-0.73,0.1 to 0.25,30 to 99
+weak,-0.29,above 0.25,-0.09,above 0.25,3 to 7
+measured,-0.11,below 0.1,-0.1,below 0.1,300 or more
+measured,-0.72,0.1 to 0.25,-0.73,0.1 to 0.25,8 to 29
+measured,-0.09,below 0.1,-0.06,below 0.1,100 to 299
+off,-0.99,0.1 to 0.25,-0.85,below 0.1,8 to 29
+weak,14.81,above 0.25,12.92,above 0.25,3 to 7
+off,-0.68,below 0.1,-0.66,below 0.1,100 to 299
+weak,-0.18,0.1 to 0.25,-0.23,0.1 to 0.25,3 to 7
+weak,0.0,above 0.25,-0.05,0.1 to 0.25,3 to 7
+weak,-3.32,above 0.25,-3.27,above 0.25,8 to 29
+weak,-6.19,above 0.25,-3.02,above 0.25,3 to 7
+measured,-0.53,0.1 to 0.25,-0.39,below 0.1,100 to 299
+measured,-0.85,0.1 to 0.25,-0.8,0.1 to 0.25,30 to 99
+weak,-2.44,above 0.25,-2.56,above 0.25,8 to 29
+weak,-0.67,above 0.25,0.65,above 0.25,8 to 29
+weak,-1.73,above 0.25,-0.95,above 0.25,8 to 29
+weak,-0.74,above 0.25,-0.76,above 0.25,8 to 29
+weak,0.88,above 0.25,0.11,above 0.25,8 to 29
+weak,-3.09,above 0.25,-2.25,above 0.25,8 to 29
+measured,0.12,0.1 to 0.25,0.06,below 0.1,100 to 299
+good,0.08,below 0.1,0.08,below 0.1,300 or more
+measured,-0.32,0.1 to 0.25,-0.2,0.1 to 0.25,30 to 99
+weak,1.02,above 0.25,0.65,above 0.25,8 to 29
+off,-0.62,0.1 to 0.25,-0.61,below 0.1,30 to 99
+weak,-0.41,above 0.25,1.82,above 0.25,3 to 7
+weak,-1.45,above 0.25,-1.45,above 0.25,3 to 7
+measured,-0.14,below 0.1,-0.06,below 0.1,30 to 99
+measured,0.23,below 0.1,0.27,below 0.1,100 to 299
+measured,-0.14,below 0.1,-0.14,below 0.1,300 or more
+off,-1.15,0.1 to 0.25,-1.34,below 0.1,100 to 299
+good,-0.04,below 0.1,-0.0,below 0.1,30 to 99
+off,-0.79,below 0.1,-0.82,below 0.1,100 to 299
+off,-0.53,below 0.1,-0.45,below 0.1,300 or more
+measured,-0.25,below 0.1,-0.23,below 0.1,300 or more
+weak,-1.65,above 0.25,-1.96,above 0.25,30 to 99
+weak,-3.27,above 0.25,-3.05,above 0.25,8 to 29
+measured,-0.3,0.1 to 0.25,-0.32,0.1 to 0.25,30 to 99
+off,-0.57,below 0.1,-0.57,below 0.1,100 to 299
+weak,-1.85,above 0.25,-0.69,above 0.25,3 to 7
+weak,1.48,above 0.25,1.27,0.1 to 0.25,30 to 99
+off,0.52,below 0.1,0.53,below 0.1,300 or more
+weak,-1.32,above 0.25,-1.48,0.1 to 0.25,8 to 29
+weak,-0.8,above 0.25,-0.62,above 0.25,3 to 7
+weak,0.65,above 0.25,0.7,above 0.25,3 to 7
+weak,0.51,above 0.25,0.12,above 0.25,8 to 29
+weak,0.05,above 0.25,-0.53,above 0.25,8 to 29
+off,-3.68,above 0.25,-4.64,above 0.25,8 to 29
+measured,-0.05,below 0.1,-0.11,below 0.1,300 or more
+measured,-0.21,below 0.1,-0.14,below 0.1,300 or more
+weak,-1.16,above 0.25,-1.88,above 0.25,8 to 29
+off,-0.52,below 0.1,-0.51,below 0.1,100 to 299
+measured,-0.89,0.1 to 0.25,-1.02,0.1 to 0.25,100 to 299
+weak,-0.34,above 0.25,-0.44,above 0.25,30 to 99
+off,-0.67,0.1 to 0.25,-0.57,below 0.1,100 to 299
+measured,-1.06,0.1 to 0.25,-1.14,0.1 to 0.25,30 to 99
+weak,-0.02,above 0.25,0.09,above 0.25,3 to 7
+measured,-0.19,below 0.1,-0.16,below 0.1,300 or more
+off,-0.91,below 0.1,-0.83,below 0.1,30 to 99
+weak,7.73,above 0.25,7.77,above 0.25,3 to 7
+weak,-1.17,above 0.25,-1.05,above 0.25,8 to 29
+weak,-0.46,above 0.25,-0.9,above 0.25,30 to 99
+weak,1.22,above 0.25,1.75,above 0.25,3 to 7
+weak,0.12,above 0.25,0.28,above 0.25,8 to 29
+off,-1.05,0.1 to 0.25,-0.88,0.1 to 0.25,8 to 29
+weak,-0.49,above 0.25,-0.54,above 0.25,8 to 29
+weak,-0.63,above 0.25,-0.65,above 0.25,8 to 29
+weak,-0.29,above 0.25,-0.35,above 0.25,8 to 29
+measured,-0.1,0.1 to 0.25,0.07,0.1 to 0.25,30 to 99
+measured,-0.26,below 0.1,-0.27,below 0.1,100 to 299
+measured,-0.1,below 0.1,-0.08,below 0.1,100 to 299
+weak,-2.25,above 0.25,-2.01,above 0.25,3 to 7
+weak,-0.57,above 0.25,-0.13,above 0.25,8 to 29
+weak,-1.6,above 0.25,-1.42,above 0.25,3 to 7
+weak,-1.18,above 0.25,-0.74,above 0.25,8 to 29
+off,-1.45,0.1 to 0.25,-1.38,0.1 to 0.25,30 to 99
+measured,0.09,below 0.1,0.13,below 0.1,100 to 299
+weak,-0.04,above 0.25,-0.24,above 0.25,8 to 29
+off,-3.62,0.1 to 0.25,-3.6,0.1 to 0.25,30 to 99
+weak,0.14,above 0.25,0.41,above 0.25,3 to 7
+weak,-0.73,above 0.25,-0.42,above 0.25,3 to 7
+weak,-0.62,above 0.25,-0.51,0.1 to 0.25,8 to 29
+speed-dependent,-3.67,above 0.25,-3.3,above 0.25,8 to 29
+measured,-0.2,0.1 to 0.25,-0.07,0.1 to 0.25,100 to 299
+measured,-0.16,0.1 to 0.25,-0.08,0.1 to 0.25,30 to 99
+good,-0.05,below 0.1,-0.03,below 0.1,300 or more
+weak,-3.25,above 0.25,-3.43,above 0.25,8 to 29
+weak,-1.28,above 0.25,-1.33,above 0.25,8 to 29
+measured,-0.86,0.1 to 0.25,-0.78,above 0.25,30 to 99
+measured,-0.17,below 0.1,-0.16,below 0.1,300 or more
+weak,-0.16,above 0.25,0.37,above 0.25,3 to 7
+good,0.03,below 0.1,0.05,below 0.1,300 or more
+measured,-0.46,0.1 to 0.25,-0.59,0.1 to 0.25,30 to 99
+measured,-1.15,0.1 to 0.25,-1.01,0.1 to 0.25,8 to 29
+measured,-0.18,0.1 to 0.25,-0.1,below 0.1,100 to 299
+weak,-0.46,above 0.25,-0.54,above 0.25,3 to 7
+off,-0.59,below 0.1,-0.64,below 0.1,100 to 299
+measured,-0.12,below 0.1,-0.13,below 0.1,300 or more
+off,-1.13,0.1 to 0.25,-1.04,0.1 to 0.25,100 to 299
+measured,-0.54,below 0.1,-0.51,0.1 to 0.25,30 to 99
+measured,0.23,below 0.1,0.24,below 0.1,100 to 299
+off,-0.68,below 0.1,-0.6,below 0.1,300 or more
+weak,-0.82,above 0.25,-0.63,above 0.25,8 to 29
+measured,-0.7,0.1 to 0.25,-0.63,0.1 to 0.25,8 to 29
+measured,-0.46,0.1 to 0.25,-0.5,0.1 to 0.25,30 to 99
+off,-0.81,below 0.1,-0.82,below 0.1,100 to 299
+measured,0.38,0.1 to 0.25,0.3,0.1 to 0.25,30 to 99
+weak,-0.72,above 0.25,-1.78,above 0.25,8 to 29
+good,-0.07,below 0.1,-0.06,below 0.1,100 to 299
+off,-0.5,below 0.1,-0.49,below 0.1,300 or more
+measured,-0.12,below 0.1,-0.08,below 0.1,100 to 299
+weak,0.91,above 0.25,1.21,above 0.25,8 to 29
+measured,-0.43,0.1 to 0.25,-0.42,0.1 to 0.25,300 or more
+weak,0.13,0.1 to 0.25,0.23,above 0.25,3 to 7
+weak,-0.77,above 0.25,-0.88,above 0.25,8 to 29
+measured,-0.97,0.1 to 0.25,-0.98,0.1 to 0.25,8 to 29
+weak,-0.17,above 0.25,-0.71,above 0.25,3 to 7
+weak,-2.09,above 0.25,-1.95,above 0.25,8 to 29
+off,-1.68,0.1 to 0.25,-1.77,0.1 to 0.25,30 to 99
+weak,-0.7,above 0.25,-0.58,above 0.25,8 to 29
+measured,0.12,below 0.1,0.13,below 0.1,300 or more
+off,-1.84,0.1 to 0.25,-1.61,below 0.1,100 to 299
+weak,-0.48,above 0.25,-0.65,0.1 to 0.25,30 to 99
+measured,-0.17,0.1 to 0.25,-0.1,0.1 to 0.25,8 to 29
+weak,-1.23,above 0.25,-0.87,above 0.25,8 to 29
+weak,-0.02,above 0.25,-1.28,above 0.25,3 to 7
+weak,-0.73,above 0.25,-0.71,above 0.25,8 to 29
+weak,-1.46,above 0.25,0.19,above 0.25,3 to 7
+good,-0.02,below 0.1,-0.04,below 0.1,300 or more
+off,-0.46,below 0.1,-0.49,below 0.1,100 to 299
+off,-1.0,0.1 to 0.25,-0.96,0.1 to 0.25,100 to 299
+weak,0.38,above 0.25,0.56,above 0.25,8 to 29
+weak,-2.35,above 0.25,-5.89,above 0.25,3 to 7
+measured,-0.31,0.1 to 0.25,-0.33,below 0.1,100 to 299
+weak,-0.05,above 0.25,-0.35,above 0.25,8 to 29
+measured,-0.0,0.1 to 0.25,-0.17,below 0.1,30 to 99
+off,-1.02,0.1 to 0.25,-1.01,below 0.1,8 to 29
+measured,-0.25,0.1 to 0.25,-0.08,0.1 to 0.25,8 to 29
+weak,-11.27,above 0.25,-1.07,above 0.25,3 to 7
+off,-0.56,0.1 to 0.25,-0.51,below 0.1,100 to 299
+measured,-0.43,0.1 to 0.25,-0.32,below 0.1,100 to 299
+good,-0.03,below 0.1,-0.03,below 0.1,100 to 299
+measured,-0.32,below 0.1,-0.28,below 0.1,30 to 99
+good,-0.05,below 0.1,-0.06,below 0.1,100 to 299
+off,-1.85,0.1 to 0.25,-1.85,below 0.1,30 to 99
+measured,-0.38,below 0.1,-0.32,below 0.1,100 to 299
+weak,-0.01,above 0.25,-0.08,above 0.25,8 to 29
+off,-1.29,0.1 to 0.25,-1.48,0.1 to 0.25,100 to 299
+good,-0.05,below 0.1,-0.07,below 0.1,8 to 29
+measured,-0.71,0.1 to 0.25,-0.81,0.1 to 0.25,30 to 99
+weak,18.62,above 0.25,17.33,above 0.25,3 to 7
+weak,-0.9,above 0.25,-0.53,above 0.25,8 to 29
+measured,-0.28,below 0.1,-0.26,below 0.1,100 to 299
+weak,-0.86,above 0.25,-0.83,above 0.25,8 to 29
+off,-1.72,above 0.25,-1.13,0.1 to 0.25,8 to 29
+measured,-0.3,below 0.1,-0.27,below 0.1,300 or more
+weak,-0.01,0.1 to 0.25,0.04,0.1 to 0.25,3 to 7
+measured,-0.12,0.1 to 0.25,-0.03,below 0.1,30 to 99
+off,4.64,above 0.25,4.54,above 0.25,30 to 99
+weak,-0.5,above 0.25,0.05,above 0.25,3 to 7
+weak,2.32,above 0.25,3.35,above 0.25,8 to 29
+weak,0.15,above 0.25,0.22,above 0.25,8 to 29
+weak,0.02,0.1 to 0.25,-0.01,below 0.1,3 to 7
+measured,0.27,0.1 to 0.25,0.26,0.1 to 0.25,8 to 29
+weak,-8.4,above 0.25,-7.55,above 0.25,3 to 7
+measured,0.19,below 0.1,0.2,below 0.1,100 to 299
+weak,-1.05,above 0.25,-0.97,above 0.25,3 to 7
+weak,0.93,above 0.25,0.24,above 0.25,8 to 29
+weak,-2.93,above 0.25,-1.93,above 0.25,8 to 29
+measured,-0.27,0.1 to 0.25,-0.17,0.1 to 0.25,8 to 29
+weak,-1.31,above 0.25,-2.16,above 0.25,8 to 29
+weak,-0.93,above 0.25,-0.75,above 0.25,8 to 29
+weak,-0.45,above 0.25,-0.44,0.1 to 0.25,3 to 7
+off,-4.09,0.1 to 0.25,-4.15,below 0.1,30 to 99
+off,-0.67,below 0.1,-0.47,below 0.1,300 or more
+measured,-0.21,0.1 to 0.25,-0.17,0.1 to 0.25,8 to 29
+measured,-0.19,0.1 to 0.25,-0.24,0.1 to 0.25,8 to 29
+measured,0.16,0.1 to 0.25,0.16,below 0.1,8 to 29
+measured,-0.03,0.1 to 0.25,0.17,0.1 to 0.25,30 to 99
+weak,-1.32,above 0.25,-0.95,above 0.25,3 to 7
+weak,-1.0,above 0.25,-0.85,above 0.25,8 to 29
+weak,-0.08,above 0.25,-0.54,0.1 to 0.25,8 to 29
+weak,-0.35,above 0.25,-0.34,above 0.25,30 to 99
+measured,0.19,below 0.1,0.19,below 0.1,100 to 299
+weak,-0.53,above 0.25,-0.44,above 0.25,3 to 7
+weak,-1.09,above 0.25,-0.92,above 0.25,8 to 29
+off,-0.56,below 0.1,-0.54,below 0.1,300 or more
+measured,0.17,0.1 to 0.25,0.19,below 0.1,100 to 299
+measured,0.17,0.1 to 0.25,0.08,below 0.1,8 to 29
+weak,0.04,above 0.25,0.5,above 0.25,3 to 7
+weak,1.12,above 0.25,0.6,above 0.25,8 to 29
+measured,-0.33,0.1 to 0.25,-0.15,0.1 to 0.25,100 to 299
+weak,-0.5,above 0.25,-0.7,above 0.25,8 to 29
+off,-4.17,below 0.1,-4.1,below 0.1,30 to 99
+measured,-0.37,0.1 to 0.25,-0.16,below 0.1,8 to 29
+measured,0.29,0.1 to 0.25,0.27,0.1 to 0.25,30 to 99
+off,-0.55,below 0.1,-0.57,below 0.1,100 to 299
+measured,0.12,below 0.1,0.16,below 0.1,30 to 99
+weak,3.27,above 0.25,4.16,above 0.25,8 to 29
+good,-0.1,below 0.1,-0.07,below 0.1,300 or more
+weak,-0.21,above 0.25,-0.16,0.1 to 0.25,30 to 99
+measured,-0.22,0.1 to 0.25,-0.13,0.1 to 0.25,30 to 99
+measured,-0.49,0.1 to 0.25,-0.49,below 0.1,8 to 29
+weak,-12.51,above 0.25,-17.48,above 0.25,3 to 7
+weak,-0.5,0.1 to 0.25,-0.63,0.1 to 0.25,3 to 7
+weak,-0.85,above 0.25,-0.21,above 0.25,3 to 7
+off,-0.53,below 0.1,-0.5,below 0.1,100 to 299
+weak,-1.44,above 0.25,-1.2,0.1 to 0.25,8 to 29
+weak,0.45,above 0.25,0.45,above 0.25,30 to 99
+weak,0.55,above 0.25,0.26,0.1 to 0.25,30 to 99
+weak,-1.47,above 0.25,-1.01,above 0.25,8 to 29
+weak,-1.16,above 0.25,0.23,above 0.25,3 to 7
+weak,1.34,above 0.25,1.47,above 0.25,3 to 7
+off,-1.63,0.1 to 0.25,-1.57,0.1 to 0.25,30 to 99
+measured,-0.72,0.1 to 0.25,-0.57,above 0.25,8 to 29
+off,-1.41,0.1 to 0.25,-1.39,0.1 to 0.25,30 to 99
+weak,-1.92,above 0.25,-1.6,above 0.25,30 to 99
+weak,-0.62,above 0.25,-1.04,above 0.25,3 to 7
+weak,-2.65,above 0.25,-2.74,above 0.25,30 to 99
+off,-1.44,0.1 to 0.25,-1.42,0.1 to 0.25,30 to 99
+good,-0.01,below 0.1,0.04,below 0.1,300 or more
+measured,-0.15,below 0.1,-0.11,below 0.1,300 or more
+measured,-0.18,0.1 to 0.25,-0.28,0.1 to 0.25,30 to 99
+weak,-4.94,above 0.25,-5.71,above 0.25,8 to 29
+weak,-0.92,above 0.25,-1.07,above 0.25,3 to 7
+off,1.24,0.1 to 0.25,1.13,0.1 to 0.25,30 to 99
+weak,-1.37,above 0.25,-1.26,above 0.25,8 to 29
+weak,0.26,above 0.25,0.28,0.1 to 0.25,30 to 99
+weak,-0.0,above 0.25,-1.36,above 0.25,3 to 7
+weak,-0.79,above 0.25,-0.75,0.1 to 0.25,8 to 29
+off,-0.8,0.1 to 0.25,-0.8,0.1 to 0.25,100 to 299
+measured,-0.37,0.1 to 0.25,-0.41,0.1 to 0.25,30 to 99
+weak,-0.83,above 0.25,-0.51,above 0.25,3 to 7
+measured,-0.18,0.1 to 0.25,-0.08,below 0.1,30 to 99
+measured,-0.19,below 0.1,-0.16,below 0.1,300 or more
+weak,0.82,above 0.25,0.87,above 0.25,8 to 29
+weak,-0.19,above 0.25,-1.29,above 0.25,3 to 7
+speed-dependent,-2.63,above 0.25,-3.53,above 0.25,8 to 29
+weak,-3.95,above 0.25,-2.84,above 0.25,3 to 7
+weak,-1.92,above 0.25,-1.23,above 0.25,3 to 7
+weak,-1.64,above 0.25,-0.74,above 0.25,3 to 7
+off,-2.62,0.1 to 0.25,-2.57,below 0.1,30 to 99
+weak,-0.5,above 0.25,-0.16,above 0.25,8 to 29
+weak,-1.01,above 0.25,-1.14,above 0.25,8 to 29
+measured,-0.33,0.1 to 0.25,-0.21,0.1 to 0.25,8 to 29
+measured,-0.17,0.1 to 0.25,-0.06,below 0.1,100 to 299
+measured,0.08,0.1 to 0.25,-0.05,0.1 to 0.25,8 to 29
+weak,-1.07,above 0.25,-0.03,above 0.25,8 to 29
+weak,-0.03,above 0.25,-0.47,above 0.25,3 to 7
+weak,1.23,above 0.25,1.5,above 0.25,3 to 7
+weak,-1.48,above 0.25,-0.53,above 0.25,3 to 7
+measured,-0.32,below 0.1,-0.28,below 0.1,30 to 99
+off,-0.8,below 0.1,-0.72,below 0.1,300 or more
+weak,-0.42,above 0.25,0.09,above 0.25,8 to 29
+off,-0.58,below 0.1,-0.59,below 0.1,300 or more
+weak,-1.32,above 0.25,-0.87,above 0.25,8 to 29
+weak,1.19,above 0.25,1.26,above 0.25,3 to 7
+weak,-1.16,above 0.25,-1.32,0.1 to 0.25,8 to 29
+measured,-0.56,0.1 to 0.25,-0.59,0.1 to 0.25,30 to 99
+good,-0.05,below 0.1,-0.04,below 0.1,300 or more
+measured,-0.67,0.1 to 0.25,-0.65,0.1 to 0.25,8 to 29
+speed-dependent,-3.52,0.1 to 0.25,-4.05,0.1 to 0.25,300 or more
+weak,1.13,above 0.25,0.81,above 0.25,8 to 29
+weak,-2.27,above 0.25,-3.82,above 0.25,3 to 7
+weak,-2.95,above 0.25,-1.54,above 0.25,3 to 7
+weak,1.01,above 0.25,1.79,above 0.25,3 to 7
+measured,-0.6,0.1 to 0.25,-0.59,0.1 to 0.25,8 to 29
+weak,-3.35,above 0.25,-2.52,above 0.25,3 to 7
+weak,-0.78,0.1 to 0.25,-0.8,0.1 to 0.25,3 to 7
+weak,2.03,above 0.25,2.68,above 0.25,3 to 7
+measured,-0.29,0.1 to 0.25,-0.26,0.1 to 0.25,30 to 99
+measured,-0.66,0.1 to 0.25,-0.75,0.1 to 0.25,8 to 29
+off,-0.62,below 0.1,-0.6,below 0.1,300 or more
+measured,0.05,below 0.1,0.09,below 0.1,100 to 299
+measured,-0.24,0.1 to 0.25,-0.61,0.1 to 0.25,8 to 29
+weak,1.31,above 0.25,0.66,0.1 to 0.25,30 to 99
+off,-0.86,0.1 to 0.25,-0.77,0.1 to 0.25,30 to 99
+weak,-0.26,above 0.25,-0.29,0.1 to 0.25,8 to 29
+weak,-0.95,above 0.25,-1.05,above 0.25,30 to 99
+weak,2.11,above 0.25,1.72,above 0.25,8 to 29
+off,-0.61,0.1 to 0.25,-0.64,below 0.1,100 to 299
+weak,-2.07,above 0.25,-1.8,above 0.25,8 to 29
+measured,-0.02,0.1 to 0.25,0.01,below 0.1,100 to 299
+measured,-0.11,below 0.1,-0.11,below 0.1,300 or more
+measured,-0.16,below 0.1,-0.15,below 0.1,30 to 99
+good,-0.08,below 0.1,-0.03,below 0.1,100 to 299
+off,-0.72,0.1 to 0.25,-0.74,below 0.1,30 to 99
+measured,-0.16,below 0.1,-0.03,below 0.1,100 to 299
+weak,-4.45,above 0.25,-3.65,above 0.25,3 to 7
+weak,-0.44,above 0.25,-0.2,above 0.25,3 to 7
+weak,-0.06,above 0.25,-0.12,above 0.25,3 to 7
+weak,-0.86,above 0.25,-0.75,0.1 to 0.25,30 to 99
+measured,-0.08,0.1 to 0.25,0.25,0.1 to 0.25,30 to 99
+measured,-0.62,0.1 to 0.25,-0.54,below 0.1,300 or more
+measured,-0.21,0.1 to 0.25,-0.24,below 0.1,100 to 299
+weak,-0.15,above 0.25,-0.02,above 0.25,8 to 29
+weak,-1.89,above 0.25,-1.43,above 0.25,3 to 7
+weak,-0.0,above 0.25,-0.08,above 0.25,8 to 29
+measured,0.03,0.1 to 0.25,0.18,0.1 to 0.25,30 to 99
+weak,-3.35,above 0.25,-3.41,above 0.25,3 to 7
+off,-1.35,below 0.1,-1.3,below 0.1,100 to 299
+weak,-0.84,above 0.25,0.09,above 0.25,30 to 99
+weak,-1.87,above 0.25,-1.66,above 0.25,3 to 7
+measured,0.0,0.1 to 0.25,0.07,below 0.1,100 to 299
+weak,-1.47,above 0.25,1.93,above 0.25,3 to 7
+weak,-1.18,above 0.25,0.94,above 0.25,8 to 29
+weak,-5.06,above 0.25,-3.99,above 0.25,8 to 29
+measured,-1.01,0.1 to 0.25,-1.03,0.1 to 0.25,30 to 99
+weak,-0.14,above 0.25,-0.63,above 0.25,3 to 7
+measured,-0.05,below 0.1,-0.1,below 0.1,300 or more
+weak,-0.05,above 0.25,-0.46,above 0.25,8 to 29
+weak,-2.73,above 0.25,-2.53,0.1 to 0.25,3 to 7
+weak,-0.21,above 0.25,-1.03,above 0.25,3 to 7
+weak,-0.88,above 0.25,-1.02,above 0.25,8 to 29
+off,-0.71,0.1 to 0.25,-0.71,0.1 to 0.25,100 to 299
+off,-1.71,0.1 to 0.25,-1.63,0.1 to 0.25,100 to 299
+measured,-0.23,0.1 to 0.25,0.0,below 0.1,30 to 99
+off,-1.03,0.1 to 0.25,-1.29,0.1 to 0.25,30 to 99
+weak,-0.43,above 0.25,-0.36,above 0.25,8 to 29
+measured,-0.82,0.1 to 0.25,-0.91,0.1 to 0.25,30 to 99
+weak,-0.19,above 0.25,-1.09,above 0.25,3 to 7
+measured,-0.27,below 0.1,-0.25,below 0.1,300 or more
+off,-1.7,0.1 to 0.25,-1.68,0.1 to 0.25,300 or more
+weak,0.21,above 0.25,0.03,above 0.25,8 to 29
+off,-0.92,0.1 to 0.25,-0.94,0.1 to 0.25,100 to 299
+weak,0.04,above 0.25,-0.02,above 0.25,8 to 29
+weak,-0.34,above 0.25,-0.47,above 0.25,8 to 29
+good,-0.01,below 0.1,-0.0,below 0.1,300 or more
+good,-0.04,below 0.1,-0.02,below 0.1,300 or more
+weak,-0.33,above 0.25,-0.63,above 0.25,3 to 7
+weak,-0.21,0.1 to 0.25,-0.27,0.1 to 0.25,3 to 7
+off,-0.92,0.1 to 0.25,-0.89,below 0.1,300 or more
+weak,-4.68,above 0.25,-8.81,above 0.25,3 to 7
+off,-2.78,above 0.25,-2.11,above 0.25,8 to 29
+good,-0.07,below 0.1,-0.05,below 0.1,300 or more
+weak,-0.39,above 0.25,-0.63,above 0.25,3 to 7
+weak,-1.16,above 0.25,-1.53,0.1 to 0.25,8 to 29
+measured,-1.19,0.1 to 0.25,-0.97,0.1 to 0.25,30 to 99
+measured,0.07,0.1 to 0.25,-0.02,0.1 to 0.25,30 to 99
+weak,-0.66,above 0.25,-0.15,0.1 to 0.25,30 to 99
+weak,-0.07,above 0.25,-0.01,0.1 to 0.25,8 to 29
+weak,0.14,above 0.25,0.09,0.1 to 0.25,3 to 7
+measured,-0.53,0.1 to 0.25,-0.57,0.1 to 0.25,8 to 29
+weak,-0.85,above 0.25,-0.66,above 0.25,3 to 7
+off,-4.08,above 0.25,-3.51,above 0.25,8 to 29
+off,-0.9,below 0.1,-0.97,below 0.1,100 to 299
+weak,-0.54,above 0.25,-0.56,above 0.25,8 to 29
+measured,-0.58,0.1 to 0.25,-0.53,0.1 to 0.25,8 to 29
+weak,1.39,above 0.25,1.1,above 0.25,3 to 7
+weak,-0.74,above 0.25,-0.7,0.1 to 0.25,30 to 99
+off,-1.34,0.1 to 0.25,-1.16,0.1 to 0.25,30 to 99
+weak,-0.51,above 0.25,-0.38,above 0.25,3 to 7
+off,-0.51,below 0.1,-0.4,below 0.1,100 to 299
+weak,1.06,above 0.25,1.07,above 0.25,8 to 29
+weak,0.04,above 0.25,-0.11,above 0.25,3 to 7
+weak,-6.02,above 0.25,-8.14,above 0.25,8 to 29
+weak,-0.35,above 0.25,-0.11,above 0.25,3 to 7
+measured,-0.09,below 0.1,-0.04,below 0.1,300 or more
+good,0.03,below 0.1,0.03,below 0.1,300 or more
+weak,-0.4,above 0.25,-0.3,above 0.25,3 to 7
+weak,0.82,above 0.25,0.27,above 0.25,8 to 29
+weak,-0.97,above 0.25,-0.95,above 0.25,3 to 7
+weak,-0.49,above 0.25,-0.72,0.1 to 0.25,30 to 99
+weak,-2.41,above 0.25,-1.97,above 0.25,3 to 7
+good,-0.01,below 0.1,-0.0,below 0.1,300 or more
+off,-1.13,0.1 to 0.25,-0.98,0.1 to 0.25,30 to 99
+weak,-2.55,above 0.25,-2.32,above 0.25,8 to 29
+off,-0.39,below 0.1,-0.36,below 0.1,300 or more
+measured,-0.51,0.1 to 0.25,-0.36,0.1 to 0.25,8 to 29
+weak,-0.99,above 0.25,-1.77,above 0.25,8 to 29
+weak,-3.57,above 0.25,-2.55,above 0.25,3 to 7
+measured,-0.37,0.1 to 0.25,-0.33,0.1 to 0.25,100 to 299

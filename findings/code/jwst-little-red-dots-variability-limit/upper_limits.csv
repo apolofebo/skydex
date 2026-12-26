@@ -1,0 +1,25 @@
+calculation,minimum_change_mag,minimum_baseline_days,baseline_frame,sensitive_sources,detections,upper_limit_95_percent,status
+"exact binomial, recovery by significance",0.3,180,observed,65,0,4.7331,main result; exact form added in review
+planned fractional estimate,0.3,180,observed,65,0,4.7277,planned before measurements were opened
+Poisson approximation,0.3,180,observed,65,0,4.8431,comparison
+perfect recovery (Clopper-Pearson),0.3,180,observed,65,0,4.5042,comparison
+"exact binomial, without Abell 2744",0.3,180,observed,58,0,5.2905,check after measurements were opened
+allowing for recovery uncertainty,0.3,180,observed,65,0,5.9399,conservative
+"exact binomial, uniform recovery 344/360",0.3,180,observed,65,0,4.7137,exploratory
+"exact binomial, uniform recovery 344/360",0.3,365,observed,47,0,6.4622,exploratory
+"exact binomial, uniform recovery 344/360",0.3,730,observed,25,0,11.8181,exploratory
+"exact binomial, uniform recovery 344/360",0.4,180,observed,86,0,3.5827,exploratory
+"exact binomial, uniform recovery 344/360",0.4,365,observed,70,0,4.3842,exploratory
+"exact binomial, uniform recovery 344/360",0.4,730,observed,40,0,7.5514,exploratory
+"exact binomial, uniform recovery 344/360",0.5,180,observed,101,0,3.0584,exploratory
+"exact binomial, uniform recovery 344/360",0.5,365,observed,86,0,3.5827,exploratory
+"exact binomial, uniform recovery 344/360",0.5,730,observed,50,0,6.086,exploratory
+"exact binomial, uniform recovery 344/360",0.75,180,observed,131,0,2.366,exploratory
+"exact binomial, uniform recovery 344/360",0.75,365,observed,115,0,2.6909,exploratory
+"exact binomial, uniform recovery 344/360",0.75,730,observed,68,0,4.5103,exploratory
+"exact binomial, uniform recovery 344/360",1.0,180,observed,146,0,2.1254,exploratory
+"exact binomial, uniform recovery 344/360",1.0,365,observed,132,0,2.3483,exploratory
+"exact binomial, uniform recovery 344/360",1.0,730,observed,81,0,3.7998,exploratory
+"exact binomial, uniform recovery 344/360",0.3,50,rest,58,0,5.2681,exploratory
+"exact binomial, uniform recovery 344/360",0.3,90,rest,35,0,8.5847,exploratory
+"exact binomial, uniform recovery 344/360",0.3,150,rest,15,0,18.9457,exploratory

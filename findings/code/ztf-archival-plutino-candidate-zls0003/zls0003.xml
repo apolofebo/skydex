@@ -1,0 +1,292 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ades version="2022">
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>695</mpcCode>
+      </observatory>
+      <submitter>
+        <name>PLACEHOLDER-NAME</name>
+        <institution>PLACEHOLDER-INSTITUTION</institution>
+      </submitter>
+      <observers>
+        <name>A. Rest</name>
+        <name>D. Welch</name>
+      </observers>
+      <measurers>
+        <name>PLACEHOLDER-NAME</name>
+      </measurers>
+      <telescope>
+        <design>Reflector</design>
+        <aperture>4.0</aperture>
+        <detector>CCD</detector>
+      </telescope>
+      <comment>
+        <line>Candidate body beyond Neptune in public archival images.</line>
+        <line>NOT SENT to the Minor Planet Center (single place of its night).</line>
+        <line>The file's header holds the time of the next exposure; obsTime is corrected by -172.4 s (+-6 s).</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>zls0003</trkSub>
+        <mode>CCD</mode>
+        <stn>695</stn>
+        <obsTime>2010-11-08T10:10:31.6Z</obsTime>
+        <ra>86.048690</ra>
+        <dec>+4.103983</dec>
+        <rmsRA>0.050</rmsRA>
+        <rmsDec>0.055</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.6</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>VR</band>
+        <notes>I</notes>
+        <remarks>single 140 s exposure, S/N 17.6, tu447349</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>T14</mpcCode>
+      </observatory>
+      <submitter>
+        <name>PLACEHOLDER-NAME</name>
+        <institution>PLACEHOLDER-INSTITUTION</institution>
+      </submitter>
+      <observers>
+        <name>P. Forshay</name>
+      </observers>
+      <measurers>
+        <name>PLACEHOLDER-NAME</name>
+      </measurers>
+      <telescope>
+        <design>Reflector</design>
+        <aperture>3.6</aperture>
+        <detector>CCD</detector>
+      </telescope>
+      <comment>
+        <line>Candidate body beyond Neptune in public archival images.</line>
+        <line>Both lines SENT on 2026-12-24.</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>zls0003</trkSub>
+        <mode>CCD</mode>
+        <stn>T14</stn>
+        <obsTime>2011-04-03T06:44:22.6Z</obsTime>
+        <ra>84.098621</ra>
+        <dec>+4.904330</dec>
+        <rmsRA>0.095</rmsRA>
+        <rmsDec>0.083</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.6</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Sr</band>
+        <remarks>single 150 s exposure, S/N 8.0, 1294721p</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0003</trkSub>
+        <mode>CCD</mode>
+        <stn>T14</stn>
+        <obsTime>2011-04-03T07:00:30.5Z</obsTime>
+        <ra>84.098769</ra>
+        <dec>+4.904491</dec>
+        <rmsRA>0.064</rmsRA>
+        <rmsDec>0.049</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.6</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>Sr</band>
+        <remarks>single 150 s exposure, S/N 11.2, 1294725p</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>W84</mpcCode>
+      </observatory>
+      <submitter>
+        <name>PLACEHOLDER-NAME</name>
+        <institution>PLACEHOLDER-INSTITUTION</institution>
+      </submitter>
+      <observers>
+        <name>C. Smith</name>
+        <name>A. Diaz</name>
+        <name>D. James</name>
+        <name>C. T. Tan</name>
+        <name>K. Vivas</name>
+      </observers>
+      <measurers>
+        <name>PLACEHOLDER-NAME</name>
+      </measurers>
+      <telescope>
+        <design>Reflector</design>
+        <aperture>4.0</aperture>
+        <detector>CCD</detector>
+      </telescope>
+      <comment>
+        <line>Candidate body beyond Neptune in public archival images.</line>
+        <line>The lines of 2015-02-06 and 2023-12-24 were SENT on 2026-12-24.</line>
+        <line>The line of 2019-12-23 was NOT SENT (single place of its night).</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>zls0003</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-02-06T01:03:27.5Z</obsTime>
+        <ra>90.839367</ra>
+        <dec>+7.558685</dec>
+        <rmsRA>0.072</rmsRA>
+        <rmsDec>0.071</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.5</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Sr</band>
+        <remarks>single 150 s exposure, S/N 7.3, c4d_150206_010532_r</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0003</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-02-06T01:06:25.0Z</obsTime>
+        <ra>90.839345</ra>
+        <dec>+7.558717</dec>
+        <rmsRA>0.060</rmsRA>
+        <rmsDec>0.055</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.1</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Sr</band>
+        <remarks>single 150 s exposure, S/N 8.1, c4d_150206_010830_r</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0003</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2019-12-23T05:56:31.8Z</obsTime>
+        <ra>100.551878</ra>
+        <dec>+11.287767</dec>
+        <rmsRA>0.019</rmsRA>
+        <rmsDec>0.026</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.5</mag>
+        <rmsMag>0.1</rmsMag>
+        <band>VR</band>
+        <remarks>single 150 s exposure, S/N 29.7, c4d_191223_055516_VR</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0003</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2023-12-24T04:00:16.9Z</obsTime>
+        <ra>107.739049</ra>
+        <dec>+14.312936</dec>
+        <rmsRA>0.075</rmsRA>
+        <rmsDec>0.074</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.1</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Si</band>
+        <remarks>single 90 s exposure, S/N 7.4, c4d_231224_035931_i</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0003</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2023-12-24T04:02:20.1Z</obsTime>
+        <ra>107.739036</ra>
+        <dec>+14.312855</dec>
+        <rmsRA>0.099</rmsRA>
+        <rmsDec>0.090</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.4</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Si</band>
+        <notes>E</notes>
+        <remarks>single 90 s exposure, S/N 6.1, c4d_231224_040135_i</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0003</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2023-12-24T04:08:25.8Z</obsTime>
+        <ra>107.738962</ra>
+        <dec>+14.312932</dec>
+        <rmsRA>0.084</rmsRA>
+        <rmsDec>0.084</rmsDec>
+        <astCat>Gaia3</astCat>
+        <mag>22.3</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Si</band>
+        <remarks>single 90 s exposure, S/N 7.8, c4d_231224_040740_i</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>I41</mpcCode>
+      </observatory>
+      <submitter>
+        <name>PLACEHOLDER-NAME</name>
+        <institution>PLACEHOLDER-INSTITUTION</institution>
+      </submitter>
+      <observers>
+        <name>M. Graham</name>
+      </observers>
+      <measurers>
+        <name>PLACEHOLDER-NAME</name>
+      </measurers>
+      <telescope>
+        <design>Reflector</design>
+        <aperture>1.2</aperture>
+        <detector>CCD</detector>
+      </telescope>
+      <comment>
+        <line>Candidate body beyond Neptune in public archival images.</line>
+        <line>NOT SENT. Two stacks of difference images of one night, along the motion; no exposure is in both.</line>
+        <line>obsTime is the weighted mean of the mid-exposures.</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>zls0003</trkSub>
+        <mode>CCD</mode>
+        <stn>I41</stn>
+        <obsTime>2020-01-16T06:23:42.3Z</obsTime>
+        <ra>99.951040</ra>
+        <dec>+11.396898</dec>
+        <rmsRA>0.130</rmsRA>
+        <rmsDec>0.139</rmsDec>
+        <astCat>Gaia1</astCat>
+        <mag>22.6</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Pr</band>
+        <notes>KZ</notes>
+        <remarks>stack 1 of 2, 71 x 30 s, S/N 5.5</remarks>
+      </optical>
+      <optical>
+        <trkSub>zls0003</trkSub>
+        <mode>CCD</mode>
+        <stn>I41</stn>
+        <obsTime>2020-01-16T07:08:29.2Z</obsTime>
+        <ra>99.950224</ra>
+        <dec>+11.397095</dec>
+        <rmsRA>0.130</rmsRA>
+        <rmsDec>0.121</rmsDec>
+        <astCat>Gaia1</astCat>
+        <mag>22.6</mag>
+        <rmsMag>0.2</rmsMag>
+        <band>Pr</band>
+        <notes>KZ</notes>
+        <remarks>stack 2 of 2, 72 x 30 s, S/N 6.0</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+</ades>

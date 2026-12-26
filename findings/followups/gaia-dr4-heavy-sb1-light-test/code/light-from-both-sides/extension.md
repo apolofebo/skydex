@@ -1,0 +1,5 @@
+# Testing the other timing candidates
+
+The original local holdout for TIC 401855239 is documented in PLAN.md and frozen.sha256. These hashes record local files and cannot prove their creation date. Full timing-catalog and APOGEE comparisons are exploratory.
+
+We checked MAST sector coverage for all 30 systems with published timing fits. Of the four unflagged systems in the published triple catalog, three have later sectors. The fourth, TIC 444847320, ends at S64. For the two remaining forecasts, after retrieving all QLP files but before measuring any flux, use the same quality, 30% flux and ten-harmonic phase rules, one point per sector, Gaia DR3 reference frequency and DR4 orbit. Unwrap phases by the nearest half cycle in time order. Fit on sectors up to the last published timing, withholding S99 for TIC 464394545 and S99–101 for TIC 67408138. Score the RMS timing errors of the linear, quadratic and fixed Gaia orbit predictions for each star. Check 6, 8 and 12 harmonics. Show failures alongside successes. These checks are retrospective and conditional on stars in the published catalog.

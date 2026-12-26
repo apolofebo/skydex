@@ -3,7 +3,7 @@ id: omega-cen-nsc-dr2-variables-vetted-32
 name: "171097_14937 + 31 Vetted NSC DR2 Variable Candidates in Omega Centauri"
 batch_count: 32
 short_description: "32 NSC DR2 variables near omega Cen vetted: 1 likely real (P=0.472 d), 3 unclear, 28 blends or aliases"
-claim: "Light-curve, alias, and blend vetting of 32 high-amplitude NSC DR2 variables in the omega Centauri field that had no match in 16 variable-star catalogues or Gaia DR3 confirms all 32 vary (median peak-to-peak amplitude 1.32 mag) but classifies only 1 as REAL-LIKELY (171097_14937, G=19.81, P=0.47156 d, Baluev FAP 4.0e-10) and 3 as UNCLEAR; 12 are blended and 16 are aliases or systematics. Five of the 32 (one UNCLEAR, four BLEND/ALIAS) now appear in the Gaia DR4 variability summary."
+claim: "Light-curve, alias, and blend vetting of 32 high-amplitude NSC DR2 variables in the omega Centauri field that had no match in 16 variable-star catalogues or Gaia DR3 finds that the measured brightness of all 32 changes (median peak-to-peak amplitude 1.32 mag) but classifies only 1 as REAL-LIKELY (171097_14937, G=19.81, P=0.47156 d, Baluev FAP 4.0e-10) and 3 as UNCLEAR; 12 are blended and 16 are aliases or systematics. Five of the 32 (one UNCLEAR, four BLEND/ALIAS) now appear in the Gaia DR4 variability summary."
 claim_type: audit
 kind: variable-star-batch
 uat:
@@ -88,7 +88,7 @@ reported_to: "not yet"
 ---
 
 ## Plain-language summary
-An automated search of the NOIRLab Source Catalog found 32 stars around Omega Centauri that change brightness strongly but were missing from published variable-star lists. Checking each light curve shows that all 32 really vary, but only one has a clean, trustworthy period; most of the rest are blended with neighbours or carry periods set by the observing schedule.
+An automated search of the NOIRLab Source Catalog found 32 stars around Omega Centauri that change brightness strongly but were missing from published variable-star lists. Checking each light curve shows that the measured brightness of all 32 changes, though for blended stars a neighbour may be the cause. Only one has a clean, trustworthy period; most of the rest are blended with neighbours or carry periods set by the observing schedule.
 
 ## Introduction
 Omega Centauri is one of the most crowded fields in the sky, so automated period searches in survey catalogues are prone to blends and aliases. These 32 candidates survived a literature check against 16 variable-star catalogues (Clement, Kaluzny 2004, Weldrake 2007, Braga 2016, Navarrete 2017, VSX, ASAS-SN and others) with no match within 3 arcsec.
@@ -97,9 +97,14 @@ Omega Centauri is one of the most crowded fields in the sky, so automated period
 We re-fetched 10,277 NSC DR2 measurements, recomputed Lomb-Scargle periodograms per band, tested each period against daily, sidereal, annual and window-function aliases, and measured blending from Gaia DR3 neighbours (flux fraction in a 2 arcsec aperture). Verdicts follow fixed rules on period agreement between bands, alias power ratio and neighbour flux.
 
 ## Results
-All 32 vary by more than 0.2 mag in all four bands (median peak-to-peak 1.32 mag, range 0.83-5.38). Nine sit on system periods (1 d, 0.5 d, 1/3 d, sidereal, 9.16 d or the 200 d grid edge), and 22 have a Gaia neighbour within 3 arcsec contributing more than 10% of the flux. Verdicts: 1 REAL-LIKELY, 3 UNCLEAR, 12 BLEND, 16 ALIAS-OR-SYSTEMATIC. In four stars (170643_26127, 171547_21137, 171096_11818, 170185_57642) the catalogue period is not the top peak of its own periodogram; the plot shows recomputed periods. The lead, 171097_14937 (Gaia DR3 6083502733038669056, G = 19.81), has P = 0.47156 d at Baluev FAP 4.0e-10, with power above half the per-band maximum in 3 of 4 bands.
+The measured brightness of all 32 changes by more than 0.2 mag in all four bands (median peak-to-peak 1.32 mag, range 0.83-5.38). Nine sit on system periods (1 d, 0.5 d, 1/3 d, sidereal, 9.16 d or the 200 d grid edge), and 22 have a Gaia neighbour within 3 arcsec contributing more than 10% of the flux. Verdicts: 1 REAL-LIKELY, 3 UNCLEAR, 12 BLEND, 16 ALIAS-OR-SYSTEMATIC. In four stars (170643_26127, 171547_21137, 171096_11818, 170185_57642) the catalogue period is not the top peak of its own periodogram; the plot shows recomputed periods. The lead, 171097_14937 (Gaia DR3 6083502733038669056, G = 19.81), has P = 0.47156 d at Baluev FAP 4.0e-10, with power above half the per-band maximum in 3 of 4 bands.
 
 ## Discussion
 For the 12 BLEND stars the variability may belong to a neighbour, and for the 16 ALIAS stars the catalogue period is not usable. A seed-dependence defect in the pipeline's null-shuffle statistic (lsr) was found and fixed after this run; it does not affect periods, verdicts or the survivor list. Five of the 32 now appear in Gaia DR4 variability tables without a class. High-cadence photometry of 171097_14937 and the three UNCLEAR stars is the decisive next check. Full light curves and cutouts (about 11 MB) are not attached.
 
 *AI assistance: archive queries, coding, citation checks and drafting were done with substantial help from large language models (Claude, Anthropic; Gemini, Google; DeepSeek) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2026-12-18: first posted.
+- 2026-12-24: wording only. The first version said that all 32 stars vary. The entry now says that their measured brightness changes, because 22 of the 32 have a neighbour that adds more than 10% to the measured flux. No number or verdict changes.

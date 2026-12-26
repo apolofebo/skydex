@@ -1,0 +1,4 @@
+name,gal_b_deg,n_det,n_nights,arc_days,r_helio_au,a_au,e,inc_deg,assist_rms_arcsec,findorb_rms_arcsec,loo_max_sigma,skybot_sep_arcsec,role
+(307261) Mani (2002 MS4),6.76,16,7,1097.9,47.061,41.608,0.1489,17.717,0.0605,0.0635,0.431,0.096,galactic_plane_blind_recovery
+(50000) Quaoar,8.31,13,6,1194.8,43.092,43.156,0.0381,7.995,0.1788,0.172,0.802,0.133,galactic_plane_blind_recovery
+(90377) Sedna,-28.0,20,10,1501.9,86.706,538.29,0.8584,11.928,0.0759,,,0.08,off_plane_anchor

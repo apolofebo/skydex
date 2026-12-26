@@ -1,0 +1,99 @@
+{
+ "objects": "SN 2022wqo, SN 2022gzi, SN 2022saz, SN 2018lkg = AT 2025zqk (UGC 3660), AT 2016isf = AT 2021agfm",
+ "date": "2026-12-25",
+ "nasa_ads_full_text": [
+  {
+   "names": "SN 2022wqo, AT 2022wqo, ZTF22abizuah, ATLAS22bhuy",
+   "papers": 2,
+   "which": "TNS discovery and classification reports only"
+  },
+  {
+   "names": "SN 2022gzi, AT 2022gzi, ZTF22aaetqzk, ATLAS22nuf",
+   "papers": 4,
+   "which": "two TNS reports; arXiv:2408.15086 (superluminous supernova; weighs a contaminant, asks for further analysis); arXiv:2608.30309 (second bump after the maximum)"
+  },
+  {
+   "names": "SN 2022saz, AT 2022saz, ZTF22abcesfo, ATLAS22bcvt",
+   "papers": 4,
+   "which": "two TNS reports; 2022TNSAN.195 (consistent with 91T-like or type Ic templates); arXiv:2611.10140 (in a sample of 106 hydrogen-rich superluminous supernovae)"
+  },
+  {
+   "names": "UGC 3660, SN 2018lkg, AT 2025zqk",
+   "result": "no paper reports a repetition; read by hand: arXiv:2403.10398, arXiv:2208.10963, arXiv:2107.05879, arXiv:2601.22309"
+  },
+  {
+   "names": "ASASSN-16on, AT 2016isf, Gaia21fnc, AT 2021agfm",
+   "result": "no paper calls it a dwarf nova"
+  },
+  {
+   "names": "WTP14acyxyr, ZTF19aakykhn, Gaia19asm, GOTO25ihv, AT 2016isf",
+   "papers": 2,
+   "which": "TNS discovery reports of 2016 and 2025 only"
+  },
+  {
+   "control": "full-text search for the number 4373465352415301632",
+   "papers": 19
+  }
+ ],
+ "arxiv_full_text_read_for_the_2022_names": [
+  "2607.09871",
+  "2601.20964",
+  "2608.11300",
+  "2406.11972",
+  "2511.19016",
+  "2407.01039",
+  "2601.22309",
+  "2408.15086",
+  "2608.30309",
+  "2611.10140",
+  "2505.23731",
+  "2403.10398"
+ ],
+ "arxiv_result": "arXiv:2408.15086 lists SN 2022gzi and SN 2022saz, arXiv:2608.30309 names SN 2022gzi, arXiv:2611.10140 shows a spectrum of SN 2022saz; none names SN 2022wqo, none reports an infrared glow or iron lines of the three. arXiv:2505.23731 is the precedent AT 2022rze",
+ "web_search": "SN 2022wqo, ZTF22abizuah, ATLAS22bhuy; SN 2022gzi, ZTF22aaetqzk, SN 2022saz, ZTF22abcesfo: nothing on iron lines or an infrared glow",
+ "transient_lists_2000_to_2026": "each of the five places holds only the reports named in the entry; the list of 2021 already gives ASASSN-16on beside AT 2021agfm",
+ "simbad_by_position": {
+  "control": "WZ Sge found",
+  "SN 2022gzi": "SN*",
+  "SN 2022saz": "event",
+  "SN 2022wqo": "no object within 14 arcsec (answered twice; server overloaded, control found some minutes earlier)",
+  "UGC 3660": "galaxy, and SN 2018lkg as SN*",
+  "AT 2016isf": "ASASSN -16on, SN?"
+ },
+ "vizier_by_position": {
+  "control": "Mrk 421 found",
+  "catalogues": "Milliquas v8 and v7.2, GLADE+, LAMOST DR7 and DR11, 4XMM, 2SXPS classes, VSX (18 October 2026), arXiv:2408.15086 table A1",
+  "result": "Milliquas lists UGC 3660 only; no catalogue of active nuclei there holds the three galaxies of 2022"
+ },
+ "gaia_dr4": {
+  "control": "SS Cyg: CV 0.994",
+  "SN 2022wqo": "vari_classifier_result AGN 0.9999, also in vari_agn",
+  "SN 2022gzi": "GALAXY 0.9986",
+  "SN 2022saz": "no class",
+  "UGC 3660": "no class",
+  "AT 2016isf": "no class"
+ },
+ "skydex_by_position": {
+  "control": "tyc-7662-1647-1-swing-grows-and-collapses found",
+  "result": "no entry within the search radius of any of the five places"
+ },
+ "x_ray_logs": "HEASARC: Swift, XMM-Newton, Chandra, NICER; control ASASSN-14li found; no exposure of the three galaxies after the events",
+ "wiserep": {
+  "service": "WISeREP",
+  "date": "2026-12-25",
+  "names": [
+   "SN 2022wqo",
+   "SN 2022gzi",
+   "SN 2022saz"
+  ],
+  "asked": "three searches by name, object pages 22023, 20837 and 21590, and their public files",
+  "found_and_used": {
+   "SN 2022wqo": "Palomar 200 inch, DBSP, 26 October 2022: lines measured, shown in the figure",
+   "SN 2022gzi": "Liverpool Telescope, 28 May 2022: width of H alpha",
+   "SN 2022saz": "NTT, EFOSC2, 22 September 2022: width of H alpha"
+  },
+  "result": "lines of [Fe X], [Fe XI] and [Fe XIV] in SN 2022wqo; none seen in the other two, where [Fe X] falls on the telluric B band and the spectrum of SN 2022gzi ends before [Fe XI]",
+  "credit": "Yaron & Gal-Yam 2012, PASP 124, 668, and the observers named in README.md"
+ },
+ "earlier_spectra_of_the_galaxy_of_SN_2022wqo": "none in SDSS DR19 or LAMOST DR7 and DR11; DESI DR1 did not answer for this place (control: the galaxy of SN 2022gzi found)"
+}

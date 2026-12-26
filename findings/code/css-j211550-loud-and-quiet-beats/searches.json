@@ -11,7 +11,7 @@
   {"service": "VizieR, Harvard mirror", "query": "J/ApJS/249/18 (ZTF periodic variables, 2020)", "result": "ZTFJ211550.47+105257.2: RR, 0.5197159 d in g, 0.5196940 d in r, 0.41 and 0.27 mag"},
   {"service": "VizieR, Harvard mirror", "query": "J/ApJS/281/38 (RR Lyrae stars from Gaia DR3 and ZTF, arXiv:2510.07705), tables 1 to 3", "result": "table 1 (all RR Lyrae stars): 0.5228017 d, 595 points, no two-beat flag; not in table 2 (two-beat stars) or table 3"},
   {"service": "VizieR, Harvard mirror", "query": "I/358/vrrlyr (Gaia DR3 RR Lyrae table)", "result": "RRab, 0.5195001 d"},
-  {"service": "VizieR, Harvard mirror", "query": "J/AJ/156/241 (ATLAS variable stars)", "result": "J318.9603+10.8825: class LPV, no pulsation period"},
+  {"service": "VizieR, Harvard mirror", "query": "J/AJ/156/241 (ATLAS variable stars)", "result": "J318.9603+10.8825: class LPV, adopted period 24.9 d; first Lomb-Scargle period 0.519674 d"},
   {"service": "VizieR, Harvard mirror", "query": "J/ApJ/763/32, J/AJ/146/21, B/gcvs, V/156, V/164 (LAMOST), J/A+A/607/A11 (SuperWASP RR Lyrae stars)", "result": "not listed"},
   {"service": "Gaia DR4", "query": "RR Lyrae table, by position", "result": "no row; nearest entry 10 arcminutes away"},
   {"service": "Gaia DR3 (VizieR I/355)", "query": "all sources around the star", "result": "two within 15 arcsec: 1744774663787929984, 3.0 arcsec, G 20.2; 1744774668080747392, 5.9 arcsec, G 21.1"},

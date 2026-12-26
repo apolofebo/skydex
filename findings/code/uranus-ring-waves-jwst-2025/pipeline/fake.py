@@ -1,0 +1,7 @@
+"""end-to-end check of amplitudes, phases and speeds: 66 fake waves in the quiet alpha and beta rings, full joint refit with frequency freedom"""
+import sys; sys.path.insert(0,'work/wC'); from refine import *
+f=pickle.load(open(W+'fine_v1.pkl','rb')); r,m,k,w,sig=[f[x] for x in ('r','m','k','w','sig')]; n=len(r); R=Red(list(range(1,11))); rng=np.random.default_rng(11); sel=np.flatnonzero(np.isin(r,[3,4])&(m>=5)&(m%4==np.where(r==3,1,3))&(m<=40)); dwt=rng.uniform(-120,120,len(sel)); amp=rng.uniform(.6,3,len(sel)); ph=rng.uniform(0,2*np.pi,len(sel)); A,B=amp*np.cos(ph),amp*np.sin(ph)
+b2=resid(R,r[sel],m[sel],w[sel]+dwt,-np.r_[A,B]); s0=sig.copy(); s0[sel]=2.
+r2,m2,w2=np.r_[r,r[sel]],np.r_[m,m[sel]],np.r_[w,w[sel]]; tw=np.r_[np.zeros(n,bool),np.ones(len(sel),bool)]; N,h=normal2(R,r2,m2,w2,tw,b=b2); s3=np.r_[s0,np.full(len(sel),2*80.*1.)]; n2=len(r2); u,L,g=solve(N,h,s3); Li=np.linalg.inv(L); C=Li.T@Li
+a,b=u[sel],u[n2+sel]; ap,bp=u[n:n2],u[n2+n:]; AA=a*a+b*b; dw=(-b*ap+a*bp)/AA; ia,ib=np.arange(n,n2),n2+np.arange(n,n2); ed=np.sqrt((b*b*C[ia,ia]+a*a*C[ib,ib]-2*a*b*C[ia,ib]))/AA; ea=np.sqrt((C[sel,sel]+C[n2+sel,n2+sel])/2)
+base=f['u']; da=a-base[sel]-A; db=b-base[n+sel]-B; print('fake waves %d: amplitude pull rms %.2f; speed (m Omega) pull rms %.2f, median speed error %.0f deg/day; correlation of recovered and true shift %.2f; amplitude ratio median %.3f'%(len(sel),np.sqrt(np.mean((da**2+db**2)/2/ea**2)),np.sqrt(np.mean(((dw-dwt)/ed)**2)),np.median(ed),np.corrcoef(dw,dwt)[0,1],np.median(np.sqrt(AA)/amp)))

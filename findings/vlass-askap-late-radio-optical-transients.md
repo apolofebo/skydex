@@ -2,8 +2,8 @@
 id: vlass-askap-late-radio-optical-transients
 name: Late GHz radio detections of eleven known optical transients in VLASS and ASKAP
 batch_count: 11
-short_description: Eleven optical transients from ZTF and ATLAS show unreported late GHz radio emission in VLASS and ASKAP imaging.
-claim: Eleven previously reported optical transients detected by ZTF and ATLAS show unreported centimeter-wave radio emission independently confirmed (>=5 sigma) in both VLASS 3 GHz and ASKAP 0.86-1.66 GHz imaging, comprising seven same-tile ASKAP variables (-6.33 to +15.63 sigma) and four post-optical steady-ASKAP detections including SN 2021aadd and AT 2025nfh. Blank-sky controls (0/800 single-epoch, 0/600 RACS-mid pairs at >=4 sigma) yield union-bound expected false counts of <=4.8 across 1,283 native images and <=5.8 across 1,159 same-tile pairs (115 positions), before applying the <=0.45 arcsec optical coincidence.
+short_description: Eleven optical transients from ZTF and ATLAS show late GHz radio emission in VLASS and ASKAP imaging.
+claim: Eleven previously reported optical transients detected by ZTF and ATLAS show centimeter-wave radio emission, not linked to them before, independently confirmed (>=5 sigma) in both VLASS 3 GHz and ASKAP 0.86-1.66 GHz imaging, comprising seven same-tile ASKAP variables (-6.33 to +15.63 sigma) and four post-optical steady-ASKAP detections including SN 2021aadd and AT 2025nfh. Blank-sky controls (0/800 single-epoch, 0/600 RACS-mid pairs at >=4 sigma) yield union-bound expected false counts of <=4.8 across 1,283 native images and <=5.8 across 1,159 same-tile pairs (115 positions), before applying the <=0.45 arcsec optical coincidence.
 claim_type: new observation
 status: candidate
 kind: radio-transient
@@ -108,17 +108,19 @@ data:
   usage_rules: Public NRAO, CADC, CSIRO CASDA, ZTF, and ATLAS archival data; no raw pixels redistributed.
 known_check:
   date: "2026-12-18"
-  sources: Skydex index (local cone <=120 arcsec), TNS (prior), SIMBAD, NED, NASA ADS and arXiv (prior records)
+  sources: Skydex index (local cone <=120 arcsec), TNS (prior), SIMBAD, NED, NASA ADS and arXiv (prior records), VizieR (VLASS epoch 1, RACS, LoTSS DR2)
   result: |
-    All eleven optical transients have prior optical reports only; zero prior radio detections,
-    VLASS variability papers, or Skydex entries within 120 arcsec appear in our archival logs.
+    All eleven optical transients have prior optical reports only; we found no earlier report linking them to
+    radio emission. Radio catalogues already list sources at AT 2022ho and AT 2020fyx (RACS-low3),
+    AT 2019csp (VLASS epoch 1), AT 2020mxi (RACS-low2, RACS-mid, RACS-high), AT 2019df (RACS-high) and
+    SN 2021aadd (RACS-low2, RACS-low3), and LoTSS DR2 lists the host of AT 2021ahvo.
     See findings/code/vlass-askap-late-radio-optical-transients/searches.json.
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
 
-Eleven ZTF and ATLAS optical transients (2019–2025) later brightened in both VLASS and ASKAP radio imaging with no prior radio detections reported. Several are off-nuclear or hostless, pointing to delayed shocks or energetic outflows years after the optical outburst.
+Eleven ZTF and ATLAS optical transients (2019–2025) were later detected in both VLASS and ASKAP radio imaging, and six of them brightened in same-tile ASKAP pairs. Several are off-nuclear or hostless, pointing to delayed shocks or energetic outflows years after the optical outburst.
 
 ## Introduction
 
@@ -126,7 +128,7 @@ Few optical transients receive late-time centimeter-wave follow-up, leaving dela
 
 ## Methods
 
-We cross-matched VLASS Quick Look (3 GHz, Epochs 1–4.1) and native single-scheduling-block ASKAP images (0.86–1.66 GHz; mosaics excluded, pairs matched in tile, 5 MHz bucket, and variant, >1 d apart) against ZTF and ATLAS optical positions. Six filters excluded prior claims (<=60″), published radio detections, single-instrument radio sources, steady-ASKAP rows unless post-optical with utility exceptions, AGN hosts where measured, and `|b| < 10°` sightlines unless clearly extragalactic. Four 200-position blank-sky ASKAP controls yielded 0/800 one-sided single-epoch detections `≥4σ` and 0/600 RACS-mid `1367.5 MHz` same-tile pairs `|Δσ|≥4` (per-trial 95% upper bounds `0.374%` and `0.498%`), giving expected-value union bounds of `≤4.8` across `1,283` native images and `≤5.8` across `1,159` pairs (`115` positions) before `≤0.45″` optical coincidence (note Rule 3 requires `≥5σ`, and pair controls do not cover FLASH or non-`1367.5 MHz` bands).
+We cross-matched VLASS Quick Look (3 GHz, Epochs 1–4.1) and native single-scheduling-block ASKAP images (0.86–1.66 GHz; mosaics excluded, pairs matched in tile, 5 MHz bucket, and variant, >1 d apart) against ZTF and ATLAS optical positions. Six filters excluded prior claims (<=60″), published radio reports of the transients, single-instrument radio sources, steady-ASKAP rows unless post-optical with utility exceptions, AGN hosts where measured, and `|b| < 10°` sightlines unless clearly extragalactic. Four 200-position blank-sky ASKAP controls yielded 0/800 one-sided single-epoch detections `≥4σ` and 0/600 RACS-mid `1367.5 MHz` same-tile pairs `|Δσ|≥4` (per-trial 95% upper bounds `0.374%` and `0.498%`), giving expected-value union bounds of `≤4.8` across `1,283` native images and `≤5.8` across `1,159` pairs (`115` positions) before `≤0.45″` optical coincidence (note Rule 3 requires `≥5σ`, and pair controls do not cover FLASH or non-`1367.5 MHz` bands).
 
 ## Results
 
@@ -149,3 +151,7 @@ Seven transients vary in same-tile ASKAP pairs (`+4.27σ` to `+15.63σ`; one `�
 ## Discussion
 
 These detections favor delayed circumstellar shocks, stripped-envelope outflows, or nuclear outbursts. Caveats: ten lack spectroscopic classes and seven lack redshifts; AT 2020mxi (`b = +9.4°`, ALeRCE auto-tagged `stellar` in a crowded field) and AT 2021acpc (`b = +9.0°`) stay because Pan-STARRS shows extended galaxies; SN 2021aadd lies `8.99–10.23″` from `Z 426-36` (probable-AGN tag), risking `15″` ASKAP blending; AT 2025nfh's `2026-10` FLASH rise over `2025-12` is `+2.3σ`; and AT 2019df and AT 2019csp (only 2 same-night ZTF detections) lack pre-optical ASKAP epochs. Strict two-instrument filtering dropped SN 2022yjl (`3.15σ`), AT 2023prl (`b = +7.1°`, `17″` blend, `4.12σ`), AT 2022fbz (pre-optical `5.68σ` mosaic host core), and AT 2021ckr (`b = +6.4°`, pre-optical `4.03σ`, dwarf-nova tag), plus northern single-instrument transients and standalones. One decisive test is two-epoch VLA `1–12 GHz` imaging (`~0.2–1″`, `3–6` months apart): a fading optically thin spectrum (`α ≈ −0.7`) within `0.5″` of the optical site separates transient ejecta from steady flat-spectrum (`|α| < 0.5`) host-core emission.
+
+## Corrections
+
+- **2026-12-26:** radio catalogues already list sources at seven of the eleven positions (see `known_check`); new here is their link to the transients.

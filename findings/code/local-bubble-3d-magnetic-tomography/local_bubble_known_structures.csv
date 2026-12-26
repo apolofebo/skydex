@@ -1,0 +1,9 @@
+structure,r_min_pc,r_max_pc,n_voxels,B_med_uG,B_p95_uG,B_max_uG,J_p95_uG_kpc,jackknife_snr_p90
+Local_Bubble_Cavity,0.0,110.0,3552,0.961,2.163,4.05,93.85,30.65
+Local_Bubble_Wall_Shell,130.0,240.0,31032,1.066,2.728,5.33,79.73,30.94
+Loop_I_North_Polar_Spur,120.0,340.0,7917,1.065,3.005,4.704,76.21,28.58
+Orion_Eridanus_Superbubble,140.0,420.0,9302,0.49,1.092,2.204,59.42,8.34
+Perseus_Taurus_Shell,130.0,340.0,2587,0.64,1.433,2.11,71.72,9.52
+Ophiuchus_Upper_Sco_Wall,100.0,240.0,509,0.699,1.254,1.492,89.03,10.97
+Chamaeleon_Musca_Wall,120.0,260.0,626,0.717,1.207,1.485,74.02,13.78
+Cepheus_Flare_Wall,180.0,420.0,4173,0.576,1.329,2.475,61.15,14.37

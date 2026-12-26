@@ -1,0 +1,398 @@
+{
+  "J-FE07F9": {
+    "candidate": "J-FE07F9",
+    "mpc80_alias": "JFE07F9",
+    "positions": 33,
+    "itf": 13,
+    "tracklets": 7,
+    "archive": 20,
+    "frames": 44,
+    "stacks": 6,
+    "nights": 18,
+    "seasons": 7,
+    "first": "2003-02-09",
+    "last": "2026-01-21",
+    "arc_yr": 22.94776274046759,
+    "rms_as": 0.2292894461593923,
+    "worst_season_as": 0.3392245205976695,
+    "corrected_itf": 4,
+    "inclination_deg": 164.23469201050918,
+    "period_days": 666.2647490444508,
+    "eccentricity": 0.20625593213906776,
+    "a_km": 21991790.772593424,
+    "engine": "Jupiter Fitter 2",
+    "model": "P6",
+    "epoch_jd_tdb": 2459463.9215303035,
+    "frame": "ICRS_heliocentric_AU_day_TDB",
+    "state": [
+      4.226200407723542,
+      -2.4967490211846615,
+      -1.2029246863201228,
+      0.0027596662412540172,
+      0.006721853979216928,
+      0.0031362202470366553
+    ],
+    "covariance": [
+      [
+        2.666663381593779e-11,
+        -9.711262533860002e-12,
+        -1.0123638561632172e-11,
+        -7.75165356038705e-14,
+        -1.6767269607282832e-13,
+        -9.72796637262492e-14
+      ],
+      [
+        -9.711262533860002e-12,
+        5.927147672578961e-12,
+        3.795501734804664e-12,
+        1.560469466833525e-14,
+        7.05059856082912e-14,
+        4.476036577669105e-14
+      ],
+      [
+        -1.0123638561632172e-11,
+        3.795501734804664e-12,
+        6.3518615467566245e-12,
+        2.175731033346493e-14,
+        7.297581979166613e-14,
+        4.410342493603731e-14
+      ],
+      [
+        -7.75165356038705e-14,
+        1.560469466833525e-14,
+        2.175731033346493e-14,
+        3.1869690405302775e-16,
+        4.0695151424662014e-16,
+        2.3205853845874707e-16
+      ],
+      [
+        -1.6767269607282832e-13,
+        7.05059856082912e-14,
+        7.297581979166613e-14,
+        4.0695151424662014e-16,
+        1.1782439113182377e-15,
+        6.136181816433167e-16
+      ],
+      [
+        -9.72796637262492e-14,
+        4.476036577669105e-14,
+        4.410342493603731e-14,
+        2.3205853845874707e-16,
+        6.136181816433167e-16,
+        4.965268210967937e-16
+      ]
+    ],
+    "relative_elements": {
+      "a_au": 0.14700604139410003,
+      "center": "Jupiter system barycentre",
+      "e": 0.20625593213906776,
+      "i_ecliptic_j2000_deg": 164.23469201050918,
+      "negative_energy_at_epoch": true,
+      "period_days": 666.2647490444508,
+      "q_km": 17455853.467384815,
+      "range_km": 23378832.086835068,
+      "relative_ICRS": [
+        -0.05269045968145836,
+        -0.12270009747488642,
+        -0.08118598883081352,
+        -0.0010993606822973386,
+        0.0004420023247038692,
+        0.0005384361332862755
+      ]
+    },
+    "units": "ICRS positions in au and velocities in au/day. Inclination to the J2000 ecliptic.",
+    "catalogue": "EFCC18 on mapped ITF only",
+    "status": "Candidate linkage. No designation or priority implied.",
+    "osculating_ecliptic_J2000": {
+      "a": 0.14700604139410003,
+      "e": 0.20625593213906776,
+      "i": 164.23469201050918,
+      "asc_node": 213.85215203309693,
+      "arg_per": 81.58085097611517,
+      "M": 263.4458627993084,
+      "P": 1.8241334676097216
+    },
+    "element_units": "a in au, angles in degrees, P in Julian years. Relative to the Jupiter system barycentre. The covariance applies to the heliocentric state.",
+    "astrometry": "observations.csv",
+    "identification_received": "24 Dec 2026, 16:47:11 UTC",
+    "ITF_PyRoOrb_start": {
+      "state": [
+        4.226210633664229,
+        -2.4967531977563144,
+        -1.2029302223332707,
+        0.0027596427955273923,
+        0.0067217811197473575,
+        0.003136171982376615
+      ],
+      "epoch_jd_tdb": 2459463.9215303035,
+      "frame": "heliocentric, ICRS equatorial, au and au/day",
+      "rows_used": 13,
+      "radial_rms_as": 0.30628848066699826,
+      "source": "PyRoOrb 0.9.5 on the ITF points only, original MPC80 input. Conditional on the chosen branch."
+    }
+  },
+  "JW-174BF7": {
+    "candidate": "JW-174BF7",
+    "mpc80_alias": "JW174B7",
+    "positions": 20,
+    "itf": 16,
+    "tracklets": 7,
+    "archive": 4,
+    "frames": 9,
+    "stacks": 1,
+    "nights": 9,
+    "seasons": 5,
+    "first": "2003-02-27",
+    "last": "2024-12-31",
+    "arc_yr": 21.841886817446827,
+    "rms_as": 0.292719695485124,
+    "worst_season_as": 0.44195759914179167,
+    "corrected_itf": 6,
+    "inclination_deg": 164.2707437710519,
+    "period_days": 746.7835699669398,
+    "eccentricity": 0.29120232868750306,
+    "a_km": 23729716.002147403,
+    "engine": "Jupiter Fitter 2",
+    "model": "P6",
+    "epoch_jd_tdb": 2459867.6483362475,
+    "frame": "ICRS_heliocentric_AU_day_TDB",
+    "state": [
+      4.810458430855544,
+      0.45099422913759435,
+      0.03660793427426893,
+      -0.0005434495374495749,
+      0.00862781509901876,
+      0.003935545681169265
+    ],
+    "covariance": [
+      [
+        2.2319839691011794e-12,
+        5.717956740530258e-13,
+        -2.106320813901428e-12,
+        -2.7633230119831878e-14,
+        1.5925289450337452e-14,
+        1.1813024626171572e-14
+      ],
+      [
+        5.717956740530258e-13,
+        7.714654188638088e-12,
+        4.308989840532173e-13,
+        5.831315553618046e-14,
+        -1.3269999766737875e-14,
+        1.3227192135873293e-14
+      ],
+      [
+        -2.106320813901428e-12,
+        4.308989840532173e-13,
+        7.051358751826468e-12,
+        4.2456897832414547e-14,
+        -2.2527797309756753e-15,
+        -1.1133773885787913e-14
+      ],
+      [
+        -2.7633230119831878e-14,
+        5.831315553618046e-14,
+        4.2456897832414547e-14,
+        1.545555357169779e-15,
+        -3.364376918386626e-16,
+        -1.846262654763942e-16
+      ],
+      [
+        1.5925289450337452e-14,
+        -1.3269999766737875e-14,
+        -2.2527797309756753e-15,
+        -3.364376918386626e-16,
+        3.0910569737321787e-16,
+        -1.285580052344621e-16
+      ],
+      [
+        1.1813024626171572e-14,
+        1.3227192135873293e-14,
+        -1.1133773885787913e-14,
+        -1.846262654763942e-16,
+        -1.285580052344621e-16,
+        4.2399824486643116e-16
+      ]
+    ],
+    "relative_elements": {
+      "a_au": 0.158623354003042,
+      "center": "Jupiter system barycentre",
+      "e": 0.29120232868750306,
+      "i_ecliptic_j2000_deg": 164.2707437710519,
+      "negative_energy_at_epoch": true,
+      "period_days": 746.7835699669398,
+      "q_km": 16819567.443228975,
+      "range_km": 19080796.40755058,
+      "relative_ICRS": [
+        -0.1227611686115262,
+        0.005836206833713831,
+        -0.034116478716062625,
+        0.00021098594478161147,
+        0.001392441720945139,
+        0.0008159031655280099
+      ]
+    },
+    "units": "ICRS positions in au and velocities in au/day. Inclination to the J2000 ecliptic.",
+    "catalogue": "EFCC18 on mapped ITF only",
+    "status": "Candidate linkage. No designation or priority implied.",
+    "osculating_ecliptic_J2000": {
+      "a": 0.158623354003042,
+      "e": 0.29120232868750306,
+      "i": 164.2707437710519,
+      "asc_node": 107.82579644980358,
+      "arg_per": 345.1634171672154,
+      "M": 324.6252039159851,
+      "P": 2.0445819848513067
+    },
+    "element_units": "a in au, angles in degrees, P in Julian years. Relative to the Jupiter system barycentre. The covariance applies to the heliocentric state.",
+    "astrometry": "observations.csv",
+    "identification_received": "24 Dec 2026, 16:47:05 UTC",
+    "ITF_PyRoOrb_start": {
+      "state": [
+        4.810455253695545,
+        0.45099402402651323,
+        0.03660964387094602,
+        -0.0005433395100526645,
+        0.008627775290573235,
+        0.003935532892220102
+      ],
+      "epoch_jd_tdb": 2459867.6483362475,
+      "frame": "heliocentric, ICRS equatorial, au and au/day",
+      "rows_used": 16,
+      "radial_rms_as": 0.3121403939321606,
+      "source": "PyRoOrb 0.9.5 on the ITF points only, original MPC80 input. Conditional on the chosen branch."
+    }
+  },
+  "J-A4CE1C": {
+    "candidate": "J-A4CE1C",
+    "mpc80_alias": "JA4CE1C",
+    "positions": 22,
+    "itf": 13,
+    "tracklets": 6,
+    "archive": 9,
+    "frames": 12,
+    "stacks": 2,
+    "nights": 11,
+    "seasons": 6,
+    "first": "2003-02-27",
+    "last": "2024-12-03",
+    "arc_yr": 21.7664239932948,
+    "rms_as": 0.2629730499819218,
+    "worst_season_as": 0.6305350600045834,
+    "corrected_itf": 5,
+    "inclination_deg": 166.4556079032501,
+    "period_days": 689.0600343550348,
+    "eccentricity": 0.22353145704973704,
+    "a_km": 22490584.65383658,
+    "engine": "Jupiter Fitter 2",
+    "model": "P6",
+    "epoch_jd_tdb": 2459459.6964985137,
+    "frame": "ICRS_heliocentric_AU_day_TDB",
+    "state": [
+      4.250520618221587,
+      -2.4992019029086436,
+      -1.1945137690866696,
+      0.0022222689066311164,
+      0.006536762314911736,
+      0.0023619054975540428
+    ],
+    "covariance": [
+      [
+        2.271420789982649e-11,
+        -7.95106990109085e-12,
+        2.686104035648108e-12,
+        1.6804443534862313e-14,
+        -2.1370946687082253e-13,
+        -1.649175657422297e-13
+      ],
+      [
+        -7.95106990109085e-12,
+        1.0989776668084392e-11,
+        3.274418542361764e-14,
+        -9.34299760381774e-14,
+        1.0731295479072805e-13,
+        7.429788386024341e-14
+      ],
+      [
+        2.686104035648108e-12,
+        3.274418542361764e-14,
+        2.3300088192882607e-12,
+        -2.2180530256734292e-14,
+        -2.4753411432811054e-14,
+        -1.041938514428337e-14
+      ],
+      [
+        1.6804443534862313e-14,
+        -9.34299760381774e-14,
+        -2.2180530256734292e-14,
+        1.0689195536715483e-15,
+        -4.14345591984982e-16,
+        -4.3986476585640627e-16
+      ],
+      [
+        -2.1370946687082253e-13,
+        1.0731295479072805e-13,
+        -2.4753411432811054e-14,
+        -4.14345591984982e-16,
+        2.366876313350915e-15,
+        1.3664502539477318e-15
+      ],
+      [
+        -1.649175657422297e-13,
+        7.429788386024341e-14,
+        -1.041938514428337e-14,
+        -4.3986476585640627e-16,
+        1.3664502539477318e-15,
+        1.6467817428312563e-15
+      ]
+    ],
+    "relative_elements": {
+      "a_au": 0.15034027254932436,
+      "center": "Jupiter system barycentre",
+      "e": 0.22353145704973704,
+      "i_ecliptic_j2000_deg": 166.4556079032501,
+      "negative_energy_at_epoch": true,
+      "period_days": 689.0600343550348,
+      "q_km": 17463231.496264037,
+      "range_km": 17510816.81108291,
+      "relative_ICRS": [
+        -0.011976467372219801,
+        -0.09867018229225666,
+        -0.06182285961082057,
+        -0.001678984034283381,
+        0.00028051413409293114,
+        -0.00022473360813000422
+      ]
+    },
+    "units": "ICRS positions in au and velocities in au/day. Inclination to the J2000 ecliptic.",
+    "catalogue": "EFCC18 on mapped ITF only",
+    "status": "Candidate linkage. No designation or priority implied.",
+    "osculating_ecliptic_J2000": {
+      "a": 0.15034027254932436,
+      "e": 0.22353145704973704,
+      "i": 166.4556079032501,
+      "asc_node": 122.86521319959155,
+      "arg_per": 209.70147781898714,
+      "M": 6.131489180469816,
+      "P": 1.8865435574402047
+    },
+    "element_units": "a in au, angles in degrees, P in Julian years. Relative to the Jupiter system barycentre. The covariance applies to the heliocentric state.",
+    "astrometry": "observations.csv",
+    "identification_received": "24 Dec 2026, 16:47:15 UTC",
+    "ITF_PyRoOrb_start": {
+      "state": [
+        4.250528374649785,
+        -2.499209081705258,
+        -1.194516329254906,
+        0.002222334986403602,
+        0.006536658797518726,
+        0.0023618763957880206
+      ],
+      "epoch_jd_tdb": 2459459.6964985137,
+      "frame": "heliocentric, ICRS equatorial, au and au/day",
+      "rows_used": 13,
+      "radial_rms_as": 0.299681975503238,
+      "source": "PyRoOrb 0.9.5 on the ITF points only, original MPC80 input. Conditional on the chosen branch."
+    }
+  }
+}

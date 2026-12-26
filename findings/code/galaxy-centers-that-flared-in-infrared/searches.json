@@ -1,0 +1,81 @@
+{
+ "objects": "WISEA J013922.54+015817.9, WISEA J224501.65+505607.1, WISEA J153239.62+443203.0, WISEA J021640.95-033747.1, AT 2019thh, WISEA J122651.90+403710.3",
+ "date": "2026-12-25",
+ "question": "Has anyone published the infrared flare, the iron lines, the radio source or a class of these six galaxies?",
+ "nasa_ads": {
+  "date": "2026-12-25",
+  "result": "Full text by the short names J0139+0158, J2245+5056, J1532+4432, J0216-0337 and J1226+4037, by the WTP names and by AT 2019thh. No paper on the five; AT 2019thh: its Gaia alert report. Control found."
+ },
+ "searches": [
+  {
+   "service": "SIMBAD (CfA mirror)",
+   "query": "10 arcseconds around each of the six",
+   "result": "J0139, J2245: no entry. J0216: active nucleus, 3 papers (two X-ray surveys and arXiv:2307.16667). J1532: Seyfert 2, 14 papers, among them arXiv:2307.16667, arXiv:2407.05508 and arXiv:2407.01039, none on iron lines. AT 2019thh: event, redshift 0.0506. J1226: galaxy, 1 paper (arXiv:2407.01039). Control: 3C 273 is found"
+  },
+  {
+   "service": "NED",
+   "query": "5 arcseconds around each of the six",
+   "result": "J0139, J2245, J1226: galaxy or source without redshift. J1532 also as WTP19aalqow (2026ApJ...998L..29W). AT 2019thh: photometric redshift 0.0506 (2014ApJS..210....9B). Control: 3C 273 is found"
+  },
+  {
+   "service": "VizieR (CfA)",
+   "query": "all tables, 4 arcseconds around each of the six",
+   "result": "All tables for J2245 (41 with an entry): star and source catalogues, LoTSS DR3, and the candidate list of active nuclei 2012ApJ...751...52E. 25 named tables for the other five (quasars and active nuclei, infrared flares, changing nuclei, iron lines, variable stars, X-ray and radio sources): J0216 in SDSS DR16Q and 4XMM; J1532, AT 2019thh and J1226 in the flare list of arXiv:2407.01039; J1532 in 2023ApJS..265...21R with no iron line in its spectrum of 2002; J1226 among suspected variables of ZTF; J0139 and AT 2019thh in LoTSS DR3; all five in the DESI DR1 redshift table. Control: 3C 273 is found in 15 of them"
+  },
+  {
+   "service": "Gaia DR4 (ESA archive)",
+   "query": "source table by position; variability and classification tables by source number",
+   "result": "All six are in DR4 and flagged as variable. Its classifier says galaxy for J0139, J1532 and J0216 and gives no class for the others; none is in its table of active nuclei; AT 2019thh is a quasar candidate"
+  },
+  {
+   "service": "VarWISE (IRSA)",
+   "query": "4 arcseconds around each of the six",
+   "result": "J0139, J0216, AT 2019thh: automatic class supernova; J1532: active nucleus; J2245: no entry"
+  },
+  {
+   "service": "Lists of bright transients 2000 to 2026",
+   "query": "10 arcseconds around each of the six, about 230,000 entries",
+   "result": "AT 2024opi, 4 arcseconds from the nucleus of AT 2019thh; nothing at the other five. Controls AT 2019ejn and AT 2024oth are found"
+  },
+  {
+   "service": "Lists of infrared flares",
+   "query": "arXiv:2012.06806 (137 galaxies), arXiv:2407.01039 (823), arXiv:2307.16667 (94), arXiv:2401.01403, arXiv:2601.22309, by position",
+   "result": "J1532 in arXiv:2407.01039, arXiv:2307.16667 and arXiv:2601.22309; J0216 in arXiv:2307.16667; J1226 and AT 2019thh in arXiv:2407.01039; J0139 and J2245 in none"
+  },
+  {
+   "service": "Papers on galaxies with iron lines",
+   "query": "arXiv:1202.1064, 2111.12729, 2307.03182, 2402.16951, 2501.14022, 2502.04080, 2601.20964, 2606.04090, 2607.09871, by name and position",
+   "result": "none of the six"
+  },
+  {
+   "service": "Papers on changing nuclei",
+   "query": "arXiv:2408.16183, 2408.00402, 2511.10217, 2604.12109, 2605.24429, 2605.25689, 2609.01421, 2609.03232, 2510.08868, by name and position",
+   "result": "J0216 in arXiv:2408.16183: a spectrum of 31 August 2022, H alpha 1.7 times stronger than in SDSS, not counted as changing-look; none of the other five"
+  },
+  {
+   "service": "MaNGA galaxies that vary in the infrared",
+   "query": "arXiv:2407.05508",
+   "result": "J1532 = 9870-1902, the strongest variable; no spectrum after the flare, no iron lines mentioned"
+  },
+  {
+   "service": "Skydex",
+   "query": "positions in entries and tables, copy of 25 December 2026",
+   "result": "none of the six. Control: TYC 7662-1647-1 is found"
+  }
+ ],
+ "catalogue_of_DESI_quasar_spectra": {
+  "source": "arXiv:2610.31416, one public file per spectrum, looked up by DESI target number",
+  "result": "J0139, J0216, AT 2019thh and J1226 have a file with single-Gaussian fits of iron lines; J1532 has none. Fluxes there (1e-17 erg/s/cm2, corrected for dust in the Milky Way, [O I] 6364 not taken off): J0139 [Fe X] 56, [Fe XI] 49; J0216 [Fe X] 23, [Fe XI] 13; AT 2019thh [Fe VII] 58 and 87, [Fe X] 50; J1226 [Fe X] 22, [Fe XI] 21. The paper names none of them"
+ },
+ "more_lists_by_position": {
+  "arXiv:2601.20964": "uses the DESI early data release, which has no spectra in the sky pixels of the five galaxies with DESI spectra; none of the six in its tables",
+  "arXiv:2611.17996": "none of the six in its parent list 2018ApJS..234...23A. Control: neighbours of J0216 are found",
+  "arXiv:2612.10806, 2607.09871, 2606.04090, 2408.00666": "none of the six in the printed tables"
+ },
+ "not_checked": [
+  "the full target list of arXiv:2612.10806 (319 nuclei), which is not printed",
+  "the alert archive of the WISE Transients Project (arXiv:2611.38160), not yet searchable by position",
+  "the electronic table of 653 candidates of arXiv:2408.16183",
+  "Transient Name Server itself"
+ ]
+}

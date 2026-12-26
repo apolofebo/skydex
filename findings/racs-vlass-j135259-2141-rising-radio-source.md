@@ -1,8 +1,8 @@
 ---
 id: racs-vlass-j135259-2141-rising-radio-source
-name: Off-nuclear five-year GHz radio flare in a faint blue galaxy
-short_description: An unrecorded extragalactic radio source climbed fifteenfold over five years just off-center of a faint blue galaxy.
-claim: Multi-epoch VLASS (< 0.46 to 3.20 mJy/beam at 3 GHz, 21.2σ) and ASKAP RACS (0.53 to 8.06 mJy/beam at 1.37 GHz, +26.70σ) imaging reveals an unreported five-year radio transient with an optically thin 1.4–3 GHz spectrum (α_1.4-3 = −1.18 peak, −0.68 integrated). Localized 1.25″ from the center of a WISE-faint (W2 undetected) r = 20.09 blue disk galaxy without optical flares or X-ray counterparts, it is a candidate off-nuclear synchrotron transient or obscured AGN.
+name: Off-nuclear radio flare in a faint blue galaxy, no longer rising at 1.37 GHz
+short_description: ASKAP and VLASS independently detected an off-center radio source in a blue galaxy, up at least sevenfold by late 2024
+claim: ASKAP and VLASS independently show a radio source 1.25″ off the center of a faint blue galaxy; it rose at least sevenfold by late 2024, then stopped rising at 1.37 GHz. It is a candidate off-nuclear synchrotron transient or obscured AGN; a Skydex follow-up (optical-source-2020) found a z = 21.4 point source there in one DECam image of 2020-02-10.
 claim_type: new discovery
 status: candidate
 kind: radio-transient
@@ -27,52 +27,93 @@ identifiers:
   - "RACS_1342-23_865"
   - "RACS_1342-23_715"
   - "RACS_1357-18_8108"
+  - "RACS-MID J135259.3-214135"
+  - "RACS-HIGH J135259-21413"
   - "DESI DR10 2083m217-1135"
 summary_rows:
-  - label: ASKAP 1.37 GHz rise
-    value: 0.53 → 8.06 mJy/beam (+26.70σ)
-    dim: RACS_1342-23 (2021–2024)
+  - label: ASKAP 1.37 GHz
+    value: < 0.80 → 9.19 ± 0.33 → 9.62 ± 0.22 mJy
+    dim: Feb 2021 (3σ limit, images flagged UNCERTAIN), Nov 2024, Apr 2026
   - label: VLASS 3.0 GHz rise
-    value: < 0.46 → 1.55 → 3.20 mJy/beam (21.2σ)
-    dim: 2019–2024 (4.73 mJy integrated)
-  - label: Late 2024 SED
-    value: Optically thin α = −1.18 (pk) to −0.68 (int)
-    dim: 1.37–3.0 GHz (52 d sep)
+    value: < 0.46 → 1.85 → 4.10 mJy/beam (27σ)
+    dim: 2019–2024, beam fits
+  - label: Spectrum
+    value: α = −1.03 ± 0.09 (1.37–3 GHz, autumn 2024)
+    dim: peak probably between 1.0 and 1.4 GHz in 2025–2026
   - label: Host offset
     value: 1.250″ WNW of r = 20.09 SER center
     dim: W1 = 20.67 AB, W2 undetected
   - label: Optical / X-ray
     value: 0 ZTF alerts, 0 HEASARC, eRASS1 52.4″ N
-    dim: quiescent in ZTF DR
+    dim: quiet in ZTF DR; one DECam z = 21.4 detection (2020-02-10)
 viewer_data:
-  export_pill: ASKAP and VLASS multi-epoch radio light curve (RACS J135259-2141)
+  export_pill: ASKAP and VLASS radio light curves of J135259-2141, 2019 to 2026
   plot:
-    title: RACS/VLASS J135259.29-214135.4 multi-epoch radio light curve
+    mode: timeseries
+    title: Radio light curves of J135259.29-214135.4 by band
     x_label: MJD
-    y_label: Peak flux density (mJy/beam)
+    y_label: Flux density, beam fits (mJy)
+    y_ref: 0
     series:
-      - label: ASKAP RACS_1342-23 / 1357-18 (0.89–1.66 GHz)
+      - label: "ASKAP 1.37 GHz"
+        color: "#d5741c"
+        style: points
         points:
-          - [59263.8, 0.530]
-          - [59601.0, 2.262]
-          - [59674.8, 1.909]
-          - [59724.5, 3.436]
-          - [60316.0, 6.668]
-          - [60635.0, 8.064]
-      - label: VLASS 3 GHz (Quick Look)
+          - [59724.5, 3.67, 0.25]
+          - [59724.5, 2.57, 0.38]
+          - [60635.0, 9.20, 0.42]
+          - [60642.1, 9.18, 0.53]
+          - [61141.6, 9.65, 0.31]
+          - [61155.5, 9.22, 0.32]
+      - label: "ASKAP 1.37 GHz, CASDA quality UNCERTAIN"
+        color: "#eab98d"
+        style: points
         points:
-          - [58668.1, -0.073]
-          - [59622.5, 1.549]
-          - [60582.8, 3.196]
+          - [59263.8, 0.36, 0.19]
+          - [59264.8, 0.39, 1.20]
+          - [59264.8, -0.05, 0.41]
+          - [61148.5, 10.00, 0.33]
+      - label: "ASKAP 0.86–0.94 GHz"
+        color: "#6854a1"
+        style: points
+        points:
+          - [59674.8, 1.95, 0.21]
+          - [59675.7, 1.86, 0.39]
+          - [60316.0, 6.48, 0.33]
+          - [60316.0, 7.01, 0.41]
+          - [60329.9, 8.34, 0.68]
+          - [60395.7, 7.19, 1.00]
+          - [60917.4, 10.14, 0.38]
+          - [61030.1, 8.72, 0.36]
+      - label: "ASKAP 0.86–0.94 GHz, CASDA quality UNCERTAIN"
+        color: "#b5a9d3"
+        style: points
+        points:
+          - [60325.9, 6.50, 0.97]
+          - [61367.0, 9.02, 0.83]
+          - [61367.1, 9.72, 1.06]
+      - label: "ASKAP 1.66 GHz"
+        color: "#be502c"
+        style: points
+        points:
+          - [59601.0, 2.13, 0.24]
+          - [59604.9, 2.15, 0.51]
+      - label: "VLASS 3 GHz"
+        color: "#2963b9"
+        style: points
+        points:
+          - [58668.1, -0.06, 0.15]
+          - [59622.5, 1.85, 0.13]
+          - [60582.8, 4.10, 0.15]
 reproduce:
   command: "python3 -I -B findings/code/racs-vlass-j135259-2141-rising-radio-source/verify.py"
   files:
     - path: findings/code/racs-vlass-j135259-2141-rising-radio-source/verify.py
-      label: Standard-library verifier checking ASKAP +26.70 sigma rise, VLASS flux growth, SED slope, and plot points
+      label: Standard-library verifier checking the rise, the April 2026 level, the spectral slopes, and the plot and table values
     - path: findings/code/racs-vlass-j135259-2141-rising-radio-source/radio_photometry.csv
-      label: VLASS1.2–3.2 cutout fits and 34 CASDA ASKAP forced-photometry rows
+      label: VLASS1.2–3.2 cutout fits and 41 CASDA ASKAP rows with beam fits, field scales, and quality flags
     - path: findings/code/racs-vlass-j135259-2141-rising-radio-source/measurements.json
-      label: DR10 host Tractor parameters, RFC calibrator scaling, field frame tie, and X-ray/optical summaries
+      label: Epoch means, spectral slopes, DR10 host Tractor parameters, RFC calibrator scaling, field frame tie, and X-ray/optical summaries
     - path: findings/code/racs-vlass-j135259-2141-rising-radio-source/searches.json
       label: Archive novelty searches, positive controls, and ATLAS timeout gap log
     - path: findings/code/racs-vlass-j135259-2141-rising-radio-source/archive.json
@@ -81,51 +122,71 @@ reproduce:
       label: Byte sizes and integrity digests for bundled files
   data_inputs:
     - CADC VLASS1.2, VLASS2.2, VLASS3.2 Quick Look pbcor.tt0 cutouts (T05t21.J135208-213000)
-    - CSIRO CASDA ASKAP RACS native scheduling-block forced photometry (16 included SBs)
+    - CSIRO CASDA ASKAP native scheduling-block images from RACS, FLASH, WALLABY, and a sub-arcsecond source pilot (23 included SBs)
     - DESI Legacy Survey DR10 brick 2083m217 Tractor catalog
     - ALeRCE, IRSA ZTF DR, NEOWISE-R, VizieR, NED, SIMBAD, and HEASARC TAP
 credit:
-  observed_by: CSIRO ASKAP RACS, NRAO VLASS, DESI Legacy Survey, ZTF
+  observed_by: CSIRO ASKAP (RACS, FLASH, WALLABY), NRAO VLASS, DESI Legacy Survey, ZTF
   measured_by: Josh Ludan, with AI agents (Claude, Gemini)
   found_by: Josh Ludan (@JMRLudan), with AI agents (Claude, Gemini)
 data:
-  survey: CSIRO ASKAP RACS, NRAO VLASS, DESI Legacy Survey DR10
-  release: RACS native SB images, VLASS1.2–3.2 QL, Legacy DR10
+  survey: CSIRO ASKAP (RACS, FLASH, WALLABY), NRAO VLASS, DESI Legacy Survey DR10
+  release: ASKAP native SB images, VLASS1.2–3.2 QL, Legacy DR10
   usage_rules: Public CSIRO CASDA, NRAO CADC, and NOIRLab archival releases; cite source surveys.
 known_check:
   date: "2026-12-17"
   sources: TNS, NED, SIMBAD, NASA ADS, Gordon+2025, VAST DR1, CASDA AS110, RFC 2026d, NVSS, FIRST, eRASS1, 2RXS, HEASARC, Skydex
   result: |
-    Zero matches in TNS, ADS, Gordon+2025, VAST DR1, NVSS, FIRST, AT20G, or Skydex. Single-epoch 2022
-    RACS continuum components exist in CASDA without prior variability attribution; nearest SIMBAD/eRASS1
+    Zero matches in TNS, ADS, Gordon+2025, VAST DR1, NVSS, FIRST, AT20G, or Skydex. The RACS-low2, RACS-mid and
+    RACS-high catalogues list the source; we found no earlier report that it varies. Nearest SIMBAD/eRASS1
     source lies 44.8″–52.4″ north (>23σ away). See findings/code/racs-vlass-j135259-2141-rising-radio-source/searches.json.
 reported_to: not yet
 ---
 
 ## Plain-language summary
 
-Over five years of southern sky surveys, a previously unrecorded radio source near the outskirts of a faint blue galaxy grew roughly fifteenfold into late 2024. Because the host shows no active black-hole infrared dust colors or optical flares, this slow GHz rise points to an off-center relativistic explosion, an intermediate-mass black hole tidal disruption event, or a deeply hidden active nucleus.
+A radio source just off the center of a faint blue galaxy grew at least sevenfold by late 2024, and by April 2026 it had stopped brightening at 1.37 GHz. Because the host shows no active black-hole infrared dust colors, this points to an off-center relativistic explosion, an intermediate-mass black hole tidal disruption event, or a deeply hidden active nucleus.
 
 ## Introduction
 
-Slowly rising off-nuclear GHz transients provide rare probes of off-axis gamma-ray bursts, wandering or intermediate-mass black holes, and dust-obscured nuclear outbursts. Here we characterize an unreported, monotonically brightening radio flare localized `1.250″` west-northwest of a faint, WISE-faint disk galaxy.
+Slow off-nuclear GHz transients are rare probes of off-axis gamma-ray bursts, wandering or intermediate-mass black holes, and dust-obscured nuclear outbursts. This one lies `1.25″` west-northwest of a WISE-faint disk galaxy's center.
 
 ## Methods
 
-We extracted forced peak and 2D Gaussian flux densities across CADC VLASS Epochs 1.2–3.2 (`3 GHz` Quick Look) and homogeneous native CSIRO ASKAP RACS images (`0.89–1.66 GHz`, `2021–2024`), cross-matched against Legacy DR10 (`2083m217`), ZTF DR, ALeRCE, NEOWISE-R, VizieR, SIMBAD, NED, and HEASARC. Calibrator `RFC J1354-2123` (`0.42°` away) and three steady continuum field sources (`F1–F3`) served as flux-scale and astrometric controls (with `F3` tying VLASS to DR10 within `0.498″`), while mosaic coadds and off-edge `NaN` cutouts were excluded.
+We fitted the beam at the source position in three VLASS Quick Look images (`3 GHz`, CADC) and 23 native ASKAP images (`0.86–1.66 GHz`, CASDA). Seven field sources set a common ASKAP flux scale, repeatable to `3%` (included in the errors), within `6%` of RACS-mid. In VLASS, calibrator `RFC J1354-2123` and three field sources (`F1–F3`) hold within `±10%`, all `6–14%` fainter in 2024. CASDA flags the February 2021 images (field sources look normal), `SB57531`, `SB83860`, `SB90184`, and `SB90186` UNCERTAIN.
 
 ## Results
 
-ASKAP native photometry on tile `RACS_1342-23` (`1367.5 MHz`) confirms a monotonic `+26.70σ` rise from `0.530 ± 0.193 mJy/beam` (`2021-02-18`) through `3.436 ± 0.198 mJy/beam` (`2022-05-25`) to `8.064 ± 0.206 mJy/beam` (`39.2σ`, `2024-11-21`), echoed one week later on adjacent `SB68604` (`8.522 ± 0.379 mJy/beam`). VLASS `3 GHz` climbs from `< 0.46 mJy/beam` (`2019-07-04`) to `1.549 ± 0.133` (`2022-02-12`) and `3.196 ± 0.151 mJy/beam` (`4.727 mJy` integrated, `21.2σ`, `2024-09-29`), yielding an optically thin `1.4–3 GHz` spectrum (`α_1.4-3 = −1.18` peak, `−0.68` integrated across `52 d`; `0.94 GHz` preceded by `319 d`, leaving any low-frequency turnover unconstrained) while `RFC J1354-2123` and `F1–F3` hold within `±10%` of their means. The blue DR10 disk host (`r = 20.093`, `n = 0.686`, `shape_r = 2.311″`, `W1 = 20.67 AB`, `W2` `1.2σ`) has zero ZTF alerts (`30` quiet DR epochs) and zero X-ray detections.
+ASKAP at `1.37 GHz` rises from `0.29 ± 0.17 mJy` (February 2021, flagged) to `9.19 ± 0.33` (November 2024). April 2026 gives `9.62 ± 0.22 mJy` (`9.44 ± 0.22` without `SB83860`), a change of `+5 ± 4%`; a steady rise would have reached `12.5 mJy`. VLASS independently climbs at `3 GHz` from `< 0.46` (2019-07-04) to `1.85 ± 0.13` (2022-02-12) and `4.10 ± 0.15 mJy/beam` (2024-09-29). The `1.37–3 GHz` slope in autumn 2024 is `α = −1.03 ± 0.09` (about `−0.9` if VLASS is scaled to its four control sources). In-band ASKAP slopes, `+0.47 ± 0.13` at `0.86 GHz` (2025) and `−0.32 ± 0.19` at `1.37 GHz` (April 2026; `−0.11 ± 0.17` without `SB83860`), suggest a spectral peak between `1.0` and `1.4 GHz`. Below `1 GHz` the flux grew from `6.89 ± 0.29` (early 2024) to `10.14 ± 0.38 mJy` (August 2025).
 
-| Survey / Epoch | Frequency (GHz) | MJD | Peak Flux (mJy/beam) | S/N |
-|---|---:|---:|---:|---:|
-| VLASS 1.2 QL | `3.00` | `58668.1` | `-0.073 ± 0.154` | `< 3σ` |
-| ASKAP `SB23101` | `1.37` | `59263.8` | `0.530 ± 0.193` | `2.8σ` |
-| ASKAP `SB56869` | `0.94` | `60316.0` | `6.668 ± 0.206` | `32.4σ` |
-| VLASS 3.2 QL | `3.00` | `60582.8` | `3.196 ± 0.151` | `21.2σ` |
-| ASKAP `SB68302` | `1.37` | `60635.0` | `8.064 ± 0.206` | `39.2σ` |
+The blue DR10 disk host (`r = 20.093`, `n = 0.686`, `W1 = 20.67 AB`, `W2` `1.2σ`) has no ZTF alerts (`30` quiet DR epochs) and no X-ray detections. Guillochon ([Skydex follow-up, 22 December 2026](https://skydex.org/racs-vlass-j135259-2141-rising-radio-source#followup-optical-source-2020)) first measured the VLASS beam fits and found a new `z = 21.4` point source in one DECam image of `2020-02-10`, `0.12″` from the radio position, at `7.8σ`, absent in 2019 and 2024.
+
+| Survey / Epoch | Frequency (GHz) | MJD | Flux density (mJy) | Quality flag |
+|---|---:|---:|---:|---|
+| VLASS 1.2 QL | `3.00` | `58668.1` | `-0.06 ± 0.15` | |
+| ASKAP `SB23101` | `1.37` | `59263.8` | `0.36 ± 0.19` | UNCERTAIN |
+| ASKAP `SB40926` | `1.37` | `59724.5` | `3.67 ± 0.25` | GOOD |
+| ASKAP `SB56869` | `0.94` | `60316.0` | `6.48 ± 0.33` | GOOD |
+| VLASS 3.2 QL | `3.00` | `60582.8` | `4.10 ± 0.15` | |
+| ASKAP `SB68302` | `1.37` | `60635.0` | `9.20 ± 0.42` | GOOD |
+| ASKAP `SB68604` | `1.37` | `60642.1` | `9.18 ± 0.53` | GOOD |
+| ASKAP `SB76353` | `0.86` | `60917.4` | `10.14 ± 0.38` | GOOD |
+| ASKAP `SB80496` | `0.86` | `61030.1` | `8.72 ± 0.36` | GOOD |
+| ASKAP `SB83640` | `1.37` | `61141.6` | `9.65 ± 0.31` | GOOD |
+| ASKAP `SB83860` | `1.37` | `61148.5` | `10.00 ± 0.33` | UNCERTAIN |
+| ASKAP `SB83926` | `1.37` | `61155.5` | `9.22 ± 0.32` | GOOD |
+| ASKAP `SB90184` | `0.89` | `61367.0` | `9.02 ± 0.83` | UNCERTAIN |
+| ASKAP `SB90186` | `0.89` | `61367.1` | `9.72 ± 1.06` | UNCERTAIN |
 
 ## Discussion
 
-This optically silent, five-year radio turn-on with an optically thin `1.4–3 GHz` spectrum offset `1.25″` from a star-forming disk without AGN dust colors favors an off-nuclear synchrotron transient or heavily obscured active nucleus. Caveats include the unknown redshift, potential disk asymmetry centroid bias (`shape_r = 2.31″`) alongside southern VLASS QL astrometric systematics (`0.50″` `F3` tie residual; E2.2 vs E3.2 offset `1.44″` vs `1.25″`), static 2022 CASDA RACS entries lacking variability tags, upstream ATLAS timeout, and `18` dropped mosaic/edge ASKAP frames. An optical spectrum of the `r = 20.09` host (VLT/FORS2, Magellan/IMACS, or Keck/LRIS) plus VLA A-configuration C/X-band (`4–12 GHz`) imaging will measure the redshift, `0.2″` offset, and broadband spectrum.
+A rise that ends with a spectral peak just above `1 GHz` fits an expanding off-nuclear synchrotron source, but a young jet in a heavily obscured nucleus could look the same. Caveats include the unknown redshift, possible disk centroid bias (`shape_r = 2.31″`), VLASS astrometry (`0.50″` residual of `F3` against DR10; offset `1.44″` in E2.2, `1.25″` in E3.2), the four months between the two ASKAP bands, the 17-month gap at `1.37 GHz`, and the single exposure behind the 2020 optical source. The `2.7σ` drop at `0.86 GHz` from August to December 2025 may be a fade or scintillation. An optical spectrum of the host plus VLA A-configuration imaging at `4–12 GHz` will measure the redshift, offset, and broadband spectrum.
+
+## Corrections
+
+- **2026-12-26:**
+  - No further rise at `1.37 GHz` in 2026.
+  - Rise at least sevenfold, not fifteenfold.
+  - Slope `−1.03 ± 0.09`.
+  - Fluxes from beam fits.
+  - Source listed in RACS catalogues.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Offline, standard-library checks of the numbers quoted in the entry, from the bundled CSV/JSON files:
 galaxy-sector and injection totals, pooled automated-stage recovery by peak T, per-sector 50% recovery magnitudes,
-survivor total, the known-SN control outcomes, and the blinded visual-step test (visual_step.csv) with the end-to-end recovery."""
+survivor total and classes, the known-SN control outcomes, and the blinded visual-step test (visual_step.csv) with the end-to-end recovery."""
 import csv, json, os, statistics
 H = os.path.dirname(os.path.abspath(__file__))
 rd = lambda f: list(csv.DictReader(l for l in open(os.path.join(H, f)) if not l.startswith("#")))
@@ -28,7 +28,21 @@ for lo in sorted({float(r["T_lo"]) for r in grid}):
         check(f"quoted recovery at T {lo}", abs(ea - quoted[lo][0]) < 0.001 and abs(eb - quoted[lo][1]) < 0.001, (round(ea, 3), round(eb, 3)))
 check("survivors inspected", sum(int(r["survivors_visually_inspected"]) for r in surv) == 659, sum(int(r["survivors_visually_inspected"]) for r in surv))
 ninc = sum(int(r["pixel_test_inconclusive"]) for r in surv); check("retired on the visual look after an inconclusive pixel test", ninc == 344, ninc)
-nreal = sum(int(r["real"]) for r in surv); check("real (non-kilonova) transients among survivors", nreal == 1, nreal)
+nreal = sum(int(r["real"]) for r in surv); check("known supernovae among survivors", nreal == 1, nreal)
+sk = rd("survivors_known_transients.csv"); cls = {}
+for r in sk: cls[r["class"]] = cls.get(r["class"], 0) + 1
+want = {"artefact": 643, "open event": 7, "variable star": 4, "active galaxy": 3, "asteroid": 1, "supernova": 1}
+check("survivor classes add up to 659", cls == want and len(sk) == 659, cls)
+check("classes per sector agree with sector_survivors.csv", all(int(s[c]) == sum(r["sector"] == s["sector"] and r["class"] == n for r in sk)
+      for s in surv for c, n in (("open_event", "open event"), ("variable_star", "variable star"), ("active_galaxy", "active galaxy"), ("asteroid", "asteroid"), ("real", "supernova")))
+      and all(int(s["survivors_visually_inspected"]) == sum(r["sector"] == s["sector"] for r in sk) for s in surv), "18 sectors")
+fu = {}
+for r in sk:
+    if r["later_followup"] == "yes": fu[r["class"]] = fu.get(r["class"], 0) + 1
+check("later follow-up of 14 survivors", fu == {"artefact": 2, "variable star": 4, "active galaxy": 2, "open event": 6}, fu)
+check("open survivors that lean to an artefact: 4 of the 6 followed up later, and the seventh", [sum(r["class"] == "open event" and "leans to an artefact" in r["note"] and r["later_followup"] == y for r in sk) for y in ("yes", "no")] == [4, 1], 5)
+check("classes that are only probable: 1 artefact, 2 variable stars", sorted(r["class"] for r in sk if r["note"].startswith("probably")) == ["artefact", "variable star", "variable star"], 3)
+check("open survivor without later follow-up", [r["label"] for r in sk if r["class"] == "open event" and r["later_followup"] == "no"] == ["S1_c41_GLADE6722608"], 1)
 det = [r["SN"] for r in sn if r["outcome"].startswith("DETECTED")]
 check("Fausnaugh+2021 SNe Ia", len(sn) == 24, f"{len(sn)} listed; detected: {det}")
 vs = rd("visual_step.csv")
@@ -64,4 +78,11 @@ check("inconclusive-pixel-test injections kept by eye: 3 of 17", (int(vt["INCONC
 check("real survivors kept (unclear): 3 of 47", sum(int(r["real_kept"]) for r in vt.values()) == 3 and sum(int(r["n_real"]) for r in vt.values()) == 47, sum(int(r["real_kept"]) for r in vt.values()))
 uf = rd("unclear_followup.csv")
 check("unclear real survivors followed up: 2 ruled out, 1 open", len(uf) == 3 and sum(r["outcome"] == "ruled out" for r in uf) == 2 and sum(r["outcome"] == "open" for r in uf) == 1, [r["outcome"] for r in uf])
+# Reach in distance for an AT 2017gfo-like peak of M_T = -15.9 (competitors.csv)
+dist = lambda T, M=-15.9: 10 ** ((T - M - 25) / 5)
+reach = [dist(t50(e2e_curve(ey))) for ey in (eys, eye)]
+check("first-pass 50% recovery to about 40-50 Mpc", 40 <= reach[0] <= 43 and 49 <= reach[1] <= 52, [round(d, 1) for d in reach])
+check("faintest injection (T = 19.5) reached at about 120 Mpc", 118 <= dist(19.5) <= 122, round(dist(19.5), 1))
+tot = cov["galaxy_sectors"]; n60 = sum(int(r["n_gal_le60"]) for r in ps); n100 = tot - sum(int(r["n_gal_le100"]) for r in ps)
+check("galaxy-sectors within 60 Mpc 16%, beyond 100 Mpc 57%", round(100 * n60 / tot) == 16 and round(100 * n100 / tot) == 57, (n60, n100))
 print("ALL CHECKS PASS" if ok else "CHECK FAILED")

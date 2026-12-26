@@ -1,0 +1,1173 @@
+{
+ "K_mmag": 2.40548,
+ "K_err": 0.01133,
+ "free": [
+  0.37555,
+  0.48958,
+  4.2118
+ ],
+ "free_err": [
+  0.00554,
+  0.01117,
+  0.17312
+ ],
+ "n_train": 1628,
+ "constants": {
+  "LAW  g^-1/2 T^-4": [
+   0.3812
+  ],
+  "same, both powers free": [
+   0.37555,
+   0.48958,
+   4.2118
+  ],
+  "Corsaro+2013  numax^-0.524 T^-3.68": [
+   0.71608
+  ],
+  "Corsaro+2013 giants  numax^-0.548 T^-7.75": [
+   0.61182
+  ],
+  "Tayar+2019  g^-0.271 T^-5.056 [M/H]": [
+   0.34719
+  ],
+  "Tayar+2019 form, powers refitted": [
+   0.33661,
+   0.42614,
+   5.29089,
+   -0.05488
+  ],
+  "g^-1/2": [
+   0.48968
+  ],
+  "Kallinger+2014  (g^2 M)^-1/4": [
+   0.51212
+  ],
+  "Kallinger+2014  g^-0.556 M^-0.24 T^-0.75": [
+   0.49052
+  ],
+  "Kallinger+2014  (g^2 M)^-1/4 T^-0.8": [
+   0.49084
+  ],
+  "Kallinger+2014  numax^-0.613 M^-0.26": [
+   0.8931
+  ],
+  "Kallinger+2014  numax^-0.609": [
+   0.86756
+  ],
+  "Corsaro+2017 form  numax, [Fe/H]": [
+   0.98164,
+   0.74592,
+   0.15988
+  ],
+  "Corsaro+2017 form  numax, M, [Fe/H]": [
+   0.9884,
+   0.74504,
+   0.16192,
+   -0.07793
+  ],
+  "numax, free power": [
+   0.93493,
+   0.72
+  ],
+  "temperature only": [
+   0.2172,
+   10.30798
+  ],
+  "2nd-degree polynomial": [
+   0.35922,
+   -0.43002,
+   -0.22304,
+   -0.04223,
+   0.01876,
+   0.58592,
+   -0.02228,
+   -0.16411,
+   0.07632,
+   0.10737
+  ]
+ },
+ "scores": {
+  "Kepler (training)": {
+   "n": 1628,
+   "models": {
+    "LAW  g^-1/2 T^-4": {
+     "k": 1,
+     "median": -0.00139,
+     "rms": 0.0836,
+     "rel": 1.0,
+     "rel_err": 0.0,
+     "rms_uncapped": 0.08615,
+     "robust": 0.07267,
+     "beyond": 0.0043
+    },
+    "same, both powers free": {
+     "k": 3,
+     "median": -0.00161,
+     "rms": 0.08367,
+     "rel": 1.00077,
+     "rel_err": 0.0011,
+     "rms_uncapped": 0.08622,
+     "robust": 0.07236,
+     "beyond": 0.0043
+    },
+    "Corsaro+2013  numax^-0.524 T^-3.68": {
+     "k": 1,
+     "median": -0.00169,
+     "rms": 0.08397,
+     "rel": 1.00434,
+     "rel_err": 0.0031,
+     "rms_uncapped": 0.0865,
+     "robust": 0.07183,
+     "beyond": 0.0043
+    },
+    "Corsaro+2013 giants  numax^-0.548 T^-7.75": {
+     "k": 1,
+     "median": 6e-05,
+     "rms": 0.11709,
+     "rel": 1.40057,
+     "rel_err": 0.02962,
+     "rms_uncapped": 0.12048,
+     "robust": 0.1122,
+     "beyond": 0.00799
+    },
+    "Tayar+2019  g^-0.271 T^-5.056 [M/H]": {
+     "k": 1,
+     "median": -0.00631,
+     "rms": 0.09595,
+     "rel": 1.1477,
+     "rel_err": 0.01471,
+     "rms_uncapped": 0.09862,
+     "robust": 0.08416,
+     "beyond": 0.0043
+    },
+    "Tayar+2019 form, powers refitted": {
+     "k": 4,
+     "median": -0.0019,
+     "rms": 0.08357,
+     "rel": 0.99959,
+     "rel_err": 0.00291,
+     "rms_uncapped": 0.08607,
+     "robust": 0.07159,
+     "beyond": 0.00491
+    },
+    "g^-1/2": {
+     "k": 1,
+     "median": -0.00769,
+     "rms": 0.11613,
+     "rel": 1.38903,
+     "rel_err": 0.0298,
+     "rms_uncapped": 0.11867,
+     "robust": 0.1031,
+     "beyond": 0.00614
+    },
+    "Kallinger+2014  (g^2 M)^-1/4": {
+     "k": 1,
+     "median": -0.00789,
+     "rms": 0.1186,
+     "rel": 1.4186,
+     "rel_err": 0.03207,
+     "rms_uncapped": 0.12176,
+     "robust": 0.10776,
+     "beyond": 0.00799
+    },
+    "Kallinger+2014  g^-0.556 M^-0.24 T^-0.75": {
+     "k": 1,
+     "median": -0.00751,
+     "rms": 0.10265,
+     "rel": 1.22788,
+     "rel_err": 0.02339,
+     "rms_uncapped": 0.10559,
+     "robust": 0.09037,
+     "beyond": 0.0043
+    },
+    "Kallinger+2014  (g^2 M)^-1/4 T^-0.8": {
+     "k": 1,
+     "median": -0.00761,
+     "rms": 0.10844,
+     "rel": 1.2971,
+     "rel_err": 0.0265,
+     "rms_uncapped": 0.1114,
+     "robust": 0.09511,
+     "beyond": 0.00491
+    },
+    "Kallinger+2014  numax^-0.613 M^-0.26": {
+     "k": 1,
+     "median": -0.0079,
+     "rms": 0.11014,
+     "rel": 1.31737,
+     "rel_err": 0.02829,
+     "rms_uncapped": 0.11321,
+     "robust": 0.0985,
+     "beyond": 0.00614
+    },
+    "Kallinger+2014  numax^-0.609": {
+     "k": 1,
+     "median": -0.0062,
+     "rms": 0.10692,
+     "rel": 1.27892,
+     "rel_err": 0.02615,
+     "rms_uncapped": 0.10957,
+     "robust": 0.0945,
+     "beyond": 0.00491
+    },
+    "Corsaro+2017 form  numax, [Fe/H]": {
+     "k": 3,
+     "median": -0.00125,
+     "rms": 0.08998,
+     "rel": 1.07633,
+     "rel_err": 0.01064,
+     "rms_uncapped": 0.09263,
+     "robust": 0.08162,
+     "beyond": 0.00369
+    },
+    "Corsaro+2017 form  numax, M, [Fe/H]": {
+     "k": 4,
+     "median": 0.00057,
+     "rms": 0.08925,
+     "rel": 1.06751,
+     "rel_err": 0.01032,
+     "rms_uncapped": 0.0921,
+     "robust": 0.08119,
+     "beyond": 0.00369
+    },
+    "numax, free power": {
+     "k": 2,
+     "median": 0.00012,
+     "rms": 0.10209,
+     "rel": 1.22113,
+     "rel_err": 0.02413,
+     "rms_uncapped": 0.1048,
+     "robust": 0.09086,
+     "beyond": 0.0043
+    },
+    "temperature only": {
+     "k": 2,
+     "median": -0.00593,
+     "rms": 0.12535,
+     "rel": 1.49929,
+     "rel_err": 0.03358,
+     "rms_uncapped": 0.13249,
+     "robust": 0.11494,
+     "beyond": 0.01167
+    },
+    "2nd-degree polynomial": {
+     "k": 10,
+     "median": -0.00014,
+     "rms": 0.08192,
+     "rel": 0.97984,
+     "rel_err": 0.00537,
+     "rms_uncapped": 0.08447,
+     "robust": 0.06806,
+     "beyond": 0.00369
+    }
+   }
+  },
+  "K2": {
+   "n": 135,
+   "models": {
+    "LAW  g^-1/2 T^-4": {
+     "k": 1,
+     "median": 0.03117,
+     "rms": 0.12177,
+     "rel": 1.0,
+     "rel_err": 0.0,
+     "rms_uncapped": 0.14857,
+     "robust": 0.10416,
+     "beyond": 0.02222
+    },
+    "same, both powers free": {
+     "k": 3,
+     "median": 0.03116,
+     "rms": 0.12225,
+     "rel": 1.00395,
+     "rel_err": 0.00231,
+     "rms_uncapped": 0.14954,
+     "robust": 0.09879,
+     "beyond": 0.02222
+    },
+    "Corsaro+2013  numax^-0.524 T^-3.68": {
+     "k": 1,
+     "median": 0.02298,
+     "rms": 0.12065,
+     "rel": 0.99081,
+     "rel_err": 0.00688,
+     "rms_uncapped": 0.14584,
+     "robust": 0.09763,
+     "beyond": 0.02222
+    },
+    "Corsaro+2013 giants  numax^-0.548 T^-7.75": {
+     "k": 1,
+     "median": 0.14203,
+     "rms": 0.19416,
+     "rel": 1.59443,
+     "rel_err": 0.09537,
+     "rms_uncapped": 0.22826,
+     "robust": 0.10771,
+     "beyond": 0.04444
+    },
+    "Tayar+2019  g^-0.271 T^-5.056 [M/H]": {
+     "k": 1,
+     "median": -0.03841,
+     "rms": 0.12818,
+     "rel": 1.05264,
+     "rel_err": 0.04643,
+     "rms_uncapped": 0.14477,
+     "robust": 0.10289,
+     "beyond": 0.02222
+    },
+    "Tayar+2019 form, powers refitted": {
+     "k": 4,
+     "median": 0.03037,
+     "rms": 0.12047,
+     "rel": 0.98928,
+     "rel_err": 0.00893,
+     "rms_uncapped": 0.14592,
+     "robust": 0.10448,
+     "beyond": 0.02222
+    },
+    "g^-1/2": {
+     "k": 1,
+     "median": -0.07561,
+     "rms": 0.15498,
+     "rel": 1.27273,
+     "rel_err": 0.08501,
+     "rms_uncapped": 0.16318,
+     "robust": 0.10708,
+     "beyond": 0.03704
+    },
+    "Kallinger+2014  (g^2 M)^-1/4": {
+     "k": 1,
+     "median": -0.10148,
+     "rms": 0.17233,
+     "rel": 1.41519,
+     "rel_err": 0.10416,
+     "rms_uncapped": 0.17984,
+     "robust": 0.12984,
+     "beyond": 0.03704
+    },
+    "Kallinger+2014  g^-0.556 M^-0.24 T^-0.75": {
+     "k": 1,
+     "median": -0.06865,
+     "rms": 0.1465,
+     "rel": 1.20308,
+     "rel_err": 0.07168,
+     "rms_uncapped": 0.15852,
+     "robust": 0.1167,
+     "beyond": 0.02222
+    },
+    "Kallinger+2014  (g^2 M)^-1/4 T^-0.8": {
+     "k": 1,
+     "median": -0.08366,
+     "rms": 0.15732,
+     "rel": 1.29189,
+     "rel_err": 0.08637,
+     "rms_uncapped": 0.16703,
+     "robust": 0.1217,
+     "beyond": 0.02222
+    },
+    "Kallinger+2014  numax^-0.613 M^-0.26": {
+     "k": 1,
+     "median": -0.08088,
+     "rms": 0.15572,
+     "rel": 1.27881,
+     "rel_err": 0.08361,
+     "rms_uncapped": 0.16562,
+     "robust": 0.12013,
+     "beyond": 0.02963
+    },
+    "Kallinger+2014  numax^-0.609": {
+     "k": 1,
+     "median": -0.03782,
+     "rms": 0.14195,
+     "rel": 1.16572,
+     "rel_err": 0.06596,
+     "rms_uncapped": 0.1525,
+     "robust": 0.11255,
+     "beyond": 0.02963
+    },
+    "Corsaro+2017 form  numax, [Fe/H]": {
+     "k": 3,
+     "median": 0.03332,
+     "rms": 0.13086,
+     "rel": 1.07465,
+     "rel_err": 0.02761,
+     "rms_uncapped": 0.15895,
+     "robust": 0.10311,
+     "beyond": 0.02222
+    },
+    "Corsaro+2017 form  numax, M, [Fe/H]": {
+     "k": 4,
+     "median": 0.02418,
+     "rms": 0.12917,
+     "rel": 1.06073,
+     "rel_err": 0.02759,
+     "rms_uncapped": 0.15771,
+     "robust": 0.10558,
+     "beyond": 0.02222
+    },
+    "numax, free power": {
+     "k": 2,
+     "median": 0.00234,
+     "rms": 0.13268,
+     "rel": 1.08955,
+     "rel_err": 0.04407,
+     "rms_uncapped": 0.14769,
+     "robust": 0.11408,
+     "beyond": 0.02222
+    },
+    "temperature only": {
+     "k": 2,
+     "median": 0.00405,
+     "rms": 0.14792,
+     "rel": 1.2147,
+     "rel_err": 0.06977,
+     "rms_uncapped": 0.17985,
+     "robust": 0.13548,
+     "beyond": 0.02222
+    },
+    "2nd-degree polynomial": {
+     "k": 10,
+     "median": 0.02079,
+     "rms": 0.122,
+     "rel": 1.00192,
+     "rel_err": 0.0109,
+     "rms_uncapped": 0.1463,
+     "robust": 0.10603,
+     "beyond": 0.02222
+    }
+   }
+  },
+  "SDSS DR20, new stars": {
+   "n": 23756,
+   "models": {
+    "LAW  g^-1/2 T^-4": {
+     "k": 1,
+     "median": -0.0178,
+     "rms": 0.11494,
+     "rel": 1.0,
+     "rel_err": 0.0,
+     "rms_uncapped": 0.12597,
+     "robust": 0.09986,
+     "beyond": 0.01036
+    },
+    "same, both powers free": {
+     "k": 3,
+     "median": -0.01694,
+     "rms": 0.11487,
+     "rel": 0.99937,
+     "rel_err": 0.00027,
+     "rms_uncapped": 0.12588,
+     "robust": 0.10023,
+     "beyond": 0.01023
+    },
+    "Corsaro+2013  numax^-0.524 T^-3.68": {
+     "k": 1,
+     "median": -0.01953,
+     "rms": 0.11556,
+     "rel": 1.00533,
+     "rel_err": 0.00074,
+     "rms_uncapped": 0.12669,
+     "robust": 0.09919,
+     "beyond": 0.01103
+    },
+    "Corsaro+2013 giants  numax^-0.548 T^-7.75": {
+     "k": 1,
+     "median": -0.02287,
+     "rms": 0.15782,
+     "rel": 1.37301,
+     "rel_err": 0.00634,
+     "rms_uncapped": 0.16827,
+     "robust": 0.15729,
+     "beyond": 0.01797
+    },
+    "Tayar+2019  g^-0.271 T^-5.056 [M/H]": {
+     "k": 1,
+     "median": 0.00025,
+     "rms": 0.11298,
+     "rel": 0.98295,
+     "rel_err": 0.00248,
+     "rms_uncapped": 0.12373,
+     "robust": 0.09603,
+     "beyond": 0.01107
+    },
+    "Tayar+2019 form, powers refitted": {
+     "k": 4,
+     "median": -0.01632,
+     "rms": 0.11405,
+     "rel": 0.99226,
+     "rel_err": 0.00087,
+     "rms_uncapped": 0.12446,
+     "robust": 0.09881,
+     "beyond": 0.01019
+    },
+    "g^-1/2": {
+     "k": 1,
+     "median": -0.01494,
+     "rms": 0.14232,
+     "rel": 1.23815,
+     "rel_err": 0.0057,
+     "rms_uncapped": 0.15615,
+     "robust": 0.12284,
+     "beyond": 0.02248
+    },
+    "Kallinger+2014  numax^-0.609": {
+     "k": 1,
+     "median": -0.02492,
+     "rms": 0.13964,
+     "rel": 1.21485,
+     "rel_err": 0.00536,
+     "rms_uncapped": 0.15428,
+     "robust": 0.11775,
+     "beyond": 0.02298
+    },
+    "Corsaro+2017 form  numax, [Fe/H]": {
+     "k": 3,
+     "median": -0.02385,
+     "rms": 0.12749,
+     "rel": 1.10917,
+     "rel_err": 0.00297,
+     "rms_uncapped": 0.14124,
+     "robust": 0.10891,
+     "beyond": 0.01494
+    },
+    "numax, free power": {
+     "k": 2,
+     "median": -0.03561,
+     "rms": 0.14024,
+     "rel": 1.22008,
+     "rel_err": 0.00516,
+     "rms_uncapped": 0.15541,
+     "robust": 0.11744,
+     "beyond": 0.02404
+    },
+    "temperature only": {
+     "k": 2,
+     "median": 0.03759,
+     "rms": 0.15572,
+     "rel": 1.35476,
+     "rel_err": 0.00731,
+     "rms_uncapped": 0.17222,
+     "robust": 0.13819,
+     "beyond": 0.03212
+    },
+    "2nd-degree polynomial": {
+     "k": 10,
+     "median": -0.02129,
+     "rms": 0.11618,
+     "rel": 1.01076,
+     "rel_err": 0.00227,
+     "rms_uncapped": 0.12568,
+     "robust": 0.09985,
+     "beyond": 0.01086
+    }
+   }
+  },
+  "APOGEE DR17": {
+   "n": 29162,
+   "models": {
+    "LAW  g^-1/2 T^-4": {
+     "k": 1,
+     "median": -0.01606,
+     "rms": 0.11152,
+     "rel": 1.0,
+     "rel_err": 0.0,
+     "rms_uncapped": 0.1197,
+     "robust": 0.09695,
+     "beyond": 0.00744
+    },
+    "same, both powers free": {
+     "k": 3,
+     "median": -0.01372,
+     "rms": 0.11119,
+     "rel": 0.99702,
+     "rel_err": 0.00031,
+     "rms_uncapped": 0.1195,
+     "robust": 0.09699,
+     "beyond": 0.00748
+    },
+    "Corsaro+2013  numax^-0.524 T^-3.68": {
+     "k": 1,
+     "median": -0.02183,
+     "rms": 0.11328,
+     "rel": 1.01578,
+     "rel_err": 0.00084,
+     "rms_uncapped": 0.12118,
+     "robust": 0.09768,
+     "beyond": 0.00809
+    },
+    "Corsaro+2013 giants  numax^-0.548 T^-7.75": {
+     "k": 1,
+     "median": 0.01358,
+     "rms": 0.14461,
+     "rel": 1.29671,
+     "rel_err": 0.00545,
+     "rms_uncapped": 0.15472,
+     "robust": 0.14198,
+     "beyond": 0.01625
+    },
+    "Tayar+2019  g^-0.271 T^-5.056 [M/H]": {
+     "k": 1,
+     "median": -0.0092,
+     "rms": 0.11542,
+     "rel": 1.035,
+     "rel_err": 0.00228,
+     "rms_uncapped": 0.12393,
+     "robust": 0.09817,
+     "beyond": 0.00878
+    },
+    "Tayar+2019 form, powers refitted": {
+     "k": 4,
+     "median": -0.01438,
+     "rms": 0.11067,
+     "rel": 0.99235,
+     "rel_err": 0.0007,
+     "rms_uncapped": 0.11869,
+     "robust": 0.09593,
+     "beyond": 0.00713
+    },
+    "g^-1/2": {
+     "k": 1,
+     "median": -0.04718,
+     "rms": 0.14655,
+     "rel": 1.31414,
+     "rel_err": 0.00579,
+     "rms_uncapped": 0.15629,
+     "robust": 0.12085,
+     "beyond": 0.02267
+    },
+    "Kallinger+2014  numax^-0.609": {
+     "k": 1,
+     "median": -0.05311,
+     "rms": 0.14765,
+     "rel": 1.32402,
+     "rel_err": 0.00589,
+     "rms_uncapped": 0.15786,
+     "robust": 0.11832,
+     "beyond": 0.02459
+    },
+    "Corsaro+2017 form  numax, [Fe/H]": {
+     "k": 3,
+     "median": -0.02827,
+     "rms": 0.12129,
+     "rel": 1.08763,
+     "rel_err": 0.00253,
+     "rms_uncapped": 0.13027,
+     "robust": 0.1042,
+     "beyond": 0.00933
+    },
+    "numax, free power": {
+     "k": 2,
+     "median": -0.06023,
+     "rms": 0.15104,
+     "rel": 1.35438,
+     "rel_err": 0.00603,
+     "rms_uncapped": 0.16148,
+     "robust": 0.12061,
+     "beyond": 0.02695
+    },
+    "temperature only": {
+     "k": 2,
+     "median": 0.05542,
+     "rms": 0.16907,
+     "rel": 1.51603,
+     "rel_err": 0.00888,
+     "rms_uncapped": 0.19456,
+     "robust": 0.13938,
+     "beyond": 0.05514
+    },
+    "2nd-degree polynomial": {
+     "k": 10,
+     "median": -0.01427,
+     "rms": 0.10931,
+     "rel": 0.98024,
+     "rel_err": 0.00149,
+     "rms_uncapped": 0.11662,
+     "robust": 0.09399,
+     "beyond": 0.00758
+    }
+   }
+  }
+ },
+ "controls": {
+  "law": 0.11494,
+  "one value for every star": 0.21995,
+  "gravity shuffled between stars": 0.20729,
+  "temperature shuffled between stars": 0.1715,
+  "floor x0.9": [
+   0.00788,
+   0.10706
+  ],
+  "floor x1.1": [
+   -0.04746,
+   0.14454
+  ]
+ },
+ "trends": {
+  "mass, Kepler": [
+   [
+    0.5,
+    0.8,
+    0.02637,
+    129
+   ],
+   [
+    0.8,
+    1.0,
+    0.00383,
+    273
+   ],
+   [
+    1.0,
+    1.2,
+    0.00448,
+    416
+   ],
+   [
+    1.2,
+    1.5,
+    -0.0085,
+    414
+   ],
+   [
+    1.5,
+    2.0,
+    -0.01712,
+    267
+   ],
+   [
+    2.0,
+    3.0,
+    -0.00897,
+    107
+   ],
+   [
+    3.0,
+    5.0,
+    -0.01306,
+    20
+   ]
+  ],
+  "[Fe/H], DR20": [
+   [
+    -2.6,
+    -1.5,
+    -0.12303,
+    274
+   ],
+   [
+    -1.5,
+    -1.0,
+    0.00832,
+    584
+   ],
+   [
+    -1.0,
+    -0.7,
+    0.02941,
+    949
+   ],
+   [
+    -0.7,
+    -0.4,
+    0.00017,
+    6580
+   ],
+   [
+    -0.4,
+    -0.1,
+    -0.02514,
+    9685
+   ],
+   [
+    -0.1,
+    0.2,
+    -0.03107,
+    4886
+   ],
+   [
+    0.2,
+    0.6,
+    -0.02922,
+    798
+   ]
+  ],
+  "[Fe/H], DR17": [
+   [
+    -2.6,
+    -1.5,
+    -0.04534,
+    1172
+   ],
+   [
+    -1.5,
+    -1.0,
+    0.01426,
+    1973
+   ],
+   [
+    -1.0,
+    -0.7,
+    0.02336,
+    1926
+   ],
+   [
+    -0.7,
+    -0.4,
+    -0.01919,
+    9184
+   ],
+   [
+    -0.4,
+    -0.1,
+    -0.02858,
+    10070
+   ],
+   [
+    -0.1,
+    0.2,
+    -0.00886,
+    4211
+   ],
+   [
+    0.2,
+    0.6,
+    0.01768,
+    626
+   ]
+  ],
+  "Kepler seismology vs numax": [
+   [
+    0.2,
+    0.3,
+    0.42571,
+    29
+   ],
+   [
+    0.3,
+    0.45,
+    0.28399,
+    74
+   ],
+   [
+    0.45,
+    0.7,
+    0.1824,
+    131
+   ],
+   [
+    0.7,
+    1.0,
+    0.08711,
+    139
+   ],
+   [
+    1.0,
+    1.5,
+    0.02481,
+    171
+   ],
+   [
+    1.5,
+    2.2,
+    -0.00276,
+    277
+   ],
+   [
+    2.2,
+    3.5,
+    -0.0224,
+    354
+   ],
+   [
+    3.5,
+    6.0,
+    -0.0042,
+    437
+   ],
+   [
+    6.0,
+    12.0,
+    0.01271,
+    749
+   ]
+  ],
+  "LMC vs numax": [
+   [
+    0.2,
+    0.3,
+    0.26388,
+    23
+   ],
+   [
+    0.3,
+    0.45,
+    0.19076,
+    1008
+   ],
+   [
+    0.45,
+    0.7,
+    0.09714,
+    1924
+   ],
+   [
+    0.7,
+    1.0,
+    0.07854,
+    443
+   ],
+   [
+    1.0,
+    1.5,
+    0.08622,
+    288
+   ]
+  ],
+  "SMC vs numax": [
+   [
+    0.3,
+    0.45,
+    0.0986,
+    441
+   ],
+   [
+    0.45,
+    0.7,
+    0.07925,
+    480
+   ],
+   [
+    0.7,
+    1.0,
+    0.04481,
+    262
+   ],
+   [
+    1.0,
+    1.5,
+    0.10532,
+    83
+   ]
+  ]
+ },
+ "mass_power": -0.06482,
+ "round3": {
+  "two constants  g^-1/2 T^-4 [1+(g1/g)^2]": {
+   "constants": [
+    0.37792,
+    -1.08066
+   ],
+   "scores": {
+    "SDSS DR20, new stars": [
+     -0.02291,
+     0.13853,
+     30946
+    ],
+    "LMC (gravity from distance)": [
+     -0.04531,
+     0.22831,
+     3697
+    ],
+    "SMC (gravity from distance)": [
+     -0.07572,
+     0.22736,
+     1276
+    ]
+   }
+  },
+  "one-constant law": {
+   "constants": [
+    0.42261
+   ],
+   "scores": {
+    "SDSS DR20, new stars": [
+     -0.04016,
+     0.15067,
+     30946
+    ],
+    "LMC (gravity from distance)": [
+     0.08092,
+     0.2351,
+     3697
+    ],
+    "SMC (gravity from distance)": [
+     0.03785,
+     0.21903,
+     1276
+    ]
+   }
+  },
+  "gravity, free power": {
+   "constants": [
+    0.49119,
+    0.85268
+   ],
+   "scores": {
+    "SDSS DR20, new stars": [
+     -0.04867,
+     0.16652,
+     30946
+    ],
+    "LMC (gravity from distance)": [
+     -0.11586,
+     0.24585,
+     3697
+    ],
+    "SMC (gravity from distance)": [
+     -0.23961,
+     0.28113,
+     1276
+    ]
+   }
+  },
+  "gravity and temperature, free powers": {
+   "constants": [
+    0.39489,
+    0.68217,
+    3.671
+   ],
+   "scores": {
+    "SDSS DR20, new stars": [
+     -0.0429,
+     0.15262,
+     30946
+    ],
+    "LMC (gravity from distance)": [
+     -0.04088,
+     0.22888,
+     3697
+    ],
+    "SMC (gravity from distance)": [
+     -0.08596,
+     0.22728,
+     1276
+    ]
+   }
+  },
+  "gravity and [Fe/H] (Corsaro+2017 form)": {
+   "constants": [
+    0.51546,
+    0.88375,
+    0.12576
+   ],
+   "scores": {
+    "SDSS DR20, new stars": [
+     -0.04194,
+     0.16199,
+     30946
+    ],
+    "LMC (gravity from distance)": [
+     -0.08003,
+     0.24589,
+     3697
+    ],
+    "SMC (gravity from distance)": [
+     -0.15336,
+     0.25633,
+     1276
+    ]
+   }
+  },
+  "Kallinger+2014 slope in gravity": {
+   "constants": [
+    0.54143
+   ],
+   "scores": {
+    "SDSS DR20, new stars": [
+     -0.04908,
+     0.17938,
+     30946
+    ],
+    "LMC (gravity from distance)": [
+     0.04967,
+     0.23985,
+     3697
+    ],
+    "SMC (gravity from distance)": [
+     -0.08069,
+     0.23913,
+     1276
+    ]
+   }
+  },
+  "temperature only": {
+   "constants": [
+    0.15482,
+    14.52639
+   ],
+   "scores": {
+    "SDSS DR20, new stars": [
+     -0.001,
+     0.20903,
+     30946
+    ],
+    "LMC (gravity from distance)": [
+     0.30601,
+     0.30691,
+     3697
+    ],
+    "SMC (gravity from distance)": [
+     0.50275,
+     0.38051,
+     1276
+    ]
+   }
+  },
+  "cubic in gravity": {
+   "constants": [
+    0.47996,
+    -0.66275,
+    0.07629,
+    -0.1797
+   ],
+   "scores": {
+    "SDSS DR20, new stars": [
+     -0.0292,
+     0.15517,
+     30946
+    ],
+    "LMC (gravity from distance)": [
+     -0.13273,
+     0.24766,
+     3697
+    ],
+    "SMC (gravity from distance)": [
+     -0.25455,
+     0.28507,
+     1276
+    ]
+   }
+  },
+  "2nd-degree polynomial": {
+   "constants": [
+    0.39138,
+    -0.54093,
+    0.09939,
+    0.10413,
+    0.34585,
+    1.09037,
+    0.0673,
+    -0.6862,
+    -0.07814,
+    0.61498
+   ],
+   "scores": {
+    "SDSS DR20, new stars": [
+     -0.03651,
+     0.13709,
+     30946
+    ],
+    "LMC (gravity from distance)": [
+     -0.0399,
+     0.21136,
+     3697
+    ],
+    "SMC (gravity from distance)": [
+     -0.08989,
+     0.22581,
+     1276
+    ]
+   }
+  }
+ }
+}

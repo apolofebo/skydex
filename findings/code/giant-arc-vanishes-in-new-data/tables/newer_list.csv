@@ -1,0 +1,4 @@
+quasars,sightlines,found_in_arc,expected_in_arc,largest_group,group_ra,group_dec,group_length_mpc,galaxies_in_group,galaxies_expected
+all quasars,199585,65,37.6,30,218.2,38.0,524,1471.7,1192.0
+searched for the discovery,72329,42,15.6,12,215.3,38.3,264,206.8,158.5
+not searched for the discovery,127256,23,20.8,11,222.7,37.7,223,323.6,174.9

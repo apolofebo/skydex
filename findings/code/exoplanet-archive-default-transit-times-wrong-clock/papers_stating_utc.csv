@@ -1,0 +1,21 @@
+source,bibcode,arxiv,default_planets,n,quote
+Bakos et al. 2015,2015AJ....149..149B,1404.4417,HAT-P-54 b,1,"Reported times are in Barycentric Julian Date calculated directly from UTC, without correction for leap seconds."
+Bayliss et al. 2015,2015AJ....150...49B,1506.01334,HATS-8 b,1,"Reported times are in Barycentric Julian Date calculated directly from UTC, without correction for leap seconds."
+Bento et al. 2017,2017MNRAS.468..835B,1607.00688,HATS-22 b; HATS-23 b,2,Times are in Barycentric Julian Date calculated directly from UTC without correction for leap seconds.
+Bento et al. 2018,2018MNRAS.477.3406B,1804.01623,HATS-39 b; HATS-40 b; HATS-41 b; HATS-42 b,4,Times are in Barycentric Julian Date calculated directly from UTC without correction for leap seconds.
+Brahm et al. 2015,2015AJ....150...33B,1503.00062,HATS-10 b,1,Times are in Barycentric Julian Date calculated directly from UTC without correction for leap seconds.
+Brahm et al. 2016,2016AJ....151...89B,1510.05758,HATS-17 b,1,"Reported times are in Barycentric Julian Date calculated directly from UTC, without correction for leap seconds."
+Ciceri et al. 2016,2016PASP..128g4401C,1511.06305,HATS-15 b; HATS-16 b,2,Times are in Barycentric Julian Date calculated directly from UTC without correction for leap seconds.
+Espinoza et al. 2016,2016AJ....152..108E,1606.00023,HATS-30 b; HATS-25 b; HATS-26 b; HATS-27 b; HATS-28 b; HATS-29 b,6,Times are in Barycentric Julian Date calculated directly from UTC without correction for leap seconds.
+Espinoza et al. 2019,2019AJ....158...63E,1812.07668,HATS-55 b; HATS-56 b; HATS-57 b; HATS-58 A b,4,Times are in Barycentric Julian Date calculated directly from UTC without correction for leap seconds.
+Hartman et al. 2014,2014AJ....147..128H,1308.2937,HAT-P-44 b; HAT-P-45 b; HAT-P-46 b,3,Barycentric Julian dates (BJD) throughout the paper are calculated from Coordinated Universal Time (UTC).
+Hartman et al. 2015,2015AJ....149..166H,1408.1758,HATS-6 b,1,BJD is calculated from UTC.
+Hartman et al. 2016,2016AJ....152..182H,1609.02767,HAT-P-66 b,1,Times are in Barycentric Julian Date calculated directly from UTC without correction for leap seconds.
+Hartman et al. 2019,2019AJ....157...55H,1809.01048,HATS-60 b; HATS-61 b; HATS-62 b; HATS-63 b; HATS-64 b; HATS-65 b; HATS-66 b; HATS-67 b; HATS-68 b; HATS-69 b,10,Times are in Barycentric Julian Date calculated directly from UTC without correction for leap seconds.
+Henning et al. 2018,2018AJ....155...79H,1712.04324,HATS-50 b; HATS-51 b; HATS-52 b; HATS-53 b,4,Times are in Barycentric Julian Date calculated directly from UTC without correction for leap seconds.
+Jordan et al. 2014,2014AJ....148...29J,1402.6546,HATS-4 b,1,BJD is calculated from UTC.
+Jordán et al. 2020,2020AJ....160..222J,2007.07135,HATS-37 A b; HATS-38 b,2,Times are in Barycentric Julian Date calculated directly from UTC without correction for leap seconds.
+Lindor et al. 2021,2021AJ....161...64L,2010.16026,HAT-P-68 b,1,"Reported times are in Barycentric Julian Date calculated directly from UTC, without correction for leap seconds."
+Zhou et al. 2014,2014AJ....147..144Z,1401.1582,HATS-5 b,1,BJD is calculated from UTC.
+Zhou et al. 2019,2019AJ....157...31Z,1811.06925,HATS-70 b,1,BJD is calculated from UTC.
+de Val-Borro et al. 2016,2016AJ....152..161D,1607.00006,HATS-33 b; HATS-31 b; HATS-32 b; HATS-35 b,4,Times are in Barycentric Julian Date calculated directly from UTC without correction for leap seconds.

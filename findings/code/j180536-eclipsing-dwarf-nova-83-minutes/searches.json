@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-23",
+ "target": {
+  "ra_deg": 271.40189,
+  "dec_deg": 62.08626
+ },
+ "positions": [
+  {
+   "source": "SIMBAD (mirror simbad.idia.ac.za)",
+   "radius_arcmin": 3,
+   "result": "no object; control field in the same session returned three",
+   "note": "answered once, later requests timed out"
+  },
+  {
+   "source": "AAVSO VSX (VizieR copy B/vsx)",
+   "radius_arcmin": 2,
+   "result": "only Gaia DR3 2159254714546167680, 1.9 arcmin away, pulsating-star class; control OV Boo found"
+  },
+  {
+   "source": "Ritter and Kolb (B/cb)",
+   "radius_arcmin": 2,
+   "result": "nothing; control OV Boo found"
+  },
+  {
+   "source": "Downes et al. (V/123A), GCVS (B/gcvs)",
+   "radius_arcmin": 2,
+   "result": "nothing"
+  },
+  {
+   "source": "ZTF periodic variables (J/ApJS/249/18, tables 2 and 3)",
+   "radius_arcmin": 2,
+   "result": "nothing; 11 stars within 30 arcmin"
+  },
+  {
+   "source": "ASAS-SN variable stars (II/366)",
+   "radius_arcmin": 2,
+   "result": "nothing; 4 stars within 40 arcmin"
+  },
+  {
+   "source": "ATLAS variable stars (J/AJ/156/241), CRTS cataclysmic variables (J/MNRAS/443/3174)",
+   "radius_arcmin": 2,
+   "result": "nothing"
+  },
+  {
+   "source": "Gaia DR4",
+   "radius_arcmin": 2,
+   "result": "star not listed (nearest source 27.8 arcsec); no eclipsing binary within 10 arcmin except 2159300138120261120 at 10.0 arcmin, period 0.307 d; variable neighbour at 28.9 arcsec is classed solar-like"
+  },
+  {
+   "source": "NED (TAP service)",
+   "radius_arcsec": 30,
+   "result": "seven infrared or optical sources, the nearest 8.6 arcsec away (the galaxy WISEA J180537.31+620516.5); nothing at the star; control Messier 87 found"
+  },
+  {
+   "source": "all tables of the VizieR copy vizier.cfa.harvard.edu",
+   "radius_arcsec": 3,
+   "result": "only VII/292 (photometric redshifts from Legacy Surveys DR8), which lists the star as a point source"
+  },
+  {
+   "source": "ALeRCE (ZTF alerts)",
+   "radius_arcsec": 70,
+   "result": "nothing; control OV Boo found"
+  },
+  {
+   "source": "Skydex main, all positions in text files",
+   "radius_arcsec": 4,
+   "result": "nothing; control star found"
+  },
+  {
+   "source": "Zenodo tables of eclipsing binaries (records 25292580, 25451082, 25013090)",
+   "result": "not in them (all are Gaia stars; nearest listed position 15 degrees away)"
+  },
+  {
+   "source": "Gaia Science Alerts, ASAS-SN transients, stored Transient Name Server lists",
+   "result": "nothing (searched in the first checks of the star)"
+  }
+ ],
+ "text": [
+  {
+   "source": "arXiv",
+   "queries": [
+    "J180536",
+    "J1805+6205",
+    "J180536.4+620510",
+    "eclipsing WZ Sge",
+    "eclipsing dwarf nova TESS"
+   ],
+   "result": "no paper on this star"
+  },
+  {
+   "source": "Zenodo, exact phrases",
+   "queries": [
+    "J180536.45+620510.5",
+    "J180536.4+620510",
+    "J1805+6205",
+    "J180536",
+    "271.4019",
+    "\"eclipsing dwarf nova\" AND TESS",
+    "\"WZ Sge\" AND TESS AND eclipsing"
+   ],
+   "result": "no hits"
+  },
+  {
+   "source": "vsnet-alert subject lines 2023 to 2026",
+   "result": "nothing"
+  },
+  {
+   "source": "arXiv:2603.03539 (TESS periods of 2,544 cataclysmic variables)",
+   "result": "not named in the text; its full table is announced for VizieR and was not found there; it uses only 2-minute and 20-second targets, and this star was never one"
+  },
+  {
+   "source": "arXiv:2511.04175 (WZ Sge stars with TESS), arXiv:2609.12461 (30 superoutbursts with TESS)",
+   "result": "not in them"
+  }
+ ],
+ "nasa_ads": {
+  "date": "2026-12-23",
+  "result": "no earlier report of this result",
+  "queries": [
+   {
+    "query": "(full:\"LS DR9 J180536.45+620510.5\" OR full:\"9907740125170261\" OR full:\"J1805+6205\")",
+    "papers": 0
+   },
+   {
+    "query": "(full:\"J180536\" OR full:\"J180536.45\" OR full:\"J1805\") AND database:astronomy",
+    "papers": 76
+   },
+   {
+    "query": "((full:\"J1805+6205\" OR full:\"J1806+6205\") OR (full:J180536* AND full:6205*) OR (full:\"18 05 36\" AND full:\"62 05 10\")) AND database:astronomy",
+    "papers": 0
+   },
+   {
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"TESS\") AND (abs:\"superhump\" OR abs:\"superhumps\" OR abs:\"superoutburst\" OR abs:\"outburst\" OR abs:\"orbital period\" OR abs:\"orbital periods\") AND year:2025-2027",
+    "papers": 86
+   },
+   {
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"eclipsing\") AND year:2025-2027",
+    "papers": 78
+   },
+   {
+    "query": "(abs:\"dwarf nova\" OR abs:\"dwarf novae\" OR abs:\"SU UMa\" OR abs:\"cataclysmic variable\" OR abs:\"cataclysmic variables\") AND (abs:\"period gap\" OR abs:\"period minimum\" OR abs:\"warm donor\" OR abs:\"evolved donor\") AND year:2025-2027",
+    "papers": 59
+   },
+   {
+    "query": "(citations(identifier:\"arXiv:2603.03539\") OR identifier:\"arXiv:2603.03539\")",
+    "papers": 9
+   }
+  ]
+ }
+}
